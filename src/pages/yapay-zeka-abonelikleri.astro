@@ -61,7 +61,7 @@ const jsonLd = { '@type': 'Dataset', name: T('Yapay zeka abonelik fiyatları', '
       </table>
     </div>
     <p class="empty" data-s-empty hidden>{T('Bu ölçütlere uyan plan yok.', 'No plans match these filters.')}</p>
-    <p class="ai-note">{T('Fiyatlar her aracın sayfasında kaynağı ve kontrol tarihiyle verilir; bazıları ikincil kaynaklıdır. Fiyatı doğrulanamayan araçlar tabloda yer almaz.', 'Each price is listed with its source and check date on the tool’s page; some come from secondary sources. Tools whose prices we couldn’t verify are left out.')} {fx && T(`TL karşılığı TCMB döviz satış kuruyla (${fx.date}) hesaplanmıştır; vergiler dahil değildir.`, `Lira amounts use the TCMB selling rate (${fx.date}), excluding taxes.`)} <a href={url('/arac-secici/')}>{T('Size uygun aracı bulun →', 'Find the right tool →')}</a></p>
+    <p class="ai-note">{T('Fiyatlar her aracın sayfasında kaynağı ve kontrol tarihiyle verilir; bazıları ikincil kaynaklıdır. Fiyatı doğrulanamayan araçlar tabloda yer almaz.', 'Each price is listed with its source and check date on the tool’s page; some come from secondary sources. Tools whose prices we couldn’t verify are left out.')} {fx && T(`TL karşılığı TCMB döviz satış kuruyla (${fx.date}) hesaplanmıştır; vergiler dahil değildir.`, `Lira amounts use the TCMB selling rate (${fx.date}), excluding taxes.`)} <a href={url('/arac-secici/')}>{T('Size uygun aracı bulun', 'Find the right tool')}</a></p>
   </section>
 </Base>
 

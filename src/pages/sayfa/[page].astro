@@ -31,8 +31,8 @@ const rowV = spreadVisuals(items);
       <div class="sechead"><h1 id="h" class="page-h">{T('Tüm haberler', 'All news')}</h1><span class="meta">{T('Sayfa', 'Page')} {page}</span></div>
       {items.map((n) => <NewsRow item={n} choice={rowV.get(n.id)} level={2} />)}
       <div class="pager">
-        <a href={prev}>{T('← Daha yeni', '← Newer')}</a>
-        {hasNext ? <a href={url(`/sayfa/${page + 1}/`)}>{T('Daha eski →', 'Older →')}</a> : <span></span>}
+        <a href={prev}>{T('Daha yeni', 'Newer')}</a>
+        {hasNext ? <a href={url(`/sayfa/${page + 1}/`)}>{T('Daha eski', 'Older')}</a> : <span></span>}
       </div>
     </section>
     <Sidebar exclude={items.map((n) => n.id)} />

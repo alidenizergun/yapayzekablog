@@ -101,7 +101,7 @@ const crumbs = [{ name: 'Ana sayfa', path: '/' }, { name: cat, path: `/kategori/
       {story && storyItems.length >= 2 && (
         <aside class="story-band" aria-label={T('Gelişen hikâye', 'Developing story')} data-pagefind-ignore>
           <div><span class="cat">{T('Gelişen hikâye', 'Developing story')} · {T(`${storyItems.findIndex((n) => n.id === entry.id) + 1}. gelişme / ${storyItems.length}`, `update ${storyItems.findIndex((n) => n.id === entry.id) + 1} of ${storyItems.length}`)}</span><strong>{S(`story.${story.slug}.title`, story.title)}</strong></div>
-          <a class="more" href={u(`/gelisme/${story.slug}/`)}>{T('Olayların gelişimi →', 'Full timeline →')}</a>
+          <a class="more" href={u(`/gelisme/${story.slug}/`)}>{T('Olayların gelişimi', 'Full timeline')}</a>
         </aside>
       )}
       <div class="byline">

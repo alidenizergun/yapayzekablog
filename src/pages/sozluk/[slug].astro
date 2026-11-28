@@ -93,7 +93,7 @@ const jsonLd = [
           {related.map((n) => <NewsRow item={n} choice={rowV.get(n.id)} />)}
         </section>
       )}
-      <p class="ai-note" data-pagefind-ignore><a href={url('/sozluk/')}>{T('Tüm terimler →', 'All terms →')}</a></p>
+      <p class="ai-note" data-pagefind-ignore><a href={url('/sozluk/')}>{T('Tüm terimler', 'All terms')}</a></p>
     </article>
     <Sidebar exclude={related.map((n) => n.id)} />
   </div>

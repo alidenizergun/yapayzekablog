@@ -73,7 +73,7 @@ const logoSrc = toolLogo(t.slug);
         <li>{t.turkish ? T('Türkçe kullanılabiliyor', 'Works in Turkish') : T('Türkçe desteği doğrulanmadı', 'Turkish support not verified')}</li>
         <li>{t.platforms.join(', ')}</li>
       </ul>
-      <p class="tool-cta"><a class="btn" href={t.url} rel="noopener">{T(`${t.name} sitesine git ↗`, `Visit ${t.name} ↗`)}</a>{entity && <a href={url(`/konu/${entity.slug}/`)}>{T(`${entity.name} haberleri →`, `${entity.name} news →`)}</a>}</p>
+      <p class="tool-cta"><a class="btn" href={t.url} rel="noopener">{T(`${t.name} sitesine git ↗`, `Visit ${t.name} ↗`)}</a>{entity && <a href={url(`/konu/${entity.slug}/`)}>{T(`${entity.name} haberleri`, `${entity.name} news`)}</a>}</p>
 
       <h2>{T('Fiyatlar', 'Pricing')}</h2>
       {p ? (

@@ -99,7 +99,7 @@ const jsonLd = [
 
     {modelNews.length > 0 && (
       <section class="models-news" aria-labelledby="mn-h">
-        <div class="sechead"><h2 id="mn-h">{T('Son model haberleri', 'Latest model news')}</h2><a class="more-link" href={url('/kategori/modeller/')}>{T('Tümü →', 'All →')}</a></div>
+        <div class="sechead"><h2 id="mn-h">{T('Son model haberleri', 'Latest model news')}</h2><a class="more-link" href={url('/kategori/modeller/')}>{T('Tümü', 'All')}</a></div>
         {modelNews.map((n) => <NewsRow item={n} />)}
       </section>
     )}

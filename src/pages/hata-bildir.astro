@@ -87,7 +87,7 @@ const index = Object.fromEntries(news.map((n) => [slugOf(n), { t: n.data.title, 
         <span class="cat">{T('Yayın ilkelerimiz', 'Editorial standards')}</span>
         <h2>{T('Düzeltmeleri nasıl yapıyoruz?', 'How we handle corrections')}</h2>
         <p>{T('Her haberde en az bir kaynak bulunur. Bildirilen hata kaynaklarla karşılaştırılır; doğrulanırsa haber düzeltilir ya da yayından kaldırılır.', 'Every story has at least one source. Reported errors are checked against the sources; if confirmed, the story is corrected or taken down.')}</p>
-        <a href={url('/hakkimizda/')}>{T('Hakkımızda →', 'About us →')}</a>
+        <a href={url('/hakkimizda/')}>{T('Hakkımızda', 'About us')}</a>
       </section>
     </aside>
   </div>

@@ -28,7 +28,7 @@ const jsonLd = {
           <h2><a href={url(`/sektor/${s.slug}/`)}>{EN ? s.en.title : s.title}</a></h2>
           <p>{EN ? s.intro.en : s.intro.tr}</p>
           <ul>{s.items.slice(0, 5).map((g) => <li><a href={url(`/rehber/${g.id}/`)}>{g.data.title}</a></li>)}</ul>
-          {s.items.length > 5 && <a class="more-link" href={url(`/sektor/${s.slug}/`)}>{T(`Tüm ${s.items.length} rehber →`, `All ${s.items.length} guides →`)}</a>}
+          {s.items.length > 5 && <a class="more-link" href={url(`/sektor/${s.slug}/`)}>{T(`Tüm ${s.items.length} rehber`, `All ${s.items.length} guides`)}</a>}
         </li>
       ))}
     </ul>

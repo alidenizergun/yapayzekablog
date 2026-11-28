@@ -40,7 +40,7 @@ const nextEvents = EVENTS.map((e, i) => ({ ...e, name: S(`event.${i}.name`, e.na
 
     <h2 class="ev-h">{T('Yerli modeller', 'Homegrown models')}</h2>
     <ul class="task-chips">{YM.map((m) => <li><a href={url(`/yerli-yapay-zeka/#${m.slug}`)}>{m.name} · {ST[m.status]}</a></li>)}</ul>
-    <p><a class="more-link" href={url('/yerli-yapay-zeka/')}>{T('Yerli modellerin durumu ve erişim yolları →', 'Status and access for Turkish AI models →')}</a></p>
+    <p><a class="more-link" href={url('/yerli-yapay-zeka/')}>{T('Yerli modellerin durumu ve erişim yolları', 'Status and access for Turkish AI models')}</a></p>
 
     <h2 class="ev-h">{T('Düzenleme ve kamu politikası', 'Regulation and public policy')}</h2>
     <ol class="ev-list">
@@ -76,7 +76,7 @@ const nextEvents = EVENTS.map((e, i) => ({ ...e, name: S(`event.${i}.name`, e.na
 
     {news.length > 0 && (
       <section class="term-news" aria-labelledby="trn-h">
-        <div class="sechead"><h2 id="trn-h">{T('Türkiye ile ilgili son haberler', 'Latest Turkey news')}</h2><a class="more-link" href={url('/kategori/turkiye/')}>{T('Tümü →', 'All →')}</a></div>
+        <div class="sechead"><h2 id="trn-h">{T('Türkiye ile ilgili son haberler', 'Latest Turkey news')}</h2><a class="more-link" href={url('/kategori/turkiye/')}>{T('Tümü', 'All')}</a></div>
         {news.map((n) => <NewsRow item={n} choice={rowV.get(n.id)} />)}
       </section>
     )}

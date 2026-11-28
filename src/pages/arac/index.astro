@@ -30,7 +30,7 @@ const jsonLd = { '@type': 'CollectionPage', name: T('Yapay zeka araçları', 'AI
     <header class="tx-head">
       <h1 class="page-h">{T('Yapay zeka araçları', 'AI tools')}</h1>
       <p class="tx-lead">{T(`${TOOLS.length} aracın ne işe yaradığı, ne kadar tuttuğu ve ücretsiz kullanılıp kullanılamadığı tek sayfada.`, `What ${TOOLS.length} AI tools do, what they cost and whether you can use them for free, on one page.`)}</p>
-      <p class="tx-help">{T('Hangisini seçeceğinizi bilmiyor musunuz?', 'Not sure which one to pick?')} <a href={url('/arac-secici/')}>{T('3 soruda size uygun aracı bulun →', 'Find the right tool in 3 questions →')}</a></p>
+      <p class="tx-help">{T('Hangisini seçeceğinizi bilmiyor musunuz?', 'Not sure which one to pick?')} <a href={url('/arac-secici/')}>{T('3 soruda size uygun aracı bulun', 'Find the right tool in 3 questions')}</a></p>
     </header>
 
     <div class="tx-bar" data-tx-bar>
@@ -65,12 +65,12 @@ const jsonLd = { '@type': 'CollectionPage', name: T('Yapay zeka araçları', 'AI
         <div>
           <h3>{T('İşe göre en iyi araçlar', 'Best tools by task')}</h3>
           <ul class="chip-row">{topTasks.map((k) => <li><a href={url(`/en-iyi/${k.slug}/`)}>{locTask(k, lang).short}</a></li>)}</ul>
-          <a class="tx-all" href={url('/en-iyi-yapay-zeka-uygulamalari/')}>{T(`Tüm listeler (${TASKS.length}) →`, `All lists (${TASKS.length}) →`)}</a>
+          <a class="tx-all" href={url('/en-iyi-yapay-zeka-uygulamalari/')}>{T(`Tüm listeler (${TASKS.length})`, `All lists (${TASKS.length})`)}</a>
         </div>
         <div>
           <h3>{T('Karşılaştırmalar', 'Comparisons')}</h3>
           <ul class="cmp-links">{COMPARISONS.slice(0, 6).map(([a, b]) => <li><a href={url(`/karsilastir/${compareSlug(a, b)}/`)}>{T(vsTr(toolBySlug(a), toolBySlug(b)), `${toolBySlug(a).name} vs ${toolBySlug(b).name}`)}</a></li>)}</ul>
-          <a class="tx-all" href={url('/karsilastir/')}>{T(`Tüm karşılaştırmalar (${COMPARISONS.length}) →`, `All comparisons (${COMPARISONS.length}) →`)}</a>
+          <a class="tx-all" href={url('/karsilastir/')}>{T(`Tüm karşılaştırmalar (${COMPARISONS.length})`, `All comparisons (${COMPARISONS.length})`)}</a>
         </div>
         <div>
           <h3>{T('Fiyatlar ve komutlar', 'Prices and prompts')}</h3>

@@ -147,7 +147,7 @@ const jsonLd = [{
                 {x.val && <span class="meta">{x.counterparty ? ' · ' : ''}{T('Değerleme', 'Valuation')}: {x.val}</span>}
                 {x.investors?.length ? <span class="meta">{x.counterparty || x.val ? ' · ' : ''}{T('Yatırımcılar', 'Investors')}: {x.investors.join(', ')}</span> : null}
                 {x.detail && <span class="deal-detail">{x.detail}</span>}
-                {x.ext ? <span class="deal-src meta">{T('Kaynak', 'Source')}: <a href={x.href} rel="noopener">{x.src} ↗</a></span> : <span class="deal-src meta"><a href={x.href}>{T('Haberimiz', 'Our story')} →</a></span>}
+                {x.ext ? <span class="deal-src meta">{T('Kaynak', 'Source')}: <a href={x.href} rel="noopener">{x.src} ↗</a></span> : <span class="deal-src meta"><a href={x.href}>{T('Haberimiz', 'Our story')}</a></span>}
               </td>
               <td>{x.country ?? '—'}</td>
             </tr>

@@ -22,11 +22,13 @@ const categorySlugs = CATEGORIES.map((c) => c.slug) as [string, ...string[]];
 const imageKeys = Object.keys(IMAGES) as [string, ...string[]];
 
 // Her haberde en az bir kaynak ZORUNLU: kaynaksız haber derlemeyi bozar ve yayınlanmaz.
+// Tipografik tırnak ve kesme işareti: SpaceX'in → SpaceX’in, "metin" → “metin” (başlık ve spotlarda; gövdeyi Markdown zaten çevirir)
+const typo = (t: string) => t.replace(/([\p{L}\d])'(?=[\p{L}])/gu, '$1’').replace(/"([^"\n]+)"/g, '“$1”');
 const haberler = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/haberler' }),
   schema: z.object({
-    title: z.string().min(10).max(140),
-    spot: z.string().min(40).max(320),
+    title: z.string().min(10).max(140).transform(typo),
+    spot: z.string().min(40).max(320).transform(typo),
     category: z.enum(categorySlugs),
     tags: z.array(z.string()).max(6).default([]),
     date: z.coerce.date(),
@@ -112,10 +114,10 @@ const rehberler = defineCollection({
 });
 
 // İngilizce çeviriler (scripts/translate-en.mjs üretir). "ref": Türkçe dosyanın adı; "slug": İngilizce adres parçası.
-const enBase = { ref: z.string(), slug: z.string(), title: z.string() };
+const enBase = { ref: z.string(), slug: z.string(), title: z.string().transform(typo) };
 const haberlerEn = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/haberler-en' }),
-  schema: z.object({ ...enBase, spot: z.string(), whyItMatters: z.string().optional(), turkeyAngle: z.string().optional(),
+  schema: z.object({ ...enBase, spot: z.string().transform(typo), whyItMatters: z.string().optional(), turkeyAngle: z.string().optional(),
     keyPoints: z.array(z.string()).optional(), whatsNext: z.string().optional(),
     byNumbers: z.array(z.object({ value: z.string(), label: z.string() })).optional(), newToolWhat: z.string().optional(), photoAlt: z.string().optional(), dealCounterparty: z.string().optional(), dealAmount: z.string().optional() }),
 });

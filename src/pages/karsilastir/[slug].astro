@@ -59,7 +59,7 @@ const jsonLd = { '@type': 'FAQPage', mainEntity: faq.map(([q, ans]) => ({ '@type
           <ul class="tool-list tool-good">{t.good.map((g) => <li>{g}</li>)}</ul>
           <h3>{T('Ne zaman uygun değil?', 'When to skip it')}</h3>
           <ul class="tool-list tool-bad">{t.notFor.map((g) => <li>{g}</li>)}</ul>
-          <p><a href={url(toolUrl(t.slug))}>{T(`${t.name} fiyatları ve ayrıntılar →`, `${t.name} pricing and details →`)}</a></p>
+          <p><a href={url(toolUrl(t.slug))}>{T(`${t.name} fiyatları ve ayrıntılar`, `${t.name} pricing and details`)}</a></p>
         </section>
       ))}
     </div>

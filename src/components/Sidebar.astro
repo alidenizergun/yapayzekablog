@@ -36,7 +36,7 @@ const counts = CATEGORIES.map((c) => ({ ...c, n: news.filter((x) => x.data.categ
     <a class="digest-card" href={digestUrl(digest)}>
       <span class="cat">{T('Haftalık özet', 'Weekly roundup')} · {weekRange(digest.data.weekStart, digest.data.weekEnd, lang)}</span>
       <h3>{digest.data.title}</h3>
-      <span class="meta">{digest.data.items.length} {T('gelişme tek sayfada →', 'stories on one page →')}</span>
+      <span class="meta">{digest.data.items.length} {T('gelişme tek sayfada', 'stories on one page')}</span>
     </a>
   )}
   <Newsletter id={`email-${id}`} />

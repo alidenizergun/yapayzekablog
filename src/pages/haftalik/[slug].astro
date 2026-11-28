@@ -52,7 +52,7 @@ const jsonLd = {
               <span class="cat">{S(`cat.${it.news.data.category}.name`, catName(it.news.data.category))}</span>
               <h2>{it.news.data.title}</h2>
               <p>{it.summary}</p>
-              <span class="meta"><Time date={it.news.data.date} /> · {T('Haberi oku →', 'Read the story →')}</span>
+              <span class="meta"><Time date={it.news.data.date} /> · {T('Haberi oku', 'Read the story')}</span>
             </div>
           </a>
         </li>
@@ -62,8 +62,8 @@ const jsonLd = {
     <p class="ai-note" data-pagefind-ignore>{T("Bu özet, YZ Gündemi'nde o hafta yayınlanan haberlerden yapay zeka desteğiyle derlenmiştir. Her maddenin kaynakları ilgili haber sayfasındadır.", 'This roundup was compiled with AI assistance from the stories YZ Gündemi published that week. Sources for each item are on the story page.')}</p>
     {(prev || next) && (
       <nav class="digest-nav" aria-label={T('Diğer haftalar', 'Other weeks')} data-pagefind-ignore>
-        {prev ? <a href={digestUrl(prev)}>← {weekRange(prev.data.weekStart, prev.data.weekEnd, lang)}</a> : <span></span>}
-        {next ? <a href={digestUrl(next)}>{weekRange(next.data.weekStart, next.data.weekEnd, lang)} →</a> : <span></span>}
+        {prev ? <a href={digestUrl(prev)}>{T('Önceki hafta', 'Previous week')}: {weekRange(prev.data.weekStart, prev.data.weekEnd, lang)}</a> : <span></span>}
+        {next ? <a href={digestUrl(next)}>{T('Sonraki hafta', 'Next week')}: {weekRange(next.data.weekStart, next.data.weekEnd, lang)}</a> : <span></span>}
       </nav>
     )}
   </article>
