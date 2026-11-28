@@ -1,9 +1,9 @@
-# Günde 4 güncelleme: gece tam turu + 3 ara tur. Haberleri üretir, İngilizcesini çevirir, siteyi derleyip yayınlar.
-# Turları cron-job.org başlatır (GitHub'ın kendi zamanlayıcısı yoğunlukta saatlerce gecikip turları atladığı için kaldırıldı):
-#   00:00 İstanbul  gece turu (tam haber, 12 arama)        gövde: {"ref":"main"}
-#   06:00, 12:00, 18:00 İstanbul  ara turlar (kısa not, 4 arama, en fazla 3 haber)   gövde: {"ref":"main","inputs":{"mode":"ogle"}}
+# Haber güncellemesi. Turları cron-job.org başlatır (00:00, 06:00, 12:00, 18:00 İstanbul):
+#   00:00 gövde: {"ref":"main"} · 06:00, 12:00, 18:00 gövde: {"ref":"main","inputs":{"mode":"ogle"}}
+# Yöntem (repo değişkeni NEWS_ENGINE): klasik (API, varsayılan) · ajan (API, haber masası) · claudecode (Claude aboneliği).
+#   claudecode: araştırma ve yazımı Claude Code GitHub Action yapar (CLAUDE_CODE_OAUTH_TOKEN secret); yalnızca CC_HOURS
+#   saatlerindeki turlar çalışır (varsayılan 06,18). Son kontrol, fotoğraf ve İngilizce çeviri API ile (haber başına 1-2 sent).
 # Denetim: "Haber motoru uyarısı" iki saatte bir son turu denetler; tur atlanmışsa yalnızca uyarı açar (turu kendisi başlatmaz).
-# cron-job.org'daki GitHub anahtarının süresi dolarsa turlar durur; yeni anahtarı cron-job.org'daki iki işe girin.
 name: Haber güncellemesi
 
 on:
@@ -26,7 +26,7 @@ on:
         type: boolean
         default: false
       engine:
-        description: 'Motor: boş = repo ayarı (NEWS_ENGINE), klasik, ajan = haber masası'
+        description: 'Yöntem: boş = repo ayarı (NEWS_ENGINE), klasik, ajan = haber masası, claudecode = Claude aboneliği'
         required: false
         default: ''
       shadow:
@@ -49,9 +49,10 @@ jobs:
     permissions:
       contents: write
     outputs:
-      count: ${{ steps.news.outputs.count }}
-      changed: ${{ steps.news.outputs.changed }}
+      count: ${{ steps.ccpub.outputs.count || steps.news.outputs.count }}
+      changed: ${{ steps.ccpub.outputs.changed || steps.news.outputs.changed }}
       new_files: ${{ steps.save.outputs.new_files }}
+      ran: ${{ steps.gate.outputs.run }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -62,8 +63,27 @@ jobs:
 
       - run: npm ci
 
+      # Yöntem: klasik (API) · ajan (API, haber masası) · claudecode (Claude aboneliği, Claude Code GitHub Action)
+      # Abonelik yönteminde yalnızca CC_HOURS saatlerindeki turlar çalışır (Pro planda kullanım limiti için; varsayılan 06 ve 18)
+      - name: Yöntem ve tur saati
+        id: gate
+        env:
+          ENGINE: ${{ inputs.engine || vars.NEWS_ENGINE || 'klasik' }}
+          CC_HOURS: ${{ vars.CC_HOURS || '06,18' }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          echo "engine=$ENGINE" >> "$GITHUB_OUTPUT"
+          h=$(TZ=Europe/Istanbul date +%H)
+          if [ "$ENGINE" = claudecode ] && [ "$FORCE" != true ] && ! echo ",$CC_HOURS," | grep -q ",$h,"; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Abonelik yöntemi: saat $h tur saati değil ($CC_HOURS); bu tur atlandı." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Haberleri üret
         id: news
+        if: steps.gate.outputs.run == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # X takip listesi okuması KAPALI (tur başına ~0,13 $). Açmak için repo değişkeni X_FEED'i true yapın.
@@ -72,9 +92,10 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_MODEL: ${{ vars.NEWS_MODEL }}
-          NEWS_MODE: ${{ inputs.mode == 'ogle' && 'ogle' || '' }}
-          MAX_ARTICLES: ${{ inputs.mode == 'ogle' && (vars.MIDDAY_ARTICLES || '3') || inputs.max_articles || vars.MAX_ARTICLES || '10' }}
-          LOOKBACK_HOURS: ${{ inputs.mode == 'ogle' && '8' || vars.LOOKBACK_HOURS || '26' }}
+          NEWS_MODE: ${{ steps.gate.outputs.engine != 'claudecode' && inputs.mode == 'ogle' && 'ogle' || '' }}
+          MAX_ARTICLES: ${{ steps.gate.outputs.engine == 'claudecode' && (vars.CC_MAX_ARTICLES || '5') || inputs.mode == 'ogle' && (vars.MIDDAY_ARTICLES || '3') || inputs.max_articles || vars.MAX_ARTICLES || '10' }}
+          LOOKBACK_HOURS: ${{ steps.gate.outputs.engine == 'claudecode' && (vars.CC_LOOKBACK_HOURS || '14') || inputs.mode == 'ogle' && '8' || vars.LOOKBACK_HOURS || '26' }}
+          CC_PHASE: ${{ steps.gate.outputs.engine == 'claudecode' && 'brief' || '' }}
           MAX_SEARCHES: ${{ inputs.mode == 'ogle' && '4' || vars.MAX_SEARCHES || '12' }}
           RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
           NEWS_BATCH: ${{ vars.NEWS_BATCH || 'true' }}
@@ -83,7 +104,7 @@ jobs:
           WEEKEND_SEARCHES: ${{ vars.WEEKEND_SEARCHES }}
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
           # Varsayılan: klasik yöntem + son kontrol (ucuz). Haber masasına (ajanlar) dönmek için repo değişkeni NEWS_ENGINE=ajan
-          NEWS_ENGINE: ${{ inputs.engine || vars.NEWS_ENGINE || 'klasik' }}
+          NEWS_ENGINE: ${{ steps.gate.outputs.engine }}
           AGENT_SHADOW: ${{ inputs.shadow && 'true' || vars.AGENT_SHADOW || 'false' }}
           AGENT_BUDGET_USD: ${{ vars.AGENT_BUDGET_USD }}
           AGENT_MODEL: ${{ vars.AGENT_MODEL }}
@@ -94,9 +115,54 @@ jobs:
           PHOTO_BACKFILL: ${{ vars.PHOTO_BACKFILL || '15' }}
         run: node scripts/generate-news.mjs
 
+      # ---- Abonelik yöntemi: araştırma ve yazımı Claude Code yapar (Claude aboneliği; API ücreti yok) ----
+      - name: Claude Code öncesi veri yedeği
+        if: steps.news.outputs.cc_run == 'true'
+        run: cp -r data "$RUNNER_TEMP/data-yedek"
+
+      - name: Claude Code ile araştır ve yaz (abonelik)
+        id: cc
+        if: steps.news.outputs.cc_run == 'true'
+        continue-on-error: true
+        timeout-minutes: 30
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1.0.290
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: '.cc/brief.md dosyasını oku ve içindeki talimatlara göre bu haber turunu yap. Sonucu .cc/articles.json dosyasına yaz. Başka dosya değiştirme.'
+          claude_args: |
+            --model ${{ vars.CC_MODEL || 'claude-sonnet-5-5' }}
+            --max-turns ${{ vars.CC_MAX_TURNS || '60' }}
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+
+      # Claude Code .cc dışında bir şey değiştirdiyse geri alınır; haberler yalnızca aşağıdaki kod denetiminden geçerek siteye girer
+      - name: Claude Code değişikliklerini temizle
+        if: steps.news.outputs.cc_run == 'true'
+        run: |
+          if [ "${{ steps.cc.outcome }}" != success ]; then echo "::warning::Claude Code adımı tamamlanamadı (abonelik limiti ya da anahtar sorunu olabilir); bu turda haber çıkmayabilir."; fi
+          git checkout -- . && git clean -fdq
+          rm -rf data && cp -r "$RUNNER_TEMP/data-yedek" data
+
+      - name: Claude Code haberlerini denetle ve kaydet
+        id: ccpub
+        if: steps.news.outputs.cc_run == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          NEWS_ENGINE: claudecode
+          CC_PHASE: publish
+          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
+          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '5' }}
+          EDITOR_PASS: 'false'
+          REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
+          PHOTO_BACKFILL: ${{ vars.PHOTO_BACKFILL || '15' }}
+        run: node scripts/generate-news.mjs
+
       # Yeni haberlerin İngilizcesi (Haiku 5.5, haber başına 1 sentin altında). Hata olursa Türkçe yayın etkilenmez.
       - name: İngilizce çeviri
-        if: steps.news.outputs.count != '0' && steps.news.outputs.count != ''
+        if: (steps.ccpub.outputs.count || steps.news.outputs.count) != '0' && (steps.ccpub.outputs.count || steps.news.outputs.count) != ''
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -105,7 +171,7 @@ jobs:
           node scripts/translate-en.mjs --only=news || { git clean -fdq src/content/haberler-en; git checkout -- src/content/haberler-en; exit 1; }
 
       - name: Derleme kontrolü (bozuk haber yayınlanmasın)
-        if: steps.news.outputs.changed != '0'
+        if: steps.news.outcome == 'success' && (steps.ccpub.outputs.changed || steps.news.outputs.changed) != '0'
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           BASE_PATH: ${{ vars.BASE_PATH }}
@@ -122,7 +188,7 @@ jobs:
         id: save
         if: always() && steps.news.outcome == 'success'
         env:
-          COUNT: ${{ steps.news.outputs.count }}
+          COUNT: ${{ steps.ccpub.outputs.count || steps.news.outputs.count }}
           BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "yzgundemi-bot"
@@ -154,7 +220,8 @@ jobs:
   # Kanal: NTFY_TOPIC secret'ı (tanımlı değilse adım sessizce atlar). Kapatmak için repo değişkeni PUSH_NOTIFY = false.
   push:
     needs: [generate, deploy]
-    if: always() && vars.PUSH_NOTIFY != 'false'
+    # Abonelik yönteminde tur saati olmadığı için atlanan tetiklemelerde bildirim gönderilmez
+    if: always() && vars.PUSH_NOTIFY != 'false' && needs.generate.outputs.ran != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

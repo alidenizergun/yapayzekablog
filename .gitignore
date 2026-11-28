@@ -14,3 +14,4 @@ public/og/news/
 
 # Python derleme önbelleği
 __pycache__/
+.cc/
