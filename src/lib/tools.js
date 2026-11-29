@@ -8,6 +8,8 @@
 // - turkish: true yalnızca aracın Türkçe arayüz/yanıt desteği yaygın biçimde bilinip doğrulanabiliyorsa; aksi halde null.
 // - Puan vermiyoruz; sıralamalar editoryal seçimdir ve ölçütleri /arac/ sayfasında yazılıdır.
 
+import { EXTRA_TOOLS, EXTRA_SUFFIX } from './tools-extra.js';
+
 export const TOOLS_CHECKED = '2026-11-21';
 
 export const TOOL_CATS = [
@@ -425,6 +427,7 @@ export const TOOLS = [
     good: ['Ücretsiz toplantı kaydı ve transkript', 'Satış görüşmelerini CRM\'e aktarmak', 'Zoom, Meet ve Teams kullananlar'],
     notFor: ['Türkçe toplantılar için dil desteğini denemeden karar vermek', 'Kayıt öncesinde katılımcıları bilgilendirmeden kullanmak'],
     alts: ['granola', 'otter', 'fireflies'], added: '2026-11-21' },
+  ...EXTRA_TOOLS,
 ];
 
 export const toolBySlug = (s) => TOOLS.find((t) => t.slug === s);
@@ -577,6 +580,7 @@ const SUFFIX = {
   manus: ['mu', 'un'], genspark: ['mı', 'ın'], comet: ['mi', 'in'], dia: ['mı', 'nın'], replit: ['mi', 'in'], bolt: ['mu', 'un'], v0: ['mı', 'ın'],
   'claude-code': ['mu', 'un'], codex: ['mi', 'in'], 'google-flow': ['mu', 'un'], hailuo: ['mu', 'nun'], pixverse: ['mü', 'ün'], 'character-ai': ['mı', 'ın'],
   kimi: ['mi', 'nin'], qwen: ['mi', 'in'], granola: ['mı', 'nın'], fathom: ['mı', 'ın'],
+  ...EXTRA_SUFFIX,
 };
 /** "Claude mu" */
 export const withQ = (t) => `${t.name} ${SUFFIX[t.slug]?.[0] ?? 'mi'}`;
