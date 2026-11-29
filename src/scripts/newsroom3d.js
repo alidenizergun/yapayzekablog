@@ -1,4 +1,4 @@
-// "Bir haber nasıl hazırlanır?": haber hattını izometrik, low-poly 3B bir ofis olarak canlandırır.
+// "Haberler nasıl hazırlanır?": haber hattını izometrik, low-poly 3B bir ofis olarak canlandırır.
 // Bir evrak masadan masaya taşınır; o an çalışan masa aydınlanır, altta ne yapıldığı yazar.
 // three.js yalnızca bölüm görünüme yaklaşınca yüklenir. Hareketi azalt ayarında tek kare çizilir.
 
