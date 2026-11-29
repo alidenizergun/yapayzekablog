@@ -44,7 +44,7 @@ const jsonLd = { '@type': 'CollectionPage', name: T('Yapay zeka araçları', 'AI
           <button type="button" aria-pressed="false" data-tl-flag="tr"><span class="tx-box" aria-hidden="true"></span>{T('Türkçe kullanılabiliyor', 'Works in Turkish')} <span class="meta">{trN}</span></button>
           {newN > 0 && <button type="button" aria-pressed="false" data-tl-flag="new" data-cut={FIRST}><span class="tx-box" aria-hidden="true"></span>{T('Yeni eklenenler', 'Recently added')} <span class="meta">{newN}</span></button>}
         </div>
-        <p class="tx-count" aria-live="polite"><span data-tl-count>{T(`${TOOLS.length} araç`, `${TOOLS.length} tools`)}</span> <button type="button" class="tx-reset" data-tl-reset hidden>{T('Süzgeçleri temizle', 'Clear filters')}</button></p>
+        <p class="tx-count" aria-live="polite"><span data-tl-count>{T(`${TOOLS.length} araç`, `${TOOLS.length} tools`)}</span> <button type="button" class="tx-reset" data-tl-reset hidden>{T('Filtreleri temizle', 'Clear filters')}</button></p>
       </div>
     </div>
 
@@ -56,7 +56,7 @@ const jsonLd = { '@type': 'CollectionPage', name: T('Yapay zeka araçları', 'AI
     ))}
     <div class="tx-empty" data-tl-empty hidden>
       <p>{T('Bu ölçütlere uyan araç yok.', 'No tools match these filters.')}</p>
-      <button type="button" class="btn" data-tl-reset>{T('Süzgeçleri temizle', 'Clear filters')}</button>
+      <button type="button" class="btn" data-tl-reset>{T('Filtreleri temizle', 'Clear filters')}</button>
     </div>
 
     <section class="tx-more" aria-labelledby="tx-more-h">
