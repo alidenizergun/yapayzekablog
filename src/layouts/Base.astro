@@ -136,21 +136,21 @@ const groupCur = (i) => i.current && i.href !== L.u('/akis/');
 const groupOf = (k) => navGroups.find((g) => g.key === k)?.items ?? [];
 // Menü çubuğu: yalnızca dört doğrudan bağlantı; geri kalan her şey "Menü" panelinde
 const onNews = ['/akis/', '/kategori/', '/haber/', '/haftalik/', '/gelisme/'].some((p) => path.startsWith(L.u(p)));
+// Araçlar ve Öğren üzerine gelince açılan alt menü gösterir (dokunmatik ekranda bağlantı doğrudan sayfaya gider)
 const topLinks = [
   { ...item(T('Haberler', 'News'), '/akis/'), current: onNews },
-  { ...item(T('Araçlar', 'AI tools'), '/arac/'), current: ['/arac/', '/arac-secici/', '/en-iyi', '/ucretsiz-yapay-zeka-araclari/', '/yeni-araclar/', '/karsilastir/', '/modeller-karsilastirma/', '/yapay-zeka-abonelikleri/', '/api-maliyet-hesaplayici/', '/yapay-zeka-komutlari/'].some((p) => path.startsWith(L.u(p))) },
-  { ...item(T('Rehber', 'Guides'), '/rehber/'), current: ['/rehber/', '/sektor/', '/yapay-zeka-egitimleri/'].some((p) => path.startsWith(L.u(p))) },
-  item(T('Sözlük', 'Glossary'), '/sozluk/'),
+  { ...item(T('Araçlar', 'AI tools'), '/arac/'), current: ['/arac/', '/arac-secici/', '/en-iyi', '/ucretsiz-yapay-zeka-araclari/', '/yeni-araclar/', '/karsilastir/', '/modeller-karsilastirma/', '/yapay-zeka-abonelikleri/', '/api-maliyet-hesaplayici/'].some((p) => path.startsWith(L.u(p))),
+    drop: [
+      { label: T('Seç ve karşılaştır', 'Choose and compare'), items: groupOf('tools').filter((i) => i.sub === 'sec') },
+      { label: T('Fiyatlar', 'Pricing'), items: groupOf('tools').filter((i) => i.sub === 'fiyat') },
+    ] },
+  { ...item(T('Öğren', 'Learn'), '/rehber/'), current: ['/rehber/', '/sozluk/', '/sektor/', '/yapay-zeka-egitimleri/', '/yapay-zeka-komutlari/'].some((p) => path.startsWith(L.u(p))),
+    drop: [{ items: groupOf('tools').filter((i) => i.sub === 'ogren') }] },
 ];
 // "Menü" paneli: üç kısa sütun (adlar navGroups ile aynı)
 const megaCols = [
   { label: T('Haber bölümleri', 'News sections'), groups: [{ cls: 'two', items: [item(T('Tüm haberler', 'All news'), '/akis/'), ...groupOf('news').filter((i) => i.href.includes('/kategori/'))] }] },
   { label: T('Keşfet', 'Explore'), groups: [{ items: [...groupOf('news').filter((i) => /haftalik|gelisme/.test(i.href)), ...groupOf('explore')] }] },
-  { label: T('Araçlar ve öğren', 'Tools and learning'), groups: [
-    { label: T('Seç ve karşılaştır', 'Choose and compare'), items: groupOf('tools').filter((i) => i.sub === 'sec') },
-    { label: T('Fiyatlar', 'Pricing'), items: groupOf('tools').filter((i) => i.sub === 'fiyat') },
-    { label: T('Öğren', 'Learn'), items: groupOf('tools').filter((i) => i.sub === 'ogren') },
-  ] },
 ];
 const isHome = Astro.url.pathname.replace(/\/$/, '') === L.u('/').replace(/\/$/, '');
 const footerCats = CATEGORIES.filter((c) => counts.get(c.slug));
@@ -331,7 +331,19 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
       </details>
       <ul class="nav-links" data-catbar-scroll>
         {topLinks.map((l, i) => (
-          <li class={l.sep ? 'nav-sep-before' : undefined}><a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a></li>
+          <li class:list={[{ 'nav-sep-before': l.sep, 'has-drop': l.drop }]}>
+            <a href={l.href} aria-current={l.current ? 'page' : undefined} aria-haspopup={l.drop ? 'true' : undefined}>{l.label}{l.drop && <svg class="drop-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>}</a>
+            {l.drop && (
+              <div class="nav-drop">
+                {l.drop.map((g) => (
+                  <div class="nav-drop-col">
+                    {g.label && <p class="nav-drop-h">{g.label}</p>}
+                    <ul>{g.items.map((i) => <li><a href={i.href} aria-current={i.current ? 'page' : undefined}>{i.label}</a></li>)}</ul>
+                  </div>
+                ))}
+              </div>
+            )}
+          </li>
         ))}
       </ul>
       <a class="catbar-search" href={L.u('/ara/')} aria-label={T('Haberlerde ara', 'Search')} title={T('Haberlerde ara', 'Search')} aria-current={Astro.url.pathname.startsWith(L.u('/ara/')) ? 'page' : undefined}>

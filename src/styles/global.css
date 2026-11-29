@@ -1442,3 +1442,16 @@ html, body { overflow-x: clip; }
 @container (max-height: 100px) { .brandcard .bl-tile { width: 78cqh; height: 78cqh; max-width: 78cqw; max-height: 78cqw; } }
 /* Logonun sağ üstünde küçük BETA etiketi (yalnızca üst başlıkta) */
 .wm-beta { align-self: flex-start; margin-left: .06em; padding: .22em .38em .18em; border: 1px solid var(--line); border-radius: .2em; font-family: var(--body); font-weight: 700; font-size: .26em; letter-spacing: .1em; line-height: 1; color: var(--muted); background: var(--bg); }
+/* Menü çubuğu: Araçlar ve Öğren üzerine gelince açılan alt menü (fareyle; dokunmatik ekranda bağlantı sayfaya gider) */
+.drop-caret { width: 12px; height: 12px; margin-left: 4px; opacity: .7; transition: transform .15s ease; }
+.nav-drop { display: none; position: absolute; top: 100%; z-index: 9; margin-top: 1px; gap: 28px; padding: 14px 12px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 0 0 10px 10px; box-shadow: 0 16px 36px rgba(0,0,0,.14); }
+.has-drop:hover > .nav-drop, .has-drop:focus-within > .nav-drop { display: flex; }
+.has-drop:hover .drop-caret, .has-drop:focus-within .drop-caret { transform: rotate(180deg); }
+.nav-drop-col { display: flex; flex-direction: column; min-width: 200px; }
+.nav-drop-h { margin: 0 0 6px 10px; font-size: var(--fs-xs); font-weight: 700; color: var(--muted); }
+.nav-drop ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.nav-links .nav-drop li { display: block; }
+.nav-links .nav-drop a { display: flex; min-height: 38px; padding: 0 10px; border-radius: 6px; font-weight: 400; box-shadow: none; }
+.nav-links .nav-drop a:hover { background: var(--soft); color: var(--fg); }
+.nav-links .nav-drop a[aria-current="page"] { color: var(--accent-text); box-shadow: none; font-weight: 600; }
+@media (hover: none) { .nav-drop { display: none !important; } .drop-caret { display: none; } }
