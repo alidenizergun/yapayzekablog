@@ -24,6 +24,14 @@ on:
         description: 'Son turun üzerinden 90 dakika geçmemiş olsa da çalıştır'
         type: boolean
         default: false
+      lookback_hours:
+        description: 'Kaç saat geriye bakılsın? (boş = turun varsayılanı; pencere tükendiyse 48 gibi bir değer verin)'
+        required: false
+        default: ''
+      max_searches:
+        description: 'En fazla kaç web araması? (boş = turun varsayılanı)'
+        required: false
+        default: ''
       only_photos:
         description: 'Yalnızca eksik fotoğrafları doldur (haber üretme, Claude kullanma)'
         type: boolean
@@ -102,9 +110,9 @@ jobs:
           NEWS_MODEL: ${{ vars.NEWS_MODEL }}
           NEWS_MODE: ${{ steps.gate.outputs.engine != 'claudecode' && inputs.mode == 'ogle' && 'ogle' || '' }}
           MAX_ARTICLES: ${{ steps.gate.outputs.engine == 'claudecode' && (vars.CC_MAX_ARTICLES || '5') || inputs.mode == 'ogle' && (vars.MIDDAY_ARTICLES || '3') || inputs.max_articles || vars.MAX_ARTICLES || '10' }}
-          LOOKBACK_HOURS: ${{ steps.gate.outputs.engine == 'claudecode' && (vars.CC_LOOKBACK_HOURS || '14') || inputs.mode == 'ogle' && '8' || vars.LOOKBACK_HOURS || '26' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || steps.gate.outputs.engine == 'claudecode' && (vars.CC_LOOKBACK_HOURS || '14') || inputs.mode == 'ogle' && '8' || vars.LOOKBACK_HOURS || '26' }}
           CC_PHASE: ${{ steps.gate.outputs.engine == 'claudecode' && 'brief' || '' }}
-          MAX_SEARCHES: ${{ inputs.mode == 'ogle' && '4' || vars.MAX_SEARCHES || '12' }}
+          MAX_SEARCHES: ${{ inputs.max_searches || inputs.mode == 'ogle' && '4' || vars.MAX_SEARCHES || '12' }}
           RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
           NEWS_BATCH: ${{ vars.NEWS_BATCH || 'true' }}
           EDITOR_PASS: ${{ vars.EDITOR_PASS || 'false' }}
@@ -161,7 +169,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_ENGINE: claudecode
           CC_PHASE: publish
-          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
           MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '5' }}
           EDITOR_PASS: 'false'
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
@@ -192,7 +200,7 @@ jobs:
           CC_IGNORE_MEMO: 'true'
           MIN_GAP_MIN: '0'
           MAX_ARTICLES: ${{ steps.kalan.outputs.kalan }}
-          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
         run: node scripts/generate-news.mjs
 
       - name: Claude Code ile araştır ve yaz (2. deneme)
@@ -227,7 +235,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_ENGINE: claudecode
           CC_PHASE: publish
-          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
           MAX_ARTICLES: ${{ steps.kalan.outputs.kalan }}
           EDITOR_PASS: 'false'
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
@@ -250,8 +258,8 @@ jobs:
           NEWS_ENGINE: klasik
           MIN_GAP_MIN: '0'
           MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '5' }}
-          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
-          MAX_SEARCHES: ${{ vars.MAX_SEARCHES || '12' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
+          MAX_SEARCHES: ${{ inputs.max_searches || vars.MAX_SEARCHES || '12' }}
           NEWS_BATCH: 'false'
           EDITOR_PASS: 'false'
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
