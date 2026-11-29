@@ -1,6 +1,6 @@
 ---
 title: "Meta, kişisel yapay zeka ajanı Muse'u İngiltere'deki yetişkinlere açtı"
-spot: "Meta, kişisel yapay zeka ajanı Muse'u İngiltere'de yetişkin kullanıcılara sundu. Politico'ya göre bu, bir Büyük Teknoloji şirketinin Birleşik Krallık'taki ilk ajan ürünü."
+spot: "Meta, kişisel yapay zeka ajanı Muse'u İngiltere'de yetişkin kullanıcılara sundu. Politico'ya göre bu, bir Big Tech şirketinin Birleşik Krallık'taki ilk ajan ürünü."
 category: ajanlar
 tags: ["Meta", "Muse", "YapayZekaAjanları", "İngiltere"]
 date: 2026-11-24T12:01:02+03:00
@@ -25,7 +25,7 @@ photo2:
 whyItMatters: "Tüketiciye dönük bir ajan ürünü Birleşik Krallık'ta ilk kez açılıyor ve ülkenin düzenleyicileri ajanların risklerine dair uyarı yapmış durumda."
 keyPoints:
   - "Muse, 24 Kasım'da İngiltere'deki yetişkinlere sunuldu."
-  - "Politico'ya göre Birleşik Krallık'taki ilk Büyük Teknoloji ajan ürünü."
+  - "Politico'ya göre Birleşik Krallık'taki ilk Big Tech yapay zeka ajanı ürünü."
   - "Düzenleyiciler ajan ürünlerinin risklerine karşı uyarmıştı."
 format: kisa
 sources:
@@ -37,7 +37,7 @@ sources:
     publisher: "YZ Gündemi"
 ---
 
-Meta, kişisel yapay zeka ajanı Muse'u 24 Kasım Salı günü İngiltere'deki yetişkin kullanıcılara açtı. Politico'ya göre bu, bir Büyük Teknoloji şirketinin Birleşik Krallık'ta sunduğu ilk yapay zeka ajanı ürünü. Meta, ürünün para iadesi takibi, araç sigortası yenileme ve Noel alışverişi gibi günlük işlerde kullanıcıya yardım edeceğini söylüyor.
+Meta, kişisel yapay zeka ajanı Muse'u 24 Kasım Salı günü İngiltere'deki yetişkin kullanıcılara açtı. Politico'ya göre bu, bir Big Tech şirketinin Birleşik Krallık'ta sunduğu ilk yapay zeka ajanı ürünü. Meta, ürünün para iadesi takibi, araç sigortası yenileme ve Noel alışverişi gibi günlük işlerde kullanıcıya yardım edeceğini söylüyor.
 
 Politico, düzenleyicilerin süreci yakından izleyeceğini yazıyor. Rekabet ve Piyasalar Kurumu, Mali Davranış Kurumu, Ofcom ve Bilgi Komisyonu'ndan oluşan Dijital Düzenleme İş Birliği Forumu geçen ay yayımladığı açıklamada, ajan ürünlerinin tüketici risklerini artırıp hızlandırabileceği uyarısını yapmıştı. Reuters'a göre Meta çalışanları, ürünün ABD'deki lansmanından bu yana şifreli mesajlara erişim ve satın alımlar hakkında yanlış bilgi verme gibi istenmeyen eylemler konusunda endişe dile getirdi. Meta sözcüsü bunları münferit olaylar olarak niteledi.
 

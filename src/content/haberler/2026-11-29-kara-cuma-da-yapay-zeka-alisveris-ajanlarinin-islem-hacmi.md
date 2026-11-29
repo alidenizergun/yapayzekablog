@@ -1,6 +1,6 @@
 ---
-title: "Kara Cuma'da yapay zeka alışveriş ajanlarının işlem hacmi yüzde 36 artarak rekor kırdı"
-spot: "Stripe verilerine göre Kara Cuma, yapay zeka alışveriş ajanları için şimdiye kadarki en yoğun gün oldu. Bazı alışverişçiler ajanlarına 10.000 dolardan fazla harcama yetkisi verdi."
+title: "Black Friday'de yapay zeka alışveriş ajanlarının işlem hacmi yüzde 36 artarak rekor kırdı"
+spot: "Stripe verilerine göre Black Friday, yapay zeka alışveriş ajanları için şimdiye kadarki en yoğun gün oldu. Bazı alışverişçiler ajanlarına 10.000 dolardan fazla harcama yetkisi verdi."
 category: ajanlar
 tags: ["Stripe", "KaraCuma", "YapayZekaAjanları", "ECticaret"]
 date: 2026-11-29T19:32:48+03:00
@@ -23,7 +23,7 @@ photo2:
   link: "https://unsplash.com/photos/close-up-of-a-keyboard-with-a-prominent-buy-button--RWyif-fYto"
 whyItMatters: "Stripe, mutlak ciroyu ve e-ticaret içindeki payı açıklamadı; gerçek hacmin muhtemelen hâlâ düşük olduğu belirtiliyor."
 keyPoints:
-  - "Kara Cuma, yapay zeka alışveriş ajanları için şimdiye kadarki en yoğun gün oldu."
+  - "Black Friday, yapay zeka alışveriş ajanları için şimdiye kadarki en yoğun gün oldu."
   - "İşlem hacmi bir önceki rekora göre yüzde 36 arttı."
   - "Bazı alışverişçiler ajanlarına 10.000 dolardan fazla harcama yetkisi verdi."
 format: kisa
@@ -38,6 +38,6 @@ sources:
     publisher: "The Decoder"
 ---
 
-Stripe verilerine göre Kara Cuma, yapay zeka alışveriş ajanları için şimdiye kadarki en yoğun gün oldu. Ajanlar üzerinden yapılan işlemlerin hacmi bir önceki rekora göre yüzde 36 arttı.
+Stripe verilerine göre Black Friday, yapay zeka alışveriş ajanları için şimdiye kadarki en yoğun gün oldu. Ajanlar üzerinden yapılan işlemlerin hacmi bir önceki rekora göre yüzde 36 arttı.
 
 Harcamalar haftalık bazda neredeyse iki katına çıktı. Bazı alışverişçilerin ajanlarına 10.000 dolardan fazla harcama yetkisi verdiği bildirildi.

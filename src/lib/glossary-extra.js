@@ -1400,7 +1400,7 @@ export const EXTRA = [
   "cat": "Modeller ve eğitim",
   "def": "Biri sahte veri üretip diğeri gerçekle sahteyi ayırt etmeye çalışan iki sinir ağının birbirine karşı eğitildiği üretken model türü. Ian Goodfellow ve arkadaşları 2014'te tanıttı.",
   "how": "Üretici ağ rastgele sayılardan yola çıkıp örneğin bir yüz fotoğrafı üretmeye çalışır. Ayırıcı ağ ise gerçek fotoğraflarla üretilenleri karışık biçimde görür ve hangilerinin sahte olduğunu bulmaya çalışır. Ayırıcı her yakaladığında üretici hatasından ders alır; üretici inandırıcılaştıkça ayırıcı da keskinleşir. Sahte para basan biriyle onu yakalamaya çalışan polisin birbirini geliştirmesine benzer. İdeal durumda üretici o kadar iyileşir ki ayırıcı artık yazı-tura atar gibi tahmin yürütür.",
-  "why": "GAN'lar gerçekçi görüntü üretiminin ilk büyük başarılarını getirdi ve derin sahtecilik (deepfake) tartışmalarının teknik zeminini oluşturdu. Eğitimleri kararsız olabilir ve üretilen örneklerin çeşitliliği azalabilir. Bu yüzden görüntü üretiminde difüzyon modelleri öne çıktı; yine de hızlı üretim gereken işlerde GAN'lar kullanılmaya devam ediyor.",
+  "why": "GAN'lar gerçekçi görüntü üretiminin ilk büyük başarılarını getirdi ve deepfake tartışmalarının teknik zeminini oluşturdu. Eğitimleri kararsız olabilir ve üretilen örneklerin çeşitliliği azalabilir. Bu yüzden görüntü üretiminde difüzyon modelleri öne çıktı; yine de hızlı üretim gereken işlerde GAN'lar kullanılmaya devam ediyor.",
   "example": "Gerçekte var olmayan insanların portrelerini üreten bilinen demo siteleri, Nvidia'nın geliştirdiği StyleGAN adlı GAN modeline dayanıyordu.",
   "faq": [
    [
@@ -10502,7 +10502,7 @@ export const EXTRA = [
   "cat": "Görüntü, ses ve robotik",
   "def": "Yapay zeka ile üretilen ya da yönetilen, çoğunlukla insana benzeyen konuşan bir dijital karakter. Ekranda yüzü, sesi ve mimikleriyle bir metni sunar ya da kullanıcıyla sohbet eder.",
   "how": "Sistem iki parçadan oluşur: içerik ve görünüm. Metin elle yazılır ya da bir dil modeli üretir. Bir ses sentezi modeli bu metni konuşmaya çevirir, bir görüntü üretim modeli de yüzü, dudak hareketlerini ve baş ya da el jestlerini sese uyacak biçimde canlandırır. Avatar, gerçek bir kişinin kısa bir video kaydından (kişinin izniyle) oluşturulabileceği gibi tamamen kurgusal da olabilir. Bazı sistemler gerçek zamanlı yanıt verir, bazıları ise önceden video üretir.",
-  "why": "Eğitim videosu, müşteri hizmetleri ve çok dilli sunum gibi alanlarda kamera ve stüdyo maliyetini düşürür. Öte yandan bir kişinin izni olmadan benzerinin kullanılması, derin sahtecilik (deepfake) ve yanıltma riskleri tartışılıyor. İçeriğin yapay olduğunun izleyiciye belirtilmesi de bu tartışmanın parçasıdır.",
+  "why": "Eğitim videosu, müşteri hizmetleri ve çok dilli sunum gibi alanlarda kamera ve stüdyo maliyetini düşürür. Öte yandan bir kişinin izni olmadan benzerinin kullanılması, deepfake ve yanıltma riskleri tartışılıyor. İçeriğin yapay olduğunun izleyiciye belirtilmesi de bu tartışmanın parçasıdır.",
   "example": "Bir şirket, çalışan eğitimini tek bir metinden yola çıkıp avatar sunucuyla onlarca dilde videoya dönüştürür.",
   "faq": [
    [
@@ -11715,7 +11715,7 @@ export const EXTRA = [
   "cat": "Hukuk, iş ve politika",
   "def": "Yapay zeka ile üretilen veya değiştirilen metin, görüntü, ses ve videoların bu nitelikte olduğunun kullanıcıya belirtilmesini şart koşan kurallar ya da platform politikaları.",
   "how": "Etiketleme iki yolla yapılır. Görünür etiketler, içeriğin üzerine ya da yanına 'yapay zeka ile üretildi' gibi bir uyarı koyar. Görünmez yöntemlerde ise dosyanın üst verisine bilgi eklenir ya da içeriğe sonradan tespit edilebilen bir filigran gömülür. Zorunluluk yasayla gelebilir, platformlar da kendi kurallarıyla koyabilir. Sorumluluk içeriği üretene, yayımlayana ya da platforma yüklenebilir. Teknik sınırlar da var: filigranlar silinebilir ve etiketsiz içerik üreten araçlar bulunabilir.",
-  "why": "Derin sahte içerikler ve yanıltıcı görüntüler seçimlerde, dolandırıcılıkta ve itibar saldırılarında risk yaratıyor. Etiketleme, okurun gördüğü içeriğe ne kadar güveneceğini tartmasına yardım eder. AB Yapay Zeka Yasası 2024'te kabul edildi ve bu tür içerikler için şeffaflık yükümlülükleri içeriyor. Öte yandan ifade özgürlüğü, sanatsal kullanım ve uygulanabilirlik konusunda eleştiriler de var.",
+  "why": "Deepfake içerikler ve yanıltıcı görüntüler seçimlerde, dolandırıcılıkta ve itibar saldırılarında risk yaratıyor. Etiketleme, okurun gördüğü içeriğe ne kadar güveneceğini tartmasına yardım eder. AB Yapay Zeka Yasası 2024'te kabul edildi ve bu tür içerikler için şeffaflık yükümlülükleri içeriyor. Öte yandan ifade özgürlüğü, sanatsal kullanım ve uygulanabilirlik konusunda eleştiriler de var.",
   "example": "Bir sosyal medya platformunun, yapay zeka ile üretilmiş gerçekçi bir videonun altına 'yapay zeka ile oluşturuldu' etiketi eklemesi buna örnektir.",
   "faq": [
    [

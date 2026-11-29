@@ -48,7 +48,7 @@ Pratik bir kural: tam otomatik karar yalnızca düşük karmaşıklıktaki dosya
 
 ## Değiştirilmiş fotoğraf sorunu
 
-Aynı teknoloji sahtekârlığı da kolaylaştırıyor. Verisk'in Mart 2026 tarihli araştırmasına göre tüketicilerin yüzde 36'sı bir hasar fotoğrafını değiştirmeyi düşünebileceğini söylüyor; sigortacıların yüzde 98'i yapay zeka düzenleme araçlarının dijital sahtekârlığı artırdığını belirtiyor. Sigortacıların yalnızca yüzde 32'si derin sahteliği (deepfake) yüksek güvenle tespit edebildiğini söylüyor ([Appraisal Engine](https://appraisalengine.com/company/insurance-claim-photo-evidence/)). Görsel manipülasyonu daha yakından anlamak için [deepfake nasıl anlaşılır](/rehber/deepfake-nasil-anlasilir/) rehberine bakabilirsiniz.
+Aynı teknoloji sahtekârlığı da kolaylaştırıyor. Verisk'in Mart 2026 tarihli araştırmasına göre tüketicilerin yüzde 36'sı bir hasar fotoğrafını değiştirmeyi düşünebileceğini söylüyor; sigortacıların yüzde 98'i yapay zeka düzenleme araçlarının dijital sahtekârlığı artırdığını belirtiyor. Sigortacıların yalnızca yüzde 32'si deepfake'leri yüksek güvenle tespit edebildiğini söylüyor ([Appraisal Engine](https://appraisalengine.com/company/insurance-claim-photo-evidence/)). Görsel manipülasyonu daha yakından anlamak için [deepfake nasıl anlaşılır](/rehber/deepfake-nasil-anlasilir/) rehberine bakabilirsiniz.
 
 Bu işin bir yan etkisi de var: tespit sistemleri, dürüst müşterilerin fotoğrafı kırpmasını veya parlaklığını artırmasını da şüpheli işaretleyebiliyor (aynı kaynak). Yani yanlış pozitif riski gerçek. Müşteri olarak fotoğrafı düzenlemeden göndermek, sigortacı olarak ise itiraz ve ikinci inceleme yolunu açık tutmak mantıklı.
 
