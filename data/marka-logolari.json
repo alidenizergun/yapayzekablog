@@ -1,106 +1,174 @@
 {
   "adobe": {
     "from": "svg-logos (CC0) logos:adobe-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
+  },
+  "alibaba": {
+    "from": "Simple Icons (CC0) alibabacloud",
+    "fetched": "2026-11-29"
+  },
+  "amazon": {
+    "from": "Simple Icons (CC0) amazon (v6)",
+    "fetched": "2026-11-29"
+  },
+  "amd": {
+    "from": "svg-logos (CC0) logos:amd",
+    "fetched": "2026-11-29"
+  },
+  "anthropic": {
+    "from": "svg-logos (CC0) logos:anthropic-icon",
+    "fetched": "2026-11-29"
+  },
+  "apple": {
+    "from": "svg-logos (CC0) logos:apple",
+    "fetched": "2026-11-29"
   },
   "arm": {
-    "from": "https://www.arm.com/shared/common/img/favicon/android-chrome-512x512.png",
-    "fetched": "2026-11-23"
+    "from": "Simple Icons (CC0) arm",
+    "fetched": "2026-11-29"
   },
   "baidu": {
-    "from": "https://psstatic.cdn.bcebos.com/video/wiseindex/aa6eef91f8b5b1a33b454c401_1660835115000.png",
-    "fetched": "2026-11-23"
+    "from": "Simple Icons (CC0) baidu",
+    "fetched": "2026-11-29"
   },
   "bytedance": {
-    "from": "https://lf3-static.bytednsdoc.com/obj/eden-cn/shjpmmv_ljuhklafi/ljhwZthlaukjlkulzlp/images/Pn04bTfD5oKbB3x1NFLcQ3Bxn1b-20261029135132-20261029150506.png",
-    "fetched": "2026-11-23"
+    "from": "Simple Icons (CC0) bytedance",
+    "fetched": "2026-11-29"
   },
   "claude": {
-    "from": "https://claude.ai/images/icon-1024x1024.png",
-    "fetched": "2026-11-23"
+    "from": "svg-logos (CC0) logos:claude-icon",
+    "fetched": "2026-11-29"
   },
   "cloudflare": {
     "from": "svg-logos (CC0) logos:cloudflare-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "cursor": {
-    "from": "https://cursor.com/marketing-static/icon-512x512.png",
-    "fetched": "2026-11-23"
+    "from": "svg-logos (CC0) logos:cursor-icon",
+    "fetched": "2026-11-29"
   },
   "databricks": {
     "from": "svg-logos (CC0) logos:databricks-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
+  },
+  "deepmind": {
+    "from": "Simple Icons (CC0, src/lib/brands.js)",
+    "fetched": "2026-11-29"
+  },
+  "deepseek": {
+    "from": "svg-logos (CC0) logos:deepseek-icon",
+    "fetched": "2026-11-29"
   },
   "gemini": {
     "from": "svg-logos (CC0) logos:google-gemini-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "github": {
-    "from": "https://github.githubassets.com/assets/app-icon-512-7f9c4ff2e960.png",
-    "fetched": "2026-11-23"
+    "from": "svg-logos (CC0) logos:github-icon",
+    "fetched": "2026-11-29"
   },
   "google": {
     "from": "svg-logos (CC0) logos:google-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "huawei": {
-    "from": "https://www.huawei.com/-/media/htemplate-home/1.0.1.20251205144752/components/assets/img/favicon-logo.svg",
-    "fetched": "2026-11-23"
+    "from": "Simple Icons (CC0) huawei",
+    "fetched": "2026-11-29"
   },
   "huggingface": {
-    "from": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=256",
-    "fetched": "2026-11-23"
+    "from": "svg-logos (CC0) logos:hugging-face-icon",
+    "fetched": "2026-11-29"
   },
   "ibm": {
     "from": "svg-logos (CC0) logos:ibm",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
+  },
+  "intel": {
+    "from": "svg-logos (CC0) logos:intel",
+    "fetched": "2026-11-29"
+  },
+  "lg": {
+    "from": "Simple Icons (CC0) lg",
+    "fetched": "2026-11-29"
   },
   "meta": {
     "from": "svg-logos (CC0) logos:meta-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "microsoft": {
     "from": "svg-logos (CC0) logos:microsoft-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "mistral": {
     "from": "svg-logos (CC0) logos:mistral-ai-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
+  },
+  "naver": {
+    "from": "Simple Icons (CC0) naver",
+    "fetched": "2026-11-29"
+  },
+  "nvidia": {
+    "from": "Simple Icons (CC0) nvidia",
+    "fetched": "2026-11-29"
+  },
+  "ollama": {
+    "from": "svg-logos (CC0) logos:ollama",
+    "fetched": "2026-11-29"
   },
   "openai": {
     "from": "svg-logos (CC0) logos:openai-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "oracle": {
     "from": "svg-logos (CC0) logos:oracle",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
+  },
+  "palantir": {
+    "from": "Simple Icons (CC0) palantir",
+    "fetched": "2026-11-29"
   },
   "perplexity": {
     "from": "svg-logos (CC0) logos:perplexity-icon",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "qualcomm": {
     "from": "svg-logos (CC0) logos:qualcomm",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
+  },
+  "reddit": {
+    "from": "svg-logos (CC0) logos:reddit-icon",
+    "fetched": "2026-11-29"
   },
   "salesforce": {
     "from": "svg-logos (CC0) logos:salesforce",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
+  },
+  "samsung": {
+    "from": "svg-logos (CC0) logos:samsung",
+    "fetched": "2026-11-29"
+  },
+  "snowflake": {
+    "from": "svg-logos (CC0) logos:snowflake-icon",
+    "fetched": "2026-11-29"
+  },
+  "tesla": {
+    "from": "Simple Icons (CC0) tesla",
+    "fetched": "2026-11-29"
   },
   "tsmc": {
     "from": "svg-logos (CC0) logos:tsmc",
-    "fetched": "2026-11-23"
+    "fetched": "2026-11-29"
   },
   "x": {
-    "from": "https://abs.twimg.com/responsive-web/client-web/icon-default-large.9ab12c3ecc9e8133a.png",
-    "fetched": "2026-11-23"
+    "from": "svg-logos (CC0) logos:x",
+    "fetched": "2026-11-29"
   },
   "xai": {
-    "from": "https://www.google.com/s2/favicons?domain=x.ai&sz=256",
-    "fetched": "2026-11-23"
+    "from": "svg-logos (CC0) logos:x-ai",
+    "fetched": "2026-11-29"
   },
   "xiaomi": {
-    "from": "https://i02.appmifile.com/i18n/images/pwa/512x512.png",
-    "fetched": "2026-11-23"
+    "from": "Simple Icons (CC0) xiaomi",
+    "fetched": "2026-11-29"
   }
 }

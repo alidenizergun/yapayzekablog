@@ -30,8 +30,8 @@ const catLabel = str(EN ? 'en' : 'tr', `cat.${d.category}.name`, catName(d.categ
 ---
 <span class="visual">
   {brand ? (
-    <span class:list={['brandcard', `b-${brandKey}`, { wordmark: !brand.path && !logoImg, 'has-img': !!logoImg }]} role="img" aria-label={EN ? `${brand.name} logo` : `${brand.name} logosu`}>
-      {logoImg ? <img class="bl-img" src={url(logoImg)} alt="" width="96" height="96" loading={loading} decoding="async" /> : brand.path && <svg viewBox="0 0 24 24" aria-hidden="true"><path d={brand.path} /></svg>}
+    <span class:list={['brandcard', 'has-img', `b-${brandKey}`]} role="img" aria-label={EN ? `${brand.name} logo` : `${brand.name} logosu`}>
+      <span class="bl-tile" aria-hidden="true">{logoImg ? <img src={url(logoImg)} alt="" width="160" height="160" loading={loading} decoding="async" /> : brand.path ? <svg viewBox="0 0 24 24"><path d={brand.path} /></svg> : <span class="bl-word">{brand.name}</span>}</span>
       <span class="bn" aria-hidden="true">{brand.name}</span>
     </span>
   ) : photo ? (

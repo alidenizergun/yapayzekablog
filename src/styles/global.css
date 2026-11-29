@@ -1430,3 +1430,11 @@ html, body { overflow-x: clip; }
 .nav-links a, .catbar-scroll a, .river-filters button, .chip-row a { white-space: nowrap; }
 /* Basılı durum */
 .btn:active, button:active, .river-filters button:active, .chip-row a:active { transform: translateY(1px); }
+
+/* Logo kartı: her logo aynı büyüklükte beyaz bir karoda (vektör, her çözünürlükte net) */
+.brandcard .bl-tile { width: 70cqh; height: 70cqh; max-width: 66cqw; max-height: 66cqw; flex-shrink: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 22%; background: #fff; box-shadow: 0 1px 2px rgb(0 0 0 / .08), 0 0 0 1px rgb(0 0 0 / .07); }
+.brandcard .bl-tile img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.brandcard .bl-tile svg { width: 58%; height: 58%; max-width: none; color: var(--bl); fill: currentColor; }
+.brandcard .bl-word { font-family: var(--display); font-weight: 800; font-size: 13cqh; letter-spacing: -0.02em; color: var(--bl); text-align: center; padding-inline: 6%; line-height: 1; }
+.brandcard .bl-tile + .bn { margin-top: 5cqh; font-size: clamp(12px, 10cqh, 34px); }
+@container (max-height: 100px) { .brandcard .bl-tile { width: 78cqh; height: 78cqh; max-width: 78cqw; max-height: 78cqw; } }
