@@ -29,12 +29,16 @@ const latest = rest.slice(3, HOME_MAIN - 4);
 const hasMore = news.length > HOME_MAIN;
 const shown = new Set([lead, ...side, ...second, ...latest].filter(Boolean).map((n) => n.id));
 
-// Gündem: son 3 günde birden fazla haberde geçen etiketler
+// Gündem: son 3 günde geçen etiketler (önce birden fazla haberde geçenler); her zaman en az 5 etiket
 const tags = await getTags();
 const recent = news.filter((n) => n.data.date.valueOf() > Date.now() - 3 * 86400e3);
 const tagCount = new Map();
 for (const n of recent) for (const s of new Set(n.data.tags.map(tagSlug))) if (s) tagCount.set(s, (tagCount.get(s) ?? 0) + 1);
-const trending = lang === 'en' ? [] : [...tagCount.entries()].filter(([, c]) => c > 1).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([s]) => tags.get(s)).filter(Boolean);
+const sortedTagEntries = [...tagCount.entries()].sort((a, b) => b[1] - a[1]);
+const multiTagEntries = sortedTagEntries.filter(([, c]) => c > 1);
+// Her zaman en az 5 etiket gösterilsin: tekrarlı etiketler 5'ten azsa, tek geçenlerle tamamlanır.
+const trendingEntries = multiTagEntries.length >= 5 ? multiTagEntries : sortedTagEntries;
+const trending = lang === 'en' ? [] : trendingEntries.slice(0, 8).map(([s]) => tags.get(s)).filter(Boolean);
 
 // Kategori blokları: son 30 günde en az 3 gösterilmemiş haberi olan kategoriler (1 büyük + 2-3 küçük), en yeni haberine göre
 const monthAgo = Date.now() - 30 * 86400e3;
