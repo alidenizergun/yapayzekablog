@@ -630,5 +630,13 @@
     "importance": 45,
     "featured": false,
     "date": "2026-11-30T00:36:41+03:00"
+  },
+  {
+    "slug": "ingiltere-deki-ai-security-institute-ajan-denetleyicilerinin-test-yontemini",
+    "title": "İngiltere'deki AI Security Institute, ajan denetleyicilerinin test yöntemini sorguladı",
+    "text": "İngiltere'deki AI Security Institute'a göre ajan denetleyicileri standart saldırılarda zararlı eylemlerin yüzde 0,2-0,5'ini kaçırdı; optimize saldırılarda oran yüzde 22,7'ye çıktı.",
+    "importance": 36,
+    "featured": false,
+    "date": "2026-11-30T00:46:24+03:00"
   }
 ]
