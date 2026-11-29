@@ -144,7 +144,7 @@ const topLinks = [
       { label: T('Fiyatlar', 'Pricing'), items: groupOf('tools').filter((i) => i.sub === 'fiyat') },
     ] },
   { ...item(T('Öğren', 'Learn'), '/rehber/'), current: ['/rehber/', '/sozluk/', '/sektor/', '/yapay-zeka-egitimleri/'].some((p) => path.startsWith(L.u(p))),
-    drop: [{ items: groupOf('tools').filter((i) => i.sub === 'ogren') }] },
+    drop: [{ items: [...groupOf('tools').filter((i) => i.sub === 'ogren'), item(T('Hakkımızda', 'About us'), '/hakkimizda/')] }] },
 ];
 // "Menü" paneli: üç kısa sütun (adlar navGroups ile aynı)
 const megaCols = [
