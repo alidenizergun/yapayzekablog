@@ -306,7 +306,7 @@ export async function initNewsroom(root) {
     return g;
   }
 
-  function desk(parent, w = 1.7, lamp = true) {
+  function desk(parent, w = 1.7, lamp = true, kbd = true) {
     // Masa derin: monitör uzak kenarda, klavye çalışanın önünde
     const g = group(parent, 0, 0, -0.84);
     box(w, 0.08, 1.24, '#C98B55', g, 0, 0.78, 0);
@@ -314,11 +314,12 @@ export async function initNewsroom(root) {
     box(w - 0.2, 0.5, 0.04, '#B47A48', g, 0, 0.5, -0.57);
     // klavye ve fare: çalışanın ellerinin altında
     const kb = group(g, -0.05, 0.82, 0.36);
+    kb.visible = kbd;
     box(0.54, 0.03, 0.18, '#3A3F4B', kb, 0, 0.015, 0);
     for (let r = 0; r < 3; r++) box(0.48, 0.012, 0.035, '#D9D6CF', kb, 0, 0.036, -0.05 + r * 0.05);
-    box(0.24, 0.006, 0.21, '#2B2F3A', g, 0.42, 0.823, 0.36);
-    const ms = box(0.07, 0.035, 0.11, '#F1EDE4', g, 0.42, 0.843, 0.36);
-    ms.scale.set(1, 1, 1);
+    const ms = group(g, 0.42, 0.82, 0.36);
+    box(0.24, 0.006, 0.21, '#2B2F3A', ms, 0, 0.003, 0);
+    box(0.07, 0.035, 0.11, '#F1EDE4', ms, 0, 0.023, 0);
     if (lamp) {
       const l = group(g, w / 2 - 0.1, 0.82, -0.42, Math.PI);
       cyl(0.09, 0.1, 0.03, 10, '#2B2F3A', l, 0, 0.015, 0);
@@ -335,6 +336,19 @@ export async function initNewsroom(root) {
     box(0.05, 0.3, 0.05, '#2B2F3A', g, 0, 0.17, 0);
     box(0.96, 0.6, 0.05, '#2B2F3A', g, 0, 0.55, 0);
     const s = screen(g, 0.88, 0.52, 0, 0.55, 0.03, draw);
+    return s;
+  }
+
+  // Dizüstü: tabanı çalışanın önünde, ekranı geriye yatık
+  function laptop(parent, draw) {
+    const g = group(parent, -0.05, 0.82, -0.5);
+    box(0.56, 0.025, 0.38, '#B9BEC8', g, 0, 0.0125, 0);
+    box(0.48, 0.006, 0.16, '#3A3F4B', g, 0, 0.028, -0.04);
+    box(0.16, 0.004, 0.09, '#9AA0AA', g, 0, 0.027, 0.12);
+    const lid = group(g, 0, 0.025, -0.19);
+    lid.rotation.x = -0.28;
+    box(0.56, 0.36, 0.02, '#B9BEC8', lid, 0, 0.18, -0.01);
+    const s = screen(lid, 0.5, 0.31, 0, 0.185, 0.002, draw);
     return s;
   }
 
@@ -358,6 +372,17 @@ export async function initNewsroom(root) {
         c.fillStyle = dup ? '#5A6478' : '#F6C85F'; c.beginPath(); c.arc(18, y + 4, 5, 0, 7); c.fill();
         bar(c, 32, y, 150 + ((i * 37) % 60), 8, dup ? '#3A4558' : '#DDE6F2');
         if (dup) { c.fillStyle = '#E5452A'; c.fillRect(30, y + 3, 190, 2); }
+      }
+    },
+    agenda: (c, w, h, p) => {
+      c.fillStyle = BG; c.fillRect(0, 0, w, h);
+      c.fillStyle = '#8FA3BF'; c.font = '700 15px system-ui'; c.fillText(S.ui.agenda, 14, 24);
+      for (let i = 0; i < 5; i++) {
+        const y = 40 + i * 22, pick = i % 2 === 0, on = p > 0.2 + i * 0.13;
+        bar(c, 36, y, 150 + ((i * 41) % 50), 8, pick && on ? '#DDE6F2' : '#3A4558');
+        if (on) { c.strokeStyle = pick ? '#3DDC97' : '#E5452A'; c.lineWidth = 3; c.lineCap = 'round'; c.beginPath();
+          if (pick) { c.moveTo(16, y + 4); c.lineTo(21, y + 9); c.lineTo(29, y - 1); } else { c.moveTo(17, y); c.lineTo(27, y + 8); c.moveTo(27, y); c.lineTo(17, y + 8); }
+          c.stroke(); }
       }
     },
     search: (c, w, h, p, t) => {
@@ -447,8 +472,8 @@ export async function initNewsroom(root) {
   // 1 Genel müdür: cam oda, saat, başlat düğmesi
   {
     const s = st[0];
-    chair(s.g, '#3E4A61'); desk(s.g, 1.9);
-    s.scr = monitor(s.g, 0.2, SCR.budget);
+    chair(s.g, '#3E4A61'); desk(s.g, 1.9, true, false);
+    s.scr = laptop(s.g, SCR.budget);
     s.p = P(0, { hair: '#9A9A9A', glasses: true });
     const btn = cyl(0.11, 0.13, 0.06, 10, '#E5452A', s.g, -0.62, 0.86, -0.65);
     s.btn = btn;
@@ -468,10 +493,13 @@ export async function initNewsroom(root) {
     box(0.36, 0.03, 0.2, '#2B2F3A', pr, 0, 0.23, -0.05);
     s.sheets = [0, 1, 2].map(() => { const m = box(0.3, 0.012, 0.4, '#FFFFFF', pr, 0, 0.12, 0.05); m.visible = false; return m; });
   }
-  // 3 Genel yayın yönetmeni: ayakta, beyaz tahta
+  // 3 Genel yayın yönetmeni: masa, dizüstü; yanında gündem panosu
   {
     const s = st[2];
-    const bd = group(s.g, -0.1, 0, -1.55);
+    chair(s.g, '#1F6E5C'); desk(s.g, 1.7, true, false);
+    s.scr = laptop(s.g, SCR.agenda);
+    s.p = P(2, { pants: '#2E2E38', bun: true, glasses: true, hair: '#2E2420' });
+    const bd = group(s.g, -1.45, 0, -0.55, Math.PI / 2);
     box(2.2, 1.35, 0.06, '#FFFFFF', bd, 0, 1.55, 0);
     box(2.3, 0.06, 0.12, '#9AA7B5', bd, 0, 0.86, 0.04);
     for (const sx of [-1, 1]) box(0.05, 0.9, 0.05, '#9AA7B5', bd, sx * 0.95, 0.45, 0.1);
@@ -484,19 +512,13 @@ export async function initNewsroom(root) {
       s.notes.push(n);
     }
     s.checks = [0, 2, 4].map((k) => { const c = box(0.1, 0.1, 0.02, '#1F9E89', bd, -0.7 + (k % 3) * 0.6 + 0.12, 1.92 - Math.floor(k / 3) * 0.5, 0.075); c.visible = false; return c; });
-    s.p = person(s.g, { skin: skins[2], shirt: SHIRTS[2], pants: '#2E2E38', bun: true, glasses: true, hair: '#2E2420' });
-    s.p.g.position.set(0.75, 0, -0.75);
-    s.p.g.rotation.y = 0.45;
-    const tbl = group(s.g, 1.05, 0, 0.55);
-    cyl(0.5, 0.5, 0.06, 12, '#C98B55', tbl, 0, 0.74, 0);
-    cyl(0.06, 0.06, 0.72, 6, '#8A5A36', tbl, 0, 0.37, 0);
-    cyl(0.08, 0.07, 0.14, 8, '#FFFFFF', tbl, 0.15, 0.84, 0.1);
+    cyl(0.07, 0.06, 0.13, 8, '#FFFFFF', s.g, 0.62, 0.89, -0.5);
   }
   // 4 Muhabir: dünya küresi, büyüteç
   {
     const s = st[3];
-    chair(s.g, '#2F6FB2'); desk(s.g);
-    s.scr = monitor(s.g, 0.1, SCR.search);
+    chair(s.g, '#2F6FB2'); desk(s.g, 1.7, true, false);
+    s.scr = laptop(s.g, SCR.search);
     s.p = P(3, { hair: '#1E1A18', cap: '#E5452A' });
     const gl = group(s.g, -0.58, 0.82, -0.72);
     cyl(0.12, 0.14, 0.05, 8, '#8A5A36', gl, 0, 0.025, 0);
@@ -721,13 +743,8 @@ export async function initNewsroom(root) {
     const p2 = s2.active > 0.5 ? s2.p01 : (ct > ws(2).end ? 1 : 0);
     s2.checks.forEach((c, k) => { c.visible = p2 > 0.2 + k * 0.22; });
     s2.notes.forEach((n, k) => { n.material = n.material; n.scale.setScalar(k % 2 && p2 > 0.85 ? 0.85 : 1); });
-    const arm = s2.p.arms[1];
-    arm.sh.rotation.x = 1.5 + s2.active * Math.sin(T * 6) * 0.15;
-    arm.sh.rotation.z = 0.2;
-    arm.el.rotation.x = 0.3;
-    s2.p.arms[0].sh.rotation.x = 0.1; s2.p.arms[0].el.rotation.x = 0.3;
-    s2.p.g.rotation.y = 0.45 + Math.sin(T * 0.6) * 0.25 + s2.active * 0.3;
-    s2.p.legs.forEach((l, k) => { l.rotation.x = Math.sin(T * 1.2 + k * Math.PI) * 0.06; });
+    // yönetmen panoya bakıp ekrana döner
+    s2.p.head.rotation.y = s2.active > 0.5 ? Math.sin(T * 1.4) * 0.6 + 0.4 : s2.p.head.rotation.y;
 
     // 4: küre ve büyüteç
     const s3 = st[3];
