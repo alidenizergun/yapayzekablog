@@ -18,12 +18,12 @@ byNumbers:
   - value: "10 milyar dolar"
     label: "Açıklanan yatırım tutarı"
 photo:
-  id: "n3eJr_P58zY"
-  url: "https://images.unsplash.com/photo-1657891065173-1e22f6f54d61?ixid=M3wxMTM0ODE0fDB8MXxwaG90by1wYWdlfHx8fGVufDB8fHx8fA&ixlib=rb-4.1.0"
-  alt: "A building with a fence and a tower with a flag on it, İstanbul, Turkey"
-  author: "Mathias Reding"
-  authorUrl: "https://unsplash.com/@matreding"
-  link: "https://unsplash.com/photos/a-building-with-a-fence-and-a-tower-with-a-flag-on-it-n3eJr_P58zY"
+  id: "834Quzcf4S8"
+  url: "https://images.unsplash.com/photo-1586787691267-10aacf9b398f?ixlib=rb-4.1.0"
+  alt: "Kalabalığın Türk bayraklarıyla Anıtkabir önünde toplanması"
+  author: "Ahmet Demiroğlu"
+  authorUrl: "https://unsplash.com/@ahmetdemiroglu"
+  link: "https://unsplash.com/photos/people-in-front-of-brown-concrete-building-during-daytime-834Quzcf4S8"
 sources:
   - title: "Yapay zekaya 10 milyar dolar yatırım"
     url: "https://www.posta.com.tr/ekonomi/yapay-zekaya-10-milyar-dolar-yatirim-3062074"

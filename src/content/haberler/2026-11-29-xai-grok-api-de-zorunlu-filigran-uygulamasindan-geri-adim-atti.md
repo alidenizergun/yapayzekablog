@@ -16,7 +16,7 @@ keyPoints:
 format: kisa
 photo:
   id: "PvjMWiOOCkw"
-  url: "https://images.unsplash.com/photo-1601933470928-c5ddb3017ae1?ixid=M3wxMTM0ODE0fDB8MXxwaG90by1wYWdlfHx8fGVufDB8fHx8fA&ixlib=rb-4.1.0"
+  url: "https://images.unsplash.com/photo-1774771759351-5ea38c80b041?ixlib=rb-4.1.0"
   alt: "European union flag reflected on modern building glass"
   author: "Fabian Kleiser"
   authorUrl: "https://unsplash.com/@fabiankleiser"
