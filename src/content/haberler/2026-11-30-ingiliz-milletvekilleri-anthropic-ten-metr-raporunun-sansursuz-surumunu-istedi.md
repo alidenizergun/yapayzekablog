@@ -37,9 +37,6 @@ sources:
   - title: "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence"
     url: "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
     publisher: "The Decoder"
-  - title: "Liam Byrne asks Anthropic for the full METR report"
-    url: "https://news.sulat.com/2026/11/29/commons-anthropic-metr-report/"
-    publisher: "Sulat AI & Tech News"
 ---
 
 İngiltere Avam Kamarası'nın İş, Yenilik, Bilim ve Ticaret Komitesi'nin başkanı Liam Byrne, 27 Kasım tarihli bir mektupla Anthropic'in Birleşik Krallık ve İrlanda başkanı Pip White'a yazdı. Byrne, bağımsız değerlendirme kuruluşu METR'nin 5 Kasım'da yayımladığı raporun eksiksiz ve sansürsüz bir kopyasını istiyor.
