@@ -287,8 +287,10 @@ export async function initNewsroom(root) {
       const el = group(sh, 0, -0.33, 0);
       box(0.11, 0.34, 0.11, shirt, el, 0, -0.15, 0);
       ico(0.07, 0, skin, el, 0, -0.34, 0);
-      sh.rotation.x = o.sit ? -0.45 : -0.1;
-      el.rotation.x = o.sit ? -1.15 : -0.2;
+      // pozitif x dönüşü kolu öne (masaya doğru) uzatır
+      sh.rotation.x = o.sit ? 0.5 : 0.1;
+      el.rotation.x = o.sit ? 1.1 : 0.2;
+      if (o.sit && side > 0) sh.rotation.z = 0.22; // sağ el fareye
       r.arms.push({ sh, el, side });
     }
     return r;
@@ -305,12 +307,20 @@ export async function initNewsroom(root) {
   }
 
   function desk(parent, w = 1.7, lamp = true) {
-    const g = group(parent, 0, 0, -0.72);
-    box(w, 0.08, 0.82, '#C98B55', g, 0, 0.78, 0);
-    for (const sx of [-1, 1]) box(0.07, 0.74, 0.72, '#8A5A36', g, sx * (w / 2 - 0.08), 0.37, 0);
-    box(w - 0.2, 0.5, 0.04, '#B47A48', g, 0, 0.5, -0.36);
+    // Masa derin: monitör uzak kenarda, klavye çalışanın önünde
+    const g = group(parent, 0, 0, -0.84);
+    box(w, 0.08, 1.24, '#C98B55', g, 0, 0.78, 0);
+    for (const sx of [-1, 1]) box(0.07, 0.74, 1.12, '#8A5A36', g, sx * (w / 2 - 0.08), 0.37, 0);
+    box(w - 0.2, 0.5, 0.04, '#B47A48', g, 0, 0.5, -0.57);
+    // klavye ve fare: çalışanın ellerinin altında
+    const kb = group(g, -0.05, 0.82, 0.36);
+    box(0.54, 0.03, 0.18, '#3A3F4B', kb, 0, 0.015, 0);
+    for (let r = 0; r < 3; r++) box(0.48, 0.012, 0.035, '#D9D6CF', kb, 0, 0.036, -0.05 + r * 0.05);
+    box(0.24, 0.006, 0.21, '#2B2F3A', g, 0.42, 0.823, 0.36);
+    const ms = box(0.07, 0.035, 0.11, '#F1EDE4', g, 0.42, 0.843, 0.36);
+    ms.scale.set(1, 1, 1);
     if (lamp) {
-      const l = group(g, w / 2 - 0.12, 0.82, -0.02);
+      const l = group(g, w / 2 - 0.1, 0.82, -0.42, Math.PI);
       cyl(0.09, 0.1, 0.03, 10, '#2B2F3A', l, 0, 0.015, 0);
       const a1 = box(0.03, 0.4, 0.03, '#2B2F3A', l, 0, 0.2, 0); a1.rotation.z = 0.25;
       const hd = mesh(new THREE.ConeGeometry(0.1, 0.16, 10, 1, true), M('#E5452A', { side: THREE.DoubleSide }), l, -0.12, 0.42, 0.04); hd.rotation.z = 0.9;
@@ -320,12 +330,11 @@ export async function initNewsroom(root) {
   }
 
   function monitor(parent, x, draw) {
-    const g = group(parent, x, 0.82, -0.3);
+    const g = group(parent, x, 0.82, -1.34);
     box(0.24, 0.03, 0.16, '#2B2F3A', g, 0, 0.015, 0);
     box(0.05, 0.3, 0.05, '#2B2F3A', g, 0, 0.17, 0);
     box(0.96, 0.6, 0.05, '#2B2F3A', g, 0, 0.55, 0);
     const s = screen(g, 0.88, 0.52, 0, 0.55, 0.03, draw);
-    box(0.5, 0.025, 0.16, '#E9E4DA', g, 0, 0.012, 0.44);
     return s;
   }
 
@@ -430,7 +439,7 @@ export async function initNewsroom(root) {
     const ring = new THREE.Mesh(new THREE.RingGeometry(1.35, 1.52, 40), new THREE.MeshBasicMaterial({ color: 0xe5452a, transparent: true, opacity: 0 }));
     ring.rotation.x = -Math.PI / 2; ring.position.set(0, 0.1, -0.25);
     g.add(ring);
-    st.push({ g, ring, i, active: 0, anchor: new THREE.Vector3(x, 2.35, z), tray: new THREE.Vector3(x + 0.55, 0.9, z - 0.5) });
+    st.push({ g, ring, i, active: 0, anchor: new THREE.Vector3(x, 2.35, z), tray: new THREE.Vector3(x + 0.62, 0.9, z - 1.0) });
   });
 
   const P = (i, o) => person(st[i].g, { skin: skins[i], shirt: SHIRTS[i], sit: true, ...o });
@@ -443,10 +452,6 @@ export async function initNewsroom(root) {
     s.p = P(0, { hair: '#9A9A9A', glasses: true });
     const btn = cyl(0.11, 0.13, 0.06, 10, '#E5452A', s.g, -0.62, 0.86, -0.65);
     s.btn = btn;
-    // cam bölme
-    const glass = new THREE.MeshStandardMaterial({ color: 0xbfe8ff, transparent: true, opacity: 0.28, roughness: 0.1 });
-    const gp = mesh(new THREE.BoxGeometry(0.06, 2.6, 4.6), glass, world, -4.25, 1.3, -3.6); gp.castShadow = false;
-    const gf = mesh(new THREE.BoxGeometry(0.08, 0.08, 4.6), M('#9AA7B5'), world, -4.25, 2.62, -3.6); gf.castShadow = false;
     // pulse halkası
     s.pulse = new THREE.Mesh(new THREE.RingGeometry(0.9, 1.05, 48), new THREE.MeshBasicMaterial({ color: 0xe5452a, transparent: true, opacity: 0 }));
     s.pulse.rotation.x = -Math.PI / 2; s.pulse.position.set(POS[0][0], 0.12, POS[0][1]);
@@ -593,11 +598,16 @@ export async function initNewsroom(root) {
   const MOVE = 1.0;
   const segs = [];
   let t0 = 0;
-  for (let i = 0; i < 8; i++) {
-    segs.push({ type: 'work', i, start: t0, end: t0 + DWELL[i] });
-    t0 += DWELL[i];
-    if (i < 7) { segs.push({ type: 'move', from: i, to: i + 1, start: t0, end: t0 + MOVE }); t0 += MOVE; }
-  }
+  // Gerçek haber merkezi sırası: ajans → yönetmen → muhabir → editör → teyit → foto → müdür onayı → yayın
+  // (istasyon dizinleri: 0 müdür, 1 ajans, 2 yönetmen, 3 muhabir, 4 editör, 5 teyit, 6 foto, 7 yayın)
+  const ORDER = [1, 2, 3, 4, 5, 6, 0, 7];
+  const stepOf = (r) => ORDER.indexOf(r);
+  ORDER.forEach((r, k) => {
+    segs.push({ type: 'work', i: r, start: t0, end: t0 + DWELL[r] });
+    t0 += DWELL[r];
+    if (k < 7) { segs.push({ type: 'move', from: r, to: ORDER[k + 1], start: t0, end: t0 + MOVE }); t0 += MOVE; }
+  });
+  const ws = (r) => segs.find((x) => x.type === 'work' && x.i === r);
   segs.push({ type: 'rest', start: t0, end: t0 + 2.2 });
   const CYCLE = t0 + 2.2;
   // ret turunda: teyitte elenir, çöpe gider, tur yeniden başlar
@@ -611,9 +621,9 @@ export async function initNewsroom(root) {
   function setStep(i, state) {
     if (i === curStep && state === curState) return;
     curStep = i; curState = state;
-    legend.forEach((li, k) => li.classList.toggle('is-on', k === i));
+    legend.forEach((li, k) => li.classList.toggle('is-on', k === stepOf(i)));
     labels.forEach((l, k) => l.classList.toggle('is-on', k === i));
-    const d = S.steps[i];
+    const d = S.steps[stepOf(i)];
     let text = d ? d.now : '';
     if (state === 'reject') text = S.ui.rejected;
     if (state === 'repair') text = S.ui.repaired;
@@ -650,8 +660,7 @@ export async function initNewsroom(root) {
       doc.position.copy(st[seg.i].tray);
       doc.rotation.set(0, 0, 0);
       doc.visible = seg.i > 1 || p > 0.6;
-      if (seg.i === 1) doc.visible = p > 0.7;
-      if (seg.i === 0) doc.visible = false;
+      doc.visible = !(seg.i === 1 && p < 0.7);
       state = seg.i === 5 && p > 0.85 ? (reject ? 'reject' : isRepair() ? 'repair' : '') : '';
       setStep(seg.i, state);
     } else if (seg.type === 'move') {
@@ -679,7 +688,7 @@ export async function initNewsroom(root) {
       const r = s.p;
       if (r && r.arms && r.torsoY < 1) {
         const speed = 6 + s.active * 16;
-        r.arms.forEach((a, k) => { a.el.rotation.x = -1.15 + Math.sin(T * speed + k * 1.7 + s.i) * (0.05 + s.active * 0.09); });
+        r.arms.forEach((a, k) => { a.el.rotation.x = 1.1 + Math.sin(T * speed + k * 1.7 + s.i) * (0.05 + s.active * 0.09); });
         r.head.rotation.y = Math.sin(T * 0.7 + s.i * 2) * 0.25;
         r.head.rotation.x = s.active * Math.sin(T * 3) * 0.06;
       }
@@ -696,27 +705,27 @@ export async function initNewsroom(root) {
       s0.pulse.scale.setScalar(1 + k * 9);
       s0.pulse.material.opacity = (1 - k) * 0.7;
     } else s0.pulse.material.opacity = 0;
-    if (s0.active > 0.5 && p0 < 0.35) { s0.p.arms[0].sh.rotation.x = -0.9; s0.p.arms[0].el.rotation.x = -0.6 - Math.sin(p0 * 30) * 0.15; }
-    else { s0.p.arms[0].sh.rotation.x = -0.45; }
+    if (s0.active > 0.5 && p0 < 0.35) { s0.p.arms[0].sh.rotation.x = 0.9; s0.p.arms[0].sh.rotation.z = -0.25; s0.p.arms[0].el.rotation.x = 0.6 + Math.sin(p0 * 30) * 0.15; }
+    else { s0.p.arms[0].sh.rotation.x = 0.5; s0.p.arms[0].sh.rotation.z = 0; }
 
     // 2: yazıcı sayfaları
     const s1 = st[1];
     s1.sheets.forEach((m, k) => {
-      const p = s1.active > 0.5 ? clamp((s1.p01 - k * 0.22) / 0.3) : (ct > segs[2].start && !reject ? 1 : 0);
+      const p = s1.active > 0.5 ? clamp((s1.p01 - k * 0.22) / 0.3) : 0;
       m.visible = p > 0 && s1.active > 0.5;
       m.position.z = 0.05 + p * 0.3; m.position.y = 0.12 + k * 0.015;
     });
 
     // 3: yönetmen tahtada not işaretler
     const s2 = st[2];
-    const p2 = s2.active > 0.5 ? s2.p01 : (ct > segs[4].start ? 1 : 0);
+    const p2 = s2.active > 0.5 ? s2.p01 : (ct > ws(2).end ? 1 : 0);
     s2.checks.forEach((c, k) => { c.visible = p2 > 0.2 + k * 0.22; });
     s2.notes.forEach((n, k) => { n.material = n.material; n.scale.setScalar(k % 2 && p2 > 0.85 ? 0.85 : 1); });
     const arm = s2.p.arms[1];
-    arm.sh.rotation.x = -1.5 - s2.active * Math.sin(T * 6) * 0.15;
+    arm.sh.rotation.x = 1.5 + s2.active * Math.sin(T * 6) * 0.15;
     arm.sh.rotation.z = 0.2;
-    arm.el.rotation.x = -0.3;
-    s2.p.arms[0].sh.rotation.x = -0.1; s2.p.arms[0].el.rotation.x = -0.3;
+    arm.el.rotation.x = 0.3;
+    s2.p.arms[0].sh.rotation.x = 0.1; s2.p.arms[0].el.rotation.x = 0.3;
     s2.p.g.rotation.y = 0.45 + Math.sin(T * 0.6) * 0.25 + s2.active * 0.3;
     s2.p.legs.forEach((l, k) => { l.rotation.x = Math.sin(T * 1.2 + k * Math.PI) * 0.06; });
 
@@ -765,7 +774,8 @@ export async function initNewsroom(root) {
   }
 
   // --- etiketler ---
-  const labels = S.steps.map((d, i) => {
+  const labels = st.map((_, ri) => {
+    const i = stepOf(ri), d = S.steps[i];
     const el = document.createElement('div');
     el.className = 'nr-label';
     const n = document.createElement('span'); n.className = 'nr-label-n'; n.textContent = String(i + 1);
@@ -835,8 +845,8 @@ export async function initNewsroom(root) {
   // adıma atla
   legend.forEach((li, i) => {
     li.querySelector('button')?.addEventListener('click', () => {
-      const seg = segs.find((s) => s.type === 'work' && s.i === i);
-      if (isReject() && i > 5) cycle++;
+      const seg = ws(ORDER[i]);
+      if (isReject() && i > stepOf(5)) cycle++;
       ct = seg.start + 0.01;
       if (reduce) { ct = seg.start + (seg.end - seg.start) * 0.7; still(); }
     });
@@ -844,7 +854,7 @@ export async function initNewsroom(root) {
 
   resize();
   new ResizeObserver(() => { resize(); if (!running) still(); }).observe(stage);
-  if (reduce) { ct = segs.find((s) => s.type === 'work' && s.i === 3).start + 1.6; still(); }
+  if (reduce) { ct = ws(3).start + 1.6; still(); }
   new IntersectionObserver((es) => { es[0].isIntersecting ? start() : stop(); }, { threshold: 0.05 }).observe(stage);
   document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
   root.classList.add('nr-ready');

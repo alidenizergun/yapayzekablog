@@ -20,8 +20,8 @@ for (const s of sources) {
   byHost.set(h, e);
 }
 const publishers = [...byHost.values()].filter((p) => !BLOCKED_DOMAINS.includes(p.host.replace(/^www\./, ''))).sort((a, b) => b.n - a.n);
-const topPublishers = publishers.filter((p) => p.host !== 'x.com').slice(0, 12);
-const xCount = byHost.get('x.com')?.n ?? 0;
+// X gönderileri tek kalem: şirketlerin ve kişilerin X hesapları
+const topPublishers = publishers.map((p) => (p.host.replace(/^www\./, '') === 'x.com' ? { ...p, name: T('X gönderileri', 'Posts on X') } : p)).slice(0, 12);
 import { BLOCKED_DOMAINS } from '../lib/blocked-sources.js';
 ---
 <Base title={T('Hakkımızda', 'About us')} description={T("YZ Gündemi'nin yapay zeka haberlerini nasıl hazırladığı, kaynak kuralları ve yayın ilkeleri.", 'How YZ Gündemi produces its AI news, our sourcing rules and editorial standards.')}>
@@ -75,7 +75,6 @@ import { BLOCKED_DOMAINS } from '../lib/blocked-sources.js';
             <li><span class="pub-name">{p.name}</span><span class="pub-host">{p.host}</span><span class="pub-n">{p.n}</span></li>
           ))}
         </ul>
-        {xCount > 0 && <p class="meta pubs-note">{T(`Bunlara ek olarak ${fmt(xCount)} kaynak bağlantısı, şirketlerin ve kişilerin X gönderileridir.`, `In addition, ${fmt(xCount)} source links are posts on X by companies and people.`)}</p>}
       </section>
     )}
 
