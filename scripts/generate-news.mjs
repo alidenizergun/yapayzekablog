@@ -28,6 +28,7 @@
  *   AGENT_BUDGET_USD  ajan turunun harcama tavanı (varsayılan: tam tur 2 $, ara tur 0,6 $)
  *   AGENT_MAX_TOPICS  turda en fazla kaç konu atanır (varsayılan 6) · EDITOR_MODEL yayın yönetmeni (varsayılan Haiku)
  *   NEWS_ENGINE=claudecode  araştırma ve yazımı Claude Code (Claude aboneliği) yapar; CC_PHASE=brief|publish (.github/workflows/news.yml)
+ *   CC_IGNORE_MEMO    true: brief adımında başlık defteri yok sayılır (aynı turun 2. denemesi için)
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -881,8 +882,12 @@ async function ccBrief(existing, feedItems, feedsOk) {
   const memoKey = (f) => normalizeUrl(f.discovery ? f.origin || f.url : f.url);
   const before = feedItems.length;
   const items = feedItems.filter((f) => !coveredByArchive(f, recent));
-  const fresh = items.filter((f) => !memo[memoKey(f)]);
-  log(`ön eleme: ${before} başlık → ${fresh.length} yeni (${before - items.length} sitede zaten var, ${items.length - fresh.length} önceki turda değerlendirildi)`);
+  // Aynı turun 2. denemesinde (hedeflenen haber sayısına ulaşılamadıysa) başlık defteri yok sayılır:
+  // 1. denemenin briefi bütün başlıkları "değerlendirildi" diye işaretlediği için yoksa liste boş kalır.
+  // Sitede zaten haberi olan başlıklar (coveredByArchive) her durumda elenir.
+  const ignoreMemo = /^(1|true)$/i.test(process.env.CC_IGNORE_MEMO || '');
+  const fresh = ignoreMemo ? items : items.filter((f) => !memo[memoKey(f)]);
+  log(`ön eleme: ${before} başlık → ${fresh.length} yeni (${before - items.length} sitede zaten var${ignoreMemo ? ', başlık defteri yok sayıldı: 2. deneme' : `, ${items.length - fresh.length} önceki turda değerlendirildi`})`);
   if (feedsOk && !fresh.length) {
     log('son turdan beri yeni başlık yok; Claude Code çalıştırılmayacak (abonelik kullanılmaz).');
     out('cc_run', 'false');

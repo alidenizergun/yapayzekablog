@@ -1,8 +1,11 @@
 # Haber güncellemesi. Turları cron-job.org başlatır (00:00, 06:00, 12:00, 18:00 İstanbul):
 #   00:00 gövde: {"ref":"main"} · 06:00, 12:00, 18:00 gövde: {"ref":"main","inputs":{"mode":"ogle"}}
-# Yöntem (repo değişkeni NEWS_ENGINE): klasik (API, varsayılan) · ajan (API, haber masası) · claudecode (Claude aboneliği).
-#   claudecode: araştırma ve yazımı Claude Code GitHub Action yapar (CLAUDE_CODE_OAUTH_TOKEN secret); yalnızca CC_HOURS
-#   saatlerindeki turlar çalışır (varsayılan 06,18). Son kontrol, fotoğraf ve İngilizce çeviri API ile (haber başına 1-2 sent).
+# Yöntem: VARSAYILAN claudecode (Claude aboneliği) — araştırma ve yazım abonelik limitinden, API'den değil.
+#   Dört turun dördü de tam tur ve hedef 5 haber (ara tur/ogle kipi abonelik yönteminde yok sayılır).
+#   Bir turda 5 haber çıkmazsa aynı tur içinde ikinci bir deneme yapılır (en fazla 2 Claude Code çağrısı/tur).
+#   Claude Code adımı hiç çalışmazsa (token yok, abonelik limiti doldu) tur klasik yönteme (API) düşer;
+#   kapatmak için repo değişkeni CC_FALLBACK = false. Elle başka yöntem: workflow_dispatch > engine (klasik/ajan).
+#   Son kontrol, fotoğraf ve İngilizce çeviri her hâlükârda API ile yapılır (haber başına 1-2 sent).
 # Denetim: "Haber motoru uyarısı" iki saatte bir son turu denetler; tur atlanmışsa yalnızca uyarı açar (turu kendisi başlatmaz).
 name: Haber güncellemesi
 
@@ -49,8 +52,8 @@ jobs:
     permissions:
       contents: write
     outputs:
-      count: ${{ steps.ccpub.outputs.count || steps.news.outputs.count }}
-      changed: ${{ steps.ccpub.outputs.changed || steps.news.outputs.changed }}
+      count: ${{ steps.toplam.outputs.count }}
+      changed: ${{ steps.toplam.outputs.changed }}
       new_files: ${{ steps.save.outputs.new_files }}
       ran: ${{ steps.gate.outputs.run }}
     steps:
@@ -63,16 +66,21 @@ jobs:
 
       - run: npm ci
 
-      # Yöntem: klasik (API) · ajan (API, haber masası) · claudecode (Claude aboneliği, Claude Code GitHub Action)
-      # Abonelik yönteminde yalnızca CC_HOURS saatlerindeki turlar çalışır (Pro planda kullanım limiti için; varsayılan 06 ve 18)
+      # Yöntem: claudecode (Claude aboneliği, varsayılan) · klasik (API) · ajan (API, haber masası)
+      # Abonelik yönteminde CC_HOURS saatlerindeki turlar çalışır; dört turun dördü de açık (00, 06, 12, 18 İstanbul)
       - name: Yöntem ve tur saati
         id: gate
         env:
-          ENGINE: ${{ inputs.engine || vars.NEWS_ENGINE || 'klasik' }}
-          CC_HOURS: ${{ vars.CC_HOURS || '06,18' }}
+          ENGINE: ${{ inputs.engine || vars.NEWS_ENGINE || 'claudecode' }}
+          ENGINE_INPUT: ${{ inputs.engine }}
+          CC_HOURS: ${{ vars.CC_HOURS || '00,06,12,18' }}
           FORCE: ${{ inputs.force }}
         run: |
           echo "engine=$ENGINE" >> "$GITHUB_OUTPUT"
+          # Elle seçilmediği hâlde abonelik dışı bir yöntem geldiyse, bunu repo değişkeni NEWS_ENGINE belirliyordur
+          if [ "$ENGINE" != claudecode ] && [ -z "$ENGINE_INPUT" ]; then
+            echo "::warning::Bu tur '$ENGINE' yöntemiyle (API) çalışıyor. Abonelik için repo değişkeni NEWS_ENGINE'i silin ya da claudecode yapın."
+          fi
           h=$(TZ=Europe/Istanbul date +%H)
           if [ "$ENGINE" = claudecode ] && [ "$FORCE" != true ] && ! echo ",$CC_HOURS," | grep -q ",$h,"; then
             echo "run=false" >> "$GITHUB_OUTPUT"
@@ -160,9 +168,123 @@ jobs:
           PHOTO_BACKFILL: ${{ vars.PHOTO_BACKFILL || '15' }}
         run: node scripts/generate-news.mjs
 
+      # ---- 2. deneme: turun hedefi 5 haber. Kaynak doğrulama/son kontrol eleme yaptıysa aynı tur içinde bir kez daha denenir.
+      # Abonelik limitini korumak için tur başına en fazla 2 Claude Code çağrısı yapılır.
+      - name: Kalan haber sayısı
+        id: kalan
+        if: steps.news.outputs.cc_run == 'true'
+        env:
+          HEDEF: ${{ vars.CC_MAX_ARTICLES || '5' }}
+          CIKAN: ${{ steps.ccpub.outputs.count }}
+        run: |
+          kalan=$(( ${HEDEF:-5} - ${CIKAN:-0} ))
+          [ "$kalan" -lt 0 ] && kalan=0
+          echo "kalan=$kalan" >> "$GITHUB_OUTPUT"
+          echo "1. deneme: ${CIKAN:-0} haber · hedef ${HEDEF:-5} · kalan $kalan" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: 2. deneme görev dosyası (abonelik)
+        id: news2
+        if: steps.kalan.outputs.kalan != '0' && steps.kalan.outputs.kalan != ''
+        env:
+          NEWS_ENGINE: claudecode
+          CC_PHASE: brief
+          # 1. denemenin briefi bütün başlıkları "değerlendirildi" diye işaretledi; 2. denemede defter yok sayılır
+          CC_IGNORE_MEMO: 'true'
+          MIN_GAP_MIN: '0'
+          MAX_ARTICLES: ${{ steps.kalan.outputs.kalan }}
+          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
+        run: node scripts/generate-news.mjs
+
+      - name: Claude Code ile araştır ve yaz (2. deneme)
+        id: cc2
+        if: steps.news2.outputs.cc_run == 'true'
+        continue-on-error: true
+        timeout-minutes: 30
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1.0.290
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: '.cc/brief.md dosyasını oku ve içindeki talimatlara göre bu haber turunu yap. Sonucu .cc/articles.json dosyasına yaz. Başka dosya değiştirme.'
+          claude_args: |
+            --model ${{ vars.CC_MODEL || 'claude-sonnet-5-5' }}
+            --max-turns ${{ vars.CC_MAX_TURNS || '60' }}
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+
+      - name: 2. deneme değişikliklerini temizle
+        if: steps.news2.outputs.cc_run == 'true'
+        run: |
+          if [ "${{ steps.cc2.outcome }}" != success ]; then echo "::warning::Claude Code 2. denemesi tamamlanamadı."; fi
+          git checkout -- . && git clean -fdq
+          rm -rf data && cp -r "$RUNNER_TEMP/data-yedek" data
+
+      - name: 2. deneme haberlerini denetle ve kaydet
+        id: ccpub2
+        if: steps.news2.outputs.cc_run == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          NEWS_ENGINE: claudecode
+          CC_PHASE: publish
+          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
+          MAX_ARTICLES: ${{ steps.kalan.outputs.kalan }}
+          EDITOR_PASS: 'false'
+          REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
+          # Eski haberlerin fotoğrafı 1. denemede tamamlandı; burada tekrar aranmaz
+          PHOTO_BACKFILL: '0'
+        run: node scripts/generate-news.mjs
+
+      # ---- Güvenlik ağı: Claude Code adımı hiç çalışmadıysa (token yok ya da abonelik limiti doldu) tur
+      # klasik yönteme (API) düşer, böylece site habersiz kalmaz. Kapatmak için repo değişkeni CC_FALLBACK = false.
+      - name: Abonelik çalışmadı, klasik yönteme düş (API)
+        id: klasik
+        if: vars.CC_FALLBACK != 'false' && steps.news.outputs.cc_run == 'true' && steps.cc.outcome == 'failure' && (steps.ccpub.outputs.count || '0') == '0' && (steps.ccpub2.outputs.count || '0') == '0'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL }}
+          RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
+          NEWS_ENGINE: klasik
+          MIN_GAP_MIN: '0'
+          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '5' }}
+          LOOKBACK_HOURS: ${{ vars.CC_LOOKBACK_HOURS || '14' }}
+          MAX_SEARCHES: ${{ vars.MAX_SEARCHES || '12' }}
+          NEWS_BATCH: 'false'
+          EDITOR_PASS: 'false'
+          REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
+          PHOTO_BACKFILL: '0'
+        run: |
+          echo "::warning::Abonelik yöntemi çalışmadı; bu tur API ile üretiliyor."
+          node scripts/generate-news.mjs
+
+      # Turun bütün adımlarından çıkan haber sayısı tek yerde toplanır (aşağıdaki adımlar ve bildirimler bunu kullanır)
+      - name: Tur toplamı
+        id: toplam
+        if: always() && steps.gate.outputs.run == 'true'
+        env:
+          N1: ${{ steps.news.outputs.count }}
+          N2: ${{ steps.ccpub.outputs.count }}
+          N3: ${{ steps.ccpub2.outputs.count }}
+          N4: ${{ steps.klasik.outputs.count }}
+          C1: ${{ steps.news.outputs.changed }}
+          C2: ${{ steps.ccpub.outputs.changed }}
+          C3: ${{ steps.ccpub2.outputs.changed }}
+          C4: ${{ steps.klasik.outputs.changed }}
+          HEDEF: ${{ vars.CC_MAX_ARTICLES || '5' }}
+        run: |
+          t=$(( ${N1:-0} + ${N2:-0} + ${N3:-0} + ${N4:-0} ))
+          d=$(( ${C1:-0} + ${C2:-0} + ${C3:-0} + ${C4:-0} ))
+          echo "count=$t" >> "$GITHUB_OUTPUT"
+          echo "changed=$d" >> "$GITHUB_OUTPUT"
+          echo "Tur sonucu: $t yeni haber (hedef ${HEDEF:-5})" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$t" -lt "${HEDEF:-5}" ]; then echo "::warning::Bu turda hedefin altında kalındı: $t/${HEDEF:-5} haber (yeni gelişme yok ya da kaynak doğrulaması eledi)."; fi
+
       # Yeni haberlerin İngilizcesi (Haiku 5.5, haber başına 1 sentin altında). Hata olursa Türkçe yayın etkilenmez.
       - name: İngilizce çeviri
-        if: (steps.ccpub.outputs.count || steps.news.outputs.count) != '0' && (steps.ccpub.outputs.count || steps.news.outputs.count) != ''
+        if: steps.toplam.outputs.count != '0' && steps.toplam.outputs.count != ''
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -171,7 +293,7 @@ jobs:
           node scripts/translate-en.mjs --only=news || { git clean -fdq src/content/haberler-en; git checkout -- src/content/haberler-en; exit 1; }
 
       - name: Derleme kontrolü (bozuk haber yayınlanmasın)
-        if: steps.news.outcome == 'success' && (steps.ccpub.outputs.changed || steps.news.outputs.changed) != '0'
+        if: steps.news.outcome == 'success' && steps.toplam.outputs.changed != '0'
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           BASE_PATH: ${{ vars.BASE_PATH }}
@@ -188,7 +310,7 @@ jobs:
         id: save
         if: always() && steps.news.outcome == 'success'
         env:
-          COUNT: ${{ steps.ccpub.outputs.count || steps.news.outputs.count }}
+          COUNT: ${{ steps.toplam.outputs.count }}
           BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "yzgundemi-bot"
