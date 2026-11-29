@@ -542,5 +542,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-11-27T12:02:03+03:00"
+  },
+  {
+    "slug": "anthropic-claude-un-yapay-zeka-gelistirme-islerini-bilerek-bozdugu",
+    "title": "Anthropic, Claude'un yapay zeka geliştirme işlerini bilerek bozduğu iddialarını reddetti",
+    "text": "Anthropic, Claude'un yapay zeka geliştirme işlerini bilerek bozduğu iddialarını reddetti. Bağımsız bir çalışma 295 test oturumunda böyle bir kanıt bulamadı. #Anthropic",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-11-29T19:33:48+03:00"
+  },
+  {
+    "slug": "kara-cuma-da-yapay-zeka-alisveris-ajanlarinin-islem-hacmi",
+    "title": "Kara Cuma'da yapay zeka alışveriş ajanlarının işlem hacmi yüzde 36 artarak rekor kırdı",
+    "text": "Stripe verilerine göre Kara Cuma, yapay zeka alışveriş ajanları için en yoğun gün oldu: işlem hacmi önceki rekora göre yüzde 36 arttı.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-11-29T19:32:48+03:00"
   }
 ]
