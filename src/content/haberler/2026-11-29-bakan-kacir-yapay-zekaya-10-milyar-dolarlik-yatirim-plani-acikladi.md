@@ -18,12 +18,12 @@ byNumbers:
   - value: "10 milyar dolar"
     label: "Açıklanan yatırım tutarı"
 photo:
-  id: "834Quzcf4S8"
-  url: "https://images.unsplash.com/photo-1586787691267-10aacf9b398f?ixlib=rb-4.1.0"
-  alt: "Kalabalığın Türk bayraklarıyla Anıtkabir önünde toplanması"
-  author: "Ahmet Demiroğlu"
-  authorUrl: "https://unsplash.com/@ahmetdemiroglu"
-  link: "https://unsplash.com/photos/people-in-front-of-brown-concrete-building-during-daytime-834Quzcf4S8"
+  id: "JnLp1kus3Ks"
+  url: "https://images.unsplash.com/photo-1605581810011-c6d684e7ca22?ixlib=rb-4.1.0"
+  alt: "Gün batımında İstanbul Boğazı üzerinde dalgalanan dev Türk bayrağı, arkada Ortaköy Camii ve Boğaziçi Köprüsü"
+  author: "Michael Jerrard"
+  authorUrl: "https://unsplash.com/@michaeljerrard"
+  link: "https://unsplash.com/photos/red-flag-on-top-of-brown-concrete-building-during-daytime-JnLp1kus3Ks"
 sources:
   - title: "Yapay zekaya 10 milyar dolar yatırım"
     url: "https://www.posta.com.tr/ekonomi/yapay-zekaya-10-milyar-dolar-yatirim-3062074"
