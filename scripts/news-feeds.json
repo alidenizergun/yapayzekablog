@@ -1,20 +1,152 @@
 {
   "_aciklama": "Haber hattının doğrudan okuduğu RSS/Atom akışları. 'kesif' türündekiler (derleyiciler) yalnızca haberi bulmak içindir; habere kaynak olarak konmaz. 'filtre: true' olan genel akışlarda yalnızca yapay zeka ile ilgili başlıklar alınır. 'yol' verilirse yalnızca o yolla başlayan adresler, 'en_fazla' ile akış başına üst sınır (varsayılan 15). Google Haber site haritaları da okunur.",
   "akislar": [
-    { "ad": "Techmeme", "url": "https://www.techmeme.com/feed.xml", "tur": "kesif", "filtre": true },
-    { "ad": "Digg AI", "url": "https://digg.com/news-sitemap.xml", "tur": "kesif", "yol": "/ai/", "en_fazla": 20 },
-    { "ad": "TestingCatalog", "url": "https://www.testingcatalog.com/rss/" },
-    { "ad": "The Decoder", "url": "https://the-decoder.com/feed/" },
-    { "ad": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/" },
-    { "ad": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" },
-    { "ad": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/" },
-    { "ad": "Ars Technica AI", "url": "https://arstechnica.com/ai/feed/" },
-    { "ad": "MarkTechPost", "url": "https://www.marktechpost.com/feed/" },
-    { "ad": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "filtre": true },
-    { "ad": "OpenAI", "url": "https://openai.com/news/rss.xml" },
-    { "ad": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml" },
-    { "ad": "Google AI", "url": "https://blog.google/technology/ai/rss/" },
-    { "ad": "NVIDIA", "url": "https://blogs.nvidia.com/feed/", "filtre": true },
-    { "ad": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml" }
+    {
+      "ad": "Techmeme",
+      "url": "https://www.techmeme.com/feed.xml",
+      "tur": "kesif",
+      "filtre": true
+    },
+    {
+      "ad": "Digg AI",
+      "url": "https://digg.com/news-sitemap.xml",
+      "tur": "kesif",
+      "yol": "/ai/",
+      "en_fazla": 20
+    },
+    {
+      "ad": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/rss/"
+    },
+    {
+      "ad": "The Decoder",
+      "url": "https://the-decoder.com/feed/"
+    },
+    {
+      "ad": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "ad": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    },
+    {
+      "ad": "VentureBeat AI",
+      "url": "https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "ad": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/feed/"
+    },
+    {
+      "ad": "MarkTechPost",
+      "url": "https://www.marktechpost.com/feed/"
+    },
+    {
+      "ad": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "filtre": true
+    },
+    {
+      "ad": "OpenAI",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "ad": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml"
+    },
+    {
+      "ad": "Google AI",
+      "url": "https://blog.google/technology/ai/rss/"
+    },
+    {
+      "ad": "NVIDIA",
+      "url": "https://blogs.nvidia.com/feed/",
+      "filtre": true
+    },
+    {
+      "ad": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "ad": "Anthropic",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+      "en_fazla": 8
+    },
+    {
+      "ad": "Anthropic Research",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+      "en_fazla": 5
+    },
+    {
+      "ad": "Claude Blog",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml",
+      "en_fazla": 5
+    },
+    {
+      "ad": "Meta AI",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
+      "en_fazla": 8
+    },
+    {
+      "ad": "Mistral AI",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+      "en_fazla": 5
+    },
+    {
+      "ad": "Cursor",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
+      "en_fazla": 5
+    },
+    {
+      "ad": "Apple Machine Learning",
+      "url": "https://machinelearning.apple.com/rss.xml",
+      "en_fazla": 5
+    },
+    {
+      "ad": "AWS Machine Learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "en_fazla": 5
+    },
+    {
+      "ad": "Shtetl-Optimized (Scott Aaronson)",
+      "url": "https://scottaaronson.blog/?feed=rss2",
+      "en_fazla": 3
+    },
+    {
+      "ad": "Computational Complexity",
+      "url": "https://blog.computationalcomplexity.org/feeds/posts/default",
+      "en_fazla": 3
+    },
+    {
+      "ad": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "tur": "kesif",
+      "en_fazla": 3
+    },
+    {
+      "ad": "Webrazzi",
+      "url": "https://webrazzi.com/feed/",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Avrupa Komisyonu (dijital)",
+      "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
+      "filtre": true,
+      "en_fazla": 5
+    },
+    {
+      "ad": "FTC",
+      "url": "https://www.ftc.gov/feeds/press-release.xml",
+      "filtre": true,
+      "en_fazla": 5
+    }
   ]
 }

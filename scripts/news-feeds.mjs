@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const AI_RE = /\b(ai|a\.i\.|artificial intelligence|llms?|gpt[-\w.]*|chatgpt|openai|anthropic|claude|gemini|deepmind|copilot|grok|xai|llama|mistral|deepseek|qwen|nvidia|gpus?|machine learning|neural|chatbots?|agents?|agentic|generative|diffusion|perplexity|hugging ?face|robot\w*|superintelligence|agi)\b/i;
+const AI_RE = /\b(ai|a\.i\.|artificial intelligence|llms?|gpt[-\w.]*|chatgpt|openai|anthropic|claude|gemini|deepmind|copilot|grok|xai|llama|mistral|deepseek|qwen|nvidia|gpus?|machine learning|neural|chatbots?|agents?|agentic|generative|diffusion|perplexity|hugging ?face|robot\w*|superintelligence|agi)\b|yapay zek[aâ]|üretken zek|dil model|sohbet robot/i;
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“' };
 function decode(s) {
