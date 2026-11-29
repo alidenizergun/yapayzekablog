@@ -598,5 +598,21 @@
     "importance": 55,
     "featured": false,
     "date": "2026-11-29T23:58:19+03:00"
+  },
+  {
+    "slug": "google-deepmind-baskani-gemini-nin-hizlanmasinda-yapay-zekanin-kendini",
+    "title": "Google DeepMind başkanı: Gemini'nin hızlanmasında yapay zekanın kendini geliştirmesi etkili",
+    "text": "Google DeepMind başkanı Koray Kavukcuoglu, özyinelemeli kendini geliştirmenin laboratuvarın yetenek artışında önemli bir etken olduğunu söyledi. #Gemini",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-11-30T00:13:42+03:00"
+  },
+  {
+    "slug": "gpt-6-2-astra-bir-tarihcinin-yillardir-cozemedigi-bilmeceyi",
+    "title": "GPT-6.2 Astra, bir tarihçinin yıllardır çözemediği bilmeceyi 22 dakikada çözdü",
+    "text": "GPT-6.2 Astra, bir Kanadalı tarihçinin yıllardır çözemediği bilmeceyi 22 dakikada çözdü ve 1808 tarihli anonim bir eskiz defterinin sanatçısını belirledi. #OpenAI",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-11-30T00:12:42+03:00"
   }
 ]
