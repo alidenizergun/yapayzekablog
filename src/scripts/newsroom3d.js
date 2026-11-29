@@ -44,7 +44,7 @@ export async function initNewsroom(root) {
   sun.position.set(9, 16, 7);
   sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
-  Object.assign(sun.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 50 });
+  Object.assign(sun.shadow.camera, { left: -17, right: 17, top: 17, bottom: -17, near: 1, far: 60 });
   sun.shadow.bias = -0.0004;
   sun.shadow.normalBias = 0.02;
   scene.add(sun);
@@ -98,16 +98,20 @@ export async function initNewsroom(root) {
   const W = 9.5, D = 6; // zemin yarı genişlik/derinlik
   const world = group(scene);
   box(W * 2 + 0.6, 0.5, D * 2 + 0.6, '#E8D5B7', world, 0, -0.25, 0);
-  const floor = box(W * 2, 0.06, D * 2, '#F6EBDA', world, 0, 0.03, 0);
+  // Döşeme: çizgiler ayrı ince parçalar yerine dokuya çizilir (ince geometri kamera dönerken titreşiyordu)
+  const fc = document.createElement('canvas'); fc.width = 2048; fc.height = Math.round(2048 * D / W);
+  { const c = fc.getContext('2d'); c.fillStyle = '#F6EBDA'; c.fillRect(0, 0, fc.width, fc.height);
+    c.fillStyle = '#EADCC6'; const step = fc.width / W; for (let i = 1; i < W; i++) c.fillRect(i * step - 2, 0, 4, fc.height); }
+  const ftex = new THREE.CanvasTexture(fc); ftex.colorSpace = THREE.SRGBColorSpace; ftex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+  const floor = mesh(new THREE.BoxGeometry(W * 2, 0.06, D * 2), new THREE.MeshStandardMaterial({ map: ftex, roughness: 0.9 }), world, 0, 0.03, 0);
   floor.castShadow = false;
-  // döşeme çizgileri
-  for (let i = -W + 2; i < W; i += 2) box(0.02, 0.005, D * 2, '#EADCC6', world, i, 0.065, 0).castShadow = false;
   // duvarlar (arka ve sol)
   const wallC = '#FBF5EC';
   box(W * 2 + 0.3, 3.4, 0.3, wallC, world, 0.15, 1.7, -D - 0.15);
   box(0.3, 3.4, D * 2, wallC, world, -W - 0.15, 1.7, 0);
-  box(W * 2 + 0.3, 0.16, 0.34, '#D9C3A3', world, 0.15, 0.08, -D - 0.12);
-  box(0.34, 0.16, D * 2, '#D9C3A3', world, -W - 0.12, 0.08, 0);
+  // süpürgelikler: uçları duvar ve zemin yüzeyleriyle çakışmasın (çakışan yüzeyler köşelerde titreşiyordu)
+  box(W * 2 + 0.26, 0.16, 0.34, '#D9C3A3', world, 0.13, 0.08, -D - 0.12);
+  box(0.34, 0.16, D * 2 - 0.1, '#D9C3A3', world, -W - 0.12, 0.08, 0.02);
   // pencereler
   // pencereler: dışarıda şehir silueti
   const skyline = (seed) => (c, w, h) => {
@@ -717,8 +721,9 @@ export async function initNewsroom(root) {
   // Son dakika kayan yazısı (sol duvar)
   let ticker;
   {
-    const g = group(world, -W + 0.03, 3.02, 0, Math.PI / 2);
-    box(10.6, 0.36, 0.06, '#16202E', g, 0, 0, 0);
+    // duvar ekranıyla aynı genişlikte, hemen üstünde
+    const g = group(world, -W + 0.03, 3.08, 1.4, Math.PI / 2);
+    box(4.6, 0.36, 0.06, '#16202E', g, 0, 0, 0);
     const cv = document.createElement('canvas'); cv.width = 4096; cv.height = 64;
     const c = cv.getContext('2d');
     c.fillStyle = '#16202E'; c.fillRect(0, 0, cv.width, cv.height);
@@ -730,10 +735,10 @@ export async function initNewsroom(root) {
       const t = items[k % items.length];
       c.fillStyle = '#FFFFFF'; c.fillText(t, x, 33); x += c.measureText(t).width + 50;
     }
-    const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.wrapS = THREE.RepeatWrapping; tex.repeat.x = 0.6;
-    const pl = new THREE.Mesh(new THREE.PlaneGeometry(10.4, 0.28), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
+    const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.wrapS = THREE.RepeatWrapping; tex.repeat.x = 0.25;
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 0.28), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
     pl.position.z = 0.035; g.add(pl);
-    const lab = group(g, -5.0, 0, 0.04);
+    const lab = group(g, -1.85, 0, 0.04);
     box(1.2, 0.34, 0.01, '#E5452A', lab, 0.15, 0, 0);
     screen(lab, 1.14, 0.28, 0.15, 0, 0.008, (c2, w2, h2) => { c2.fillStyle = '#E5452A'; c2.fillRect(0, 0, w2, h2); c2.fillStyle = '#fff'; c2.font = `800 ${Math.round(h2 * 0.55)}px system-ui`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillText(S.ui.breaking, w2 / 2, h2 / 2 + 1); });
     ticker = tex;
