@@ -778,10 +778,9 @@ export async function initNewsroom(root) {
     const i = stepOf(ri), d = S.steps[i];
     const el = document.createElement('div');
     el.className = 'nr-label';
-    const n = document.createElement('span'); n.className = 'nr-label-n'; n.textContent = String(i + 1);
     const r = document.createElement('span'); r.className = 'nr-label-r'; r.textContent = d.role;
     const say = document.createElement('span'); say.className = 'nr-say';
-    const top = document.createElement('span'); top.className = 'nr-label-top'; top.append(n, r);
+    const top = document.createElement('span'); top.className = 'nr-label-top'; top.append(r);
     el.append(top, say);
     labelsEl.append(el);
     return el;
@@ -811,7 +810,7 @@ export async function initNewsroom(root) {
   function sway(dt) {
     if (performance.now() < userUntil) return;
     swayT += dt;
-    const az = baseAz + Math.sin(swayT * 0.18) * 0.32;
+    const az = baseAz + Math.sin(swayT * 0.09) * 0.32;
     const cur = Math.atan2(camera.position.x - TX, camera.position.z - TZ);
     const next = cur + (az - cur) * Math.min(1, dt * 0.8);
     camera.position.x = TX + Math.sin(next) * baseR; camera.position.z = TZ + Math.cos(next) * baseR;

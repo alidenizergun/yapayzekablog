@@ -67,7 +67,7 @@ const data = {
   .nr-stage canvas:active { cursor: grabbing; }
   .nr-labels { position: absolute; inset: 0; pointer-events: none; }
   .nr-label { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center; will-change: transform; }
-  .nr-label-top { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; background: rgba(255,255,255,.94); color: #141414; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; box-shadow: 0 2px 8px rgba(40,20,0,.14); }
+  .nr-label-top { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; background: rgba(255,255,255,.94); color: #141414; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; box-shadow: 0 2px 8px rgba(40,20,0,.14); }
   .nr-label-n { width: 20px; height: 20px; border-radius: 10px; background: #141414; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 11.5px; font-weight: 800; }
   .nr-say { display: none; }
   .nr-label.is-on { z-index: 2; }
@@ -96,8 +96,8 @@ const data = {
   @media (max-width: 1100px) { .nr-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 760px) {
     .nr-stage { aspect-ratio: 1 / 1; }
-    .nr-label-top { padding: 3px; font-size: 0; gap: 0; }
-    .nr-label.is-on .nr-label-top { padding: 3px 9px 3px 3px; font-size: 12px; gap: 6px; }
+    .nr-label:not(.is-on) { display: none; }
+    .nr-label-top { font-size: 12px; padding: 3px 9px; }
     .nr-label.is-on .nr-say:not(:empty) { max-width: 190px; font-size: 12px; }
     .nr-steps { grid-template-columns: minmax(0, 1fr); }
   }
