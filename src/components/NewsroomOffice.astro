@@ -1,6 +1,10 @@
 ---
 // "Bir haber nasıl hazırlanır?": haber hattının izometrik, hareketli 3B ofis canlandırması (src/scripts/newsroom3d.js)
 const { T } = Astro.props;
+import { getNews } from '../lib/news.js';
+// Duvardaki kayan yazı: sitenin son başlıkları (İngilizce sayfada genel metin)
+const isEn = T('tr', 'en') === 'en';
+const ticker = isEn ? [] : (await getNews()).slice(0, 8).map((n) => n.data.title);
 const steps = [
   { role: T('Ajans Masası', 'Wire desk'), tag: T('Kod', 'Code'), now: T('Tur saati geldi; haber akışlarındaki yeni başlıkları topluyor, sitede olanları ayıklıyor.', 'Round time: collecting new headlines from the feeds and dropping ones we already ran.'), desc: T('Günde dört kez, tur saatinde haber ajanslarının ve yayınların akışlarını tarar; sitede zaten olan ya da önceki turda değerlendirilen başlıkları ayıklar, kalanları yönetmene verir.', 'Four times a day, at round time, scans the feeds of news outlets, drops headlines we already ran or reviewed last round and hands the rest to the editor-in-chief.') },
   { role: T('Genel Yayın Yönetmeni', 'Editor-in-chief'), tag: 'Claude Haiku', now: T('Gündem toplantısında başlıkları tartıyor; haberi hak edenleri muhabire veriyor.', 'Weighing the headlines at the news meeting and assigning the ones worth a story.'), desc: T('Günün gündemini çıkarır; gerçekten yeni ve önemli olan gelişmeleri seçip muhabire verir.', 'Sets the day’s agenda, picks the developments that are genuinely new and important and assigns them to the reporter.') },
@@ -13,9 +17,12 @@ const steps = [
 ];
 const data = {
   steps: steps.map(({ role, now }) => ({ role, now })),
+  ticker,
   ui: {
     budget: T('BÜTÇE', 'BUDGET'),
     agenda: T('GÜNDEM', 'AGENDA'),
+    breaking: T('SON DAKİKA', 'BREAKING'),
+    tickerFallback: T('YZ Gündemi: yapay zeka haberleri', 'YZ Gündemi: AI news in Turkish'),
     query: T('kaynak: resmi duyuru', 'source: official announcement'),
     building: T('DERLENİYOR', 'BUILDING'),
     live: T('YAYINDA', 'LIVE'),

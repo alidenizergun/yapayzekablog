@@ -109,11 +109,27 @@ export async function initNewsroom(root) {
   box(W * 2 + 0.3, 0.16, 0.34, '#D9C3A3', world, 0.15, 0.08, -D - 0.12);
   box(0.34, 0.16, D * 2, '#D9C3A3', world, -W - 0.12, 0.08, 0);
   // pencereler
-  for (const x of [5.1, 7.6]) {
+  // pencereler: dışarıda şehir silueti
+  const skyline = (seed) => (c, w, h) => {
+    const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#9FD8F4'); gr.addColorStop(1, '#DDF1FB');
+    c.fillStyle = gr; c.fillRect(0, 0, w, h);
+    c.fillStyle = 'rgba(255,255,255,.85)'; c.beginPath(); c.ellipse(w * 0.25, h * 0.2, 30, 9, 0, 0, 7); c.ellipse(w * 0.7, h * 0.14, 22, 7, 0, 0, 7); c.fill();
+    let x = -10, k = seed;
+    while (x < w) {
+      k = (k * 9301 + 49297) % 233280; const r = k / 233280;
+      const bw = 22 + r * 30, bh = h * (0.25 + r * 0.45);
+      c.fillStyle = r > 0.5 ? '#7E9AB5' : '#93ABC2'; c.fillRect(x, h - bh, bw, bh);
+      c.fillStyle = 'rgba(255,255,255,.55)';
+      for (let yy = h - bh + 8; yy < h - 6; yy += 10) for (let xx = x + 5; xx < x + bw - 6; xx += 8) if (((xx * 7 + yy * 3) | 0) % 5) c.fillRect(xx, yy, 3, 4);
+      x += bw + 2;
+    }
+  };
+  [5.1, 7.6].forEach((x, i) => {
     box(2.2, 1.5, 0.08, '#FFFFFF', world, x, 2.05, -D + 0.02);
-    box(2.0, 1.3, 0.06, '#9FD8F4', world, x, 2.05, -D + 0.05);
-    box(0.06, 1.3, 0.07, '#FFFFFF', world, x, 2.05, -D + 0.07);
-  }
+    const wg = group(world, x, 2.05, -D + 0.07);
+    screen(wg, 2.0, 1.3, 0, 0, 0, skyline(7 + i * 13));
+    box(0.06, 1.3, 0.04, '#FFFFFF', world, x, 2.05, -D + 0.09);
+  });
   // tabela
   const sign = group(world, -1.95, 2.95, -D + 0.04);
   box(2.6, 0.5, 0.06, '#E5452A', sign, 0, 0, 0);
@@ -225,7 +241,7 @@ export async function initNewsroom(root) {
     box(0.03, n * 0.06 + 0.02, 0.44, '#C9852C', g, 0.01, 0.07 + (n * 0.06) / 2, 0);
     return g;
   }
-  bundle(-0.4, -0.25, 7, 0.3); bundle(0.35, -0.3, 4, -0.2); bundle(4.0, -0.2, 6, 0.1); bundle(-4.6, 0.2, 5, -0.4);
+  bundle(-0.25, -5.45, 7, 0.3); bundle(0.5, -5.5, 4, -0.2); bundle(-8.7, 2.1, 6, 1.4); bundle(-4.5, 5.6, 5, -0.4);
   // Dergi standı
   {
     const g = group(world, 8.5, 0, 0.6, Math.PI / 2);
@@ -313,6 +329,12 @@ export async function initNewsroom(root) {
     for (const sx of [-1, 1]) box(0.07, 0.74, 1.12, '#8A5A36', g, sx * (w / 2 - 0.08), 0.37, 0);
     box(w - 0.2, 0.5, 0.04, '#B47A48', g, 0, 0.5, -0.57);
     // klavye ve fare: çalışanın ellerinin altında
+    // kalemlik ve not defteri
+    const pc = group(g, -w / 2 + 0.16, 0.82, -0.42);
+    cyl(0.05, 0.045, 0.12, 8, '#3E4A61', pc, 0, 0.06, 0);
+    [['#E5452A', 0.02, 0.15], ['#2F8FD8', -0.015, 0.14], ['#16202E', 0, 0.16]].forEach(([c, dx, h]) => { const pn = cyl(0.008, 0.008, h, 5, c, pc, dx, 0.1 + h / 2 - 0.04, dx); pn.rotation.z = dx * 6; });
+    const nb = box(0.2, 0.02, 0.27, '#1F6E5C', g, -w / 2 + 0.2, 0.83, 0.12); nb.rotation.y = 0.25;
+    box(0.19, 0.022, 0.26, '#F4F0E6', nb, 0.004, 0.001, 0);
     const kb = group(g, -0.05, 0.82, 0.36);
     kb.visible = kbd;
     box(0.54, 0.03, 0.18, '#3A3F4B', kb, 0, 0.015, 0);
@@ -321,7 +343,9 @@ export async function initNewsroom(root) {
     box(0.24, 0.006, 0.21, '#2B2F3A', ms, 0, 0.003, 0);
     box(0.07, 0.035, 0.11, '#F1EDE4', ms, 0, 0.023, 0);
     if (lamp) {
-      const l = group(g, w / 2 - 0.1, 0.82, -0.42, Math.PI);
+      // başlık klavyeye (dizüstü masalarda dizüstünün klavyesine) bakar
+      const lx = w / 2 - 0.1, lz = -0.42, kx = -0.05, kz = 0.36;
+      const l = group(g, lx, 0.82, lz, Math.atan2(kz - lz, -(kx - lx)));
       cyl(0.09, 0.1, 0.03, 10, '#2B2F3A', l, 0, 0.015, 0);
       const a1 = box(0.03, 0.4, 0.03, '#2B2F3A', l, 0, 0.2, 0); a1.rotation.z = 0.25;
       const hd = mesh(new THREE.ConeGeometry(0.1, 0.16, 10, 1, true), M('#E5452A', { side: THREE.DoubleSide }), l, -0.12, 0.42, 0.04); hd.rotation.z = 0.9;
@@ -336,6 +360,9 @@ export async function initNewsroom(root) {
     box(0.05, 0.3, 0.05, '#2B2F3A', g, 0, 0.17, 0);
     box(0.96, 0.6, 0.05, '#2B2F3A', g, 0, 0.55, 0);
     const s = screen(g, 0.88, 0.52, 0, 0.55, 0.03, draw);
+    // yapışkan notlar
+    const sn = box(0.09, 0.09, 0.005, '#F6E05E', g, 0.52, 0.78, 0.03); sn.rotation.z = 0.15; sn.castShadow = false;
+    const sn2 = box(0.08, 0.08, 0.005, '#F59AB5', g, 0.53, 0.66, 0.03); sn2.rotation.z = -0.1; sn2.castShadow = false;
     return s;
   }
 
@@ -607,6 +634,77 @@ export async function initNewsroom(root) {
     });
   }
 
+  // Su sebili
+  {
+    const g = group(world, 7.55, 0, -5.5);
+    box(0.42, 0.95, 0.42, '#E9E4DA', g, 0, 0.475, 0);
+    box(0.3, 0.04, 0.12, '#2B2F3A', g, 0, 0.7, 0.2);
+    cyl(0.17, 0.17, 0.45, 12, M('#8FD3F4', { transparent: true, opacity: 0.75 }), g, 0, 1.2, 0);
+    for (let k = 0; k < 3; k++) cyl(0.035, 0.03, 0.09, 8, '#FFFFFF', g, 0.3, 0.05 + k * 0.09, 0.05);
+  }
+  // Son dakika kayan yazısı (sol duvar)
+  let ticker;
+  {
+    const g = group(world, -W + 0.03, 3.02, 0, Math.PI / 2);
+    box(10.6, 0.36, 0.06, '#16202E', g, 0, 0, 0);
+    const cv = document.createElement('canvas'); cv.width = 4096; cv.height = 64;
+    const c = cv.getContext('2d');
+    c.fillStyle = '#16202E'; c.fillRect(0, 0, cv.width, cv.height);
+    c.font = '700 34px system-ui, sans-serif'; c.textBaseline = 'middle';
+    let x = 20;
+    const items = S.ticker.length ? S.ticker : [S.ui.tickerFallback];
+    for (let k = 0; x < cv.width; k++) {
+      c.fillStyle = '#E5452A'; c.fillRect(x, 20, 24, 24); x += 40;
+      const t = items[k % items.length];
+      c.fillStyle = '#FFFFFF'; c.fillText(t, x, 33); x += c.measureText(t).width + 50;
+    }
+    const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.wrapS = THREE.RepeatWrapping; tex.repeat.x = 0.6;
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(10.4, 0.28), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
+    pl.position.z = 0.035; g.add(pl);
+    const lab = group(g, -5.0, 0, 0.04);
+    box(1.2, 0.34, 0.01, '#E5452A', lab, 0.15, 0, 0);
+    screen(lab, 1.14, 0.28, 0.15, 0, 0.008, (c2, w2, h2) => { c2.fillStyle = '#E5452A'; c2.fillRect(0, 0, w2, h2); c2.fillStyle = '#fff'; c2.font = `800 ${Math.round(h2 * 0.55)}px system-ui`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillText(S.ui.breaking, w2 / 2, h2 / 2 + 1); });
+    ticker = tex;
+  }
+  // Kahve buharı
+  const steams = [];
+  function steam(x, y, z) {
+    for (let k = 0; k < 3; k++) {
+      const m = new THREE.Mesh(new THREE.SphereGeometry(0.03, 6, 5), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 }));
+      m.position.set(x, y, z); world.add(m); steams.push({ m, x, y, z, ph: k / 3 });
+    }
+  }
+  steam(POS[4][0] + 0.62, 0.98, POS[4][1] - 0.5);
+  steam(POS[2][0] + 0.62, 0.98, POS[2][1] - 0.5);
+  // Kahvesini alıp masalar arasında dolaşan çalışan
+  const walker = person(world, { skin: '#E0AC7E', shirt: '#F2A541', pants: '#3B4A6B', hair: '#5A3A22', long: true });
+  const wArm = walker.arms[1];
+  wArm.sh.rotation.x = 0.55; wArm.el.rotation.x = 1.0;
+  const wMug = cyl(0.05, 0.045, 0.1, 8, '#FFFFFF', wArm.el, 0, -0.38, -0.04);
+  const WP = [[8.1, -4.0, 2.5], [8.1, -0.25, 0], [2.5, -0.3, 1.2], [-5.0, -0.25, 1.8], [2.5, -0.3, 0], [8.1, -0.25, 0]];
+  const wSegs = []; let wT = 0;
+  for (let k = 0; k < WP.length; k++) {
+    const [ax, az, pause] = WP[k], [bx, bz] = WP[(k + 1) % WP.length];
+    if (pause) { wSegs.push({ t0: wT, t1: wT + pause, ax, az, bx: ax, bz: az, stop: true, look: [bx, bz] }); wT += pause; }
+    const len = Math.hypot(bx - ax, bz - az);
+    wSegs.push({ t0: wT, t1: wT + len / 1.0, ax, az, bx, bz }); wT += len / 1.0;
+  }
+  const W_LEN = wT;
+  function animWalker(T) {
+    const t = T % W_LEN;
+    const sg = wSegs.find((x) => t >= x.t0 && t < x.t1) || wSegs[0];
+    const k = (t - sg.t0) / (sg.t1 - sg.t0);
+    walker.g.position.set(sg.ax + (sg.bx - sg.ax) * k, 0, sg.az + (sg.bz - sg.az) * k);
+    const [dx, dz] = sg.stop ? [sg.look[0] - sg.ax, sg.look[1] - sg.az] : [sg.bx - sg.ax, sg.bz - sg.az];
+    const target = Math.atan2(-dx, -dz);
+    let dr = target - walker.g.rotation.y; dr = Math.atan2(Math.sin(dr), Math.cos(dr));
+    walker.g.rotation.y += dr * 0.12;
+    const sw = sg.stop ? 0 : Math.sin(T * 7) * 0.45;
+    walker.legs[0].rotation.x = sw; walker.legs[1].rotation.x = -sw;
+    walker.arms[0].sh.rotation.x = -sw * 0.6;
+    walker.g.position.y = sg.stop ? 0 : Math.abs(Math.sin(T * 7)) * 0.03;
+  }
+
   // --- evrak (masadan masaya giden haber) ---
   const doc = group(world);
   const docPaper = box(0.34, 0.025, 0.44, '#FFFFFF', doc, 0, 0, 0);
@@ -719,6 +817,9 @@ export async function initNewsroom(root) {
 
     // 1: düğme, nabız, saat
     const s0 = st[0];
+    animWalker(T);
+    if (ticker) ticker.offset.x = (T * 0.025) % 1;
+    steams.forEach((p) => { const k = (T * 0.5 + p.ph) % 1; p.m.position.set(p.x + Math.sin(k * 6 + p.ph * 9) * 0.03, p.y + k * 0.35, p.z); p.m.material.opacity = Math.sin(k * Math.PI) * 0.5; p.m.scale.setScalar(0.7 + k); });
     if (T - lastClock > 1) { lastClock = T; clocks.forEach((c) => c.update(0, T)); }
     const p0 = s0.active > 0.5 ? s0.p01 : 0;
     s0.btn.position.y = 0.86 - (p0 > 0.1 && p0 < 0.3 ? 0.03 : 0);
