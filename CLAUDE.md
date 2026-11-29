@@ -11,6 +11,7 @@ Yardımcıların yaptığı değişiklikleri yayınlamadan önce ana oturum kont
 - API anahtarı ve token asla koda, repoya ya da sohbete yazılmaz; secret'ları kullanıcı GitHub'a kendisi ekler.
 - Haber turlarını yalnızca cron-job.org başlatır; elle tur yalnızca kullanıcı açıkça isterse.
 - İllüstrasyon yok: yalnızca gerçek fotoğraf ve şirket logoları. Haberlerde imza yok, haber saati gösterilmez.
+- Cami, Anıtkabir gibi kutsal sayılabilecek yerlerin fotoğrafları haber görseli olarak kullanılmaz. Bayrak veya bayrak içeren görseller kullanılabilir.
 - urfadabugun.com hiçbir zaman kaynak değildir.
 - Kaynağı ve kontrol tarihi olmayan fiyat yazılmaz.
 - Türkçede İngilizce yerleşmiş terimler çevrilmez (Black Friday, deepfake, Big Tech).
