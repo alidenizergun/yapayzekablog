@@ -614,5 +614,21 @@
     "importance": 42,
     "featured": false,
     "date": "2026-11-30T00:12:42+03:00"
+  },
+  {
+    "slug": "openai-apple-a-karsi-12-karsi-talepli-dava-acti",
+    "title": "OpenAI, Apple'a karşı 12 karşı talepli dava açtı: tedarikçilere baskı ve ticari sır iddiası",
+    "text": "OpenAI, Apple'ın ticari sır davasına 12 karşı talep ekledi: tedarikçilere baskı ve gizli dosya aktarımı iddiası var. Apple iddiaları reddetti. #OpenAI",
+    "importance": 70,
+    "featured": false,
+    "date": "2026-11-30T00:37:41+03:00"
+  },
+  {
+    "slug": "ingiliz-milletvekilleri-anthropic-ten-metr-raporunun-sansursuz-surumunu-istedi",
+    "title": "İngiliz milletvekilleri Anthropic'ten METR raporunun sansürsüz sürümünü istedi",
+    "text": "İngiliz milletvekilleri, Anthropic'ten METR'nin yapay zeka geliştirme hızına dair raporunun sansürsüz sürümünü ve kesinti gerekçesini 4 Aralık'a kadar istedi. #Anthropic",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-11-30T00:36:41+03:00"
   }
 ]
