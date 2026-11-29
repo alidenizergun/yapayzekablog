@@ -35,9 +35,10 @@ export async function initNewsroom(root) {
 
   const scene = new THREE.Scene();
   const camera = new THREE.OrthographicCamera(-10, 10, 10, -10, 0.1, 200);
-  const BASE = new THREE.Vector3(22, 19, 22);
+  const TX = -1.1, TZ = -0.5;
+  const BASE = new THREE.Vector3(22 + TX, 19, 22 + TZ);
   camera.position.copy(BASE);
-  camera.lookAt(0, 0, 0);
+  camera.lookAt(TX, 0.6, TZ);
 
   scene.add(new THREE.HemisphereLight(0xfff6ea, 0xb9a48a, 1.35));
   const sun = new THREE.DirectionalLight(0xffffff, 1.9);
@@ -675,7 +676,7 @@ export async function initNewsroom(root) {
     w = stage.clientWidth; h = stage.clientHeight;
     renderer.setSize(w, h, false);
     const aspect = w / h;
-    const view = aspect >= 1.4 ? 17.5 : aspect >= 1 ? 22 / aspect * 1.05 : 25 / aspect;
+    const view = aspect < 1.2 ? 16.5 / aspect : Math.max(13, 20.5 / aspect);
     camera.left = (-view * aspect) / 2; camera.right = (view * aspect) / 2;
     camera.top = view / 2; camera.bottom = -view / 2;
     camera.updateProjectionMatrix();
@@ -684,27 +685,27 @@ export async function initNewsroom(root) {
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableZoom = false; controls.enablePan = false; controls.enableDamping = true;
   controls.minPolarAngle = 0.55; controls.maxPolarAngle = 1.15;
-  controls.target.set(0, 0, 0);
+  controls.target.set(TX, 0.6, TZ);
   if (coarse || reduce) controls.enabled = false;
   renderer.domElement.style.touchAction = 'pan-y';
   controls.addEventListener('start', () => { userUntil = performance.now() + 8000; root.classList.add('nr-dragged'); });
 
-  const baseAz = Math.atan2(BASE.x, BASE.z), baseR = Math.hypot(BASE.x, BASE.z);
+  const baseAz = Math.atan2(BASE.x - TX, BASE.z - TZ), baseR = Math.hypot(BASE.x - TX, BASE.z - TZ);
   function sway(dt) {
     if (performance.now() < userUntil) return;
     swayT += dt;
     const az = baseAz + Math.sin(swayT * 0.18) * 0.32;
-    const cur = Math.atan2(camera.position.x, camera.position.z);
+    const cur = Math.atan2(camera.position.x - TX, camera.position.z - TZ);
     const next = cur + (az - cur) * Math.min(1, dt * 0.8);
-    camera.position.x = Math.sin(next) * baseR; camera.position.z = Math.cos(next) * baseR;
+    camera.position.x = TX + Math.sin(next) * baseR; camera.position.z = TZ + Math.cos(next) * baseR;
     camera.position.y += (BASE.y - camera.position.y) * Math.min(1, dt * 0.8);
-    camera.lookAt(0, 0, 0);
+    camera.lookAt(TX, 0.6, TZ);
   }
 
   const v = new THREE.Vector3();
   function placeLabels() {
     st.forEach((s, i) => {
-      v.copy(s.anchor).project(camera);
+      s.p.head.getWorldPosition(v); v.y += 0.5; v.project(camera);
       labels[i].style.transform = `translate(${((v.x + 1) / 2) * w}px, ${((1 - v.y) / 2) * h}px) translate(-50%, -100%)`;
     });
   }
