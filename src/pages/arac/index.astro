@@ -2,7 +2,6 @@
 import Base from '../../layouts/Base.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import { TOOLS, TOOL_CATS, TASKS, COMPARISONS, TOOLS_CHECKED, toolBySlug, compareSlug, trDate, toolUrl, vsTr, withGen } from '../../lib/tools.js';
-import { PROMPTS } from '../../lib/prompts.js';
 import { url } from '../../lib/news.js';
 import { i18n, locTask, toolCat, dateL } from '../../i18n/index.js';
 const L = await i18n(Astro);
@@ -73,11 +72,10 @@ const jsonLd = { '@type': 'CollectionPage', name: T('Yapay zeka araçları', 'AI
           <a class="tx-all" href={url('/karsilastir/')}>{T(`Tüm karşılaştırmalar (${COMPARISONS.length})`, `All comparisons (${COMPARISONS.length})`)}</a>
         </div>
         <div>
-          <h3>{T('Fiyatlar ve komutlar', 'Prices and prompts')}</h3>
+          <h3>{T('Fiyatlar', 'Prices')}</h3>
           <ul class="cmp-links">
             <li><a href={url('/yapay-zeka-abonelikleri/')}>{T('Tüm abonelik fiyatları, dolar ve TL', 'All subscription prices')}</a></li>
             <li><a href={url('/ucretsiz-yapay-zeka-araclari/')}>{T('Ücretsiz yapay zeka araçları', 'Free AI tools')}</a></li>
-            <li><a href={url('/yapay-zeka-komutlari/')}>{T(`${PROMPTS.length} hazır Türkçe komut`, `${PROMPTS.length} ready-to-use prompts`)}</a></li>
           </ul>
         </div>
       </div>

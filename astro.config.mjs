@@ -25,5 +25,8 @@ export default defineConfig({
   redirects: {
     '/en-iyi': '/en-iyi-yapay-zeka-uygulamalari/',
     '/en/best': '/en/best-ai-apps/',
+    // Hazır komutlar sayfası kaldırıldı
+    '/yapay-zeka-komutlari': '/rehber/',
+    '/en/ai-prompts': '/en/guides/',
   }, // CSS sayfaya gömülür (oluşturmayı engelleyen istek yok); CSP'de <style> özetle izinli
 });
