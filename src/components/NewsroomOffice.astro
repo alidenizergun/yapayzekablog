@@ -1,10 +1,20 @@
 ---
 // "Bir haber nasıl hazırlanır?": haber hattının izometrik, hareketli 3B ofis canlandırması (src/scripts/newsroom3d.js)
 const { T } = Astro.props;
-import { getNews } from '../lib/news.js';
+import { getNews, defaultVisual, photoSet, catName, url } from '../lib/news.js';
+import { brandLogo } from '../lib/brand-logos.js';
+import { brandOf } from '../lib/brands.js';
 // Duvardaki kayan yazı: sitenin son başlıkları (İngilizce sayfada genel metin)
 const isEn = T('tr', 'en') === 'en';
 const ticker = isEn ? [] : (await getNews()).slice(0, 8).map((n) => n.data.title);
+// Duvardaki büyük ekran: sitenin son haberleri (başlık, spot, bölüm, tarih, görsel), sırayla döner
+const site = (await getNews()).slice(0, 10).map((n) => {
+  const v = defaultVisual(n, true);
+  let img = null, logo = false, brand = '';
+  if (v.kind === 'brand') { const k = v.b ?? n.data.brand; img = brandLogo(k) ? url(brandLogo(k)) : null; logo = true; brand = brandOf(k)?.name ?? ''; }
+  else if (v.kind === 'photo') { const ph = v.pool ?? (v.n === 2 ? n.data.photo2 : n.data.photo); img = ph ? photoSet(ph, 640, 400).src : null; }
+  return { t: n.data.title, s: n.data.spot, c: catName(n.data.category), d: n.data.date.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' }), img, logo, brand };
+});
 const steps = [
   { role: T('Ajans Masası', 'Wire desk'), tag: T('Kod', 'Code'), now: T('Tur saati geldi; haber akışlarındaki yeni başlıkları topluyor, sitede olanları ayıklıyor.', 'Round time: collecting new headlines from the feeds and dropping ones we already ran.'), desc: T('Günde dört kez, tur saatinde haber ajanslarının ve yayınların akışlarını tarar; sitede zaten olan ya da önceki turda değerlendirilen başlıkları ayıklar, kalanları yönetmene verir.', 'Four times a day, at round time, scans the feeds of news outlets, drops headlines we already ran or reviewed last round and hands the rest to the editor-in-chief.') },
   { role: T('Genel Yayın Yönetmeni', 'Editor-in-chief'), tag: 'Claude Haiku', now: T('Gündem toplantısında başlıkları tartıyor; haberi hak edenleri muhabire veriyor.', 'Weighing the headlines at the news meeting and assigning the ones worth a story.'), desc: T('Günün gündemini çıkarır; gerçekten yeni ve önemli olan gelişmeleri seçip muhabire verir.', 'Sets the day’s agenda, picks the developments that are genuinely new and important and assigns them to the reporter.') },
@@ -18,6 +28,7 @@ const steps = [
 const data = {
   steps: steps.map(({ role, now }) => ({ role, now })),
   ticker,
+  site,
   ui: {
     budget: T('BÜTÇE', 'BUDGET'),
     agenda: T('GÜNDEM', 'AGENDA'),

@@ -78,9 +78,9 @@ export async function initNewsroom(root) {
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
   // Ekranlar: her biri küçük bir tuval dokusu
-  function screen(parent, w, h, x, y, z, draw) {
+  function screen(parent, w, h, x, y, z, draw, res = 256) {
     const cv = document.createElement('canvas');
-    cv.width = 256; cv.height = Math.round((256 * h) / w);
+    cv.width = res; cv.height = Math.round((res * h) / w);
     const tex = new THREE.CanvasTexture(cv);
     tex.colorSpace = THREE.SRGBColorSpace;
     const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
@@ -88,7 +88,7 @@ export async function initNewsroom(root) {
     parent.add(m);
     const ctx = cv.getContext('2d');
     const s = { ctx, cv, tex, draw, last: -1 };
-    s.update = (p, t) => { draw(ctx, cv.width, cv.height, p, t); tex.needsUpdate = true; };
+    s.update = (p, t, state) => { draw(ctx, cv.width, cv.height, p, t, state); tex.needsUpdate = true; };
     s.update(0, 0);
     return s;
   }
@@ -233,15 +233,6 @@ export async function initNewsroom(root) {
       }
     }
   }
-  // Gazete destesi (iple bağlı)
-  function bundle(x, z, n = 6, rot = 0) {
-    const g = group(world, x, 0, z, rot);
-    for (let k = 0; k < n; k++) box(0.6, 0.06, 0.42, k % 2 ? '#F4F0E6' : '#EAE4D6', g, (k % 2) * 0.02, 0.1 + k * 0.06, 0);
-    box(0.62, n * 0.06 + 0.02, 0.03, '#C9852C', g, 0.01, 0.07 + (n * 0.06) / 2, 0);
-    box(0.03, n * 0.06 + 0.02, 0.44, '#C9852C', g, 0.01, 0.07 + (n * 0.06) / 2, 0);
-    return g;
-  }
-  bundle(-0.25, -5.45, 7, 0.3); bundle(0.5, -5.5, 4, -0.2); bundle(-8.7, 2.1, 6, 1.4); bundle(-4.5, 5.6, 5, -0.4);
   // Dergi standı
   {
     const g = group(world, 8.5, 0, 0.6, Math.PI / 2);
@@ -476,6 +467,86 @@ export async function initNewsroom(root) {
     },
   };
 
+  // --- duvar ekranı: sitenin gerçek haberleri, sırayla ---
+  const NEWS = S.site || [];
+  const imgs = NEWS.map((n) => {
+    if (!n.img) return null;
+    const im = new Image();
+    im.crossOrigin = 'anonymous';
+    im.decoding = 'async';
+    const o = { im, ok: false };
+    im.onload = () => { o.ok = true; if (siteScreen) siteScreen.update(0, 0, siteScreen.state); };
+    im.src = n.img;
+    return o;
+  });
+  let siteIdx = 0, siteScreen = null, siteNext = 0;
+  function wrapText(c, text, x, y, maxW, lh, maxLines) {
+    const words = String(text).split(' ');
+    let line = '', n = 0;
+    for (let i = 0; i < words.length; i++) {
+      const test = line ? line + ' ' + words[i] : words[i];
+      if (c.measureText(test).width > maxW && line) {
+        if (n === maxLines - 1) { while (c.measureText(line + '…').width > maxW) line = line.slice(0, -1); c.fillText(line + '…', x, y + n * lh); return; }
+        c.fillText(line, x, y + n * lh); n++; line = words[i];
+      } else line = test;
+    }
+    c.fillText(line, x, y + n * lh);
+  }
+  function siteDraw(c, w, h, p, t, state) {
+    const F = 'system-ui, -apple-system, sans-serif';
+    c.fillStyle = '#FFFFFF'; c.fillRect(0, 0, w, h);
+    // üst bant ve başlık
+    c.fillStyle = '#F4F3F0'; c.fillRect(0, 0, w, 44);
+    c.fillStyle = '#E5452A'; c.fillRect(0, 0, w, 6);
+    c.fillStyle = '#CF2E13'; c.beginPath(); c.roundRect(28, 56, 74, 54, 8); c.fill();
+    c.fillStyle = '#fff'; c.font = `900 38px ${F}`; c.textBaseline = 'middle'; c.fillText('YZ', 40, 84);
+    c.fillStyle = '#CF2E13'; c.font = `800 15px ${F}`; c.fillText('YAPAY ZEKA', 114, 70);
+    c.fillStyle = '#141414'; c.font = `800 32px ${F}`; c.fillText('Gündemi', 114, 96);
+    c.fillStyle = '#5A5753'; c.font = `600 17px ${F}`; c.fillText('yzgundemi.com', 26, 25);
+    c.fillStyle = '#141414'; c.font = `600 20px ${F}`;
+    [['Haberler', 0], ['Araçlar', 110], ['Rehber', 205], ['Sözlük', 295]].forEach(([tx, dx]) => c.fillText(tx, w - 420 + dx, 84));
+    c.fillStyle = '#E6E4E0'; c.fillRect(0, 128, w, 2);
+    if (!NEWS.length) return;
+    const n = NEWS[siteIdx % NEWS.length], im = imgs[siteIdx % NEWS.length];
+    // görsel
+    const ix = 28, iy = 150, iw = 640, ih = 400;
+    c.fillStyle = '#F4F3F0'; c.fillRect(ix, iy, iw, ih);
+    if (im && im.ok) {
+      if (n.logo) {
+        const tile = 230; c.fillStyle = '#fff'; c.beginPath(); c.roundRect(ix + iw / 2 - tile / 2, iy + ih / 2 - tile / 2 - 20, tile, tile, 50); c.fill();
+        c.strokeStyle = '#E6E4E0'; c.lineWidth = 2; c.stroke();
+        c.drawImage(im.im, ix + iw / 2 - tile / 2, iy + ih / 2 - tile / 2 - 20, tile, tile);
+        c.fillStyle = '#141414'; c.font = `800 30px ${F}`; c.textAlign = 'center'; c.fillText(n.brand || '', ix + iw / 2, iy + ih - 40); c.textAlign = 'left';
+      } else {
+        const r = Math.max(iw / im.im.naturalWidth, ih / im.im.naturalHeight);
+        const sw = iw / r, sh = ih / r;
+        c.drawImage(im.im, (im.im.naturalWidth - sw) / 2, (im.im.naturalHeight - sh) / 2, sw, sh, ix, iy, iw, ih);
+      }
+    }
+    if (state === 'live') { c.fillStyle = '#CF2E13'; c.beginPath(); c.roundRect(ix + 16, iy + 16, 150, 40, 6); c.fill(); c.fillStyle = '#fff'; c.font = `800 20px ${F}`; c.fillText(S.ui.breaking, ix + 30, iy + 37); }
+    // metin
+    const tx = 700, tw = w - tx - 32;
+    c.fillStyle = '#B32610'; c.font = `700 20px ${F}`; c.fillText(n.c, tx, 168);
+    c.fillStyle = '#141414'; c.font = `800 40px ${F}`; c.textBaseline = 'top';
+    wrapText(c, n.t, tx, 186, tw, 48, 4);
+    c.fillStyle = '#5A5753'; c.font = `400 22px ${F}`;
+    wrapText(c, n.s, tx, 400, tw, 30, 4);
+    c.fillStyle = '#8A867F'; c.font = `500 18px ${F}`; c.fillText(n.d, tx, 528);
+    c.textBaseline = 'middle';
+    // alt şerit: sıradaki başlıklar
+    c.fillStyle = '#141414'; c.fillRect(28, 568, w - 56, 3);
+    for (let k = 1; k <= 3; k++) {
+      const m = NEWS[(siteIdx + k) % NEWS.length], x = 28 + (k - 1) * ((w - 56) / 3);
+      c.fillStyle = '#B32610'; c.font = `700 15px ${F}`; c.fillText(m.c, x, 592);
+      c.fillStyle = '#141414'; c.font = `700 19px ${F}`; c.textBaseline = 'top';
+      wrapText(c, m.t, x, 606, (w - 56) / 3 - 24, 24, 2);
+      c.textBaseline = 'middle';
+    }
+    // sıradaki habere geçiş çubuğu
+    c.fillStyle = '#E6E4E0'; c.fillRect(0, h - 6, w, 6);
+    c.fillStyle = '#E5452A'; c.fillRect(0, h - 6, w * clamp(p), 6);
+  }
+
   // --- istasyonlar ---
   // Arka sıra soldan sağa 1-4, ön sıra sağdan sola 5-8; karakterler arka duvara (−z) bakar
   const ZB = -2.6, ZF = 2.5;
@@ -604,7 +675,7 @@ export async function initNewsroom(root) {
     chair(s.g, '#3E4A61'); desk(s.g);
     s.scr = monitor(s.g, 0.15, SCR.publish);
     s.p = P(7, { hair: '#2E2420', cap: '#1F9E89' });
-    const rack = group(world, -W + 0.55, 0, 0.6);
+    const rack = group(world, -W + 0.55, 0, -D + 0.55, Math.PI / 4);
     box(0.8, 2, 0.8, '#2B2F3A', rack, 0, 1, 0);
     s.leds = [];
     for (let r = 0; r < 6; r++) for (let k = 0; k < 3; k++) {
@@ -614,9 +685,9 @@ export async function initNewsroom(root) {
       rack.add(led); s.leds.push(led);
     }
     // sol duvardaki büyük ekran
-    const tv = group(world, -W + 0.03, 1.95, 3.1, Math.PI / 2);
-    box(2.3, 1.45, 0.08, '#2B2F3A', tv, 0, 0, 0);
-    s.site = screen(tv, 2.16, 1.32, 0, 0, 0.05, SCR.site);
+    const tv = group(world, -W + 0.03, 1.6, 1.4, Math.PI / 2);
+    box(4.6, 2.5, 0.08, '#2B2F3A', tv, 0, 0, 0);
+    s.site = screen(tv, 4.44, 2.34, 0, 0, 0.05, siteDraw, 1280);
     s.siteState = 'old';
     // telefon
     s.phone = group(s.g, -0.55, 0.83, -0.55);
@@ -875,7 +946,10 @@ export async function initNewsroom(root) {
     s7.leds.forEach((l, k) => { const on = Math.sin(T * (3 + s7.active * 12) + k * 1.9) > (s7.active > 0.5 ? -0.2 : 0.4); l.material.color.set(on ? (k % 5 ? 0x3ddc97 : 0xf6c85f) : 0x1b3a2c); });
     const p7 = s7.active > 0.5 ? s7.p01 : 0;
     const live = (s7.active > 0.5 && p7 > 0.6) || (seg.type === 'rest' && !reject);
-    if ((live ? 'live' : 'old') !== s7.siteState) { s7.siteState = live ? 'live' : 'old'; s7.site.update(0, T, s7.siteState); }
+    siteScreen = s7.site; s7.site.state = live ? 'live' : 'old';
+    if ((live ? 'live' : 'old') !== s7.siteState) { s7.siteState = live ? 'live' : 'old'; if (live) { siteIdx = 0; siteNext = T + 8; } }
+    if (!live && T > siteNext) { siteIdx = (siteIdx + 1) % Math.max(1, NEWS.length); siteNext = T + 6; }
+    if (T - (s7.siteDrawn || 0) > 0.2) { s7.siteDrawn = T; s7.site.update(live ? 1 : 1 - (siteNext - T) / 6, T, s7.site.state); }
     s7.phoneDot.visible = live;
     s7.phone.position.x = -0.55 + (live && p7 > 0.6 && p7 < 0.9 ? Math.sin(T * 60) * 0.01 : 0);
     s7.waves.forEach((w, k) => {
