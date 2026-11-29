@@ -15,3 +15,13 @@ Yardımcıların yaptığı değişiklikleri yayınlamadan önce ana oturum kont
 - Kaynağı ve kontrol tarihi olmayan fiyat yazılmaz.
 - Türkçede İngilizce yerleşmiş terimler çevrilmez (Black Friday, deepfake, Big Tech).
 - Commit mesajları Türkçe; sonunda Co-Authored-By ve Claude-Session satırları.
+
+## Yanıt sonu
+Her yanıtın en sonuna işi kimin yaptığını yaz: `Model: Opus 5.5 (ana oturum)`; bir kısmı yardımcıya ya da beceriye verildiyse `· Sonnet: …` / `· Haiku: …` diye ekle.
+
+## Yeni oturum için kısa durum (29 Kasım 2026)
+- Site: Astro, GitHub Pages, www.yzgundemi.com. Haber hattı: scripts/generate-news.mjs (klasik yöntem: Haiku araştırma ve son kontrol, Sonnet yazım; son kontrol hatalı cümleyi düzeltir, başlık/ana olgu hatasında eler). Akışlar: scripts/news-feeds.json (30 akış).
+- Hakkımızda › "Haberler nasıl hazırlanır?": 3B ofis (src/components/NewsroomOffice.astro, src/scripts/newsroom3d.js; three.js).
+- Araç rehberi: src/lib/tools.js + tools-extra.js (100 araç). Logolar: public/logo/arac (araç), public/logo/marka/*.svg (şirket, scripts/brand-svg.mjs).
+- Menü: Haberler · Araçlar (açılır) · Öğren (açılır: sözlük, rehber, eğitimler, sektörler). Hazır komutlar sayfası kaldırıldı.
+- Bekleyenler: CLAUDE_CODE_OAUTH_TOKEN eklenince claudecode deneme turu (engine=claudecode, force=true); son kontrol düzeltmesinin sonraki turlarda izlenmesi; yeni akışların ilk turda okunduğunun kontrolü; isteğe bağlı: Search Console için Windsor.ai, WhatsApp yerine Telegram, ntfy kanal adının değiştirilmesi.
