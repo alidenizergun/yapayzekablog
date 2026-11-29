@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import NewsroomOffice from '../components/NewsroomOffice.astro';
 import { getNews, hostOf, url } from '../lib/news.js';
 import { i18n } from '../i18n/index.js';
 const L = await i18n(Astro);
@@ -42,6 +43,7 @@ import { BLOCKED_DOMAINS } from '../lib/blocked-sources.js';
 
     <section class="about-sec" aria-labelledby="how-h">
       <div class="sechead"><h2 id="how-h">{T('Bir haber nasıl hazırlanır?', 'How a story is made')}</h2></div>
+      <NewsroomOffice T={T} />
       <ol class="steps">
         <li>
           <span class="step-n" aria-hidden="true">1</span>

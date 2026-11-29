@@ -1,0 +1,76 @@
+---
+// Haber hattını bir ofis olarak gösteren çizgi çizim (hakkımızda sayfası)
+import { officeSvg } from '../lib/newsroom-office.js';
+const { T } = Astro.props;
+const svg = officeSvg(T);
+const title = T('Haber hattı bir ofis olsaydı', 'If our news pipeline were an office');
+const desc = T(
+  'Genel müdür turu başlatır; ajans masası haber akışlarını tarar; genel yayın yönetmeni en fazla üç konu seçer; muhabir kaynakları araştırır; editör haberi yazar; teyit editörü kaynaklarla karşılaştırır ve uyuşmayanı eler; foto editörü görseli seçer; yayın sorumlusu siteyi derler. Haber sitede yayınlanır, telefona bildirim gider ve arama motorlarına haber verilir.',
+  'The managing director starts a round; the wire desk scans news feeds; the editor-in-chief picks up to three stories; the reporter researches the sources; the editor writes the story; the fact-checker compares it with the sources and rejects mismatches; the photo editor picks an image; production builds the site. The story goes live, a phone alert is sent and search engines are notified.'
+);
+---
+<figure class="office">
+  <div class="office-scroll">
+    <svg viewBox="0 0 1440 870" role="img" aria-labelledby="office-t office-d">
+      <title id="office-t">{title}</title>
+      <desc id="office-d">{desc}</desc>
+      <g set:html={svg} />
+    </svg>
+  </div>
+  <figcaption><span class="office-hint">{T('Çizimi yana kaydırarak inceleyebilirsiniz. ', 'Scroll sideways to see the whole drawing. ')}</span>{T('Her masa haber hattının bir adımı. Kartlardaki etiket, o adımı hangi yapay zeka modelinin ya da kodun yaptığını gösterir; oklar kimin kime ne teslim ettiğini.', 'Each desk is one step of our news pipeline. The tag on each card shows which AI model or piece of code does that step; the arrows show who hands what to whom.')}</figcaption>
+</figure>
+
+<style is:global>
+  .office { margin: 0 0 40px; display: flex; flex-direction: column; gap: 12px; }
+  .office-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+  .office svg { display: block; width: 100%; min-width: 980px; height: auto; }
+  .office-hint { display: none; }
+  @media (max-width: 1000px) { .office-hint { display: inline; font-weight: 600; color: var(--fg); } }
+  .office figcaption { font-size: var(--fs-sm); color: var(--muted); max-width: 75ch; }
+
+  .office .o-l { fill: none; stroke: var(--fg); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .office .o-f { fill: var(--bg); stroke: var(--fg); stroke-width: 2; stroke-linejoin: round; }
+  .office .o-w3 { stroke-width: 3; }
+  .office .o-w4 { stroke-width: 4; }
+  .office .o-thin { fill: none; stroke: var(--muted); stroke-width: 1.3; stroke-linecap: round; }
+  .office .o-thinst { stroke: var(--muted); stroke-width: 1.3; }
+  .office .o-lo { fill: none; stroke: var(--fg); stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
+  .office .o-li { fill: none; stroke: var(--bg); stroke-width: 8.6; stroke-linecap: round; stroke-linejoin: round; }
+  .office { --hair: var(--fg); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .office { --hair: #6B665F; } }
+  :root[data-theme="dark"] .office { --hair: #6B665F; }
+  .office .o-hair { fill: var(--hair); stroke: var(--fg); stroke-width: 1.2; }
+  .office .o-dot { fill: var(--fg); }
+  .office .o-scr { fill: var(--soft); stroke: none; }
+  .office .o-txl { fill: var(--fg); opacity: .55; }
+  .office .o-txm { fill: var(--line); }
+  .office .o-accl { fill: var(--accent); }
+  .office .o-callout { fill: var(--bg); stroke: var(--accent); stroke-width: 1.2; }
+  .office .o-acc { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  .office .o-accf { fill: var(--accent-fill); }
+  .office .o-accst { stroke: var(--accent); stroke-width: 1.5; }
+  .office .o-mutedf { fill: var(--muted); opacity: .6; }
+  .office .o-wl { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .office .o-bldg { fill: none; stroke: var(--fg); stroke-width: 3; }
+  .office .o-slab { fill: var(--fg); }
+  .office .o-cardbg { fill: var(--bg); stroke: var(--fg); stroke-width: 1.5; }
+  .office .o-chip { fill: var(--soft); stroke: var(--line); }
+  .office .o-arrow { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+  .office text { font-family: var(--body); fill: var(--fg); }
+  .office .o-role { font-family: var(--display); font-weight: 700; font-size: 16px; }
+  .office .o-task { font-size: 13px; fill: var(--muted); }
+  .office .o-chipt { font-size: 11px; font-weight: 600; }
+  .office .o-num { font-family: var(--display); font-weight: 800; font-size: 13px; fill: #fff; }
+  .office .o-alabel { font-size: 13px; font-weight: 700; fill: var(--accent-text); }
+  .office .o-sm { font-size: 11px; }
+  .office .o-out { font-size: 12.5px; font-weight: 600; }
+  .office .o-sign { font-family: var(--display); font-weight: 800; font-size: 15px; letter-spacing: .08em; fill: #fff; }
+  .office .o-scrt { font-size: 9px; font-weight: 700; letter-spacing: .04em; }
+  .office .o-scrw { font-size: 7.5px; font-weight: 700; fill: #fff; }
+  .office .o-cal { font-family: var(--display); font-weight: 800; font-size: 15px; }
+  .office .o-calsm { font-size: 9px; font-weight: 700; fill: var(--muted); letter-spacing: .06em; }
+  .office .o-board { font-family: var(--display); font-weight: 800; font-size: 15px; letter-spacing: .06em; }
+  .office .o-boardt { font-size: 12.5px; }
+  .office .o-boardm { font-size: 12.5px; fill: var(--muted); }
+</style>
