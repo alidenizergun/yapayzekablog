@@ -6,7 +6,6 @@ export async function initNewsroom(root) {
   const S = JSON.parse(root.querySelector('script[type="application/json"]').textContent);
   const stage = root.querySelector('.nr-stage');
   const labelsEl = root.querySelector('.nr-labels');
-  const nowEl = root.querySelector('.nr-now');
   const legend = [...root.querySelectorAll('.nr-steps li')];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const coarse = matchMedia('(pointer: coarse)').matches;
@@ -110,13 +109,13 @@ export async function initNewsroom(root) {
   box(W * 2 + 0.3, 0.16, 0.34, '#D9C3A3', world, 0.15, 0.08, -D - 0.12);
   box(0.34, 0.16, D * 2, '#D9C3A3', world, -W - 0.12, 0.08, 0);
   // pencereler
-  for (const x of [-3.8, 0.6, 5]) {
+  for (const x of [5.1, 7.6]) {
     box(2.2, 1.5, 0.08, '#FFFFFF', world, x, 2.05, -D + 0.02);
     box(2.0, 1.3, 0.06, '#9FD8F4', world, x, 2.05, -D + 0.05);
     box(0.06, 1.3, 0.07, '#FFFFFF', world, x, 2.05, -D + 0.07);
   }
   // tabela
-  const sign = group(world, -1.6, 3.05, -D + 0.04);
+  const sign = group(world, -1.95, 2.95, -D + 0.04);
   box(2.6, 0.5, 0.06, '#E5452A', sign, 0, 0, 0);
   screen(sign, 2.5, 0.42, 0, 0, 0.04, (c, w, h) => {
     c.fillStyle = '#E5452A'; c.fillRect(0, 0, w, h);
@@ -134,9 +133,96 @@ export async function initNewsroom(root) {
     return g;
   }
   plant(world, -W + 0.5, D - 0.6, 1.2);
-  plant(world, W - 0.5, -D + 0.6, 1.3);
-  plant(world, -0.2, -D + 0.6, 0.9);
+  plant(world, W - 0.5, -1.2, 1.3);
+  plant(world, 3.75, -D + 0.6, 0.9);
   plant(world, W - 0.5, D - 0.6, 1);
+
+
+  // --- gazete ofisi ayrıntıları ---
+  // Dünya saatleri (arka duvar)
+  const CITIES = [[S.ui.cities[0], 3], [S.ui.cities[1], -5], [S.ui.cities[2], -8], [S.ui.cities[3], 8]];
+  const clocks = CITIES.map(([name, off], k) => {
+    const g = group(world, -3.45 + k * 0.95, 2.05, -D + 0.04);
+    return screen(g, 0.78, 0.98, 0, 0, 0.02, (c, w, h, p, t) => {
+      c.clearRect(0, 0, w, h);
+      const r = w * 0.42, cx = w / 2, cy = r + 8;
+      c.fillStyle = '#16202E'; c.beginPath(); c.arc(cx, cy, r + 6, 0, 7); c.fill();
+      c.fillStyle = '#FFFFFF'; c.beginPath(); c.arc(cx, cy, r, 0, 7); c.fill();
+      c.fillStyle = '#16202E';
+      for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; c.fillRect(cx + Math.sin(a) * r * 0.82 - 2, cy - Math.cos(a) * r * 0.82 - 2, 4, 4); }
+      const d = new Date(Date.now() + off * 3600e3);
+      const hh = d.getUTCHours() % 12, mm = d.getUTCMinutes();
+      const hand = (ang, len, wd, col) => { c.strokeStyle = col; c.lineWidth = wd; c.lineCap = 'round'; c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + Math.sin(ang) * len, cy - Math.cos(ang) * len); c.stroke(); };
+      hand(((hh + mm / 60) / 12) * Math.PI * 2, r * 0.5, 8, '#16202E');
+      hand((mm / 60) * Math.PI * 2, r * 0.75, 5, '#16202E');
+      hand((d.getUTCSeconds() / 60) * Math.PI * 2, r * 0.8, 2, '#E5452A');
+      c.fillStyle = '#16202E'; c.font = '800 22px system-ui, sans-serif'; c.textAlign = 'center';
+      c.fillText(name, cx, h - 12);
+    });
+  });
+  // Gazete ön sayfası çizimi (çerçeveler ve pano için)
+  const frontPage = (title, hue) => (c, w, h) => {
+    c.fillStyle = '#FBF8F1'; c.fillRect(0, 0, w, h);
+    c.fillStyle = '#16202E'; c.font = `900 ${Math.round(w * 0.13)}px Georgia, serif`; c.textAlign = 'center';
+    c.fillText(title, w / 2, h * 0.13);
+    c.fillRect(w * 0.06, h * 0.16, w * 0.88, 3);
+    c.fillStyle = '#16202E'; c.fillRect(w * 0.06, h * 0.2, w * 0.88, h * 0.05); c.fillRect(w * 0.06, h * 0.27, w * 0.6, h * 0.05);
+    c.fillStyle = hue; c.fillRect(w * 0.06, h * 0.36, w * 0.52, h * 0.3);
+    for (let i = 0; i < 9; i++) { c.fillStyle = '#9A958B'; c.fillRect(w * 0.62, h * (0.37 + i * 0.033), w * 0.32, h * 0.012); }
+    for (let col = 0; col < 3; col++) for (let i = 0; i < 7; i++) { c.fillStyle = '#9A958B'; c.fillRect(w * (0.06 + col * 0.3), h * (0.71 + i * 0.035), w * 0.26, h * 0.012); }
+  };
+  // Çerçeveli ön sayfalar (müdür odası)
+  [[-7.7, 'GÜNDEM', '#6FB7E9'], [-5.9, 'YZ', '#F2A541']].forEach(([x, t, hue]) => {
+    const g = group(world, x, 2.0, -D + 0.04);
+    box(1.0, 1.36, 0.05, '#2B2F3A', g, 0, 0, 0);
+    screen(g, 0.9, 1.26, 0, 0, 0.03, frontPage(t, hue));
+  });
+  // Mantar pano: iğnelenmiş sayfalar (yayın yönetmeninin arkası)
+  {
+    const g = group(world, 1.8, 2.05, -D + 0.04);
+    box(2.6, 1.5, 0.05, '#C99A63', g, 0, 0, 0);
+    [[-0.85, 0.15, 'A1', '#E5452A', 0.06], [-0.25, -0.05, 'A2', '#1F9E89', -0.05], [0.4, 0.12, 'A3', '#2F8FD8', 0.04], [0.95, -0.1, 'A4', '#8E5BD9', -0.06]].forEach(([x, y, t, hue, rz]) => {
+      const pg = group(g, x, y, 0.03); pg.rotation.z = rz;
+      screen(pg, 0.5, 0.7, 0, 0, 0, frontPage(t, hue));
+      ico(0.035, 0, '#E5452A', pg, 0, 0.33, 0.02);
+    });
+  }
+  // Kitaplık: dergiler ve ciltler (sol duvar, müdür odası)
+  {
+    const g = group(world, -W + 0.22, 0, -3.6);
+    box(0.4, 2.2, 1.9, '#8A5A36', g, 0, 1.1, 0);
+    const BK = ['#E5452A', '#2F8FD8', '#F6C85F', '#1F9E89', '#8E5BD9', '#F28B66', '#3E4A61', '#E85D9A'];
+    for (let r = 0; r < 4; r++) {
+      box(0.36, 0.04, 1.8, '#6E4528', g, 0.02, 0.3 + r * 0.5, 0);
+      let z = -0.82;
+      for (let k = 0; z < 0.8; k++) { const th = 0.07 + ((k * 7 + r * 3) % 5) * 0.025, ht = 0.28 + ((k * 5 + r) % 4) * 0.04; box(0.28, ht, th, BK[(k + r * 3) % BK.length], g, 0.06, 0.32 + r * 0.5 + ht / 2, z + th / 2); z += th + 0.012; }
+    }
+  }
+  // Gazete destesi (iple bağlı)
+  function bundle(x, z, n = 6, rot = 0) {
+    const g = group(world, x, 0, z, rot);
+    for (let k = 0; k < n; k++) box(0.6, 0.06, 0.42, k % 2 ? '#F4F0E6' : '#EAE4D6', g, (k % 2) * 0.02, 0.1 + k * 0.06, 0);
+    box(0.62, n * 0.06 + 0.02, 0.03, '#C9852C', g, 0.01, 0.07 + (n * 0.06) / 2, 0);
+    box(0.03, n * 0.06 + 0.02, 0.44, '#C9852C', g, 0.01, 0.07 + (n * 0.06) / 2, 0);
+    return g;
+  }
+  bundle(-0.4, -0.25, 7, 0.3); bundle(0.35, -0.3, 4, -0.2); bundle(4.0, -0.2, 6, 0.1); bundle(-4.6, 0.2, 5, -0.4);
+  // Dergi standı
+  {
+    const g = group(world, 8.5, 0, 0.6, Math.PI / 2);
+    box(1.4, 1.3, 0.3, '#3E4A61', g, 0, 0.65, -0.1);
+    const MC = ['#E5452A', '#F6C85F', '#2F8FD8', '#1F9E89', '#E85D9A', '#8E5BD9'];
+    for (let r = 0; r < 2; r++) for (let k = 0; k < 3; k++) { const m = box(0.36, 0.48, 0.03, MC[(r * 3 + k) % 6], g, -0.44 + k * 0.44, 0.42 + r * 0.6, 0.08); m.rotation.x = -0.18; box(0.28, 0.08, 0.032, '#FFFFFF', m, 0, 0.16, 0.002); }
+  }
+  // Kahve köşesi
+  {
+    const g = group(world, 8.75, 0, -4.9);
+    box(1.2, 0.9, 0.9, '#B47A48', g, 0, 0.45, 0);
+    box(1.26, 0.06, 0.96, '#E9E4DA', g, 0, 0.93, 0);
+    box(0.42, 0.55, 0.38, '#2B2F3A', g, -0.2, 1.24, -0.1);
+    box(0.3, 0.08, 0.12, '#E5452A', g, -0.2, 1.42, 0.1);
+    for (let k = 0; k < 3; k++) cyl(0.06, 0.05, 0.12, 8, ['#FFFFFF', '#F6C85F', '#1F9E89'][k], g, 0.18 + k * 0.15, 1.02, 0.18);
+  }
 
   // --- karakterler ---
   const skins = ['#F2C9A0', '#D9A066', '#A8724A', '#F5D3B3', '#C58C5C', '#8D5A3B', '#EAB98E', '#B97E52', '#F0C49A'];
@@ -199,11 +285,18 @@ export async function initNewsroom(root) {
     return g;
   }
 
-  function desk(parent, w = 1.7) {
+  function desk(parent, w = 1.7, lamp = true) {
     const g = group(parent, 0, 0, -0.72);
     box(w, 0.08, 0.82, '#C98B55', g, 0, 0.78, 0);
     for (const sx of [-1, 1]) box(0.07, 0.74, 0.72, '#8A5A36', g, sx * (w / 2 - 0.08), 0.37, 0);
     box(w - 0.2, 0.5, 0.04, '#B47A48', g, 0, 0.5, -0.36);
+    if (lamp) {
+      const l = group(g, w / 2 - 0.2, 0.82, -0.25);
+      cyl(0.09, 0.1, 0.03, 10, '#2B2F3A', l, 0, 0.015, 0);
+      const a1 = box(0.03, 0.4, 0.03, '#2B2F3A', l, 0, 0.2, 0); a1.rotation.z = 0.25;
+      const hd = mesh(new THREE.ConeGeometry(0.1, 0.16, 10, 1, true), M('#E5452A', { side: THREE.DoubleSide }), l, -0.12, 0.42, 0.04); hd.rotation.z = 0.9;
+      const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.04, 8, 6), new THREE.MeshBasicMaterial({ color: 0xfff3c4 })); bulb.position.set(-0.15, 0.39, 0.04); l.add(bulb);
+    }
     return g;
   }
 
@@ -262,9 +355,10 @@ export async function initNewsroom(root) {
       c.fillStyle = 'rgba(246,200,95,.35)'; c.fillRect(10, scan - 6, 170, 14);
       if (p > 0.85) {
         const ok = state !== 'reject';
-        c.fillStyle = ok ? '#3DDC97' : '#E5452A'; c.beginPath(); c.arc(w - 44, h / 2, 26, 0, 7); c.fill();
+        c.fillStyle = state === 'repair' ? '#F2A541' : ok ? '#3DDC97' : '#E5452A'; c.beginPath(); c.arc(w - 44, h / 2, 26, 0, 7); c.fill();
         c.strokeStyle = '#fff'; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath();
-        if (ok) { c.moveTo(w - 56, h / 2); c.lineTo(w - 47, h / 2 + 9); c.lineTo(w - 31, h / 2 - 9); }
+        if (state === 'repair') { c.fillStyle = '#E5452A'; c.fillRect(14, 46, 150, 7); c.moveTo(w - 56, h / 2); c.lineTo(w - 47, h / 2 + 9); c.lineTo(w - 31, h / 2 - 9); }
+        else if (ok) { c.moveTo(w - 56, h / 2); c.lineTo(w - 47, h / 2 + 9); c.lineTo(w - 31, h / 2 - 9); }
         else { c.moveTo(w - 54, h / 2 - 10); c.lineTo(w - 34, h / 2 + 10); c.moveTo(w - 34, h / 2 - 10); c.lineTo(w - 54, h / 2 + 10); }
         c.stroke();
       }
@@ -334,11 +428,6 @@ export async function initNewsroom(root) {
     const glass = new THREE.MeshStandardMaterial({ color: 0xbfe8ff, transparent: true, opacity: 0.28, roughness: 0.1 });
     const gp = mesh(new THREE.BoxGeometry(0.06, 2.6, 4.6), glass, world, -4.25, 1.3, -3.6); gp.castShadow = false;
     const gf = mesh(new THREE.BoxGeometry(0.08, 0.08, 4.6), M('#9AA7B5'), world, -4.25, 2.62, -3.6); gf.castShadow = false;
-    // saat (sol duvar)
-    const clk = group(world, -W + 0.02, 2.3, -3.2, Math.PI / 2);
-    cyl(0.36, 0.36, 0.06, 16, '#FFFFFF', clk, 0, 0, 0.03).rotation.x = Math.PI / 2;
-    s.hand = group(clk, 0, 0, 0.08);
-    box(0.03, 0.26, 0.02, '#16202E', s.hand, 0, 0.11, 0);
     // pulse halkası
     s.pulse = new THREE.Mesh(new THREE.RingGeometry(0.9, 1.05, 48), new THREE.MeshBasicMaterial({ color: 0xe5452a, transparent: true, opacity: 0 }));
     s.pulse.rotation.x = -Math.PI / 2; s.pulse.position.set(POS[0][0], 0.12, POS[0][1]);
@@ -363,9 +452,11 @@ export async function initNewsroom(root) {
     box(2.3, 0.06, 0.12, '#9AA7B5', bd, 0, 0.86, 0.04);
     for (const sx of [-1, 1]) box(0.05, 0.9, 0.05, '#9AA7B5', bd, sx * 0.95, 0.45, 0.1);
     s.notes = [];
-    const NC = ['#F6C85F', '#F59AB5', '#7FC8A9', '#6FB7E9', '#F6C85F', '#F28B66'];
+    const NC = ['#E5452A', '#2F8FD8', '#1F9E89', '#F2A541', '#8E5BD9', '#E85D9A'];
     for (let k = 0; k < 6; k++) {
-      const n = box(0.38, 0.3, 0.02, NC[k], bd, -0.7 + (k % 3) * 0.6, 1.85 - Math.floor(k / 3) * 0.5, 0.05);
+      const n = box(0.34, 0.42, 0.02, '#FFFFFF', bd, -0.7 + (k % 3) * 0.6, 1.83 - Math.floor(k / 3) * 0.52, 0.05);
+      box(0.34, 0.07, 0.025, NC[k], n, 0, 0.17, 0.005);
+      box(0.24, 0.12, 0.022, '#C9C4BA', n, -0.02, 0.02, 0.005);
       s.notes.push(n);
     }
     s.checks = [0, 2, 4].map((k) => { const c = box(0.1, 0.1, 0.02, '#1F9E89', bd, -0.7 + (k % 3) * 0.6 + 0.12, 1.92 - Math.floor(k / 3) * 0.5, 0.075); c.visible = false; return c; });
@@ -494,8 +585,9 @@ export async function initNewsroom(root) {
   const rejectCut = segs.find((s) => s.type === 'work' && s.i === 5).end;
   const REJECT_LEN = rejectCut + 1.4 + 1.6;
 
-  let cycle = 0, ct = 0, last = performance.now(), running = false, swayT = 0, userUntil = 0, curStep = -1, curState = '';
+  let lastClock = -9, cycle = 0, ct = 0, last = performance.now(), running = false, swayT = 0, userUntil = 0, curStep = -1, curState = '';
   const isReject = () => cycle % 3 === 1;
+  const isRepair = () => cycle % 3 === 2;
 
   function setStep(i, state) {
     if (i === curStep && state === curState) return;
@@ -505,15 +597,9 @@ export async function initNewsroom(root) {
     const d = S.steps[i];
     let text = d ? d.now : '';
     if (state === 'reject') text = S.ui.rejected;
+    if (state === 'repair') text = S.ui.repaired;
     if (state === 'done') text = S.ui.done;
-    nowEl.innerHTML = '';
-    if (d && state !== 'done') {
-      const b = document.createElement('span'); b.className = 'nr-now-n'; b.textContent = `${i + 1}/8`;
-      const r = document.createElement('strong'); r.textContent = d.role;
-      nowEl.append(b, r, document.createTextNode(' ' + text));
-    } else {
-      const r = document.createElement('strong'); r.textContent = text; nowEl.append(r);
-    }
+    labels.forEach((l, k) => { l.querySelector('.nr-say').textContent = k === i ? text : ''; });
   }
 
   const tmp = new THREE.Vector3();
@@ -547,7 +633,7 @@ export async function initNewsroom(root) {
       doc.visible = seg.i > 1 || p > 0.6;
       if (seg.i === 1) doc.visible = p > 0.7;
       if (seg.i === 0) doc.visible = false;
-      state = seg.i === 5 && reject && p > 0.85 ? 'reject' : '';
+      state = seg.i === 5 && p > 0.85 ? (reject ? 'reject' : isRepair() ? 'repair' : '') : '';
       setStep(seg.i, state);
     } else if (seg.type === 'move') {
       doc.visible = true;
@@ -583,7 +669,7 @@ export async function initNewsroom(root) {
 
     // 1: düğme, nabız, saat
     const s0 = st[0];
-    s0.hand.rotation.z = -T * 0.8;
+    if (T - lastClock > 1) { lastClock = T; clocks.forEach((c) => c.update(0, T)); }
     const p0 = s0.active > 0.5 ? s0.p01 : 0;
     s0.btn.position.y = 0.86 - (p0 > 0.1 && p0 < 0.3 ? 0.03 : 0);
     if (s0.active > 0.5 && p0 > 0.15) {
@@ -630,7 +716,7 @@ export async function initNewsroom(root) {
     const s5 = st[5];
     const p5 = s5.active > 0.5 ? s5.p01 : 0;
     s5.stamp.position.y = 1.15 - (p5 > 0.6 ? Math.max(0, Math.sin((p5 - 0.6) * 25)) * 0.28 : 0);
-    s5.scr.update(s5.active > 0.3 ? p5 : 1, T, reject ? 'reject' : 'ok');
+    s5.scr.update(s5.active > 0.3 ? p5 : 1, T, reject ? 'reject' : isRepair() ? 'repair' : 'ok');
 
     // 7: flaş
     const s6 = st[6];
@@ -665,7 +751,9 @@ export async function initNewsroom(root) {
     el.className = 'nr-label';
     const n = document.createElement('span'); n.className = 'nr-label-n'; n.textContent = String(i + 1);
     const r = document.createElement('span'); r.className = 'nr-label-r'; r.textContent = d.role;
-    el.append(n, r);
+    const say = document.createElement('span'); say.className = 'nr-say';
+    const top = document.createElement('span'); top.className = 'nr-label-top'; top.append(n, r);
+    el.append(top, say);
     labelsEl.append(el);
     return el;
   });

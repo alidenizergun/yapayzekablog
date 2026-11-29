@@ -2,14 +2,14 @@
 // "Bir haber nasıl hazırlanır?": haber hattının izometrik, hareketli 3B ofis canlandırması (src/scripts/newsroom3d.js)
 const { T } = Astro.props;
 const steps = [
-  { role: T('Genel Müdür', 'Managing director'), tag: T('Zamanlayıcı', 'Scheduler'), now: T('Yeni haber turunu başlatıyor.', 'Starts a new round.'), desc: T('Haber turunu günde dört kez başlatır, bütçeyi ve aksaklıkları izler.', 'Starts a news round four times a day and watches the budget and any failures.') },
-  { role: T('Ajans Masası', 'Wire desk'), tag: T('Kod', 'Code'), now: T('Haber akışlarını tarıyor, yeni başlıkları ayıklıyor.', 'Scans news feeds and sorts out new headlines.'), desc: T('Haber akışlarını tarar; sitede zaten olan ya da önceki turda değerlendirilen başlıkları ayıklar.', 'Scans news feeds and drops headlines we already covered or reviewed last round.') },
-  { role: T('Genel Yayın Yönetmeni', 'Editor-in-chief'), tag: 'Claude Haiku', now: T('Gündemi çıkarıyor, en önemli konuları seçiyor.', 'Sets the agenda and picks the stories that matter.'), desc: T('Günün gündemini çıkarır, haberi hak eden en fazla üç gelişmeyi seçer.', 'Sets the day’s agenda and picks up to three developments worth a story.') },
-  { role: T('Muhabir', 'Reporter'), tag: 'Claude Haiku', now: T('Web’de araştırıyor, birincil kaynağı okuyor.', 'Searches the web and reads the primary source.'), desc: T('Her konuyu web’de araştırır; şirket duyurusu, resmi açıklama ya da makale gibi birincil kaynağı bulup okur. Yalnızca bülten veya derleme sitesine dayanan gelişmeleri eler.', 'Researches each topic and reads the primary source, such as the company announcement, an official statement or the paper. Developments that rest only on newsletters or aggregators are dropped.') },
-  { role: T('Editör', 'Editor'), tag: 'Claude Sonnet', now: T('Haberi yazıyor ve redakte ediyor.', 'Writes and edits the story.'), desc: T('Haberi kaynak metni kopyalamadan, kendi cümleleriyle Türkçe yazar; “Bu ne anlama geliyor?” notunu ekler ve redakte eder.', 'Writes the story in its own words without copying the source, adds a “Why it matters” note and edits it.') },
-  { role: T('Teyit Editörü', 'Fact-checker'), tag: 'Claude Haiku', now: T('Rakamları, tarihleri ve isimleri kaynaklarla karşılaştırıyor.', 'Checks figures, dates and names against the sources.'), desc: T('Yazan adımdan bağımsız olarak kaynak sayfaları yeniden okur; rakam, tarih ve isimleri karşılaştırır. Kaynakla uyuşmayan ya da güncel olmayan haber yayınlanmaz.', 'Rereads the source pages independently of the writer and compares every figure, date and name. A story that doesn’t match its sources, or isn’t recent, is not published.') },
-  { role: T('Foto Editörü', 'Photo editor'), tag: 'Claude Haiku', now: T('Habere uyan fotoğrafı seçiyor.', 'Picks a photo that fits the story.'), desc: T('Habere uyan gerçek bir fotoğraf ya da şirket logosu seçer; temsili görsel kullanılmaz.', 'Picks a real photo or the company logo that fits the story; no stock illustrations.') },
-  { role: T('Yayın Sorumlusu', 'Production'), tag: T('Kod', 'Code'), now: T('Siteyi derliyor, haberi yayına alıyor.', 'Builds the site and puts the story live.'), desc: T('Siteyi yeniden derler; hatalı bir dosya varsa yeni haberleri geri alır. Yayından sonra arama motorlarına haber verilir.', 'Rebuilds the site and rolls back new stories if a file is broken. Search engines are notified once it’s live.') },
+  { role: T('Müdür', 'Manager'), tag: T('Zamanlayıcı', 'Scheduler'), now: T('Saat geldi, yeni haber turunu başlatıyor.', 'It’s time: starting a new news round.'), desc: T('Haber turunu günde dört kez başlatır; harcamayı ve aksayan turları izler.', 'Starts a news round four times a day and keeps an eye on spending and failed rounds.') },
+  { role: T('Ajans Masası', 'Wire desk'), tag: T('Kod', 'Code'), now: T('Haber akışlarındaki yeni başlıkları topluyor; sitede olanları ayıklıyor.', 'Collecting new headlines from the feeds and dropping ones we already ran.'), desc: T('Haber ajanslarının ve yayınların akışlarını tarar; sitede zaten olan ya da önceki turda değerlendirilen başlıkları ayıklar, kalanları yönetmene verir.', 'Scans the feeds of news outlets, drops headlines we already ran or reviewed last round and hands the rest to the editor-in-chief.') },
+  { role: T('Genel Yayın Yönetmeni', 'Editor-in-chief'), tag: 'Claude Haiku', now: T('Başlıkları tartıyor; haberi hak edenleri sayfaya alıyor.', 'Weighing the headlines and putting the ones worth a story on the page.'), desc: T('Günün gündemini çıkarır; gerçekten yeni ve önemli olan gelişmeleri seçip muhabire verir.', 'Sets the day’s agenda, picks the developments that are genuinely new and important and assigns them to the reporter.') },
+  { role: T('Muhabir', 'Reporter'), tag: 'Claude Haiku', now: T('Şirketin kendi duyurusunu ve güvenilir kaynakları arıyor.', 'Looking for the company’s own announcement and reliable sources.'), desc: T('Her konuyu web’de araştırır; şirket duyurusu, resmi açıklama ya da makale gibi birincil kaynağı bulup okur. Yalnızca bülten veya derleme sitesine dayanan gelişmeleri eler.', 'Researches each topic and reads the primary source, such as the company announcement, an official statement or the paper. Developments that rest only on newsletters or aggregators are dropped.') },
+  { role: T('Editör', 'Editor'), tag: 'Claude Sonnet', now: T('Muhabirin notlarından haberi yazıyor.', 'Writing the story from the reporter’s notes.'), desc: T('Muhabirin notlarından haberi kaynak metni kopyalamadan, kendi cümleleriyle Türkçe yazar ve “Bu ne anlama geliyor?” notunu ekler.', 'Writes the story from the reporter’s notes in its own words, without copying the source, and adds a “Why it matters” note.') },
+  { role: T('Teyit Editörü', 'Fact-checker'), tag: 'Claude Haiku', now: T('Kaynak sayfaları açtı; rakam, tarih ve isimleri karşılaştırıyor.', 'Has the source pages open and is checking figures, dates and names.'), desc: T('Yazandan bağımsız olarak kaynak sayfaları okur; rakam, tarih ve isimleri karşılaştırır. Ayrıntıdaki hatalı cümleyi kaynağa göre düzeltir ya da çıkarır; başlıkta ya da haberin ana olgusunda hata varsa, ya da gelişme eskiyse haberi eler.', 'Reads the source pages independently of the writer and compares every figure, date and name. A wrong detail is corrected to match the source or cut; if the headline or the core fact is wrong, or the news isn’t recent, the story is rejected.') },
+  { role: T('Foto Editörü', 'Photo editor'), tag: 'Claude Haiku', now: T('Habere uyan gerçek bir fotoğraf ya da şirket logosu seçiyor.', 'Choosing a real photo or the company logo that fits the story.'), desc: T('Habere uyan gerçek bir fotoğraf ya da şirket logosu seçer; temsili görsel kullanılmaz.', 'Picks a real photo or the company logo that fits the story; no stock illustrations.') },
+  { role: T('Yayın Sorumlusu', 'Production'), tag: T('Kod', 'Code'), now: T('İngilizce baskıyı hazırlatıyor, siteyi derleyip yayına alıyor.', 'Getting the English edition ready, building the site and going live.'), desc: T('Haberi İngilizce baskı için çevirtir, siteyi yeniden derler; hatalı bir dosya varsa yeni haberleri geri alır. Yayından sonra arama motorlarına haber verilir.', 'Has the story translated for the English edition and rebuilds the site, rolling back new stories if a file is broken. Search engines are notified once it’s live.') },
 ];
 const data = {
   steps: steps.map(({ role, now }) => ({ role, now })),
@@ -19,8 +19,10 @@ const data = {
     building: T('DERLENİYOR', 'BUILDING'),
     live: T('YAYINDA', 'LIVE'),
     new: T('YENİ', 'NEW'),
-    rejected: T('Kaynakta olmayan bir rakam buldu; haber elendi, yayınlanmayacak.', 'Found a figure that isn’t in the sources; the story is rejected and won’t be published.'),
-    done: T('Haber yayında. Arama motorlarına haber verildi; sıradaki tur başlıyor.', 'The story is live and search engines have been notified. Next round starting.'),
+    cities: [T('İSTANBUL', 'ISTANBUL'), 'NEW YORK', 'SAN FRANCISCO', T('PEKİN', 'BEIJING')],
+    repaired: T('Bir cümle kaynakla uyuşmadı; cümleyi kaynağa göre düzeltti, haber yoluna devam ediyor.', 'One sentence didn’t match the source; fixed it to match, and the story moves on.'),
+    rejected: T('Başlıktaki rakam kaynakta yok; haber elendi, yayınlanmayacak.', 'The figure in the headline isn’t in the sources; the story is rejected.'),
+    done: T('Haber yayında, arama motorlarına haber verildi.', 'The story is live; search engines have been notified.'),
   },
 };
 ---
@@ -30,7 +32,6 @@ const data = {
     <div class="nr-labels" aria-hidden="true"></div>
     <p class="nr-hint" aria-hidden="true">{T('Sürükleyerek çevirin', 'Drag to rotate')}</p>
   </div>
-  <p class="nr-now" aria-hidden="true">&nbsp;</p>
   <ol class="nr-steps">
     {steps.map((s, i) => (
       <li>
@@ -65,17 +66,20 @@ const data = {
   .nr-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
   .nr-stage canvas:active { cursor: grabbing; }
   .nr-labels { position: absolute; inset: 0; pointer-events: none; }
-  .nr-label { position: absolute; left: 0; top: 0; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; background: rgba(255,255,255,.94); color: #141414; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; box-shadow: 0 2px 8px rgba(40,20,0,.14); transition: background .25s, color .25s, scale .25s; will-change: transform; }
+  .nr-label { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center; will-change: transform; }
+  .nr-label-top { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; background: rgba(255,255,255,.94); color: #141414; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; box-shadow: 0 2px 8px rgba(40,20,0,.14); }
   .nr-label-n { width: 20px; height: 20px; border-radius: 10px; background: #141414; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 11.5px; font-weight: 800; }
-  .nr-label.is-on { background: #CF2E13; color: #fff; scale: 1.08; }
+  .nr-say { display: none; }
+  .nr-label.is-on { z-index: 2; }
+  .nr-label.is-on .nr-label-top { background: #CF2E13; color: #fff; }
   .nr-label.is-on .nr-label-n { background: #fff; color: #CF2E13; }
+  .nr-label.is-on .nr-say:not(:empty) { display: block; order: -1; position: relative; margin-bottom: 10px; width: max-content; max-width: 230px; padding: 9px 12px; background: #fff; color: #141414; border-radius: 12px; font-size: 13px; line-height: 1.35; font-weight: 500; text-align: left; box-shadow: 0 4px 14px rgba(40,20,0,.18); animation: nr-pop .25s ease-out; }
+  .nr-label.is-on .nr-say:not(:empty)::after { content: ""; position: absolute; left: 50%; bottom: -7px; width: 14px; height: 14px; background: #fff; transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
+  @keyframes nr-pop { from { opacity: 0; transform: translateY(4px) scale(.96); } to { opacity: 1; transform: none; } }
   .nr-hint { position: absolute; right: 12px; bottom: 10px; margin: 0; font-size: 12px; color: #6B5A48; background: rgba(255,255,255,.8); padding: 3px 10px; border-radius: 999px; transition: opacity .4s; }
   .nr-dragged .nr-hint, .nr:not(.nr-ready) .nr-hint { opacity: 0; }
   @media (pointer: coarse) { .nr-hint { display: none; } }
-  .nr-now { margin: 0; min-height: 1.6em; font-size: var(--fs-base); color: var(--fg); display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
-  .nr-now strong { font-weight: 700; }
-  .nr-now-n { font-family: var(--display); font-weight: 800; font-size: var(--fs-sm); color: var(--accent-text); font-variant-numeric: tabular-nums; }
-  .nr-nogl .nr-stage, .nr-nogl .nr-now { display: none; }
+  .nr-nogl .nr-stage { display: none; }
 
   .nr-steps { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .nr-steps button { all: unset; box-sizing: border-box; width: 100%; height: 100%; display: flex; gap: 10px; padding: 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); cursor: pointer; transition: border-color .25s, background .25s; }
@@ -92,8 +96,9 @@ const data = {
   @media (max-width: 1100px) { .nr-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 760px) {
     .nr-stage { aspect-ratio: 1 / 1; }
-    .nr-label { padding: 3px; font-size: 0; gap: 0; }
-    .nr-label.is-on { padding: 3px 9px 3px 3px; font-size: 12px; gap: 6px; }
+    .nr-label-top { padding: 3px; font-size: 0; gap: 0; }
+    .nr-label.is-on .nr-label-top { padding: 3px 9px 3px 3px; font-size: 12px; gap: 6px; }
+    .nr-label.is-on .nr-say:not(:empty) { max-width: 190px; font-size: 12px; }
     .nr-steps { grid-template-columns: minmax(0, 1fr); }
   }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .nr-stage { background: linear-gradient(180deg, #2A2420 0%, #1E1A18 100%); } }
