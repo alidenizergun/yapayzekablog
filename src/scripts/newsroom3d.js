@@ -189,13 +189,32 @@ export async function initNewsroom(root) {
   }
   // Kitaplık: dergiler ve ciltler (sol duvar, müdür odası)
   {
-    const g = group(world, -W + 0.22, 0, -3.6);
-    box(0.4, 2.2, 1.9, '#8A5A36', g, 0, 1.1, 0);
+    // Çerçeve (arka pano, yanlar, raflar) ayrı parçalar; kitaplar rafların önünde, hiçbir yüzey üst üste binmez
+    const g = group(world, -W + 0.24, 0, -3.6);
+    box(0.04, 2.2, 1.9, '#6E4528', g, -0.17, 1.1, 0);
+    for (const sz of [-0.93, 0.93]) box(0.38, 2.2, 0.04, '#8A5A36', g, 0.02, 1.1, sz);
+    box(0.38, 0.05, 1.9, '#8A5A36', g, 0.02, 2.2, 0);
     const BK = ['#E5452A', '#2F8FD8', '#F6C85F', '#1F9E89', '#8E5BD9', '#F28B66', '#3E4A61', '#E85D9A'];
     for (let r = 0; r < 4; r++) {
-      box(0.36, 0.04, 1.8, '#6E4528', g, 0.02, 0.3 + r * 0.5, 0);
-      let z = -0.82;
-      for (let k = 0; z < 0.8; k++) { const th = 0.07 + ((k * 7 + r * 3) % 5) * 0.025, ht = 0.28 + ((k * 5 + r) % 4) * 0.04; box(0.28, ht, th, BK[(k + r * 3) % BK.length], g, 0.06, 0.32 + r * 0.5 + ht / 2, z + th / 2); z += th + 0.012; }
+      const y0 = 0.3 + r * 0.5;
+      box(0.38, 0.04, 1.82, '#8A5A36', g, 0.02, y0 - 0.02, 0);
+      let z = -0.86;
+      for (let k = 0; ; k++) {
+        if ((k + r) % 6 === 4) {
+          // yatık dergi yığını
+          const n = 4 + ((k + r) % 3);
+          if (z + 0.34 > 0.86) break;
+          for (let m = 0; m < n; m++) box(0.26, 0.022, 0.32, BK[(k + m + r) % BK.length], g, 0.04 + (m % 2) * 0.01, y0 + 0.012 + m * 0.024, z + 0.17);
+          z += 0.36;
+          continue;
+        }
+        const thin = (k + r) % 3 === 0; // ince dergi
+        const th = thin ? 0.03 : 0.07 + ((k * 7 + r * 3) % 4) * 0.022;
+        const ht = thin ? 0.34 : 0.26 + ((k * 5 + r) % 4) * 0.035;
+        if (z + th > 0.86) break;
+        box(0.26, ht, th, BK[(k + r * 3) % BK.length], g, 0.05, y0 + ht / 2 + 0.001, z + th / 2);
+        z += th + 0.015;
+      }
     }
   }
   // Gazete destesi (iple bağlı)
@@ -291,7 +310,7 @@ export async function initNewsroom(root) {
     for (const sx of [-1, 1]) box(0.07, 0.74, 0.72, '#8A5A36', g, sx * (w / 2 - 0.08), 0.37, 0);
     box(w - 0.2, 0.5, 0.04, '#B47A48', g, 0, 0.5, -0.36);
     if (lamp) {
-      const l = group(g, w / 2 - 0.2, 0.82, -0.25);
+      const l = group(g, w / 2 - 0.12, 0.82, -0.02);
       cyl(0.09, 0.1, 0.03, 10, '#2B2F3A', l, 0, 0.015, 0);
       const a1 = box(0.03, 0.4, 0.03, '#2B2F3A', l, 0, 0.2, 0); a1.rotation.z = 0.25;
       const hd = mesh(new THREE.ConeGeometry(0.1, 0.16, 10, 1, true), M('#E5452A', { side: THREE.DoubleSide }), l, -0.12, 0.42, 0.04); hd.rotation.z = 0.9;
@@ -301,12 +320,12 @@ export async function initNewsroom(root) {
   }
 
   function monitor(parent, x, draw) {
-    const g = group(parent, x, 0.82, -0.18);
+    const g = group(parent, x, 0.82, -0.3);
     box(0.24, 0.03, 0.16, '#2B2F3A', g, 0, 0.015, 0);
     box(0.05, 0.3, 0.05, '#2B2F3A', g, 0, 0.17, 0);
     box(0.96, 0.6, 0.05, '#2B2F3A', g, 0, 0.55, 0);
     const s = screen(g, 0.88, 0.52, 0, 0.55, 0.03, draw);
-    box(0.5, 0.025, 0.16, '#E9E4DA', g, 0, 0.012, 0.28);
+    box(0.5, 0.025, 0.16, '#E9E4DA', g, 0, 0.012, 0.44);
     return s;
   }
 
