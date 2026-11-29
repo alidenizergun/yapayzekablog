@@ -295,7 +295,7 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
   <!-- Bölüm çubuğu: her ekranda tek menü; sayfa kaydırılınca üstte kalır, sığmazsa yana kayar -->
   <nav class="catbar" aria-label={T('Ana menü', 'Main menu')} data-catbar>
     <div class="wrap">
-      <a class="catbar-logo" href={L.u('/')} aria-label={T('YZ Gündemi ana sayfa', 'YZ Gündemi home')} tabindex="-1"><span class="wm-badge" aria-hidden="true">YZ</span></a>
+      <a class="catbar-logo" href={L.u('/')} aria-label={T('YZ Gündemi ana sayfa', 'YZ Gündemi home')} tabindex="-1"><span class="wm-badge" aria-hidden="true">YZ</span><span class="wm-beta cb-beta" aria-hidden="true">BETA</span></a>
       {/* Menü: en çok okunan bölümler doğrudan bağlantı (açılır menü yok); tüm bölümler tek "Menü" panelinde, sütunlar hâlinde */}
       <details class={`nav-all${''}`} data-nav-group>
         <summary><svg class="nav-all-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>{T('Menü', 'Menu')}</summary>
