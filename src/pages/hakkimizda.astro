@@ -44,28 +44,6 @@ import { BLOCKED_DOMAINS } from '../lib/blocked-sources.js';
     <section class="about-sec" aria-labelledby="how-h">
       <div class="sechead"><h2 id="how-h">{T('Bir haber nasıl hazırlanır?', 'How a story is made')}</h2></div>
       <NewsroomOffice T={T} />
-      <ol class="steps">
-        <li>
-          <span class="step-n" aria-hidden="true">1</span>
-          <h3>{T('Tarama', 'Scanning')}</h3>
-          <p>{T("Son saatlerdeki gelişmeler haber akışları ve web aramasıyla taranır; sitenin arşivine bakılarak daha önce yazılan konular ayıklanır ve günün gündemi çıkarılır. Türkiye'deki gelişmeler ayrıca aranır.", 'The latest developments are scanned through news feeds and web searches; the site’s archive is checked so topics already covered are set aside, and the day’s agenda is drawn up. Developments in Turkey are searched for separately.')}</p>
-        </li>
-        <li>
-          <span class="step-n" aria-hidden="true">2</span>
-          <h3>{T('Seçme ve yazma', 'Selecting and writing')}</h3>
-          <p>{T('Her konu ayrı ayrı araştırılır: şirketin resmi duyurusu, kurum açıklaması veya makale gibi birincil kaynaklar açılıp okunur. Yalnızca bülten, derleme sitesi veya kişisel blog yazısına dayanan gelişmeler elenir; şirketin kendi duyurusu ya da tanınmış bir haber kuruluşu aranır. Haberler kaynak metin kopyalanmadan, kendi cümlelerimizle Türkçe yazılır ve her habere okura bağlam veren bir "Bu ne anlama geliyor?" notu eklenir.', 'Each topic is researched on its own: primary sources such as the company’s announcement, an official statement or the paper itself are opened and read. Developments that rest only on newsletters, aggregators or personal blogs are dropped in favour of the company’s own announcement or an established news organization. Stories are written in our own words without copying source text, and each one gets a “Why it matters” note that gives the reader context.')}</p>
-        </li>
-        <li>
-          <span class="step-n" aria-hidden="true">3</span>
-          <h3>{T('Kaynak doğrulama', 'Source checks')}</h3>
-          <p>{T('Haberi yazan adımdan bağımsız bir doğrulama adımı, yayından önce kaynak sayfaları okuyup metindeki rakamları, tarihleri ve isimleri bu sayfalarla karşılaştırır; kaynakla uyuşmayan bilgi içeren ya da güncel olmayan haber yayınlanmaz. Ayrıca haberdeki her kaynak adresi araştırma sırasında gerçekten görülen adreslerle karşılaştırılır.', 'A check that runs independently of the writing step reads the source pages before publication and compares every figure, date and name in the story with them. A story with anything that doesn’t match the sources, or about a development that isn’t recent, isn’t published. Every source link is also checked against the pages actually seen during research.')}</p>
-        </li>
-        <li>
-          <span class="step-n" aria-hidden="true">4</span>
-          <h3>{T('Yayın', 'Publishing')}</h3>
-          <p>{T('Site yeniden derlenir; hatalı bir haber dosyası varsa yeni haberler geri alınır ve site bozulmaz. Habere uygun logo veya fotoğraf seçilir.', 'The site is rebuilt; if a story file is broken, the new stories are rolled back so the site stays up. A fitting logo or photo is chosen for each story.')}</p>
-        </li>
-      </ol>
     </section>
 
     <section class="about-sec" id="ilkeler" aria-labelledby="rules-h">

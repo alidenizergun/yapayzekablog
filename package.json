@@ -18,7 +18,8 @@
   "dependencies": {
     "@anthropic-ai/sdk": "1.8.0",
     "@astrojs/sitemap": "3.7.4",
-    "astro": "7.4.11"
+    "astro": "7.4.11",
+    "three": "0.186.1"
   },
   "devDependencies": {
     "pagefind": "1.6.0",
