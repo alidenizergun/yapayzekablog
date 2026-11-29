@@ -1,14 +1,28 @@
 ---
+// İş kollarında yapay zeka (/sektor/): Rehber ve Araçlar sayfalarıyla aynı düzen. Üstte iş kolu seçici, ardından her
+// iş kolu için bir bölüm: öne çıkan rehberler (kart), o alanda kullanılan araçlar (logolu) ve ilgili son haber.
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { url } from '../../lib/news.js';
+import { url, getNews, newsUrl } from '../../lib/news.js';
 import { SECTORS } from '../../lib/sectors.js';
-import { i18n, locGuide } from '../../i18n/index.js';
+import { toolBySlug } from '../../lib/tools.js';
+import { toolLogo } from '../../lib/tool-logos.js';
+import { i18n, locGuide, locNewsList, LEVEL_EN } from '../../i18n/index.js';
 const L = await i18n(Astro);
 const { lang, T } = L;
 const EN = lang === 'en';
 const guides = (await getCollection('rehberler', (g) => !g.data.draft && g.data.sector)).map((g) => locGuide(g, lang, L.m)).filter(Boolean);
-const sectors = SECTORS.map((s) => { const order = new Map(s.topics.map((t, i) => [t.slug, i])); return { ...s, items: guides.filter((g) => g.data.sector === s.slug).sort((a, b) => (order.get(a.id) ?? 99) - (order.get(b.id) ?? 99)) }; }).filter((s) => s.items.length);
+const news = locNewsList(await getNews(), lang, L.m);
+const fmtDate = (d) => new Intl.DateTimeFormat(L.locale, { day: 'numeric', month: 'long', timeZone: 'Europe/Istanbul' }).format(d);
+const sectors = SECTORS.map((s) => {
+  const order = new Map(s.topics.map((t, i) => [t.slug, i]));
+  const items = guides.filter((g) => g.data.sector === s.slug).sort((a, b) => (order.get(a.id) ?? 99) - (order.get(b.id) ?? 99));
+  const tools = (s.tools || []).map(toolBySlug).filter(Boolean).map((t) => ({ ...t, logo: toolLogo(t.slug) }));
+  const latest = news.find((n) => s.newsRe.test(`${n.data.title} ${n.data.spot} ${(n.data.tags || []).join(' ')}`));
+  return { ...s, items, tools, latest };
+}).filter((s) => s.items.length);
+const total = sectors.reduce((a, s) => a + s.items.length, 0);
+const lvl = (g) => (g.data.level === 'Orta' ? 'orta' : g.data.level === 'İleri' ? 'ileri' : 'bas');
 const pageUrl = new URL(url('/sektor/'), Astro.site).href;
 const jsonLd = {
   '@type': 'CollectionPage', name: T('İş kollarında yapay zeka', 'AI by industry'), url: pageUrl, inLanguage: L.locale,
@@ -18,19 +32,101 @@ const jsonLd = {
 <Base title={T('İş kollarında yapay zeka: hukuk, pazarlama, sağlık, finans ve daha fazlası', 'AI by industry: law, marketing, healthcare, finance and more')}
   description={T('Hukuk, pazarlama, sağlık, finans, eğitim, e-ticaret, insan kaynakları ve sanayide yapay zeka: her iş kolu için kaynaklı rehberler, ilgili araçlar ve son haberler.', 'AI in law, marketing, healthcare, finance, education, e-commerce, HR and manufacturing: sourced guides, relevant tools and the latest news for each industry.')}
   jsonLd={jsonLd} breadcrumbs={[{ name: 'Ana sayfa', path: '/' }, { name: T('Sektörler', 'Industries'), path: '/sektor/' }]}>
-  <section class="glossary guides sectors">
-    <span class="cat">{T('Sektörler', 'Industries')}</span>
-    <h1 class="page-h">{T('Sektörlerde yapay zeka', 'AI by industry')}</h1>
-    <p class="spot">{T('Yapay zeka her sektörde farklı işler görüyor, farklı kurallara tabi. Her iş kolu için pratik kullanım yollarını, riskleri ve düzenlemeleri kaynaklarıyla anlatan rehberler hazırladık.', 'AI does different jobs in each industry and is subject to different rules. For each industry we have prepared sourced guides on practical uses, risks and regulation.')}</p>
-    <ul class="sector-grid">
-      {sectors.map((s) => (
-        <li class="sector-card">
-          <h2><a href={url(`/sektor/${s.slug}/`)}>{EN ? s.en.title : s.title}</a></h2>
-          <p>{EN ? s.intro.en : s.intro.tr}</p>
-          <ul>{s.items.slice(0, 5).map((g) => <li><a href={url(`/rehber/${g.id}/`)}>{g.data.title}</a></li>)}</ul>
-          {s.items.length > 5 && <a class="more-link" href={url(`/sektor/${s.slug}/`)}>{T(`Tüm ${s.items.length} rehber`, `All ${s.items.length} guides`)}</a>}
-        </li>
-      ))}
-    </ul>
-  </section>
+  <div class="sek-hub">
+    <header class="hub-head">
+      <span class="cat">{T('Öğren', 'Learn')}</span>
+      <h1 class="page-h">{T('Sektörlerde yapay zeka', 'AI by industry')}</h1>
+      <p class="spot">{T('Yapay zeka her iş kolunda farklı işler görüyor ve farklı kurallara tabi. Her sektör için pratik kullanım yollarını, riskleri ve düzenlemeleri kaynaklarıyla anlatan rehberler.', 'AI does different jobs in each industry and is subject to different rules. For each one: sourced guides on practical uses, risks and regulation.')}</p>
+      <p class="hub-meta"><span><strong>{sectors.length}</strong> {T('iş kolu', 'industries')}</span><span><strong>{total}</strong> {T('rehber', 'guides')}</span></p>
+    </header>
+
+    <nav class="sek-jump" aria-label={T('İş kolları', 'Industries')}>
+      <ul>
+        {sectors.map((s) => (
+          <li><a href={`#${s.slug}`}><span class="sek-jump-n">{EN ? s.en.name : s.name}</span><span class="meta">{s.items.length}</span></a></li>
+        ))}
+      </ul>
+    </nav>
+
+    {sectors.map((s) => (
+      <section class="sek" id={s.slug} aria-labelledby={`sek-${s.slug}`}>
+        <div class="sek-head">
+          <h2 id={`sek-${s.slug}`} class="tx-gh">{EN ? s.en.title : s.title}<span class="meta">{T(`${s.items.length} rehber`, `${s.items.length} guides`)}</span></h2>
+        </div>
+        <p class="sek-intro">{EN ? s.intro.en : s.intro.tr}</p>
+        <div class="sek-body">
+          <ul class="guide-cards sek-guides">
+            {s.items.slice(0, 4).map((g) => (
+              <li class="guide-card">
+                <a href={url(`/rehber/${g.id}/`)}>
+                  <span class={`lvl lvl-${lvl(g)}`}>{EN ? LEVEL_EN[g.data.level] ?? g.data.level : g.data.level}</span>
+                  <h3>{g.data.title}</h3>
+                  <p>{g.data.description}</p>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <aside class="sek-side" aria-label={T(`${s.name}: araçlar ve haber`, `${s.en.name}: tools and news`)}>
+            {s.tools.length > 0 && (
+              <div class="sek-box">
+                <h3>{T('Bu alanda kullanılan araçlar', 'Tools used in this field')}</h3>
+                <ul class="sek-tools">
+                  {s.tools.map((t) => (
+                    <li><a href={url(`/arac/${t.slug}/`)}>
+                      {t.logo ? <img src={url(t.logo)} alt="" width="28" height="28" loading="lazy" /> : <span class="sek-tool-ini" aria-hidden="true">{t.name.slice(0, 1)}</span>}
+                      <span>{t.name}</span>
+                    </a></li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {s.latest && (
+              <div class="sek-box">
+                <h3>{T('Son haber', 'Latest news')}</h3>
+                <a class="sek-news" href={newsUrl(s.latest)}>{s.latest.data.title}</a>
+                <span class="meta">{fmtDate(s.latest.data.date)}</span>
+              </div>
+            )}
+            <a class="sek-all" href={url(`/sektor/${s.slug}/`)}>{T(`${EN ? s.en.name : s.name}: tüm ${s.items.length} rehber`, `${s.en.name}: all ${s.items.length} guides`)}</a>
+          </aside>
+        </div>
+      </section>
+    ))}
+  </div>
 </Base>
+
+<style>
+  .sek-hub { display: flex; flex-direction: column; gap: 44px; padding-top: 8px; }
+  .sek-jump ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .sek-jump a { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 52px; padding: 0 16px; border: 1px solid var(--line); border-radius: 8px; font-weight: 600; }
+  .sek-jump a:hover { border-color: var(--fg); color: var(--accent-text); }
+  .sek-jump .meta { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .sek { display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 72px; }
+  .sek-intro { margin: 0; max-width: 75ch; color: var(--muted); line-height: var(--lh-body); }
+  .sek-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start; }
+  .sek-guides { margin: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sek-side { display: flex; flex-direction: column; gap: 12px; }
+  .sek-box { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px; border-radius: 10px; background: var(--soft); }
+  .sek-box h3 { margin: 0; font-family: var(--body); font-size: var(--fs-sm); font-weight: 700; color: var(--muted); }
+  .sek-tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .sek-tools a { display: flex; align-items: center; gap: 8px; min-height: 36px; font-weight: 600; font-size: var(--fs-sm); }
+  .sek-tools a:hover span:last-child { color: var(--accent-text); }
+  .sek-tools img, .sek-tool-ini { width: 28px; height: 28px; flex: 0 0 28px; border-radius: 7px; background: #fff; box-shadow: 0 0 0 1px var(--line); }
+  .sek-tool-ini { display: inline-flex; align-items: center; justify-content: center; font-weight: 800; color: var(--fg); background: var(--bg); }
+  .sek-news { font-weight: 700; line-height: var(--lh-snug); }
+  .sek-news:hover { color: var(--accent-text); }
+  .sek-box .meta { font-size: var(--fs-xs); color: var(--muted); }
+  .sek-all { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--fg); font-weight: 600; justify-content: center; }
+  .sek-all:hover { background: var(--fg); color: var(--bg); }
+  @media (max-width: 1100px) {
+    .sek-jump ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sek-body { grid-template-columns: minmax(0, 1fr); }
+    .sek-side { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+    .sek-all { grid-column: 1 / -1; }
+  }
+  @media (max-width: 760px) {
+    .sek-hub { gap: 36px; }
+    .sek-guides { grid-template-columns: minmax(0, 1fr); }
+    .sek-side { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
