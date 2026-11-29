@@ -34,6 +34,13 @@ photo:
   author: "Austin Distel"
   authorUrl: "https://unsplash.com/@austindistel"
   link: "https://unsplash.com/photos/person-holding-black-iphone-displaying-stock-exchange-nGc5RT2HmF0"
+photo2:
+  id: "bJb75YQRl98"
+  url: "https://images.unsplash.com/photo-1672617195300-a7158db4ab91?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8NXx8c3RvY2slMjBleGNoYW5nZSUyMHRyYWRpbmclMjBzY3JlZW58ZW58MXwwfHx8MTc5NTk4NDU0OXww&ixlib=rb-4.1.0"
+  alt: "a close up of a computer screen with candles in the background"
+  author: "Dimitri Karastelev"
+  authorUrl: "https://unsplash.com/@dkfra19"
+  link: "https://unsplash.com/photos/a-close-up-of-a-computer-screen-with-candles-in-the-background-bJb75YQRl98"
 sources:
   - title: "Anthropic begins trading on Nasdaq in record-breaking IPO"
     url: "https://foxbusiness.com/markets/anthropic-begins-trading-nasdaq-record-breaking-ipo"

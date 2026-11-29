@@ -558,5 +558,21 @@
     "importance": 55,
     "featured": false,
     "date": "2026-11-29T19:32:48+03:00"
+  },
+  {
+    "slug": "nvidia-cip-vermeden-once-bulut-sirketlerinden-musteri-listesi-istiyor",
+    "title": "Nvidia, çip vermeden önce bulut şirketlerinden müşteri listesi istiyor",
+    "text": "The Information'a göre Nvidia, çip tahsis etmeden önce bulut sağlayıcılarından müşteri listesi ve kapasite ihtiyacı istiyor. Veri merkezi gecikirse çipler geri alınabiliyor. #Nvidia",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-11-29T23:34:51+03:00"
+  },
+  {
+    "slug": "21-kriptografi-uzmani-yapay-zeka-sifre-kirma-soylentileri-icin",
+    "title": "21 kriptografi uzmanı, yapay zeka şifre kırma söylentileri için inceleme grubu kurdu",
+    "text": "21 kriptografi uzmanı, yapay zekanın şifrelemeyi kırdığına dair söylentiler üzerine Cryptography Incident Review Group adlı bağımsız bir inceleme grubu kurdu. İddialar doğrulanmış değil.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-11-29T23:33:51+03:00"
   }
 ]

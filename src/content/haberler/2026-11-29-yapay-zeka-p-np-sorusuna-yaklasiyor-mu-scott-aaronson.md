@@ -22,6 +22,13 @@ keyPoints:
   - "Anthropic ve OpenAI, 23 Kasım'da VP ≠ VNP için ayrı kanıtlar yayımladı."
   - "Aaronson, laboratuvarların şifrelemeyle ilgili yayımlanmamış sonuçlar tuttuğunu öne sürdü; ayrıntı vermedi."
 whatsNext: "VP ≠ VNP ve üstel zaman hipotezine ilişkin kanıtlar, bağımsız uzmanların incelemesini bekliyor."
+photo2:
+  id: "5mZ_M06Fc9g"
+  url: "https://images.unsplash.com/photo-1453733190371-0a9bedd82893?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8M3x8Y2hhbGtib2FyZCUyMG1hdGhlbWF0aWNhbCUyMGVxdWF0aW9uc3xlbnwxfDB8fHwxNzk1OTg0NTMyfDA&ixlib=rb-4.1.0"
+  alt: "written equations on brown wooden board"
+  author: "Roman Mager"
+  authorUrl: "https://unsplash.com/@roman_lazygeek"
+  link: "https://unsplash.com/photos/written-equations-on-brown-wooden-board-5mZ_M06Fc9g"
 sources:
   - title: "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT"
     url: "https://scottaaronson.blog/?p=10379"

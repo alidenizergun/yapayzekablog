@@ -24,6 +24,13 @@ photo:
   author: "Ahmet Demiroğlu"
   authorUrl: "https://unsplash.com/@ahmetdemiroglu"
   link: "https://unsplash.com/photos/red-flag-on-pole-during-daytime-EB-FA7xzwps"
+photo2:
+  id: "_O0_XyRk-zA"
+  url: "https://images.unsplash.com/photo-1634744230605-5f60794100e3?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8aXN0YW5idWwlMjBnb3Zlcm5tZW50JTIwYnVpbGRpbmclMjBmbGFnfGVufDF8MHx8fDE3OTU5ODQ1NDZ8MA&ixlib=rb-4.1.0"
+  alt: "a turkey flag flying in front of a building"
+  author: "Imad Alassiry"
+  authorUrl: "https://unsplash.com/@imadalassiry"
+  link: "https://unsplash.com/photos/a-turkey-flag-flying-in-front-of-a-building-_O0_XyRk-zA"
 sources:
   - title: "Yapay zekaya 10 milyar dolar yatırım"
     url: "https://www.posta.com.tr/ekonomi/yapay-zekaya-10-milyar-dolar-yatirim-3062074"

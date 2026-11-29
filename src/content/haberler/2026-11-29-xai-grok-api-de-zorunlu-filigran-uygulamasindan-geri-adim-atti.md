@@ -21,6 +21,13 @@ photo:
   author: "Fabian Kleiser"
   authorUrl: "https://unsplash.com/@fabiankleiser"
   link: "https://unsplash.com/photos/european-union-flag-reflected-on-modern-building-glass-PvjMWiOOCkw"
+photo2:
+  id: "0NRkVddA2fw"
+  url: "https://images.unsplash.com/photo-1594810205183-18a8b0ce6c13?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8ZXVyb3BlYW4lMjB1bmlvbiUyMGZsYWclMjBidWlsZGluZ3xlbnwxfDB8fHwxNzk1OTg0NTM0fDA&ixlib=rb-4.1.0"
+  alt: "row of european union flags"
+  author: "Guillaume Périgois"
+  authorUrl: "https://unsplash.com/@guillaumeperigois"
+  link: "https://unsplash.com/photos/row-of-european-union-flags-0NRkVddA2fw"
 sources:
   - title: "xAI Reverses Grok API Watermarking to Opt-In Days After Mandatory Default Activation"
     url: "https://thenewstack.io/grok-api-watermarking-default/?p=22843231"
