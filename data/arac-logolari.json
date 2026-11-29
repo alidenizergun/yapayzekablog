@@ -3,9 +3,25 @@
     "from": "https://firefly.adobe.com/releases/2655eae6e3ac7b1605eeefc5032eccd308238abf/assets/fi_touch_icon_180-BmBtoxt-.png",
     "fetched": "2026-11-21"
   },
+  "adobe-podcast": {
+    "from": "https://podcast.adobe.com/adobe-podcast-favicon.svg",
+    "fetched": "2026-11-29"
+  },
+  "base44": {
+    "from": "https://media.base44.com/images/public/marketing-site-assets/branded/favicon-branded-v2.png",
+    "fetched": "2026-11-29"
+  },
+  "beautiful-ai": {
+    "from": "https://cdn.prod.website-files.com/59deb588800ae30001ec19c9/691b4ae4a724e6c686bfb035_BAI%20symbol%3Dfull%20color%20black.png",
+    "fetched": "2026-11-29"
+  },
   "bolt": {
     "from": "https://bolt.new/static/apple-touch-icon.png",
     "fetched": "2026-11-21"
+  },
+  "bubble": {
+    "from": "https://meta-q.cdn.bubble.io/cdn-cgi/image/f=auto,w=192,fit=contain,dpr=1/f1534423790492x745180500205606300/icon_512x512%402x.png",
+    "fetched": "2026-11-29"
   },
   "canva": {
     "from": "https://www.google.com/s2/favicons?domain=www.canva.com&sz=128",
@@ -23,6 +39,10 @@
     "from": "https://chatgpt.com/cdn/assets/favicon-180x180.9e0103ce69.png",
     "fetched": "2026-11-21"
   },
+  "chatgpt-atlas": {
+    "from": "https://chatgpt.com/cdn/assets/favicon-180x180.9e0103ce69.png",
+    "fetched": "2026-11-29"
+  },
   "claude": {
     "from": "https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c129d018a-0ZbJsTbu.png",
     "fetched": "2026-11-21"
@@ -31,6 +51,10 @@
     "from": "https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c129d018a-0ZbJsTbu.png",
     "fetched": "2026-11-21"
   },
+  "cline": {
+    "from": "https://cline.bot/assets/branding/favicons/apple-touch-icon.png",
+    "fetched": "2026-11-29"
+  },
   "codex": {
     "from": "https://chatgpt.com/cdn/assets/favicon-180x180.9e0103ce69.png",
     "fetched": "2026-11-21"
@@ -38,6 +62,10 @@
   "comet": {
     "from": "https://www.perplexity.ai/apple-touch-icon.png",
     "fetched": "2026-11-21"
+  },
+  "consensus": {
+    "from": "https://consensus.app/images/icon-384.png",
+    "fetched": "2026-11-29"
   },
   "cursor": {
     "from": "https://cursor.com/marketing-static/apple-touch-icon-light.png",
@@ -51,6 +79,10 @@
     "from": "https://www.google.com/s2/favicons?domain=chat.deepseek.com&sz=128",
     "fetched": "2026-11-21"
   },
+  "descript": {
+    "from": "https://static-cdn.descript.com/web/icons/apple-touch-icon.png",
+    "fetched": "2026-11-29"
+  },
   "dia": {
     "from": "https://www.diabrowser.com/apple-touch-icon.png",
     "fetched": "2026-11-21"
@@ -59,6 +91,10 @@
     "from": "https://elevenlabs.io/apple-icon.png?6592732ab34b1d42",
     "fetched": "2026-11-21"
   },
+  "elicit": {
+    "from": "https://framerusercontent.com/images/GWXKVhGBLC34aTLlmLIMsRVb4.png",
+    "fetched": "2026-11-29"
+  },
   "fathom": {
     "from": "https://cdn.prod.website-files.com/6899da9beccbdbe92be49b5d/6a4282cf896cae98018bfa8c_fathom_favicon.png",
     "fetched": "2026-11-21"
@@ -66,6 +102,18 @@
   "fireflies": {
     "from": "https://fireflies.ai/apple-icon.png?apple-icon.0zim7nfg3coaw.png",
     "fetched": "2026-11-21"
+  },
+  "flux": {
+    "from": "https://bfl.ai/apple-icon.png?f3e2842f59013de0",
+    "fetched": "2026-11-29"
+  },
+  "framer": {
+    "from": "https://framerusercontent.com/images/aXvo6HfUhqvR7oFjFL8b4AcyGfg.png",
+    "fetched": "2026-11-29"
+  },
+  "freepik": {
+    "from": "https://www.google.com/s2/favicons?domain=freepik.com&sz=256",
+    "fetched": "2026-11-29"
   },
   "gamma": {
     "from": "https://www.google.com/s2/favicons?domain=gamma.app&sz=128",
@@ -82,6 +130,10 @@
   "github-copilot": {
     "from": "https://github.githubassets.com/favicons/favicon.svg",
     "fetched": "2026-11-21"
+  },
+  "glide": {
+    "from": "https://www.glideapps.com/favicon.ico?favicon.050ouc-gi496w.ico",
+    "fetched": "2026-11-29"
   },
   "google-flow": {
     "from": "https://www.gstatic.com/aitestkitchen/website/flow/favicon/flow_icon_512.png",
@@ -115,9 +167,29 @@
     "from": "https://www.google.com/s2/favicons?domain=www.heygen.com&sz=128",
     "fetched": "2026-11-21"
   },
+  "higgsfield": {
+    "from": "https://higgsfield.ai/apple-icon.png",
+    "fetched": "2026-11-29"
+  },
   "ideogram": {
     "from": "https://ideogram.ai/favicon.png?v=new-brand-20261020",
     "fetched": "2026-11-21"
+  },
+  "jasper": {
+    "from": "https://cdn.prod.website-files.com/6807ee8d73c233fb82842313/681e121f9445a06741087852_Webclip.png",
+    "fetched": "2026-11-29"
+  },
+  "jetbrains-ai": {
+    "from": "https://www.jetbrains.com/apple-touch-icon.png?r=1234",
+    "fetched": "2026-11-29"
+  },
+  "jules": {
+    "from": "https://jules.google/favicon.svg",
+    "fetched": "2026-11-29"
+  },
+  "julius": {
+    "from": "https://www.google.com/s2/favicons?domain=julius.ai&sz=256",
+    "fetched": "2026-11-29"
   },
   "kickresume": {
     "from": "https://www.kickresume.com/static/img/favicon/apple-icon-180x180.png",
@@ -127,17 +199,37 @@
     "from": "https://www.kimi.com/pwa-192.png",
     "fetched": "2026-11-21"
   },
+  "kiro": {
+    "from": "https://kiro.dev/apple-icon.png?4cefa8c54a20b098",
+    "fetched": "2026-11-29"
+  },
   "kling": {
     "from": "https://s16-kling.klingai.com/kos/s101/nlav112918/kling-homepage-aio/logo-180x180.png",
     "fetched": "2026-11-21"
+  },
+  "krea": {
+    "from": "https://www.krea.ai/favicon/favicon-192.png",
+    "fetched": "2026-11-29"
+  },
+  "krisp": {
+    "from": "https://krisp.ai/wp-content/uploads/2023/12/cropped-favicon-1-180x180.png",
+    "fetched": "2026-11-29"
   },
   "le-chat": {
     "from": "https://www.google.com/s2/favicons?domain=chat.mistral.ai&sz=128",
     "fetched": "2026-11-21"
   },
+  "leonardo-ai": {
+    "from": "https://www.google.com/s2/favicons?domain=leonardo.ai&sz=256",
+    "fetched": "2026-11-29"
+  },
   "lovable": {
     "from": "https://www.google.com/s2/favicons?domain=lovable.dev&sz=128",
     "fetched": "2026-11-21"
+  },
+  "luma": {
+    "from": "https://www.google.com/s2/favicons?domain=lumalabs.ai&sz=256",
+    "fetched": "2026-11-29"
   },
   "manus": {
     "from": "https://manus.im/apple-icon.png?apple-icon.153es_5lvwth1.png",
@@ -151,9 +243,29 @@
     "from": "https://www.google.com/s2/favicons?domain=copilot.microsoft.com&sz=128",
     "fetched": "2026-11-21"
   },
+  "microsoft-designer": {
+    "from": "https://res.public.onecdn.static.microsoft/designer/client/prod/static/media/designer-logo-192.png",
+    "fetched": "2026-11-29"
+  },
   "midjourney": {
     "from": "https://www.google.com/s2/favicons?domain=www.midjourney.com&sz=128",
     "fetched": "2026-11-21"
+  },
+  "motion": {
+    "from": "https://www.usemotion.com/favicon.svg",
+    "fetched": "2026-11-29"
+  },
+  "murf": {
+    "from": "https://cdn.prod.website-files.com/66b3765153a8a0c399c70981/67065c22d34646f3bb23b232_android-chrome-256x256.png",
+    "fetched": "2026-11-29"
+  },
+  "n8n": {
+    "from": "https://n8n.io/apple-touch-icon.png",
+    "fetched": "2026-11-29"
+  },
+  "napkin": {
+    "from": "https://www.napkin.ai/apple-touch-icon.png",
+    "fetched": "2026-11-29"
   },
   "notebooklm": {
     "from": "https://www.gstatic.com/tailwind/_/static/branding/v6/light_mode/favicon/apple-touch-icon.png",
@@ -163,6 +275,14 @@
     "from": "https://www.notion.com/front-static/logo-ios.png",
     "fetched": "2026-11-21"
   },
+  "opera-neon": {
+    "from": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/neon/images/favicon/apple-touch-icon-180x180.943a8669f7ea.png",
+    "fetched": "2026-11-29"
+  },
+  "opusclip": {
+    "from": "https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/6435197bfb1d6e486e04c37b_webclip.png",
+    "fetched": "2026-11-29"
+  },
   "otter": {
     "from": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e943a80919a98b5e9bf69_apple-icon.png",
     "fetched": "2026-11-21"
@@ -171,13 +291,41 @@
     "from": "https://www.perplexity.ai/apple-touch-icon.png",
     "fetched": "2026-11-21"
   },
+  "photoroom": {
+    "from": "https://www.photoroom.com/favicons/apple-touch-icon.png",
+    "fetched": "2026-11-29"
+  },
+  "pi": {
+    "from": "https://www.google.com/s2/favicons?domain=pi.ai&sz=256",
+    "fetched": "2026-11-29"
+  },
+  "pika": {
+    "from": "https://pika.art/apple-icon.png?apple-icon.1pc-f1mhs57mu.png",
+    "fetched": "2026-11-29"
+  },
   "pixverse": {
     "from": "https://www.google.com/s2/favicons?domain=app.pixverse.ai&sz=128",
     "fetched": "2026-11-21"
   },
+  "poe": {
+    "from": "https://psc2.cf2.poecdn.net/assets/apple-touch-icon.png",
+    "fetched": "2026-11-29"
+  },
+  "quillbot": {
+    "from": "https://www.google.com/s2/favicons?domain=quillbot.com&sz=256",
+    "fetched": "2026-11-29"
+  },
   "qwen": {
     "from": "https://www.google.com/s2/favicons?domain=chat.qwen.ai&sz=128",
     "fetched": "2026-11-21"
+  },
+  "recraft": {
+    "from": "https://www.recraft.ai/apps/apple-icon.png",
+    "fetched": "2026-11-29"
+  },
+  "remove-bg": {
+    "from": "https://www.remove.bg/apple-touch-icon.png?v=fc0bfce6e1310f1539afec9729716721",
+    "fetched": "2026-11-29"
   },
   "replit": {
     "from": "https://replit.com/public/icons/favicon-prompt-192-rebrand.png",
@@ -187,16 +335,68 @@
     "from": "https://runway.com/icon.png?icon.35ps9bmugbe1e.png",
     "fetched": "2026-11-21"
   },
+  "scispace": {
+    "from": "https://www.google.com/s2/favicons?domain=scispace.com&sz=256",
+    "fetched": "2026-11-29"
+  },
+  "scite": {
+    "from": "https://www.google.com/s2/favicons?domain=scite.ai&sz=256",
+    "fetched": "2026-11-29"
+  },
+  "sora": {
+    "from": "https://www.google.com/s2/favicons?domain=sora.com&sz=256",
+    "fetched": "2026-11-29"
+  },
+  "speechify": {
+    "from": "https://speechify.com/apple-icon.png?apple-icon.0ek7crgmoxfjk.png",
+    "fetched": "2026-11-29"
+  },
   "suno": {
     "from": "https://cdn-o.suno.com/apple-touch-icon.png",
     "fetched": "2026-11-21"
+  },
+  "superhuman": {
+    "from": "https://superhumanstatic.com/super-funnel/main/public/images/v4/favicons/superhuman-apple-touch-icon.png",
+    "fetched": "2026-11-29"
   },
   "synthesia": {
     "from": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6618fd69d436784c0bba5e9e_webclip.png",
     "fetched": "2026-11-21"
   },
+  "tabnine": {
+    "from": "https://www.google.com/s2/favicons?domain=tabnine.com&sz=256",
+    "fetched": "2026-11-29"
+  },
+  "udio": {
+    "from": "https://www.google.com/s2/favicons?domain=udio.com&sz=256",
+    "fetched": "2026-11-29"
+  },
   "v0": {
     "from": "https://v0.app/assets/apple-icon.png",
     "fetched": "2026-11-21"
+  },
+  "veed": {
+    "from": "https://www.google.com/s2/favicons?domain=veed.io&sz=256",
+    "fetched": "2026-11-29"
+  },
+  "windsurf": {
+    "from": "https://devin.ai/apple-icon.png",
+    "fetched": "2026-11-29"
+  },
+  "wordtune": {
+    "from": "https://cdn.prod.website-files.com/5f7e0f9d75fee6f6f546df46/6672cdfc1b7a70cf85686651_256x256.png",
+    "fetched": "2026-11-29"
+  },
+  "z-ai": {
+    "from": "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    "fetched": "2026-11-29"
+  },
+  "zapier": {
+    "from": "https://www.google.com/s2/favicons?domain=zapier.com&sz=256",
+    "fetched": "2026-11-29"
+  },
+  "zed": {
+    "from": "https://zed.dev/favicon_black_64.png",
+    "fetched": "2026-11-29"
   }
 }
