@@ -1,8 +1,9 @@
-# Haber güncellemesi. Turları cron-job.org başlatır (00:00, 06:00, 12:00, 18:00 İstanbul):
-#   00:00 gövde: {"ref":"main"} · 06:00, 12:00, 18:00 gövde: {"ref":"main","inputs":{"mode":"ogle"}}
+# Haber güncellemesi. Tur SAATLİK: GitHub'ın kendi zamanlayıcısı her saat :07'de başlatır.
+#   cron-job.org'un 00/06/12/18 turları da duruyor; 20 dakikalık aralık koruması ikisinin üst üste
+#   binmesini engeller (yakın gelen ikinci tur atlanır).
 # Yöntem: VARSAYILAN claudecode (Claude aboneliği) — araştırma ve yazım abonelik limitinden, API'den değil.
-#   Dört turun dördü de tam tur ve hedef 5 haber (ara tur/ogle kipi abonelik yönteminde yok sayılır).
-#   Bir turda 5 haber çıkmazsa aynı tur içinde ikinci bir deneme yapılır (en fazla 2 Claude Code çağrısı/tur).
+#   Her turun hedefi 2 haber; akışlarda yeni başlık yoksa ajan hiç çağrılmaz, tur bedava biter.
+#   Tur hiç haber çıkaramazsa aynı tur içinde bir kez daha denenir (en fazla 2 Claude Code çağrısı/tur).
 #   Claude Code adımı çalışmazsa (abonelik limiti doldu) tur BOŞ BİTER; API'ye düşmez. Kullanıcı istemedikçe
 #   API ile tur yapılmaz. Gerekirse repo değişkeni CC_FALLBACK = true ile yedek açılır, ya da elle
 #   workflow_dispatch > engine (klasik/ajan) seçilir.
@@ -11,6 +12,9 @@
 name: Haber güncellemesi
 
 on:
+  # Saatlik tur. GitHub zamanlanmış işleri yoğunlukta birkaç dakika geciktirebilir; haber için sorun değil.
+  schedule:
+    - cron: '7 * * * *'
   workflow_dispatch:
     inputs:
       max_articles:
@@ -80,13 +84,13 @@ jobs:
       - run: npm ci
 
       # Yöntem: claudecode (Claude aboneliği, varsayılan) · klasik (API) · ajan (API, haber masası)
-      # Abonelik yönteminde CC_HOURS saatlerindeki turlar çalışır; dört turun dördü de açık (00, 06, 12, 18 İstanbul)
+      # Abonelik yönteminde CC_HOURS saatlerindeki turlar çalışır; '*' = her saat (saatlik tur)
       - name: Yöntem ve tur saati
         id: gate
         env:
           ENGINE: ${{ inputs.engine || vars.NEWS_ENGINE || 'claudecode' }}
           ENGINE_INPUT: ${{ inputs.engine }}
-          CC_HOURS: ${{ vars.CC_HOURS || '00,06,12,18' }}
+          CC_HOURS: ${{ vars.CC_HOURS || '*' }}
           FORCE: ${{ inputs.force }}
         run: |
           echo "engine=$ENGINE" >> "$GITHUB_OUTPUT"
@@ -95,7 +99,7 @@ jobs:
             echo "::warning::Bu tur '$ENGINE' yöntemiyle (API) çalışıyor. Abonelik için repo değişkeni NEWS_ENGINE'i silin ya da claudecode yapın."
           fi
           h=$(TZ=Europe/Istanbul date +%H)
-          if [ "$ENGINE" = claudecode ] && [ "$FORCE" != true ] && ! echo ",$CC_HOURS," | grep -q ",$h,"; then
+          if [ "$ENGINE" = claudecode ] && [ "$FORCE" != true ] && [ "$CC_HOURS" != '*' ] && ! echo ",$CC_HOURS," | grep -q ",$h,"; then
             echo "run=false" >> "$GITHUB_OUTPUT"
             echo "Abonelik yöntemi: saat $h tur saati değil ($CC_HOURS); bu tur atlandı." | tee -a "$GITHUB_STEP_SUMMARY"
           else
@@ -114,14 +118,14 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_MODEL: ${{ vars.NEWS_MODEL }}
           NEWS_MODE: ${{ steps.gate.outputs.engine != 'claudecode' && inputs.mode == 'ogle' && 'ogle' || '' }}
-          MAX_ARTICLES: ${{ steps.gate.outputs.engine == 'claudecode' && (vars.CC_MAX_ARTICLES || '5') || inputs.mode == 'ogle' && (vars.MIDDAY_ARTICLES || '3') || inputs.max_articles || vars.MAX_ARTICLES || '10' }}
-          LOOKBACK_HOURS: ${{ inputs.lookback_hours || steps.gate.outputs.engine == 'claudecode' && (vars.CC_LOOKBACK_HOURS || '14') || inputs.mode == 'ogle' && '8' || vars.LOOKBACK_HOURS || '26' }}
+          MAX_ARTICLES: ${{ steps.gate.outputs.engine == 'claudecode' && (vars.CC_MAX_ARTICLES || '2') || inputs.mode == 'ogle' && (vars.MIDDAY_ARTICLES || '3') || inputs.max_articles || vars.MAX_ARTICLES || '10' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || steps.gate.outputs.engine == 'claudecode' && (vars.CC_LOOKBACK_HOURS || '8') || inputs.mode == 'ogle' && '8' || vars.LOOKBACK_HOURS || '26' }}
           CC_PHASE: ${{ steps.gate.outputs.engine == 'claudecode' && 'brief' || '' }}
           MAX_SEARCHES: ${{ inputs.max_searches || inputs.mode == 'ogle' && '4' || vars.MAX_SEARCHES || '12' }}
           RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
           NEWS_BATCH: ${{ vars.NEWS_BATCH || 'true' }}
           EDITOR_PASS: ${{ vars.EDITOR_PASS || 'false' }}
-          MIN_GAP_MIN: ${{ inputs.force && '0' || vars.MIN_GAP_MIN || '90' }}
+          MIN_GAP_MIN: ${{ inputs.force && '0' || vars.MIN_GAP_MIN || '20' }}
           WEEKEND_SEARCHES: ${{ vars.WEEKEND_SEARCHES }}
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
           # Varsayılan: klasik yöntem + son kontrol (ucuz). Haber masasına (ajanlar) dönmek için repo değişkeni NEWS_ENGINE=ajan
@@ -174,8 +178,8 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_ENGINE: claudecode
           CC_PHASE: publish
-          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
-          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '5' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
+          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '2' }}
           EDITOR_PASS: 'false'
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
           PHOTO_BACKFILL: ${{ vars.PHOTO_BACKFILL || '15' }}
@@ -187,7 +191,7 @@ jobs:
         id: kalan
         if: steps.news.outputs.cc_run == 'true'
         env:
-          HEDEF: ${{ vars.CC_MAX_ARTICLES || '5' }}
+          HEDEF: ${{ vars.CC_MAX_ARTICLES || '2' }}
           CIKAN: ${{ steps.ccpub.outputs.count }}
         run: |
           kalan=$(( ${HEDEF:-5} - ${CIKAN:-0} ))
@@ -199,7 +203,8 @@ jobs:
 
       - name: 2. deneme görev dosyası (abonelik)
         id: news2
-        if: steps.kalan.outputs.kalan != '0' && steps.kalan.outputs.kalan != ''
+        if: (steps.ccpub.outputs.count || '0') == '0' && steps.kalan.outputs.kalan != ''
+
         env:
           NEWS_ENGINE: claudecode
           CC_PHASE: brief
@@ -207,7 +212,7 @@ jobs:
           CC_IGNORE_MEMO: 'true'
           MIN_GAP_MIN: '0'
           MAX_ARTICLES: ${{ steps.kalan.outputs.kalan }}
-          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
         run: node scripts/generate-news.mjs
 
       - name: Claude Code ile araştır ve yaz (2. deneme)
@@ -242,7 +247,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_ENGINE: claudecode
           CC_PHASE: publish
-          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
           MAX_ARTICLES: ${{ steps.kalan.outputs.kalan }}
           EDITOR_PASS: 'false'
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
@@ -264,8 +269,8 @@ jobs:
           RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
           NEWS_ENGINE: klasik
           MIN_GAP_MIN: '0'
-          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '5' }}
-          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '14' }}
+          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '2' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
           MAX_SEARCHES: ${{ inputs.max_searches || vars.MAX_SEARCHES || '12' }}
           NEWS_BATCH: 'false'
           EDITOR_PASS: 'false'
@@ -288,7 +293,7 @@ jobs:
           C2: ${{ steps.ccpub.outputs.changed }}
           C3: ${{ steps.ccpub2.outputs.changed }}
           C4: ${{ steps.klasik.outputs.changed }}
-          HEDEF: ${{ vars.CC_MAX_ARTICLES || '5' }}
+          HEDEF: ${{ vars.CC_MAX_ARTICLES || '2' }}
         run: |
           t=$(( ${N1:-0} + ${N2:-0} + ${N3:-0} + ${N4:-0} ))
           d=$(( ${C1:-0} + ${C2:-0} + ${C3:-0} + ${C4:-0} ))
