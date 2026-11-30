@@ -26,6 +26,13 @@ byNumbers:
     label: "Ağırlık değiştiren yöntemlerde saldırı başarı oranı"
   - value: "yüzde 87,5"
     label: "Korumasız modelde saldırı başarı oranı"
+photo2:
+  id: "kAQo6CJCPN4"
+  url: "https://images.unsplash.com/photo-1773266110372-44e7b9bad188?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fGxvY2tlZCUyMGZpbGluZyUyMGNhYmluZXR8ZW58MXwwfHx8MTc5NjA3OTgzNHww&ixlib=rb-4.1.0"
+  alt: "Vintage wooden card catalog drawers with labels"
+  author: "Daniel"
+  authorUrl: "https://unsplash.com/@format_"
+  link: "https://unsplash.com/photos/vintage-wooden-card-catalog-drawers-with-labels-kAQo6CJCPN4"
 sources:
   - title: "Forgotten, or just hidden? Stress testing how AI models unlearn"
     url: "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"

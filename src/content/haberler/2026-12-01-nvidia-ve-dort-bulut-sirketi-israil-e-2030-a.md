@@ -26,6 +26,14 @@ byNumbers:
     label: "Nebius'un İsrail'deki güç sözleşmesi"
   - value: "170 milyar dolardan fazla"
     label: "Nvidia'nın bulut şirketlerine taahhüdü"
+photo:
+  id: "pixabay-7014547"
+  url: "/foto/px-7014547"
+  alt: "server, technology, computer, computer technology, cable"
+  author: "Tho-Ge"
+  authorUrl: "https://pixabay.com/users/Tho-Ge-113537/"
+  link: "https://pixabay.com/photos/server-technology-computer-7014547/"
+  source: "pixabay"
 sources:
   - title: "Nvidia and partners will put 200,000 AI chips in Israel by 2030"
     url: "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds"
