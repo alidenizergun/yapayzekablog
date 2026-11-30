@@ -678,5 +678,17 @@
  "blog.google/products-and-platforms/products/search/search-services-history-controls": {
   "at": "2026-11-30T18:06:24.988Z",
   "title": "We're rolling out a new model training control for Search Services History."
+ },
+ "scottaaronson.blog?p=10405": {
+  "at": "2026-11-30T18:24:56.664Z",
+  "title": "Now It Can Be Told"
+ },
+ "apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe": {
+  "at": "2026-11-30T18:24:56.664Z",
+  "title": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced c"
+ },
+ "claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+  "at": "2026-11-30T18:24:56.664Z",
+  "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud"
  }
 }

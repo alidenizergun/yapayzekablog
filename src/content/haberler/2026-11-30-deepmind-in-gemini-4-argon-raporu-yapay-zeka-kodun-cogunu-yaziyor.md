@@ -21,6 +21,22 @@ byNumbers:
     label: "İnsan yönlendirmesi gerektiren kod değişikliği oranı"
   - value: "217 sayfa"
     label: "Gemini 4 Argon güvenlik raporunun uzunluğu"
+photo:
+  id: "pixabay-4904914"
+  url: "/foto/px-4904914"
+  alt: "engineering, computer, office, laboratory, research"
+  author: "This_is_Engineering"
+  authorUrl: "https://pixabay.com/users/This_is_Engineering-11384528/"
+  link: "https://pixabay.com/photos/engineering-computer-office-4904914/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-4915808"
+  url: "/foto/px-4915808"
+  alt: "engineer, engineering, mechanical, mechanical engineering, code"
+  author: "This_is_Engineering"
+  authorUrl: "https://pixabay.com/users/This_is_Engineering-11384528/"
+  link: "https://pixabay.com/photos/engineer-engineering-mechanical-4915808/"
+  source: "pixabay"
 sources:
   - title: "Sergey Brin says Gemini now helps build the next Gemini"
     url: "https://thenextweb.com/news/sergey-brin-gemini-recursive-self-improvement-safety-report"

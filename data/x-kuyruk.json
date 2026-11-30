@@ -726,5 +726,21 @@
     "importance": 40,
     "featured": false,
     "date": "2026-11-30T21:12:15+03:00"
+  },
+  {
+    "slug": "google-arama-gecmisini-yapay-zeka-egitiminden-ayiran-yeni-bir",
+    "title": "Google, arama geçmişini yapay zeka eğitiminden ayıran yeni bir ayar getiriyor",
+    "text": "Google, arama geçmişini açık tutup bu verilerin yapay zeka eğitiminde kullanılmasını reddetmeyi sağlayan yeni bir ayar duyurdu. Ayar önümüzdeki aylarda dünya genelinde açılacak. #Google",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-11-30T21:31:15+03:00"
+  },
+  {
+    "slug": "mistral-goruntu-video-ve-metni-ayni-arama-uzayina-tasiyan",
+    "title": "Mistral, görüntü, video ve metni aynı arama uzayına taşıyan açık ağırlıklı modeli yayımladı",
+    "text": "Mistral AI, görüntü, video ve çok dilli metni tek arama uzayında birleştiren 1,24 milyar parametreli Mistral Multimodal Embed modelini Apache 2.0 lisansıyla yayımladı. #Mistral",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-11-30T21:30:15+03:00"
   }
 ]

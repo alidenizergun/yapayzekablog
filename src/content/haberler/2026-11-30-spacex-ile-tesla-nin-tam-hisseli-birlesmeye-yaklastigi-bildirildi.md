@@ -25,6 +25,22 @@ byNumbers:
     label: "Birleşik şirketin değeri"
   - value: "yüzde 20 veya daha fazla"
     label: "Tesla hissedarları için beklenen prim"
+photo:
+  id: "pixabay-4131445"
+  url: "/foto/px-4131445"
+  alt: "deal, business, agreement, finance, stocks"
+  author: "Tumisu"
+  authorUrl: "https://pixabay.com/users/Tumisu-148124/"
+  link: "https://pixabay.com/photos/deal-business-agreement-finance-4131445/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-1730089"
+  url: "/foto/px-1730089"
+  alt: "business, stock, finance, market, financial"
+  author: "AhmadArdity"
+  authorUrl: "https://pixabay.com/users/AhmadArdity-3112014/"
+  link: "https://pixabay.com/photos/business-stock-finance-market-1730089/"
+  source: "pixabay"
 sources:
   - title: "SpaceX and Tesla (TSLA) Near Year-End Merger Deal"
     url: "https://www.tipranks.com/news/spacex-and-tesla-tsla-near-year-end-merger-deal-what-it-means-for-shareholders"
