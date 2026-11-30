@@ -124,7 +124,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_MODEL: ${{ vars.NEWS_MODEL }}
           NEWS_MODE: ${{ steps.gate.outputs.engine != 'claudecode' && inputs.mode == 'ogle' && 'ogle' || '' }}
-          MAX_ARTICLES: ${{ steps.gate.outputs.engine == 'claudecode' && (vars.CC_MAX_ARTICLES || '2') || inputs.mode == 'ogle' && (vars.MIDDAY_ARTICLES || '3') || inputs.max_articles || vars.MAX_ARTICLES || '10' }}
+          MAX_ARTICLES: ${{ steps.gate.outputs.engine == 'claudecode' && (inputs.max_articles || vars.CC_MAX_ARTICLES || '2') || inputs.mode == 'ogle' && (vars.MIDDAY_ARTICLES || '3') || inputs.max_articles || vars.MAX_ARTICLES || '10' }}
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || steps.gate.outputs.engine == 'claudecode' && (vars.CC_LOOKBACK_HOURS || '8') || inputs.mode == 'ogle' && '8' || vars.LOOKBACK_HOURS || '26' }}
           CC_PHASE: ${{ steps.gate.outputs.engine == 'claudecode' && 'brief' || '' }}
           MAX_SEARCHES: ${{ inputs.max_searches || inputs.mode == 'ogle' && '4' || vars.MAX_SEARCHES || '12' }}
@@ -185,7 +185,7 @@ jobs:
           NEWS_ENGINE: claudecode
           CC_PHASE: publish
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
-          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '2' }}
+          MAX_ARTICLES: ${{ inputs.max_articles || vars.CC_MAX_ARTICLES || '2' }}
           EDITOR_PASS: 'false'
           REQUIRE_REVIEW: ${{ vars.REQUIRE_REVIEW || 'false' }}
           PHOTO_BACKFILL: ${{ vars.PHOTO_BACKFILL || '15' }}
@@ -197,7 +197,7 @@ jobs:
         id: kalan
         if: steps.news.outputs.cc_run == 'true'
         env:
-          HEDEF: ${{ vars.CC_MAX_ARTICLES || '2' }}
+          HEDEF: ${{ inputs.max_articles || vars.CC_MAX_ARTICLES || '2' }}
           CIKAN: ${{ steps.ccpub.outputs.count }}
         run: |
           kalan=$(( ${HEDEF:-5} - ${CIKAN:-0} ))
@@ -275,7 +275,7 @@ jobs:
           RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL }}
           NEWS_ENGINE: klasik
           MIN_GAP_MIN: '0'
-          MAX_ARTICLES: ${{ vars.CC_MAX_ARTICLES || '2' }}
+          MAX_ARTICLES: ${{ inputs.max_articles || vars.CC_MAX_ARTICLES || '2' }}
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
           MAX_SEARCHES: ${{ inputs.max_searches || vars.MAX_SEARCHES || '12' }}
           NEWS_BATCH: 'false'
@@ -299,7 +299,7 @@ jobs:
           C2: ${{ steps.ccpub.outputs.changed }}
           C3: ${{ steps.ccpub2.outputs.changed }}
           C4: ${{ steps.klasik.outputs.changed }}
-          HEDEF: ${{ vars.CC_MAX_ARTICLES || '2' }}
+          HEDEF: ${{ inputs.max_articles || vars.CC_MAX_ARTICLES || '2' }}
         run: |
           t=$(( ${N1:-0} + ${N2:-0} + ${N3:-0} + ${N4:-0} ))
           d=$(( ${C1:-0} + ${C2:-0} + ${C3:-0} + ${C4:-0} ))
