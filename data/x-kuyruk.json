@@ -686,5 +686,29 @@
     "importance": 20,
     "featured": false,
     "date": "2026-11-30T12:04:00+03:00"
+  },
+  {
+    "slug": "anthropic-yeni-modelin-on-egitimini-en-az-alti-hafta",
+    "title": "Anthropic, yeni modelin ön eğitimini en az altı hafta erteledi ve yasal sınır istedi",
+    "text": "Anthropic, bir sonraki modelin ön eğitimini en az altı hafta erteledi. Dario Amodei, Kongre'den sınır modeller için 60 ila 90 günlük bekleme süresi içeren bir yasa istedi. #Anthropic",
+    "importance": 75,
+    "featured": true,
+    "date": "2026-11-30T18:07:22+03:00"
+  },
+  {
+    "slug": "apple-siri-ai-in-haber-yanitlari-icin-ap-bbc",
+    "title": "Apple, Siri AI'ın haber yanıtları için AP, BBC ve CNN gibi yayıncılarla anlaştı",
+    "text": "Apple, Siri AI'ın haber yanıtları için AP, BBC, CNN ve The Washington Post'un da aralarında olduğu 20'den fazla yayıncıyla ortaklık kurdu. Yanıtlar kaynak bağlantısı içerecek. #Apple",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-11-30T18:06:22+03:00"
+  },
+  {
+    "slug": "amazon-trainium-yapay-zeka-ciplerini-2027-sonundan-itibaren-aws",
+    "title": "Amazon, Trainium yapay zeka çiplerini 2027 sonundan itibaren AWS dışındaki veri merkezlerine satmayı planlıyor",
+    "text": "Amazon, Trainium yapay zeka çiplerini 2027'nin sonlarında AWS dışındaki veri merkezlerine göndermeyi hedefliyor. Andy Jassy'ye göre doğrudan satış, AWS dahil 50 milyar dolarlık bir iş olurdu.",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-11-30T18:05:22+03:00"
   }
 ]
