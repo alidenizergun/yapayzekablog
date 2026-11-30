@@ -10,7 +10,7 @@ Yardımcıların yaptığı değişiklikleri yayınlamadan önce ana oturum kont
 ## Sabit kurallar
 - API anahtarı ve token asla koda, repoya ya da sohbete yazılmaz; secret'ları kullanıcı GitHub'a kendisi ekler.
 - **Haber turları Claude aboneliğiyle (engine=claudecode) çalışır. Kullanıcı açıkça istemedikçe API ile tur yapılmaz**: elle turda `engine=claudecode` ve `no_fallback=true` verilir, akışın API yedeği de varsayılan kapalıdır (açmak için CC_FALLBACK=true). Abonelik çalışmazsa tur boş biter; kullanıcıya söylenir, API'ye geçilmez. (Son kontrol, fotoğraf ve İngilizce çeviri adımları haber başına 1-2 sentlik API kullanmayı sürdürür.)
-- Haber turu saatliktir: GitHub zamanlayıcısı her saat :07'de başlatır, cron-job.org'un 00/06/12/18 turları da durur (20 dakikalık aralık koruması çakışmayı engeller). Tur hedefi 2 haber. Elle tur yalnızca kullanıcı açıkça isterse.
+- Haber turu saatliktir: GitHub zamanlayıcısı her saat :01'de başlatır, cron-job.org'un 00/06/12/18 turları da durur (20 dakikalık aralık koruması çakışmayı engeller). Tur hedefi 2 haber. Elle tur yalnızca kullanıcı açıkça isterse.
 - Kullanıcı "N haber ekle" dediyse siteye N haber girene kadar tur tekrarlanır (force=true). Bir turda eleme olursa eksik kalan sayı kadar yeni tur açılır; "2 çıktı, yeterli" denmez. Üst üste iki tur hiç haber eklemezse durulur ve nedeni kullanıcıya söylenir.
 - İllüstrasyon yok: yalnızca gerçek fotoğraf ve şirket logoları. Haberlerde imza yok, haber saati gösterilmez.
 - Cami, Anıtkabir gibi kutsal sayılabilecek yerlerin fotoğrafları haber görseli olarak kullanılmaz. Bayrak veya bayrak içeren görseller kullanılabilir.
