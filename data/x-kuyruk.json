@@ -758,5 +758,29 @@
     "importance": 62,
     "featured": false,
     "date": "2026-12-01T00:02:36+03:00"
+  },
+  {
+    "slug": "openai-de-yapay-zekanin-hizina-sinir-istedi-ama-devlet",
+    "title": "OpenAI de yapay zekanın hızına sınır istedi ama devlet rolü ve denetim önermedi",
+    "text": "OpenAI'dan Altman ve Brockman, süper zekanın gelişimine değişken sınırlar istedi. Öneride devlet rolü ve yaptırım yok; Anthropic'in saatler önceki önerisi ise yasal düzenleme içeriyordu. #OpenAI",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-01T00:50:56+03:00"
+  },
+  {
+    "slug": "anthropic-yeniden-tasarlanan-claude-projects-i-team-ve-enterprise",
+    "title": "Anthropic, yeniden tasarlanan Claude Projects'i Team ve Enterprise planlarına açtı",
+    "text": "Anthropic, yeniden tasarlanan Claude Projects betasını Team ve Enterprise planlarına açtı. Koordinatör sohbet, işleri paralel konuşmalara dağıtıyor; Team'de özellik 9 Aralık'ta varsayılan olarak açılacak. #Claude",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T00:49:56+03:00"
+  },
+  {
+    "slug": "aschenbrenner-in-fonu-uc-ayda-yuzde-65-kaybetti-yatirimcilara",
+    "title": "Aschenbrenner'in fonu üç ayda yüzde 65 kaybetti, yatırımcılara 2028'de süper zeka bekliyor",
+    "text": "Leopold Aschenbrenner'in fonu üçüncü çeyrekte yüzde 65 değer kaybetti. 160 sayfalık yatırımcı mektubu süper zekanın 2028'de geleceğini öngörüyor; fonun en büyük özel yatırımı Anthropic. #Anthropic",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-01T00:48:56+03:00"
   }
 ]
