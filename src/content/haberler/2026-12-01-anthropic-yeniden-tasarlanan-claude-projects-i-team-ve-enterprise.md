@@ -13,6 +13,20 @@ keyPoints:
   - "Yeni Projects, işleri paralel konuşmalara dağıtan bir koordinatöre dayanıyor."
   - "Team kuruluşlarına 9 Aralık'ta varsayılan olarak açılacak; Enterprise'da yönetici açacak."
   - "Projeler plan limitlerini tek sohbetten daha hızlı tüketiyor, fiyatlar değişmiyor."
+photo:
+  id: "m29D0DvAhF0"
+  url: "https://images.unsplash.com/photo-1680459575585-390ed5cfcae0?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fHRlYW0lMjBjb2xsYWJvcmF0aW5nJTIwbGFwdG9wcyUyMG9mZmljZXxlbnwxfDB8fHwxNzk2MDc2MDI2fDA&ixlib=rb-4.1.0"
+  alt: "a group of people sitting around a laptop computer"
+  author: "Chase Chappell"
+  authorUrl: "https://unsplash.com/@chappelldigitalmarketing"
+  link: "https://unsplash.com/photos/a-group-of-people-sitting-around-a-laptop-computer-m29D0DvAhF0"
+photo2:
+  id: "SYTO3xs06fU"
+  url: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8dGVhbSUyMGNvbGxhYm9yYXRpbmclMjBsYXB0b3BzJTIwb2ZmaWNlfGVufDF8MHx8fDE3OTYwNzYwMjZ8MA&ixlib=rb-4.1.0"
+  alt: "people sitting down near table with assorted laptop computers"
+  author: "Marvin Meyer"
+  authorUrl: "https://unsplash.com/@marvelous"
+  link: "https://unsplash.com/photos/people-sitting-down-near-table-with-assorted-laptop-computers-SYTO3xs06fU"
 sources:
   - title: "Anthropic Expands Claude Projects Beta to Team and Enterprise Plans"
     url: "https://www.unite.ai/anthropic-expands-claude-projects-beta-to-team-and-enterprise-plans/"

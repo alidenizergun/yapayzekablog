@@ -782,5 +782,21 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-01T00:48:56+03:00"
+  },
+  {
+    "slug": "gigabyte-cin-de-bulundugu-bildirilen-nvidia-sunuculari-once-malezya",
+    "title": "Gigabyte: Çin'de bulunduğu bildirilen Nvidia sunucuları önce Malezya'daki bir müşteriye teslim edildi",
+    "text": "Gigabyte, Çin'de bulunduğu bildirilen Nvidia sunucularının 2025 sonunda Malezya'daki bir müşteriye teslim edildiğini açıkladı. Şirket, ekipmanın Çin'e nasıl ulaştığını bilmediğini söylüyor. #Nvidia",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-01T01:00:18+03:00"
+  },
+  {
+    "slug": "gemini-4-argon-ve-robotik-laboratuvar-bir-ayda-yeni",
+    "title": "Gemini 4 Argon ve robotik laboratuvar, bir ayda yeni bir kimya reaksiyonunu planladı, denedi ve çözümledi",
+    "text": "Molecule.one ve Google'ın otonom laboratuvarında yapay zeka ekibi, yeni bir kimya reaksiyonunu bir ayda planladı, denedi ve çözümledi. Bulgular ChemRxiv'de ön baskı olarak yayımlandı. #Google",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-01T00:59:18+03:00"
   }
 ]
