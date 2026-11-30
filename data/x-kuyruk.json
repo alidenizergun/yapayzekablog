@@ -742,5 +742,13 @@
     "importance": 38,
     "featured": false,
     "date": "2026-11-30T21:30:15+03:00"
+  },
+  {
+    "slug": "anthropic-in-yayimlanmamis-modeli-sunucu-yaziliminda-18-yillik-kritik",
+    "title": "Anthropic'in yayımlanmamış modeli sunucu yazılımında 18 yıllık kritik açık buldu",
+    "text": "Anthropic'in yayımlanmamış modeli, sunucu belleniminde 2008'den kalma kritik bir açık buldu ve yama yazdı. Google'ın modeli de aynı açığı bağımsız olarak buldu. #Anthropic",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-11-30T23:14:59+03:00"
   }
 ]

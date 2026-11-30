@@ -23,6 +23,14 @@ keyPoints:
   - "Ayar önümüzdeki aylarda dünya genelinde kullanıma sunulacak."
 format: kisa
 whatsNext: "Google, ayarın önümüzdeki aylarda dünya genelinde kullanıma sunulacağını söylüyor."
+photo2:
+  id: "pixabay-2563782"
+  url: "/foto/px-2563782"
+  alt: "mobile, phone, social media, media, electronic"
+  author: "Erik_Lucatero"
+  authorUrl: "https://pixabay.com/users/Erik_Lucatero-8817894/"
+  link: "https://pixabay.com/photos/mobile-phone-social-media-media-2563782/"
+  source: "pixabay"
 sources:
   - title: "We're rolling out a new model training control for Search Services History"
     url: "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
