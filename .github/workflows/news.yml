@@ -32,6 +32,10 @@ on:
         description: 'En fazla kaç web araması? (boş = turun varsayılanı)'
         required: false
         default: ''
+      no_fallback:
+        description: 'Abonelik çalışmazsa klasik yönteme (API) düşme, turu boş bitir'
+        type: boolean
+        default: false
       only_photos:
         description: 'Yalnızca eksik fotoğrafları doldur (haber üretme, Claude kullanma)'
         type: boolean
@@ -247,7 +251,7 @@ jobs:
       # klasik yönteme (API) düşer, böylece site habersiz kalmaz. Kapatmak için repo değişkeni CC_FALLBACK = false.
       - name: Abonelik çalışmadı, klasik yönteme düş (API)
         id: klasik
-        if: vars.CC_FALLBACK != 'false' && steps.news.outputs.cc_run == 'true' && steps.cc.outcome == 'failure' && (steps.ccpub.outputs.count || '0') == '0' && (steps.ccpub2.outputs.count || '0') == '0'
+        if: vars.CC_FALLBACK != 'false' && inputs.no_fallback != true && steps.news.outputs.cc_run == 'true' && steps.cc.outcome == 'failure' && (steps.ccpub.outputs.count || '0') == '0' && (steps.ccpub2.outputs.count || '0') == '0'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
