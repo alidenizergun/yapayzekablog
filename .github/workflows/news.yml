@@ -65,6 +65,10 @@ concurrency:
 
 jobs:
   generate:
+    # Turlar birbirini beklesin (iş akışı düzeyindeki kuyruğa ek güvence)
+    concurrency:
+      group: news-generate
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
@@ -342,8 +346,18 @@ jobs:
           # WhatsApp bildirimi için bu turda eklenen Türkçe haberler
           echo "new_files=$(git diff --cached --name-only --diff-filter=A -- 'src/content/haberler/*.md' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
           git commit -m "Haberler: ${COUNT} yeni haber, görseller güncellendi ($(TZ=Europe/Istanbul date '+%d.%m.%Y %H:%M'))"
-          git pull --rebase origin "$BRANCH"
-          git push
+          # Başka bir tur ya da iş akışı (çeviri, fotoğraf, haftalık özet) aynı anda main'e yazmış olabilir.
+          # Çakışma olursa bu turun sürümü esas alınır: yeni haberler ayrı dosyalarda, çakışma yalnızca
+          # veri dosyalarında ve fotoğrafı tamamlanan eski haberlerde olur.
+          push() { git push 2>/dev/null; }
+          sync() { git pull -q --rebase origin "$BRANCH" || { git rebase --abort || true; git pull -q --rebase -X theirs origin "$BRANCH"; }; }
+          for deneme in 1 2 3; do
+            sync && push && exit 0
+            echo "gönderme denemesi $deneme başarısız, yeniden deneniyor"
+            sleep $((deneme * 5))
+          done
+          echo "::error::Haberler main'e gönderilemedi (çakışma sürüyor)"
+          exit 1
 
   # Yeni haber çıkmasa da site her turda yeniden derlenir: manşet 24 saati dolduran haberden çıkar, "x saat önce" yazıları güncellenir.
   deploy:
