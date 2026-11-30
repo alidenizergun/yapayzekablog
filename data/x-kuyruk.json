@@ -662,5 +662,29 @@
     "importance": 72,
     "featured": false,
     "date": "2026-11-30T06:03:52+03:00"
+  },
+  {
+    "slug": "musk-colossus-2-super-bilgisayari-tva-sebekesine-baglandi-neredeyse",
+    "title": "Musk: Colossus 2 süper bilgisayarı TVA şebekesine bağlandı, neredeyse 1 gigavat ek güç gelecek",
+    "text": "Musk, Colossus 2'nin TVA şebekesine 500 kV ile bağlandığını ve neredeyse bir gigavat ek güç geleceğini söyledi. TVA bağlantıyı doğruladı ama megavat rakamı vermedi.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-11-30T12:06:00+03:00"
+  },
+  {
+    "slug": "yapay-zeka-veri-sirketi-mercor-un-asya-da-ofis",
+    "title": "Yapay zeka veri şirketi Mercor'un Asya'da ofis açmayı planladığı bildirildi",
+    "text": "The Information'a göre yapay zeka veri şirketi Mercor gelecek yıl Asya'da ofis açmayı planlıyor. Şirket Güneydoğu Asya'yı değerlendirdiğini doğruladı, planın Çinli müşteri talebine bağlı olduğunu reddetti.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-11-30T12:05:00+03:00"
+  },
+  {
+    "slug": "hindistanli-endustriyel-yapay-zeka-girisimi-ripik-ai-14-milyon",
+    "title": "Hindistanlı endüstriyel yapay zeka girişimi Ripik.ai 14 milyon dolar yatırım aldı",
+    "text": "Hindistanlı endüstriyel yapay zeka girişimi Ripik.ai, Gaja Capital liderliğindeki Series B turunda 14 milyon dolar yatırım aldı. Accel ve Force Ventures da katıldı.",
+    "importance": 20,
+    "featured": false,
+    "date": "2026-11-30T12:04:00+03:00"
   }
 ]
