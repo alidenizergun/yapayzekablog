@@ -1086,5 +1086,125 @@
  "businessinsider.com/dario-amodei-essay-pacing-frontier-part-2-speed-limits-rsi-2026-11": {
   "at": "2026-11-30T20:13:29.110Z",
   "title": "Dario Amodei is back with a new 4,300-word essay. Here are 8 takeaways."
+ },
+ "digg.com/ai/1fxxno86": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "ProximalHQ says perplexity can help tell whether post-training is pulling its weight"
+ },
+ "bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B"
+ },
+ "teknoblog.com/nvidia-jensen-huang-kongre-durusmasi": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Nvidia CEO’su Jensen Huang, aralıkta ABD Kongresi’ne çıkıyor"
+ },
+ "digg.com/ai/u0yxhh0e": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Hamel Husain asks Florian Brand how much we should trust AI benchmarks"
+ },
+ "digg.com/ai/con6hbmt": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Ten AI teams beat one mega-team in researchers’ tests"
+ },
+ "digg.com/ai/nxh3h47d": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "A post touts $500-a-month Cursor promos. antoniogm sees crypto déjà vu."
+ },
+ "digg.com/ai/1sz3x72f": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Modal says Model APIs passed an independent zero-data-retention audit"
+ },
+ "digg.com/ai/m10ze7yn": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "@abhiramiyer asks: Can models keep learning through weight updates alone?"
+ },
+ "digg.com/ai/0exl3kj6": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "@bindureddy says Anthropic plans to ditch third-party SaaS for AI-built software"
+ },
+ "digg.com/ai/pl2gu229": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "TeleAI’s dashboard offers a peek at pretraining on 8,192 NPUs"
+ },
+ "unite.ai/rival-security-announces-10m-seed-round-and-stealth-exit": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Rival Security Announces $10M Seed Round and Stealth Exit"
+ },
+ "digg.com/ai/q2ohn07x": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "CapCut says its video-making ChatGPT plugin is live in the U.S."
+ },
+ "digg.com/ai/bjqpoeon": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "VideoCoS researchers find Blender code helps video AI with geometry—not photorealism"
+ },
+ "siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents"
+ },
+ "theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "UK's Burnham confirms AI enabled hack on government - video"
+ },
+ "theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chin"
+ },
+ "teknoblog.com/waymo-robotaksi-yazilim-geri-cagirma": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Waymo’nun 4.488 robotaksisini iki yazılım sorunu etkiledi"
+ },
+ "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "The College Board says SAT test taker data was breached with help from AI"
+ },
+ "mashable.com/tech/openai-joins-antrhopic-in-calling-for-ai-limits": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "On ChatGPTs 4th bday, OpenAI calls for AI limits"
+ },
+ "washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Anthropic CEO says Congress should act to slow down self-improving AI"
+ },
+ "digg.com/ai/xzr380z0": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Foresight says it’s hiring a CEO to lead its next decade"
+ },
+ "digg.com/ai/l8z773yw": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Truffle pitches an AI computer that does its homework overnight"
+ },
+ "donanimhaber.com/fabrikalarda-8-saat-mesai-yapabilen-insansi-robot-uretildi--213573": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Fabrikalarda 8 saat mesai yapabilen insansı robot üretildi"
+ },
+ "grok.com/news/cursor-is-now-grok-build": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and th"
+ },
+ "unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window"
+ },
+ "arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents"
+ },
+ "businessinsider.com/leave-google-search-alone-2026-11": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Leave Google Search alone!"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/openai-super-zekanin-gelistirilmesine-yonelik-iki-ilke-onerdi/4143316": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "OpenAI, süper zekanın geliştirilmesine yönelik iki ilke önerdi"
+ },
+ "axios.com/2026/11/30/new-essay-pacing-ai-delay": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "Anthropic CEO delays model training, urges AI guardrails"
+ },
+ "blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
+  "at": "2026-11-30T21:01:15.520Z",
+  "title": "How agents are reshaping software engineering"
  }
 }
