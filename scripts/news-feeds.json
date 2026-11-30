@@ -379,12 +379,6 @@
       "en_fazla": 10
     },
     {
-      "ad": "Gizmodo",
-      "url": "https://gizmodo.com/feed",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
       "ad": "Mashable Teknoloji",
       "url": "https://mashable.com/feeds/rss/tech",
       "filtre": true,
@@ -399,12 +393,6 @@
     {
       "ad": "Computerworld",
       "url": "https://www.computerworld.com/feed",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
-      "ad": "InfoWorld",
-      "url": "https://www.infoworld.com/index.rss",
       "filtre": true,
       "en_fazla": 8
     },
@@ -447,11 +435,6 @@
     {
       "ad": "TLDR AI",
       "url": "https://tldr.tech/api/rss/ai",
-      "tur": "kesif"
-    },
-    {
-      "ad": "Ben's Bites",
-      "url": "https://bensbites.beehiiv.com/feed",
       "tur": "kesif"
     },
     {
@@ -523,37 +506,8 @@
       "en_fazla": 8
     },
     {
-      "ad": "Tech.eu",
-      "url": "https://tech.eu/feed/",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
-      "ad": "EU-Startups",
-      "url": "https://www.eu-startups.com/feed/",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
       "ad": "Meta Engineering",
       "url": "https://engineering.fb.com/feed/",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
-      "ad": "IBM Research",
-      "url": "https://research.ibm.com/blog/rss.xml",
-      "en_fazla": 8
-    },
-    {
-      "ad": "Intel newsroom",
-      "url": "https://newsroom.intel.com/feed",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
-      "ad": "Adobe",
-      "url": "https://blog.adobe.com/en/publish.rss",
       "filtre": true,
       "en_fazla": 8
     },
@@ -578,14 +532,6 @@
       "en_fazla": 8
     },
     {
-      "ad": "Ai2",
-      "url": "https://allenai.org/blog/rss.xml"
-    },
-    {
-      "ad": "Sakana AI",
-      "url": "https://sakana.ai/blog/feed.xml"
-    },
-    {
       "ad": "Avrupa Parlamentosu",
       "url": "https://www.europarl.europa.eu/rss/doc/top-stories/en.xml",
       "filtre": true,
@@ -594,12 +540,6 @@
     {
       "ad": "Beyaz Saray",
       "url": "https://www.whitehouse.gov/news/feed/",
-      "filtre": true,
-      "en_fazla": 5
-    },
-    {
-      "ad": "ABD Adalet Bakanlığı",
-      "url": "https://www.justice.gov/feeds/opa/justice-news.xml",
       "filtre": true,
       "en_fazla": 5
     },
@@ -631,13 +571,6 @@
     {
       "ad": "Milliyet Teknoloji",
       "url": "https://www.milliyet.com.tr/rss/rssnew/teknolojirss.xml",
-      "tur": "kesif",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
-      "ad": "Teknolojioku",
-      "url": "https://www.teknolojioku.com/export/rss",
       "tur": "kesif",
       "filtre": true,
       "en_fazla": 8

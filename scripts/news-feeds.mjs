@@ -153,7 +153,7 @@ export function formatFeedsForPrompt(items) {
 // Doğrudan çalıştırıldığında akışları test eder: node scripts/news-feeds.mjs
 if (import.meta.url === `file://${process.argv[1]}`) {
   const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-  const r = await fetchFeeds({ root, lookbackHours: Number(process.env.LOOKBACK_HOURS || 26), log: console.log });
+  const r = await fetchFeeds({ root, lookbackHours: Number(process.env.LOOKBACK_HOURS || 26), max: Number(process.env.FEED_MAX || 120), log: console.log });
   const by = {};
   for (const i of r.items) by[i.source] = (by[i.source] || 0) + 1;
   console.log(by);

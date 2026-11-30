@@ -988,7 +988,7 @@ async function main() {
     let feedsOk = false; // en az bir akış okunduysa
     try {
       const known = new Set(existing.flatMap((e) => e.urls.map(normalizeUrl)).filter(Boolean));
-      const f = await fetchFeeds({ root: ROOT, lookbackHours: LOOKBACK_HOURS, known, normalize: normalizeUrl, max: MIDDAY ? 40 : 60, log: (m) => log(m) });
+      const f = await fetchFeeds({ root: ROOT, lookbackHours: LOOKBACK_HOURS, known, normalize: normalizeUrl, max: Number(process.env.FEED_MAX || (MIDDAY ? 40 : 120)), log: (m) => log(m) });
       feedItems = f.items;
       feedNote = f.note;
       feedsOk = !/\b0\/\d+ akış okundu/.test(f.note || '');
