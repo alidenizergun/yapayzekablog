@@ -814,5 +814,21 @@
     "importance": 52,
     "featured": false,
     "date": "2026-12-01T01:18:06+03:00"
+  },
+  {
+    "slug": "perplexity-ye-comet-tarayicisindaki-gizlilik-ayari-nedeniyle-toplu-dava",
+    "title": "Perplexity'ye Comet tarayıcısındaki gizlilik ayarı nedeniyle toplu dava açıldı",
+    "text": "Perplexity'ye Comet tarayıcısı nedeniyle toplu dava açıldı: davacılara göre gezinme geçmişi ayarı kapalıyken de tam site adresleri sunuculara gönderiliyor. #Perplexity",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-01T01:28:58+03:00"
+  },
+  {
+    "slug": "nvidia-ve-dort-bulut-sirketi-israil-e-2030-a",
+    "title": "Nvidia ve dört bulut şirketi İsrail'e 2030'a kadar 200 binden fazla GPU kuracak",
+    "text": "Nvidia, Crusoe, Highrise AI, Nebius ve SDS AI ile İsrail'e 2030'a kadar 200 binden fazla GPU kuracak. #Nvidia",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-01T01:27:58+03:00"
   }
 ]
