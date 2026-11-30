@@ -208,7 +208,7 @@
     },
     {
       "ad": "Don't Worry About the Vase",
-      "url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.wordpress.com/feed/",
       "tur": "kesif"
     },
     {
@@ -231,22 +231,10 @@
       "en_fazla": 8
     },
     {
-      "ad": "METR",
-      "url": "https://metr.org/blog/feed.xml"
-    },
-    {
-      "ad": "Epoch AI",
-      "url": "https://epoch.ai/blog/rss.xml"
-    },
-    {
       "ad": "arXiv cs.AI",
       "url": "http://export.arxiv.org/rss/cs.AI",
       "tur": "kesif",
       "en_fazla": 10
-    },
-    {
-      "ad": "Microsoft AI",
-      "url": "https://blogs.microsoft.com/ai/feed/"
     },
     {
       "ad": "Azure",
@@ -261,16 +249,8 @@
       "en_fazla": 10
     },
     {
-      "ad": "xAI",
-      "url": "https://x.ai/blog/rss"
-    },
-    {
       "ad": "Cohere",
       "url": "https://cohere.com/blog/rss.xml"
-    },
-    {
-      "ad": "Perplexity",
-      "url": "https://www.perplexity.ai/hub/blog/rss"
     },
     {
       "ad": "ElevenLabs",
@@ -281,12 +261,6 @@
       "url": "https://stability.ai/news?format=rss"
     },
     {
-      "ad": "Databricks",
-      "url": "https://www.databricks.com/blog/feed",
-      "filtre": true,
-      "en_fazla": 8
-    },
-    {
       "ad": "LangChain",
       "url": "https://blog.langchain.dev/rss/"
     },
@@ -295,14 +269,6 @@
       "url": "https://github.blog/feed/",
       "filtre": true,
       "en_fazla": 8
-    },
-    {
-      "ad": "Groq",
-      "url": "https://groq.com/feed/"
-    },
-    {
-      "ad": "UK AI Security Institute",
-      "url": "https://www.aisi.gov.uk/feed.xml"
     },
     {
       "ad": "NIST",
