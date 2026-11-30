@@ -830,5 +830,13 @@
     "importance": 58,
     "featured": false,
     "date": "2026-12-01T01:27:58+03:00"
+  },
+  {
+    "slug": "microsoft-arastirmasi-yapay-zekanin-unuttugu-bilgiler-akilli-sorularla-geri",
+    "title": "Microsoft araştırması: Yapay zekanın \"unuttuğu\" bilgiler akıllı sorularla geri alınabiliyor",
+    "text": "Microsoft Research çalışması: Standart testlerde bilgiyi unuttuğu görünen modeller, hedefli saldırılarda yüzde 72,8-84,3 oranında bilgi sızdırdı. Korumasız modelde oran yüzde 87,5'ti. #Microsoft",
+    "importance": 33,
+    "featured": false,
+    "date": "2026-12-01T01:38:47+03:00"
   }
 ]
