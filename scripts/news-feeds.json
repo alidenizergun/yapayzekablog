@@ -147,6 +147,204 @@
       "url": "https://www.ftc.gov/feeds/press-release.xml",
       "filtre": true,
       "en_fazla": 5
+    },
+    {
+      "ad": "Wired AI",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss"
+    },
+    {
+      "ad": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "filtre": true
+    },
+    {
+      "ad": "ZDNET AI",
+      "url": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml"
+    },
+    {
+      "ad": "The Register AI",
+      "url": "https://www.theregister.com/software/ai_ml/headlines.atom"
+    },
+    {
+      "ad": "SiliconANGLE AI",
+      "url": "https://siliconangle.com/category/ai/feed/"
+    },
+    {
+      "ad": "Engadget",
+      "url": "https://www.engadget.com/rss.xml",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Analytics India Magazine",
+      "url": "https://analyticsindiamag.com/feed/",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "CNBC Teknoloji",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Platformer",
+      "url": "https://www.platformer.news/rss/",
+      "filtre": true
+    },
+    {
+      "ad": "Interconnects",
+      "url": "https://www.interconnects.ai/feed",
+      "filtre": true
+    },
+    {
+      "ad": "Last Week in AI",
+      "url": "https://lastweekin.ai/feed",
+      "tur": "kesif"
+    },
+    {
+      "ad": "AI Snake Oil",
+      "url": "https://www.aisnakeoil.com/feed"
+    },
+    {
+      "ad": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/feed",
+      "tur": "kesif"
+    },
+    {
+      "ad": "Google Research",
+      "url": "https://research.google/blog/rss/"
+    },
+    {
+      "ad": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Berkeley BAIR",
+      "url": "https://bair.berkeley.edu/blog/feed.xml"
+    },
+    {
+      "ad": "Stanford HAI",
+      "url": "https://hai.stanford.edu/news/rss.xml",
+      "en_fazla": 8
+    },
+    {
+      "ad": "METR",
+      "url": "https://metr.org/blog/feed.xml"
+    },
+    {
+      "ad": "Epoch AI",
+      "url": "https://epoch.ai/blog/rss.xml"
+    },
+    {
+      "ad": "arXiv cs.AI",
+      "url": "http://export.arxiv.org/rss/cs.AI",
+      "tur": "kesif",
+      "en_fazla": 10
+    },
+    {
+      "ad": "Microsoft AI",
+      "url": "https://blogs.microsoft.com/ai/feed/"
+    },
+    {
+      "ad": "Azure",
+      "url": "https://azure.microsoft.com/en-us/blog/feed/",
+      "filtre": true,
+      "en_fazla": 8
+    },
+    {
+      "ad": "AWS",
+      "url": "https://aws.amazon.com/blogs/aws/feed/",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "xAI",
+      "url": "https://x.ai/blog/rss"
+    },
+    {
+      "ad": "Cohere",
+      "url": "https://cohere.com/blog/rss.xml"
+    },
+    {
+      "ad": "Perplexity",
+      "url": "https://www.perplexity.ai/hub/blog/rss"
+    },
+    {
+      "ad": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/rss.xml"
+    },
+    {
+      "ad": "Stability AI",
+      "url": "https://stability.ai/news?format=rss"
+    },
+    {
+      "ad": "Databricks",
+      "url": "https://www.databricks.com/blog/feed",
+      "filtre": true,
+      "en_fazla": 8
+    },
+    {
+      "ad": "LangChain",
+      "url": "https://blog.langchain.dev/rss/"
+    },
+    {
+      "ad": "GitHub",
+      "url": "https://github.blog/feed/",
+      "filtre": true,
+      "en_fazla": 8
+    },
+    {
+      "ad": "Groq",
+      "url": "https://groq.com/feed/"
+    },
+    {
+      "ad": "UK AI Security Institute",
+      "url": "https://www.aisi.gov.uk/feed.xml"
+    },
+    {
+      "ad": "NIST",
+      "url": "https://www.nist.gov/news-events/news/rss.xml",
+      "filtre": true,
+      "en_fazla": 5
+    },
+    {
+      "ad": "SEC basın",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "filtre": true,
+      "en_fazla": 5
+    },
+    {
+      "ad": "ShiftDelete",
+      "url": "https://shiftdelete.net/feed",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Webtekno",
+      "url": "https://www.webtekno.com/rss.xml",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Donanım Haber",
+      "url": "https://www.donanimhaber.com/rss/tum/",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "Teknoblog",
+      "url": "https://teknoblog.com/feed/",
+      "filtre": true,
+      "en_fazla": 10
+    },
+    {
+      "ad": "TRT Haber bilim-teknoloji",
+      "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
+      "filtre": true,
+      "en_fazla": 8
     }
   ]
 }
