@@ -73,6 +73,7 @@ jobs:
       changed: ${{ steps.toplam.outputs.changed }}
       new_files: ${{ steps.save.outputs.new_files }}
       ran: ${{ steps.gate.outputs.run }}
+      cc_failed: ${{ steps.cc.outcome == 'failure' || steps.cc2.outcome == 'failure' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -357,6 +358,59 @@ jobs:
     # Yalnızca sayfaya gömülen (herkese açık) form anahtarı aktarılır; diğer gizli anahtarlar aktarılmaz
     secrets:
       REPORT_FORM_KEY: ${{ secrets.REPORT_FORM_KEY }}
+
+  # Abonelik turu çalışmadıysa (limit dolmuş ya da token geçersiz) kullanıcı uyarılır.
+  # Saatlik turda gürültü olmasın diye konu bir kez açılır; açıkken tekrar bildirim gönderilmez,
+  # abonelik yeniden çalışınca konu kendiliğinden kapanır.
+  abonelik_uyarisi:
+    needs: generate
+    if: always() && needs.generate.outputs.cc_failed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Konu aç ve bildir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          title="Claude aboneliği haber turunu çalıştıramadı"
+          num=$(gh issue list --label haber-motoru --state open --search "\"$title\" in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n1)
+          if [ -n "$num" ]; then echo "Uyarı zaten açık (#$num); tekrar bildirim gönderilmiyor."; exit 0; fi
+          gh label create haber-motoru --color CF2E13 --description "Haber motoru uyarıları" --force >/dev/null
+          when=$(TZ=Europe/Istanbul date '+%d.%m.%Y %H:%M')
+          body=$(printf '%s (İstanbul): Claude Code adımı çalışmadı, bu yüzden tur haber çıkaramadı. Kural gereği API yedeğine düşülmedi.\n\nİki olası neden var:\n1. **Abonelik limiti dolmuş olabilir.** Limit yenilenince turlar kendiliğinden çalışmaya başlar; bu konu da kapanır.\n2. **Token süresi dolmuş ya da geçersiz olabilir.** Bu durumda limit yenilense de turlar boş geçmeye devam eder. `claude setup-token` ile yeni token üretip CLAUDE_CODE_OAUTH_TOKEN sırrını güncelleyin.\n\nHangisi olduğunu çalışma kaydındaki Claude Code adımının hatasından görebilirsiniz: %s\n\nTurlar bu sırada saat başı denemeye devam ediyor; abonelik açılır açılmaz haber akışı kendiliğinden geri gelir.' "$when" "$RUN_URL")
+          gh issue create --title "$title" --label haber-motoru --body "@${OWNER} $body" >/dev/null
+          if [ -n "${NTFY_TOPIC:-}" ]; then
+            curl -s -X POST "https://ntfy.sh/${NTFY_TOPIC}" \
+              -H "Title: YZ Gundemi: abonelik turu calismadi" -H "Priority: high" -H "Tags: warning" \
+              --data "Claude aboneligi haber turunu calistiramadi (limit ya da token). Turlar bos geciyor, API'ye dusulmedi." >/dev/null || true
+          fi
+
+  # Abonelik yeniden çalışınca uyarı kapanır
+  abonelik_duzeldi:
+    needs: generate
+    if: always() && needs.generate.outputs.cc_failed == 'false' && needs.generate.outputs.count != '0' && needs.generate.outputs.count != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Uyarıyı kapat
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          gh issue list --label haber-motoru --state open --json number,title \
+            --jq '.[] | select(.title == "Claude aboneliği haber turunu çalıştıramadı") | .number' |
+          while read -r n; do gh issue close "$n" --comment "Abonelik turu yeniden çalıştı: $RUN_URL"; done
 
   # Her tur bitince telefona push bildirimi (ntfy, kullanıcı kararı Kasım 2026): yeni haberler, haber çıkmadı ya da hata.
   # Kanal: NTFY_TOPIC secret'ı (tanımlı değilse adım sessizce atlar). Kapatmak için repo değişkeni PUSH_NOTIFY = false.
