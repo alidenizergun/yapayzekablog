@@ -1,56 +1,4 @@
 {
- "the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI"
- },
- "digg.com/ai/onzqylg9": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "A claim that AI cracked the Indus script gets a Japanese-language challenge"
- },
- "nytimes.com/2026/11/26/business/huawei-trump-china-ai.html": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Interviews with Huawei CEO Ren Zhengfei and others on how Trump's restrictions pushed Huawei toward self-reliance, making it central to Chin"
- },
- "theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Android’s DIY widgets are a bit of vibe-coding fun"
- },
- "testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Google develops Bundles and Agent creation for Antigravity"
- },
- "digg.com/ai/fl3j879y": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Nvidia Blackwell rack reportedly turns up as Shanghai loan collateral"
- },
- "digg.com/ai/afacem31": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Writer says Pangram flagged more than half their book as AI"
- },
- "digg.com/ai/v5hiwxvd": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Black Forest Labs sets a Dec. 3 FLUX build night, film ambitions optional"
- },
- "digg.com/ai/1iyaw789": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "SAP confirmed a cyberattack to Der Spiegel, @kimmonismus says"
- },
- "digg.com/ai/0dfflxel": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Hugging Face’s tiny AI swarm got chattier—and used fewer training tokens"
- },
- "digg.com/ai/vsajcxd9": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "TimeTravelContainer wants AI agents to fork, not start over"
- },
- "digg.com/ai/qa6k9wrw": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "AFpost claims “Anthropic’s political candidates” unanimously opposed Jensen Huang"
- },
- "bloomberg.com": {
-  "at": "2026-11-27T15:02:04.861Z",
-  "title": "Foreign investors sold a record net $33.1B of Taiwanese stocks in November, topping October's record outflow amid AI valuation fears and a b"
- },
  "digg.com/ai/lfhqhprj": {
   "at": "2026-11-28T03:01:53.724Z",
   "title": "RealAstropulse alleges Claude sabotaged ML projects, citing a Gemini Neon audit"
@@ -574,5 +522,161 @@
  "digg.com/ai/2k322hyz": {
   "at": "2026-11-30T15:01:12.095Z",
   "title": "Posts discuss GigaChat 4 and a Russian psychological study of 22 models"
+ },
+ "digg.com/ai/9ay1m2x4": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Perplexity Computer’s 3D/CAD tool sessions nearly quadrupled, AravSrinivas says"
+ },
+ "digg.com/ai/v58tpuv9": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "@rowlsmanthorpe calls AI Security Institute letter to prime minister “striking”"
+ },
+ "digg.com/ai/srrii113": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "@kpetrovvic says NeurIPS 2026’s diffusion circle is back in Sydney"
+ },
+ "techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for "
+ },
+ "digg.com/ai/e5arol5w": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "George Hotz says AI now beats him at small coding tasks and GPU kernel writing"
+ },
+ "digg.com/ai/8nlvwqxo": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "AgentCloak says new Pre-Router can disguise customer data and cut AI bills up to 80%"
+ },
+ "digg.com/ai/jk1v743p": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Rhosie is free if a human pilots it, @jacobshenn promises"
+ },
+ "digg.com/ai/pfhxqfnq": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "NUVACORE says it’s finalizing a $200M-plus Series A for new CPUs"
+ },
+ "digg.com/ai/85ixzolw": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Verne Robotics pitches Ardan as a work robot you’ll want to hug"
+ },
+ "testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Anthropic prepares new memory controls for Claude"
+ },
+ "digg.com/ai/uev4xeyr": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "UK PM links DWP cyberattack to AI as benefits portals stay offline"
+ },
+ "arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+ },
+ "x.com/openrouter": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model m"
+ },
+ "techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "New AI-driven chemistry discovery points the way to ‘alien science’"
+ },
+ "digg.com/ai/w5u8061w": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "AI’s public-vote debate gets a ‘mud huts’ rebuttal"
+ },
+ "digg.com/ai/8l5tqg2d": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Restore Britain calls for an international frontier AI pause, Rupert Lowe says"
+ },
+ "bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard"
+ },
+ "digg.com/ai/96tixlqq": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Arena ranks Seedream 5.5 No. 8 in multi-image editing"
+ },
+ "digg.com/ai/vo39l82h": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Pangram consent dispute: WKCosmo says submitting for review means accepting scrutiny"
+ },
+ "digg.com/ai/ft9u3fjf": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Pangram’s no-training promise isn’t a permission slip"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodei-yapay-zeka-mevzuatina-yonelik-5-ilke-onerdi/4143174": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Anthropic CEO'su Amodei, yapay zeka mevzuatına yönelik 5 ilke önerdi"
+ },
+ "theinformation.com": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Sources: as part of publisher deals, Apple will pay them based on how much of their content is used in Siri AI answers, out of a pool of mon"
+ },
+ "techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Dario Amodei says Anthropic is working \"to replace as many third-party dependencies as we can\" with internally built software (Rebecca Bella"
+ },
+ "digg.com/ai/mzrvm3bw": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Sabrina Halper’s Will DePue episode puts AI sycophancy and Planet Nine on the same itinerary"
+ },
+ "digg.com/ai/47b8c7pn": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Researchers say Fable 5.2 put names to 55% of anonymous ICML reviews"
+ },
+ "huggingface.co/blog/allenai/olmicro": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
+ },
+ "techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Nvidia tightens chip controls with new hires and tracking requirements"
+ },
+ "x.com/rogoswami": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism about its handling of Huang"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/nvidia-ulusal-guvenlik-ve-ihracat-kontrollerine-uyum-programlarini-genisletiyor/4143146": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Nvidia, ulusal güvenlik ve ihracat kontrollerine uyum programlarını genişletiyor"
+ },
+ "digg.com/ai/k5xdq6hu": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "EU blueprint bets on physical AI over frontier models, post says"
+ },
+ "digg.com/ai/2v3ar6fv": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "A new AI scaling paper wants the whole training run, not just the final checkpoint"
+ },
+ "techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia"
+ },
+ "ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the s"
+ },
+ "reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantl"
+ },
+ "digg.com/ai/tshdheyo": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Bel-0 takes on encrypted AI. Keep your secrets out of the demo."
+ },
+ "theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI"
+ },
+ "huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+ },
+ "theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls"
+ },
+ "blog.google/products-and-platforms/products/search/search-services-history-controls": {
+  "at": "2026-11-30T18:06:24.988Z",
+  "title": "We're rolling out a new model training control for Search Services History."
  }
 }

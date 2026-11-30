@@ -710,5 +710,21 @@
     "importance": 58,
     "featured": false,
     "date": "2026-11-30T18:05:22+03:00"
+  },
+  {
+    "slug": "amazon-microsoft-ve-google-a-rakip-yapay-zeka-destekli",
+    "title": "Amazon, Microsoft ve Google'a rakip yapay zeka destekli belge, tablo ve sunum uygulamaları tanıttı",
+    "text": "AWS, Quick çalışma alanına yapay zeka destekli Docs, Sheets ve Slides uygulamalarını ekledi. Aylık 20 dolardan başlayan Quick, Microsoft ve Google'a rakip oluyor. #AWS",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-11-30T21:13:15+03:00"
+  },
+  {
+    "slug": "eski-apple-muhendislerinin-kurdugu-islemci-girisimi-nuvacore-200-milyon",
+    "title": "Eski Apple mühendislerinin kurduğu işlemci girişimi Nuvacore, 200 milyon dolar yatırımla 2,2 milyar dolar değere ulaştı",
+    "text": "Eski Apple mühendislerinin kurduğu işlemci girişimi Nuvacore, Coatue liderliğindeki turda 200 milyon doların üzerinde yatırım aldı; değeri 2,2 milyar doları aştı.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-11-30T21:12:15+03:00"
   }
 ]
