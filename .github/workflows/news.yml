@@ -193,6 +193,8 @@ jobs:
           [ "$kalan" -lt 0 ] && kalan=0
           echo "kalan=$kalan" >> "$GITHUB_OUTPUT"
           echo "1. deneme: ${CIKAN:-0} haber · hedef ${HEDEF:-5} · kalan $kalan" | tee -a "$GITHUB_STEP_SUMMARY"
+          # 1. denemenin haberleri ve fotoğrafları indekse alınır: 2. denemenin temizliği (git clean) onları silmesin
+          git add -A src/content public/foto || true
 
       - name: 2. deneme görev dosyası (abonelik)
         id: news2
