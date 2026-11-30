@@ -638,5 +638,29 @@
     "importance": 36,
     "featured": false,
     "date": "2026-11-30T00:46:24+03:00"
+  },
+  {
+    "slug": "nvidia-ceo-su-jensen-huang-bu-hafta-iki-ayri",
+    "title": "Nvidia CEO'su Jensen Huang bu hafta iki ayrı oturumda ABD Kongresi'nde ifade verecek",
+    "text": "Nvidia CEO'su Jensen Huang, 1 Aralık'ta Temsilciler Meclisi'nde, 3 Aralık'ta Senato Bankacılık Komitesi'nde ifade verecek. Çiplerin kaçak yollarla Çin'e ulaşması da sorulacak. #Nvidia",
+    "importance": 80,
+    "featured": true,
+    "date": "2026-11-30T06:05:52+03:00"
+  },
+  {
+    "slug": "trump-cin-e-blackwell-cipi-verilmemeli-nvidia-nin-iki",
+    "title": "Trump: Çin'e Blackwell çipi verilmemeli, Nvidia'nın iki yeni çipi yolda",
+    "text": "Trump, Çin'in Nvidia'nın Blackwell çiplerine erişmemesi gerektiğini söyledi. Blackwell'i eskitecek iki yeni çipin yakında geleceğini de ileri sürdü; Nvidia bunu doğrulamadı. #Nvidia",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-11-30T06:04:52+03:00"
+  },
+  {
+    "slug": "spacex-ile-tesla-nin-tam-hisseli-birlesmeye-yaklastigi-bildirildi",
+    "title": "SpaceX ile Tesla'nın tam hisseli birleşmeye yaklaştığı bildirildi",
+    "text": "WSJ'ye göre SpaceX ve Tesla tam hisseli bir birleşmeye yaklaştı; birleşik şirketin değeri yaklaşık 3,4 trilyon dolar olacak. İki şirket de nihai bir anlaşma açıklamadı.",
+    "importance": 72,
+    "featured": false,
+    "date": "2026-11-30T06:03:52+03:00"
   }
 ]
