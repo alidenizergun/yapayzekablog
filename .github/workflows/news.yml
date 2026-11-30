@@ -3,8 +3,9 @@
 # Yöntem: VARSAYILAN claudecode (Claude aboneliği) — araştırma ve yazım abonelik limitinden, API'den değil.
 #   Dört turun dördü de tam tur ve hedef 5 haber (ara tur/ogle kipi abonelik yönteminde yok sayılır).
 #   Bir turda 5 haber çıkmazsa aynı tur içinde ikinci bir deneme yapılır (en fazla 2 Claude Code çağrısı/tur).
-#   Claude Code adımı hiç çalışmazsa (token yok, abonelik limiti doldu) tur klasik yönteme (API) düşer;
-#   kapatmak için repo değişkeni CC_FALLBACK = false. Elle başka yöntem: workflow_dispatch > engine (klasik/ajan).
+#   Claude Code adımı çalışmazsa (abonelik limiti doldu) tur BOŞ BİTER; API'ye düşmez. Kullanıcı istemedikçe
+#   API ile tur yapılmaz. Gerekirse repo değişkeni CC_FALLBACK = true ile yedek açılır, ya da elle
+#   workflow_dispatch > engine (klasik/ajan) seçilir.
 #   Son kontrol, fotoğraf ve İngilizce çeviri her hâlükârda API ile yapılır (haber başına 1-2 sent).
 # Denetim: "Haber motoru uyarısı" iki saatte bir son turu denetler; tur atlanmışsa yalnızca uyarı açar (turu kendisi başlatmaz).
 name: Haber güncellemesi
@@ -249,11 +250,11 @@ jobs:
           PHOTO_BACKFILL: '0'
         run: node scripts/generate-news.mjs
 
-      # ---- Güvenlik ağı: Claude Code adımı hiç çalışmadıysa (token yok ya da abonelik limiti doldu) tur
-      # klasik yönteme (API) düşer, böylece site habersiz kalmaz. Kapatmak için repo değişkeni CC_FALLBACK = false.
+      # ---- API yedeği: VARSAYILAN OLARAK KAPALI. Kullanıcının kuralı: API, o istemedikçe kullanılmaz.
+      # Abonelik çalışmazsa tur boş biter. Açmak için repo değişkeni CC_FALLBACK = true.
       - name: Abonelik çalışmadı, klasik yönteme düş (API)
         id: klasik
-        if: vars.CC_FALLBACK != 'false' && inputs.no_fallback != true && steps.news.outputs.cc_run == 'true' && steps.cc.outcome == 'failure' && (steps.ccpub.outputs.count || '0') == '0' && (steps.ccpub2.outputs.count || '0') == '0'
+        if: vars.CC_FALLBACK == 'true' && inputs.no_fallback != true && steps.news.outputs.cc_run == 'true' && steps.cc.outcome == 'failure' && (steps.ccpub.outputs.count || '0') == '0' && (steps.ccpub2.outputs.count || '0') == '0'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}

@@ -9,6 +9,7 @@ Yardımcıların yaptığı değişiklikleri yayınlamadan önce ana oturum kont
 
 ## Sabit kurallar
 - API anahtarı ve token asla koda, repoya ya da sohbete yazılmaz; secret'ları kullanıcı GitHub'a kendisi ekler.
+- **Haber turları Claude aboneliğiyle (engine=claudecode) çalışır. Kullanıcı açıkça istemedikçe API ile tur yapılmaz**: elle turda `engine=claudecode` ve `no_fallback=true` verilir, akışın API yedeği de varsayılan kapalıdır (açmak için CC_FALLBACK=true). Abonelik çalışmazsa tur boş biter; kullanıcıya söylenir, API'ye geçilmez. (Son kontrol, fotoğraf ve İngilizce çeviri adımları haber başına 1-2 sentlik API kullanmayı sürdürür.)
 - Haber turlarını yalnızca cron-job.org başlatır; elle tur yalnızca kullanıcı açıkça isterse.
 - Kullanıcı "N haber ekle" dediyse siteye N haber girene kadar tur tekrarlanır (force=true). Bir turda eleme olursa eksik kalan sayı kadar yeni tur açılır; "2 çıktı, yeterli" denmez. Üst üste iki tur hiç haber eklemezse durulur ve nedeni kullanıcıya söylenir.
 - İllüstrasyon yok: yalnızca gerçek fotoğraf ve şirket logoları. Haberlerde imza yok, haber saati gösterilmez.
