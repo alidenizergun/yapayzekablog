@@ -27,6 +27,14 @@ byNumbers:
     label: "Yeni değerleme"
   - value: "yüzde 40"
     label: "Kural ihlali yapan ajan çalıştırmaları"
+photo:
+  id: "pixabay-10503597"
+  url: "/foto/px-10503597"
+  alt: "office, collaboration, technology, presentation, workspace"
+  author: "sakibmia24"
+  authorUrl: "https://pixabay.com/users/sakibmia24-57634147/"
+  link: "https://pixabay.com/photos/office-collaboration-technology-10503597/"
+  source: "pixabay"
 sources:
   - title: "Eon raises $250M at $7B valuation"
     url: "https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/"

@@ -1254,5 +1254,21 @@
     "importance": 38,
     "featured": false,
     "date": "2026-12-01T22:00:59+03:00"
+  },
+  {
+    "slug": "anthropic-claude-managed-agents-i-amazon-bedrock-ta-beta",
+    "title": "Anthropic, Claude Managed Agents'ı Amazon Bedrock'ta beta olarak açtı",
+    "text": "Anthropic, Claude Managed Agents'ı Amazon Bedrock'ta beta olarak açtı. Hizmeti AWS işletiyor ve faturalıyor, erişim AWS IAM ile denetleniyor. #Anthropic",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-01T23:03:06+03:00"
+  },
+  {
+    "slug": "superhuman-trello-nun-eski-yoneticilerinin-kurdugu-yapay-zeka-gorev",
+    "title": "Superhuman, Trello'nun eski yöneticilerinin kurduğu yapay zeka görev yöneticisi Hoop'u satın aldı",
+    "text": "Superhuman, Trello'nun eski yöneticilerinin kurduğu yapay zeka görev yöneticisi Hoop'u satın aldı. Ekip, Superhuman Tasks'ı geliştirecek.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-01T23:02:06+03:00"
   }
 ]
