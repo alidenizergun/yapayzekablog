@@ -1446,5 +1446,81 @@
  "cirg.org/statements/1?dedupe": {
   "at": "2026-12-01T00:01:19.386Z",
   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)"
+ },
+ "digg.com/ai/roz92ifh": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "‘Patchwork AGI’ author announces safety paper: intelligence as an ensemble, not a solo act"
+ },
+ "theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"m"
+ },
+ "en.wikipedia.org/wiki/cryptography": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Some background on the possibility of an impending cryptographic disaster"
+ },
+ "digg.com/ai/ml704rfr": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "OpenAI researchers told to avoid AI work that could break encryption, The Information reports"
+ },
+ "washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "AI finds a theoretical weakness in U.S. government recommended encryption"
+ },
+ "openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "GPT-6 Astra sabotages AI safety efforts"
+ },
+ "digg.com/ai/mtfr8wgi": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Nvidia partners plan 200,000-plus GPUs in Israel, Unusual Whales reports"
+ },
+ "digg.com/ai/a9vyiayc": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Sable’s Aidan is now generally available, @Nim_Ravid1 says"
+ },
+ "9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "OpenAI’s dots are everything Siri AI should (and could) be"
+ },
+ "digg.com/ai/k58h26zo": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Kaggle hands humans the keys to AI-built racing games"
+ },
+ "cirg.org": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards,"
+ },
+ "digg.com/ai/jvhdmcqm": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "spcxGOD says SpaceX Starbase AI data-center filing pairs a roughly $24B site with about 4.3 GW of Bloom fuel cells"
+ },
+ "techradar.com/pro/asrock-unveils-a-mini-pc-for-factories-and-industrial-robots-and-its-panther-lake-powered-machine-even-comes-with-two-robot-arms": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "ASRock unveils a mini PC for factories and industrial robots — and its Panther Lake-powered machine even comes with two robot arms"
+ },
+ "bbc.co.uk/news/articles/cmlywr43871do?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts"
+ },
+ "digg.com/ai/9yhcjtg9": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Rohan Paul: CIRG finds Anthropic’s reported quantum attack falls short of breaking NIST standards"
+ },
+ "digg.com/ai/wkhwb0gj": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "NickATomlin says his TTIC lab is recruiting 1–2 PhD students"
+ },
+ "x.com/anthropicai/status/2127538548119339339": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no pr"
+ },
+ "bel.belfortlabs.com": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second"
+ },
+ "theguardian.com": {
+  "at": "2026-12-01T01:01:10.746Z",
+  "title": "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard"
  }
 }
