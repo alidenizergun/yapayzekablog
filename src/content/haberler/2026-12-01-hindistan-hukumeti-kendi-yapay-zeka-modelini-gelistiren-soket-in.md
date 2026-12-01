@@ -38,6 +38,14 @@ byNumbers:
     label: "Eka-1 parametre sayısı"
   - value: "200 milyon dolardan fazla"
     label: "Görüşülen yeni yatırım"
+photo2:
+  id: "pixabay-5331971"
+  url: "/foto/px-5331971"
+  alt: "meeting, time, management, deadline, clock"
+  author: "Tumisu"
+  authorUrl: "https://pixabay.com/users/Tumisu-148124/"
+  link: "https://pixabay.com/photos/meeting-time-management-deadline-5331971/"
+  source: "pixabay"
 sources:
   - title: "India leads Soket's $27M round after VCs balked at its AI model ambitions"
     url: "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"

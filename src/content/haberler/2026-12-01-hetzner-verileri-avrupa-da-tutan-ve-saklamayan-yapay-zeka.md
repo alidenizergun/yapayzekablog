@@ -29,6 +29,14 @@ photo:
   authorUrl: "https://pixabay.com/users/blickpixel-52945/"
   link: "https://pixabay.com/photos/it-server-server-cabinet-network-838384/"
   source: "pixabay"
+photo2:
+  id: "pixabay-2546330"
+  url: "/foto/px-2546330"
+  alt: "server, network, computer, computer science, it"
+  author: "frabre"
+  authorUrl: "https://pixabay.com/users/frabre-18391/"
+  link: "https://pixabay.com/photos/server-network-computer-2546330/"
+  source: "pixabay"
 sources:
   - title: "Hetzner Launches EU-Hosted Inference API With Zero Data Retention"
     url: "https://www.unite.ai/hetzner-launches-eu-hosted-inference-api-with-zero-data-retention/"

@@ -1126,5 +1126,29 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-01T18:01:21+03:00"
+  },
+  {
+    "slug": "bulut-yedekleme-girisimi-eon-yapay-zeka-ajani-riskleri-icin",
+    "title": "Bulut yedekleme girişimi Eon, yapay zeka ajanı riskleri için 250 milyon dolar yatırım aldı",
+    "text": "Bulut yedekleme girişimi Eon, 7 milyar dolar değerlemeyle 250 milyon dolar yatırım aldı. Şirket, yapay zeka ajanlarını şirketlerin sanal kopyalarında test ettiriyor.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-01T19:03:29+03:00"
+  },
+  {
+    "slug": "arastirma-genclerde-ruh-sagligi-icin-yapay-zeka-sohbet-botu",
+    "title": "Araştırma: Gençlerde ruh sağlığı için yapay zeka sohbet botu kullanımı daha yüksek depresyon belirtileriyle ilişkili",
+    "text": "JAMA Network Open'daki ankete göre ruh sağlığı için sohbet botu kullanan genç yetişkinlerde depresyon belirtisi görülme olasılığı 2,29 kat yüksek. Çalışma nedensellik kuramıyor.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-01T19:02:29+03:00"
+  },
+  {
+    "slug": "kodiak-surucusuz-kamyonlarla-otoyol-hizmeti-icin-guvenlik-degerlendirmesini-yayi",
+    "title": "Kodiak, sürücüsüz kamyonlarla otoyol hizmeti için güvenlik değerlendirmesini yayımladı",
+    "text": "Kodiak AI, kabinde insan olmadan otoyol hizmeti planının güvenlik değerlendirmesini yayımladı. Şirket 37 sürücüsüz kamyonla 58.000 ücretli saat çalıştığını bildirdi.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-01T19:01:29+03:00"
   }
 ]

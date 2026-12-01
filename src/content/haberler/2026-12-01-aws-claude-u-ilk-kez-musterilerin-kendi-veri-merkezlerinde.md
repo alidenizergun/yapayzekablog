@@ -21,6 +21,13 @@ keyPoints:
   - "Claude, AWS AI Factories ile müşterinin kendi veri merkezinde çalışacak."
   - "Nitro v7 sayesinde veriye ne AWS ne de Anthropic erişebilecek."
   - "Kaynak haberde fiyat ve genel kullanım tarihi yer almıyor."
+photo2:
+  id: "yhJVLxcquEY"
+  url: "https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MXx8ZGF0YSUyMGNlbnRlciUyMHNlcnZlciUyMHJvb218ZW58MXwwfHx8MTc5NjE0MTEyNXww&ixlib=rb-4.1.0"
+  alt: "Yellow and green cables are neatly connected"
+  author: "Albert Stoynov"
+  authorUrl: "https://unsplash.com/@albertstoynov"
+  link: "https://unsplash.com/photos/yellow-and-green-cables-are-neatly-connected-yhJVLxcquEY"
 sources:
   - title: "AWS is making Anthropic Claude available on-premises for the first time"
     url: "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
