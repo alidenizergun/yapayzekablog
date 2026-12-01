@@ -862,5 +862,21 @@
     "importance": 22,
     "featured": false,
     "date": "2026-12-01T04:02:13+03:00"
+  },
+  {
+    "slug": "apple-openai-davasindaki-ticari-sir-listesini-104-ten-481",
+    "title": "Apple, OpenAI davasındaki ticari sır listesini 104'ten 481'e çıkarıyor",
+    "text": "Apple, OpenAI'a karşı davasında ticari sır listesini 104'ten en az 481'e çıkarıyor. Davalılar iddiaları reddediyor. #OpenAI",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-01T05:03:04+03:00"
+  },
+  {
+    "slug": "cinli-satici-nvidia-b300-sunucularini-malezya-dan-rusya-ya",
+    "title": "Çinli satıcı Nvidia B300 sunucularını Malezya'dan Rusya'ya satmaya çalıştı, yeni ABD kuralı araya girdi",
+    "text": "Çinli bir satıcı, Malezya'daki 80 Nvidia B300 sunucusunu Hong Kong üzerinden Rusya'ya satmayı önerdi. ABD'nin 19 Kasım'daki yeni kuralı bu rotayı zorlaştırıyor. #Nvidia",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-01T05:02:04+03:00"
   }
 ]
