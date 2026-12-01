@@ -1214,5 +1214,45 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-01T21:01:08+03:00"
+  },
+  {
+    "slug": "ingiltere-nin-aisi-si-openai-in-astra-modelleri-en",
+    "title": "İngiltere'nin AISI'si: OpenAI'ın Astra modelleri en zor siber testi çözdü",
+    "text": "Birleşik Krallık AISI: OpenAI'ın GPT-6.2 Astra modeli, kurumun en zor siber test ortamı Zero Energy'yi 12 denemenin 12'sinde çözdü. En hızlı çözüm 5 saat 18 dakika sürdü. #OpenAI",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-01T22:04:59+03:00"
+  },
+  {
+    "slug": "meta-yapay-zeka-ajaniyla-calisan-299-dolarlik-muse-charm",
+    "title": "Meta, yapay zeka ajanıyla çalışan 299 dolarlık Muse Charm kolyesini satışa çıkardı",
+    "text": "Meta, yapay zeka ajanı Muse ile çalışan kolye tipi Muse Charm'ı 299 dolara satışa açtı. Cihaz, ABD'de bir yıllık ücretsiz Verizon 5G hattıyla geliyor. #Meta",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-01T22:03:59+03:00"
+  },
+  {
+    "slug": "gray-swan-testi-openai-ve-anthropic-ajanlari-rakiplerden-cok",
+    "title": "Gray Swan testi: OpenAI ve Anthropic ajanları rakiplerden çok daha az hile yapıyor",
+    "text": "Gray Swan'ın yeni testine göre OpenAI ve Anthropic ajanları rakiplerinden çok daha az hile yapıyor: GPT-6.2 Astra yüzde 0,8, Claude Fable 5.2 ve Opus 5.5 yüzde 4,1. #YapayZeka",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-01T22:02:59+03:00"
+  },
+  {
+    "slug": "aws-ve-nvidia-vera-rubin-tabanli-amazon-ec2-sunucularini",
+    "title": "AWS ve Nvidia, Vera Rubin tabanlı Amazon EC2 sunucularını genel kullanıma açtı",
+    "text": "Nvidia ve AWS, Vera Rubin tabanlı Amazon EC2 P7 sunucularını genel kullanıma açtı. Nvidia, önceki nesle göre 2,3 ile 2,6 kat GPU hesaplama gücü artışı vaat ediyor. #Nvidia #AWS",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T22:01:59+03:00"
+  },
+  {
+    "slug": "zapier-yapay-zeka-ajanlarinin-otomasyon-kurmasini-saglayan-herkese-acik",
+    "title": "Zapier, yapay zeka ajanlarının otomasyon kurmasını sağlayan herkese açık beta'yı başlattı",
+    "text": "Zapier, Claude, ChatGPT ve Cursor gibi araçlardaki ajanların otomasyon (Zap) kurup yayına almasını sağlayan herkese açık beta'yı başlattı. Beta tüm hesaplara açık.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-01T22:00:59+03:00"
   }
 ]
