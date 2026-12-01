@@ -1014,5 +1014,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-01T13:02:29+03:00"
+  },
+  {
+    "slug": "openai-bir-kez-kuculttugu-20-milyar-dolarlik-yatirim-turunu",
+    "title": "OpenAI, bir kez küçülttüğü 20 milyar dolarlık yatırım turunu kapatmakta zorlanıyor",
+    "text": "Financial Times'a göre OpenAI, eylülde 30 milyar dolar hedeflediği ve sonra 20 milyar dolara indirdiği yatırım turunu kapatmakta zorlanıyor. İlk kapanışta yaklaşık 11 milyar dolar taahhüt edildi. #OpenAI",
+    "importance": 78,
+    "featured": false,
+    "date": "2026-12-01T14:03:34+03:00"
+  },
+  {
+    "slug": "nvidia-uzaydaki-veri-merkezleri-icin-tasarladigi-kyber-galaxy-sistemini",
+    "title": "Nvidia, uzaydaki veri merkezleri için tasarladığı Kyber Galaxy sistemini SpaceX ile fırlatacak",
+    "text": "Nvidia, yörüngede çalışmak üzere tasarladığı Kyber Galaxy sistemini tanıttı. 72 Rubin GPU içeren sistemin gelecek yıl SpaceX ile fırlatılması planlanıyor. #Nvidia",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-01T14:02:34+03:00"
+  },
+  {
+    "slug": "nvidia-kodlama-ve-ajanlar-icin-gelistirdigi-acik-model-ailesi",
+    "title": "Nvidia, kodlama ve ajanlar için geliştirdiği açık model ailesi Nemotron 4'ü duyurdu",
+    "text": "Nvidia, kodlama ve ajanlara yönelik açık model ailesi Nemotron 4'ü Ultra, Super ve Lightning boyutlarında duyurdu. İlk çıkacak boyut Super, 2027'nin başında. #Nvidia",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-01T14:01:34+03:00"
   }
 ]
