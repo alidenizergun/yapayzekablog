@@ -504,6 +504,13 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
         setTimeout(showCurrent, 220); // küçük logonun açılma süresinden sonra
       }).observe(masthead);
     }
+    // Telefonda üst başlık da sabit: menü çubuğu onun altına yapışsın diye başlık yüksekliğini CSS'e ver
+    const siteHead = document.querySelector<HTMLElement>('header.site');
+    if (siteHead) {
+      const setH = () => document.documentElement.style.setProperty('--hdr-h', siteHead.getBoundingClientRect().height + 'px');
+      setH();
+      new ResizeObserver(setH).observe(siteHead);
+    }
     // Gruplu menü: aynı anda tek grup açık; dışarı tıklayınca veya Escape ile kapanır
     const groups = [...document.querySelectorAll<HTMLDetailsElement>('[data-nav-group]')];
     groups.forEach((g) => g.addEventListener('toggle', () => {

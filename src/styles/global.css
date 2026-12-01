@@ -1491,3 +1491,9 @@ html, body { overflow-x: clip; }
   .head-quick .theme-btn { margin-left: 2px; }
   .mega-foot { display: none; }
 }
+
+/* Telefon: logo alanı ve altındaki menü kaydırırken üstte sabit kalır */
+@media (max-width: 760px) {
+  header.site { position: sticky; top: 0; z-index: 41; background: var(--bg); }
+  .catbar { top: var(--hdr-h, 64px); }
+}
