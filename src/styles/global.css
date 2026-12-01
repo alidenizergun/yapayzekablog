@@ -336,6 +336,7 @@ footer.site .foot-top:hover { color: var(--band-accent); }
   footer.site .foot-col a { min-height: 44px; }
   .foot-bottom .wrap { flex-direction: column; align-items: flex-start; gap: 4px; padding-block: 16px 8px; }
   .foot-bottom .foot-credits { flex: none; }
+  .foot-bottom .wrap > p:first-child { margin-bottom: 1.4em; }
   .foot-links { flex-wrap: wrap; gap: 0 16px; }
 }
 
