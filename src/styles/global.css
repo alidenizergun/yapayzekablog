@@ -1512,3 +1512,7 @@ html, body { overflow-x: clip; }
   :root:not([data-theme="light"]) .head-quick .tb-sun { display: block; color: var(--fg); }
   :root:not([data-theme="light"]) .head-quick .tb-moon { display: none; }
 }
+
+/* Telefon: dil düğmesi bayrak simgesi */
+.head-quick .lang-switch { min-width: 40px; padding: 0; }
+.head-quick .lang-switch .flag { width: 24px; height: 16px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.18); display: block; }
