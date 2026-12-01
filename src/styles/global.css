@@ -1471,9 +1471,10 @@ html, body { overflow-x: clip; }
 /* Telefon: tüm menü (bağlantılar + Diğer) kaydırma olmadan tek satıra sığar; yazı boyutu ekrana göre küçülür */
 @media (max-width: 760px) {
   .catbar .wrap { overflow: visible; padding-inline: 12px; justify-content: space-between; }
-  .nav-links { flex: 1 1 auto; min-width: 0; overflow: visible; justify-content: space-between; gap: 0; margin: 0; -webkit-mask-image: none !important; mask-image: none !important; }
+  .nav-links { display: contents; }
+  .catbar-logo { display: none; }
   .nav-links a { font-size: clamp(12px, 3.5vw, 14px); letter-spacing: -.01em; white-space: nowrap; }
-  .nav-all { margin-left: clamp(6px, 2.5vw, 12px); }
+  .nav-all { margin: 0; }
   .nav-all > summary { font-size: clamp(12px, 3.5vw, 14px); letter-spacing: -.01em; }
   .catbar .drop-caret { width: 10px; height: 10px; margin-left: 2px; }
   .catbar .catbar-search { display: none; }
