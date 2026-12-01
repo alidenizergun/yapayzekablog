@@ -1294,5 +1294,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-02T00:01:26+03:00"
+  },
+  {
+    "slug": "iflas-eden-character-ai-21-milyon-hesabin-verisini-10",
+    "title": "İflas eden Character.AI, 21 milyon hesabın verisini 10 milyon dolara satmaya hazırlanıyor",
+    "text": "İflas eden Character.AI, ABD'deki 21 milyon hesabın verisini 10 milyon dolara satmaya hazırlanıyor. 42 eyalet başsavcısı satışa itiraz etti.",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-02T01:02:59+03:00"
+  },
+  {
+    "slug": "ebeveynler-google-in-okullardaki-ogrenci-urunlerine-yapay-zeka-eklemesine",
+    "title": "Ebeveynler, Google'ın okullardaki öğrenci ürünlerine yapay zeka eklemesine karşı toplu dava açtı",
+    "text": "Bir grup ebeveyn, Google'ın okullardaki öğrenci ürünlerine yapay zeka eklemesine karşı toplu dava açtı. Dava, yapay zekasız seçenek için mahkeme müdahalesi istiyor. #Google",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-02T01:01:59+03:00"
+  },
+  {
+    "slug": "sloven-robotik-girisimi-sunrise-robotics-atomico-liderliginde-40-milyon",
+    "title": "Sloven robotik girişimi Sunrise Robotics, Atomico liderliğinde 40 milyon dolar yatırım aldı",
+    "text": "Ljubljana merkezli Sunrise Robotics, fabrikalar için yapay zeka destekli çift kollu robot hücreleri geliştiriyor; Atomico liderliğinde 40 milyon dolar yatırım aldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-02T01:00:59+03:00"
   }
 ]

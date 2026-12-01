@@ -27,6 +27,14 @@ byNumbers:
     label: "Değerleme"
   - value: "4.000'den fazla"
     label: "Müşteri sayısı"
+photo:
+  id: "pixabay-10503602"
+  url: "/foto/px-10503602"
+  alt: "business, meeting, discussion, office, team"
+  author: "sakibmia24"
+  authorUrl: "https://pixabay.com/users/sakibmia24-57634147/"
+  link: "https://pixabay.com/photos/business-meeting-discussion-office-10503602/"
+  source: "pixabay"
 sources:
   - title: "KERNEL raises $60M at a $600M valuation to run browsers for AI agents"
     url: "https://thenextweb.com/news/kernel-60m-series-b-lightspeed-ai-agent-browsers"
