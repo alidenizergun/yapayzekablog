@@ -982,5 +982,21 @@
     "importance": 22,
     "featured": false,
     "date": "2026-12-01T11:01:30+03:00"
+  },
+  {
+    "slug": "hindistan-hukumeti-kendi-yapay-zeka-modelini-gelistiren-soket-in",
+    "title": "Hindistan hükümeti, kendi yapay zeka modelini geliştiren Soket'in 27 milyon dolarlık turuna liderlik etti",
+    "text": "Hindistan hükümeti, Bengaluru merkezli Soket AI'ın 27 milyon dolarlık tohum turuna liderlik etti. Girişim 200 milyon doların üzerinde yeni yatırım için görüşüyor.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-01T12:03:02+03:00"
+  },
+  {
+    "slug": "danimarkali-interhuman-tereddut-ve-ozguveni-okuyan-yapay-zeka-modeli",
+    "title": "Danimarkalı Interhuman, tereddüt ve özgüveni okuyan yapay zeka modeli Inter-2 Deep'i tanıttı",
+    "text": "Danimarkalı Interhuman, tereddüt ve özgüven gibi sosyal sinyalleri ses ve görüntüden okuyan Inter-2 Deep modelini tanıttı. Şirketin kendi ölçümünde 44,0 puan aldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-01T12:02:02+03:00"
   }
 ]

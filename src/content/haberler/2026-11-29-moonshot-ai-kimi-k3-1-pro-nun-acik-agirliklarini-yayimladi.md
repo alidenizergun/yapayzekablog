@@ -25,6 +25,13 @@ photo:
   author: "Markus Spiske"
   authorUrl: "https://unsplash.com/@markusspiske"
   link: "https://unsplash.com/photos/javascript-code-on-dark-screen-cvBBO4PzWPg"
+photo2:
+  id: "u2Ru4QBXA5Q"
+  url: "https://images.unsplash.com/photo-1518773553398-650c184e0bb3?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTV8fGNvbXB1dGVyJTIwY29kZSUyMHNjcmVlbiUyMHByb2dyYW1taW5nfGVufDF8MHx8fDE3OTYwNzU1MzR8MA&ixlib=rb-4.1.0"
+  alt: "turned on monitor displaying programming language"
+  author: "Pankaj Patel"
+  authorUrl: "https://unsplash.com/@pankajpatel"
+  link: "https://unsplash.com/photos/turned-on-monitor-displaying-programming-language-u2Ru4QBXA5Q"
 sources:
   - title: "Moonshot AI releases Kimi K3.1 Pro weights for its 2.8-trillion-parameter model"
     url: "https://runtimewire.com/article/moonshot-ai-kimi-k3-1-pro-weights"
