@@ -1467,3 +1467,12 @@ html, body { overflow-x: clip; }
   .nav-drop .drop-all { display: flex; align-items: center; min-height: 44px; padding: 0 10px; font-weight: 700; color: var(--accent-text); border-bottom: 1px solid var(--line); }
   .nav-links .nav-drop a { min-height: 44px; }
 }
+
+/* Telefon: menü çubuğunun tamamı (bağlantılar, Diğer, arama) tek satırda birlikte kayar */
+@media (max-width: 760px) {
+  .catbar .wrap { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .catbar .wrap::-webkit-scrollbar { display: none; }
+  .nav-links { flex: 0 0 auto; overflow: visible; -webkit-mask-image: none !important; mask-image: none !important; }
+  .catbar .catbar-search { margin-left: 20px; margin-right: 12px; }
+  .nav-all .mega { position: fixed; top: var(--mega-top, 96px); left: 12px; right: 12px; }
+}

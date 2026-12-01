@@ -141,7 +141,7 @@ const topLinks = [
   { ...item(T('Haber Akışı', 'News feed'), '/akis/'), current: ['/akis/', '/haber/', '/haftalik/', '/gelisme/'].some((p) => path.startsWith(L.u(p))),
     drop: [{ items: groupOf('news').filter((i) => !i.href.includes('/kategori/')) }] },
   // Haber Konuları: konuya göre okuma (bölümler + konu sayfaları)
-  { ...item(T('Haber Konuları', 'News topics'), '/kategori/'), current: path.startsWith(L.u('/kategori/')) || ['/turkiye-yapay-zeka/', '/yatirimlar/', '/raporlar/', '/konular/', '/yapay-zeka-kullanim-paylari/'].some((p) => path.startsWith(L.u(p))),
+  { ...item(T('Konular', 'Topics'), '/kategori/'), current: path.startsWith(L.u('/kategori/')) || ['/turkiye-yapay-zeka/', '/yatirimlar/', '/raporlar/', '/konular/', '/yapay-zeka-kullanim-paylari/'].some((p) => path.startsWith(L.u(p))),
     drop: [
       { label: T('Konular', 'Topics'), items: groupOf('news').filter((i) => i.href.includes('/kategori/')) },
       { label: T('Özel', 'Special'), items: groupOf('explore') },
@@ -492,7 +492,11 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
     }
     // Gruplu menü: aynı anda tek grup açık; dışarı tıklayınca veya Escape ile kapanır
     const groups = [...document.querySelectorAll<HTMLDetailsElement>('[data-nav-group]')];
-    groups.forEach((g) => g.addEventListener('toggle', () => { if (g.open) groups.forEach((o) => { if (o !== g) o.open = false; }); }));
+    groups.forEach((g) => g.addEventListener('toggle', () => {
+      if (g.open) groups.forEach((o) => { if (o !== g) o.open = false; });
+      const bar = document.querySelector<HTMLElement>('[data-catbar]');
+      if (g.open && bar) bar.style.setProperty('--mega-top', bar.getBoundingClientRect().bottom + 'px');
+    }));
     document.addEventListener('click', (e) => groups.forEach((g) => { if (g.open && !g.contains(e.target as Node)) g.open = false; }));
     // Dokunmatik ve dar ekranda: başlığa dokununca alt menü açılır (ikinci dokunuş kapatır); her menü ayrı ayrı açılır
     const dropItems = [...document.querySelectorAll<HTMLElement>('.nav-links .has-drop')];
