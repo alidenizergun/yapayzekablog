@@ -934,5 +934,13 @@
     "importance": 34,
     "featured": false,
     "date": "2026-12-01T08:04:39+03:00"
+  },
+  {
+    "slug": "yapay-zeka-destekli-saldirilar-artti-bazi-siber-guvenlik-firmalari",
+    "title": "Yapay zeka destekli saldırılar arttı, bazı siber güvenlik firmaları mağdurları geri çeviriyor",
+    "text": "Reuters anketine göre siber güvenlik firmalarının çoğunda ekimde olay müdahale talepleri yüzde 30-100 arttı. Sygnia bir günde ilk altı ayın toplamı kadar mağduru geri çevirdi.",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-01T09:02:53+03:00"
   }
 ]
