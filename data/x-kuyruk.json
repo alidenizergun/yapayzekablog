@@ -926,5 +926,13 @@
     "importance": 60,
     "featured": false,
     "date": "2026-12-01T07:02:01+03:00"
+  },
+  {
+    "slug": "cinli-stepfun-ajan-gorevleri-icin-gelistirdigi-step-5-modelini",
+    "title": "Çinli StepFun, ajan görevleri için geliştirdiği Step 5 modelini API'ye açtı",
+    "text": "Çinli StepFun, ajan görevleri için yükselttiği Step 5 modelini API'ye açtı. Şirket, Preview sürümüne göre çıktı jetonunun yüzde 53 azaldığını bildiriyor. #StepFun",
+    "importance": 34,
+    "featured": false,
+    "date": "2026-12-01T08:04:39+03:00"
   }
 ]
