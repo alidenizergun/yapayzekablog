@@ -13,6 +13,14 @@ keyPoints:
   - "Musk'a göre Google, yapay zeka modelleri için daha fazla kapasite kiralayabilir."
   - "Anlaşmanın imzalandığına dair bir bilgi verilmedi."
 format: kisa
+photo:
+  id: "pixabay-838385"
+  url: "/foto/px-838385"
+  alt: "switch, it, server, server cabinet, network"
+  author: "blickpixel"
+  authorUrl: "https://pixabay.com/users/blickpixel-52945/"
+  link: "https://pixabay.com/photos/switch-it-server-server-cabinet-838385/"
+  source: "pixabay"
 sources:
   - title: "Musk, Google'ın yapay zeka modelleri için SpaceX'ten daha fazla işlem kapasitesi kiralayabileceğini belirtti"
     url: "https://www.aa.com.tr/tr/bilim-teknoloji/musk-googlein-yapay-zeka-modelleri-icin-spacexten-daha-fazla-islem-kapasitesi-kiralayabilecegini-belirtti/4141764"

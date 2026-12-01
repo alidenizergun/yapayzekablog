@@ -902,5 +902,29 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-01T06:01:40+03:00"
+  },
+  {
+    "slug": "aws-kodlama-ajanlari-icin-ortak-calisma-alani-ve-matematiksel",
+    "title": "AWS, kodlama ajanları için ortak çalışma alanı ve matematiksel hata arama aracı tanıttı",
+    "text": "AWS, re:Invent'te kodu matematiksel kanıtlarla sınayan Project C2'yi, ajan ekipleri için Kiro Crews'i ve yenilenen Amplify'ı duyurdu. #AWS",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-01T07:04:01+03:00"
+  },
+  {
+    "slug": "cin-buyuk-insansi-robotlarin-ve-ilgili-yazilim-teknolojisinin-ihracatina",
+    "title": "Çin, büyük insansı robotların ve ilgili yazılım teknolojisinin ihracatına lisans şartı getirdi",
+    "text": "Çin, büyük insansı robotların ve ilgili yazılım teknolojisinin ihracatını 29 Aralık'tan itibaren lisansa bağladı. Unitree hisseleri yüzde 8'in üzerinde düştü.",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-01T07:03:01+03:00"
+  },
+  {
+    "slug": "google-in-arama-yi-kullaniciyi-taniyan-ve-onun-adina",
+    "title": "Google'ın Arama'yı kullanıcıyı tanıyan ve onun adına iş yapan bir yapay zeka ajanına dönüştürmeyi planladığı bildirildi",
+    "text": "Business Insider'a göre Google, Arama'yı kullanıcıyı tanıyan ve zamanla onun adına iş yapan kişisel bir yapay zeka ajanına dönüştürmeyi planlıyor. #Google",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-12-01T07:02:01+03:00"
   }
 ]

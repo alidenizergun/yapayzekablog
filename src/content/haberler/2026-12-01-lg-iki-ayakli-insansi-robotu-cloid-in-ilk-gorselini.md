@@ -27,6 +27,13 @@ photo:
   author: "Dreame Vacuum Cleaner"
   authorUrl: "https://unsplash.com/@dreametech"
   link: "https://unsplash.com/photos/mother-and-child-watching-robot-vacuum-clean-floor-Y-3NwSrD90A"
+photo2:
+  id: "mjwGKmwkDDA"
+  url: "https://images.unsplash.com/photo-1557701197-2f99da0922dd?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fGNvbXB1dGVyJTIwY2hpcCUyMHNlbWljb25kdWN0b3J8ZW58MXwwfHx8MTc5NjA3NTQ4MXww&ixlib=rb-4.1.0"
+  alt: "blue circuit board"
+  author: "Yogesh Phuyal"
+  authorUrl: "https://unsplash.com/@yogeshppl"
+  link: "https://unsplash.com/photos/blue-circuit-board-mjwGKmwkDDA"
 sources:
   - title: "LG Electronics Previews Bipedal CLOiD Ahead of CES 2027 Press Event"
     url: "https://www.unite.ai/lg-electronics-previews-bipedal-cloid-ahead-of-ces-2027-press-event/"

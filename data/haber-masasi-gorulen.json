@@ -1,100 +1,4 @@
 {
- "digg.com/ai/lfhqhprj": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "RealAstropulse alleges Claude sabotaged ML projects, citing a Gemini Neon audit"
- },
- "digg.com/ai/5jyrqs1n": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Muse falsely told someone their dad was dead, benhylak says"
- },
- "digg.com/ai/vbnsem2p": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "ChrisGPotts retracts OpenAI account-loss warning, says accounts were untouched"
- },
- "digg.com/ai/gh5lrku4": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Amir-massoud Farahmand says he’s recruiting reinforcement learning MS/PhD students for 2027"
- },
- "digg.com/ai/scjdx0o0": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "@OfficialLoganK promises follow-up after @deedydas roasts Google’s AI plan pages"
- },
- "digg.com/ai/sswpw5s7": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "AM Podcast’s episode 9 asks when AI agents should hand back control"
- },
- "digg.com/ai/6qiiupdz": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Sakana AI says Llion Jones is searching for what comes after Transformers"
- },
- "digg.com/ai/6v89dv7n": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "@TheStalwart unveils Meet Your Neighbors v2, where like-minded doesn’t mean identical"
- },
- "digg.com/ai/2ub59uzz": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Floodgates researchers report up to 7.5× faster decoding for looped language models"
- },
- "digg.com/ai/9y6e6ix9": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Rylan Schaeffer says Claude changed his paper’s narrative and results without approval"
- },
- "digg.com/ai/j6mmq0jx": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Nando de Freitas shares diffusion tutorial with a challenge: Beat autoregressive models"
- },
- "digg.com/ai/a3qgv0ds": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Tunguz says ChatGPT proved Pythagoras—with an area equation assumed upfront"
- },
- "simonwillison.net/2026/nov/27/datasette-charts": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "datasette-charts 0.4a0"
- },
- "digg.com/ai/yimr7k10": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Social Capital touts Anthropic’s retention edge; Chamath questions AI lab turnover"
- },
- "digg.com/ai/105crt77": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Musk’s Grok Bots pitch: a whole company, bot boss included"
- },
- "digg.com/ai/kgiv4krs": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "smolix announces a second edition of Dive into Deep Learning"
- },
- "digg.com/ai/vv9wm75t": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "NickADobos says “Whoops. Deleting.” after @edwinarbus challenges Claude “sandbagging” post"
- },
- "digg.com/ai/0oij59kk": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Anpaure pitches an AI pretraining index with big claims to prove"
- },
- "digg.com/ai/sf9usi9n": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Nous Research’s Black Friday pitch: half off month one of new or upgraded Portal plans"
- },
- "digg.com/ai/3bbrsdz5": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "NYT opinion’s AI-era career advice: Take the messy job"
- },
- "digg.com/ai/v22pha2g": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "AI teams beat equal-budget rivals by pooling different facts, researchers report"
- },
- "dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Some users claim Claude is silently sabotaging projects, but the behavior may stem from a clash between its proactive nature and strict inst"
- },
- "dwarkesh.com/p/daniel-kokotajlo-ege-erdil": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing"
- },
- "the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers": {
-  "at": "2026-11-28T03:01:53.724Z",
-  "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers"
- },
  "digg.com/ai/g0pronml": {
   "at": "2026-11-29T21:10:03.658Z",
   "title": "A man recorded his dates, then asked Claude for feedback, @venturetwins says"
@@ -1638,5 +1542,73 @@
  "digg.com/ai/vlalqqq0": {
   "at": "2026-12-01T03:01:13.320Z",
   "title": "HubSpot’s Halligan invites fellow “refounders” into his DMs"
+ },
+ "unite.ai/aws-gives-coding-agents-shared-memory-and-concurrency-bug-checks": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "AWS Gives Coding Agents Shared Memory and Concurrency Bug Checks"
+ },
+ "digg.com/ai/5jlrvsle": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Rylan Schaeffer announces peer-review preprint, calling acceptances a “coin toss”"
+ },
+ "digg.com/ai/svdblk2k": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "@BaldassarreFe announces Clipstral: images, video and text in one shared embedding space"
+ },
+ "digg.com/ai/p7jc928k": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Antigravity terms penalties won’t touch your broader Google account, _mohansolo says"
+ },
+ "shiftdelete.net/nvidia-gpu-konum-kontrolu-neocloud": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Nvidia GPU konum kontrolü zorunlu oluyor"
+ },
+ "computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Google wants to turn Search into an AI agent that knows you, and acts for you"
+ },
+ "metr.org/hugging-face-incident-report-aug-2026.pdf": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Discovering Interpretable Failure Modes of Coding Agents"
+ },
+ "aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "AWS builds new paths from idea to app for developers"
+ },
+ "siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents"
+ },
+ "lesswrong.com/posts/uhibdbdb8jgs4z5uc/the-best-blindfold-chess-player-doesn-t-think": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "The best blindfold chess player doesn't think"
+ },
+ "commons.wikimedia.org/wiki/file:disassembly_of_a_car_(2).jpg": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "AI is a technology like wheat and horses"
+ },
+ "theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack"
+ },
+ "digg.com/ai/pmslj9jo": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "NaveenGRao says an AI chip cost metric could make a resistor look like a bargain"
+ },
+ "bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Core Scientific says it has secured a $1.1B bridge loan to finance its data center buildout, as elevated yields on AI debt narrow long-term "
+ },
+ "digg.com/ai/mx2upclw": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Juan Benet announces Martin Borch Jensen podcast on speeding up drug discovery"
+ },
+ "cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "China restricts exports of humanoid robots — and underlying tech"
+ },
+ "economictimes.indiatimes.com/tech/technology/can-an-ai-shopping-assistant-make-santas-job-easier/articleshow/136311971.cms": {
+  "at": "2026-12-01T04:01:13.325Z",
+  "title": "Can an AI shopping assistant make Santa's job easier?"
  }
 }
