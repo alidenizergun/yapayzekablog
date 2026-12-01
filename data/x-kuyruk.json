@@ -878,5 +878,29 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-01T05:02:04+03:00"
+  },
+  {
+    "slug": "nvidia-ihracat-denetimlerine-bakacak-uyum-sorumlusunu-dogrudan-huang-a",
+    "title": "Nvidia, ihracat denetimlerine bakacak uyum sorumlusunu doğrudan Huang'a bağladı",
+    "text": "Nvidia, ihracat denetimlerini de kapsayan yeni bir baş uyum sorumlusu pozisyonu kurdu. Pozisyon doğrudan CEO Jensen Huang'a rapor verecek. #Nvidia",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-01T06:03:40+03:00"
+  },
+  {
+    "slug": "fbi-otomatik-saldirilara-karsi-90-gunluk-countershift-kampanyasini-baslatti",
+    "title": "FBI, otomatik saldırılara karşı 90 günlük Countershift kampanyasını başlattı",
+    "text": "FBI, otomatik ve yapay zeka destekli saldırılara karşı 90 günlük Countershift kampanyasını başlattı. Bazı sızmalar üç saatte ayrıcalıklı erişime ulaştı.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-01T06:02:40+03:00"
+  },
+  {
+    "slug": "lg-iki-ayakli-insansi-robotu-cloid-in-ilk-gorselini",
+    "title": "LG, iki ayaklı insansı robotu CLOiD'in ilk görselini CES 2027 davetiyesinde paylaştı",
+    "text": "LG, CES 2027 davetiyesinde insansı robotu CLOiD'in iki ayak üzerinde durduğu ilk görseli paylaştı. Etkinlik 5 Ocak'ta Las Vegas'ta. #LG",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-01T06:01:40+03:00"
   }
 ]
