@@ -324,6 +324,7 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
             <a href={l.href} aria-current={l.current ? 'page' : undefined} aria-haspopup={l.drop ? 'true' : undefined}>{l.label}{l.drop && <svg class="drop-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>}</a>
             {l.drop && (
               <div class="nav-drop">
+                <a class="drop-all" href={l.href}>{l.label} — {T('tümünü gör', 'view all')}</a>
                 {l.drop.map((g) => (
                   <div class="nav-drop-col">
                     {g.label && <p class="nav-drop-h">{g.label}</p>}
@@ -337,7 +338,7 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
       </ul>
       {/* "Diğer": üst menüde yeri olmayan sayfalar. Öğren'in sağında, diğer bağlantılarla aynı görünümde. */}
       <details class={`nav-all${''}`} data-nav-group>
-        <summary>{T('Diğer', 'More')}</summary>
+        <summary>{T('Diğer', 'More')}<svg class="drop-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
         <div class="mega" role="region" aria-label={T('Tüm bölümler', 'All sections')}>
           <form class="menu-search" role="search" action={L.u('/ara/')} method="get">
             <label class="sr-only" for="menu-q">{T('Sitede ara', 'Search the site')}</label>
@@ -493,8 +494,29 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
     const groups = [...document.querySelectorAll<HTMLDetailsElement>('[data-nav-group]')];
     groups.forEach((g) => g.addEventListener('toggle', () => { if (g.open) groups.forEach((o) => { if (o !== g) o.open = false; }); }));
     document.addEventListener('click', (e) => groups.forEach((g) => { if (g.open && !g.contains(e.target as Node)) g.open = false; }));
+    // Dokunmatik ve dar ekranda: başlığa dokununca alt menü açılır (ikinci dokunuş kapatır); her menü ayrı ayrı açılır
+    const dropItems = [...document.querySelectorAll<HTMLElement>('.nav-links .has-drop')];
+    const hoverMode = matchMedia('(hover: hover) and (min-width: 761px)');
+    const closeDrops = (except?: HTMLElement) => dropItems.forEach((d) => { if (d !== except) { d.classList.remove('open'); d.querySelector('a')?.setAttribute('aria-expanded', 'false'); } });
+    const placeDrop = (d: HTMLElement) => {
+      const dd = d.querySelector<HTMLElement>('.nav-drop'); const bar = document.querySelector<HTMLElement>('[data-catbar]');
+      if (dd && bar) dd.style.top = bar.getBoundingClientRect().bottom + 'px';
+    };
+    dropItems.forEach((d) => d.querySelector('a')?.addEventListener('click', (e) => {
+      if (hoverMode.matches) return;
+      e.preventDefault();
+      const opening = !d.classList.contains('open');
+      closeDrops(opening ? d : undefined);
+      groups.forEach((g) => { g.open = false; });
+      d.classList.toggle('open', opening);
+      d.querySelector('a')?.setAttribute('aria-expanded', String(opening));
+      if (opening) placeDrop(d);
+    }));
+    groups.forEach((g) => g.addEventListener('toggle', () => { if (g.open) closeDrops(); }));
+    document.addEventListener('click', (e) => { if (!(e.target as Element).closest('.has-drop')) closeDrops(); });
+    window.addEventListener('scroll', () => dropItems.forEach((d) => { if (d.classList.contains('open')) placeDrop(d); }), { passive: true });
     // Fare ile üzerine gelince açılır, çıkınca kapanır (dokunmatikte tıklama yeter)
-    if (matchMedia('(hover: hover) and (min-width: 761px)').matches) {
+    if (hoverMode.matches) {
       groups.forEach((g) => {
         let t: number;
         g.addEventListener('mouseenter', () => { clearTimeout(t); groups.forEach((o) => { if (o !== g) o.open = false; }); g.open = true; });
@@ -505,6 +527,7 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
       if (e.key !== 'Escape') return;
       const g = groups.find((x) => x.open);
       if (g) { g.open = false; g.querySelector('summary')?.focus(); }
+      closeDrops();
     });
     if (scroller) {
       const edges = () => {

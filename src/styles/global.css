@@ -1446,8 +1446,13 @@ html, body { overflow-x: clip; }
 /* Menü çubuğu: Araçlar ve Öğren üzerine gelince açılan alt menü (fareyle; dokunmatik ekranda bağlantı sayfaya gider) */
 .drop-caret { width: 12px; height: 12px; margin-left: 4px; opacity: .7; transition: transform .15s ease; }
 .nav-drop { display: none; position: absolute; top: 100%; z-index: 9; margin-top: 1px; gap: 28px; padding: 14px 12px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 0 0 10px 10px; box-shadow: 0 16px 36px rgba(0,0,0,.14); }
-.has-drop:hover > .nav-drop, .has-drop:focus-within > .nav-drop { display: flex; }
-.has-drop:hover .drop-caret, .has-drop:focus-within .drop-caret { transform: rotate(180deg); }
+@media (hover: hover) and (min-width: 761px) {
+  .has-drop:hover > .nav-drop, .has-drop:focus-within > .nav-drop { display: flex; }
+  .has-drop:hover .drop-caret, .has-drop:focus-within .drop-caret { transform: rotate(180deg); }
+}
+.nav-all > summary .drop-caret { margin-left: 4px; }
+.nav-all[open] .drop-caret { transform: rotate(180deg); }
+.drop-all { display: none; }
 .nav-drop-col { display: flex; flex-direction: column; min-width: 200px; }
 .nav-drop-h { margin: 0 0 6px 10px; font-size: var(--fs-xs); font-weight: 700; color: var(--muted); }
 .nav-drop ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
@@ -1455,4 +1460,10 @@ html, body { overflow-x: clip; }
 .nav-links .nav-drop a { display: flex; min-height: 38px; padding: 0 10px; border-radius: 6px; font-weight: 400; box-shadow: none; }
 .nav-links .nav-drop a:hover { background: var(--soft); color: var(--fg); }
 .nav-links .nav-drop a[aria-current="page"] { color: var(--accent-text); box-shadow: none; font-weight: 600; }
-@media (hover: none) { .nav-drop { display: none !important; } .drop-caret { display: none; } }
+/* Dokunmatik / dar ekran: alt menü ekran genişliğinde, menü çubuğunun altında; başlığa dokununca açılır */
+@media (hover: none), (max-width: 760px) {
+  .has-drop.open > .nav-drop { display: flex; flex-direction: column; position: fixed; left: 12px; right: 12px; gap: 6px; max-height: calc(100vh - 140px); overflow-y: auto; border-radius: 10px; z-index: 50; }
+  .has-drop.open .drop-caret { transform: rotate(180deg); }
+  .nav-drop .drop-all { display: flex; align-items: center; min-height: 44px; padding: 0 10px; font-weight: 700; color: var(--accent-text); border-bottom: 1px solid var(--line); }
+  .nav-links .nav-drop a { min-height: 44px; }
+}
