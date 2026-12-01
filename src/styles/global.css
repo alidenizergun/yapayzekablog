@@ -1498,3 +1498,17 @@ html, body { overflow-x: clip; }
   header.site { position: sticky; top: 0; z-index: 41; background: var(--bg); }
   .catbar { top: var(--hdr-h, 64px); }
 }
+
+/* Telefon: koyu mod, dil ve arama gibi tek ikon (açıkken ay, koyuyken güneş gösterilir) */
+.head-quick .theme-btn { width: 40px; justify-content: center; }
+.head-quick .tb-track { width: auto; height: auto; padding: 0; background: transparent; box-shadow: none; border-radius: 0; display: block; }
+.head-quick .theme-btn:hover .tb-track { box-shadow: none; }
+.head-quick .tb-knob { display: none; }
+.head-quick .tb-ico { width: 20px; height: 20px; color: var(--fg); }
+.head-quick .tb-sun { display: none; }
+:root[data-theme="dark"] .head-quick .tb-sun { display: block; color: var(--fg); }
+:root[data-theme="dark"] .head-quick .tb-moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .head-quick .tb-sun { display: block; color: var(--fg); }
+  :root:not([data-theme="light"]) .head-quick .tb-moon { display: none; }
+}
