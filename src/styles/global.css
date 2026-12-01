@@ -1480,3 +1480,14 @@ html, body { overflow-x: clip; }
   .catbar .catbar-search { display: none; }
   .nav-all .mega { position: fixed; top: var(--mega-top, 96px); left: 12px; right: 12px; }
 }
+
+/* Telefon: arama, dil ve tema logonun sağında; panelin altındaki kopya gizlenir */
+.head-quick { display: none; }
+@media (max-width: 760px) {
+  .head-quick { display: flex; align-items: center; gap: 2px; }
+  .head-quick .hq-search { width: 40px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: var(--fg); }
+  .head-quick .hq-search svg { width: 20px; height: 20px; }
+  .head-quick .lang-switch { margin-left: 0; }
+  .head-quick .theme-btn { margin-left: 2px; }
+  .mega-foot { display: none; }
+}
