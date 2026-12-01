@@ -138,13 +138,13 @@ const onNews = ['/akis/', '/kategori/', '/haber/', '/haftalik/', '/gelisme/'].so
 // Araçlar ve Öğren üzerine gelince açılan alt menü gösterir (dokunmatik ekranda bağlantı doğrudan sayfaya gider)
 const topLinks = [
   // Akış: zamana göre okuma (son haberler, haftalık özet, gelişen hikâyeler)
-  { ...item(T('Akış', 'Feed'), '/akis/'), current: ['/akis/', '/haber/', '/haftalik/', '/gelisme/'].some((p) => path.startsWith(L.u(p))),
+  { ...item(T('Haber Akışı', 'News feed'), '/akis/'), current: ['/akis/', '/haber/', '/haftalik/', '/gelisme/'].some((p) => path.startsWith(L.u(p))),
     drop: [{ items: groupOf('news').filter((i) => !i.href.includes('/kategori/')) }] },
   // Haber Konuları: konuya göre okuma (bölümler + konu sayfaları)
-  { ...item(T('Haber Konuları', 'Topics'), '/kategori/'), current: path.startsWith(L.u('/kategori/')) || ['/turkiye-yapay-zeka/', '/yatirimlar/', '/raporlar/', '/konular/', '/yapay-zeka-kullanim-paylari/'].some((p) => path.startsWith(L.u(p))),
+  { ...item(T('Haber Konuları', 'News topics'), '/kategori/'), current: path.startsWith(L.u('/kategori/')) || ['/turkiye-yapay-zeka/', '/yatirimlar/', '/raporlar/', '/konular/', '/yapay-zeka-kullanim-paylari/'].some((p) => path.startsWith(L.u(p))),
     drop: [
-      { label: T('Bölümler', 'Sections'), items: groupOf('news').filter((i) => i.href.includes('/kategori/')) },
-      { label: T('Konu sayfaları', 'Topic pages'), items: groupOf('explore') },
+      { label: T('Konular', 'Topics'), items: groupOf('news').filter((i) => i.href.includes('/kategori/')) },
+      { label: T('Özel', 'Special'), items: groupOf('explore') },
     ] },
   { ...item(T('Araçlar', 'AI tools'), '/arac/'), current: ['/arac/', '/arac-secici/', '/en-iyi', '/ucretsiz-yapay-zeka-araclari/', '/yeni-araclar/', '/karsilastir/', '/modeller-karsilastirma/', '/yapay-zeka-abonelikleri/', '/api-maliyet-hesaplayici/'].some((p) => path.startsWith(L.u(p))),
     drop: [
@@ -153,12 +153,26 @@ const topLinks = [
     ] },
   { ...item(T('Öğren', 'Learn'), '/rehber/'), current: ['/rehber/', '/sozluk/', '/sektor/', '/yapay-zeka-egitimleri/'].some((p) => path.startsWith(L.u(p))),
     drop: [{ items: groupOf('tools').filter((i) => i.sub === 'ogren') }] },
-  { ...item(T('Hakkımızda', 'About us'), '/hakkimizda/'), current: path.startsWith(L.u('/hakkimizda/')) },
 ];
 // "Menü" paneli: üç kısa sütun (adlar navGroups ile aynı)
+// "Menü" paneli artık üst menüyü tekrarlamaz: yalnızca üst menüde yeri olmayan sayfalar burada.
+// (Haber bölümleri /kategori/ sayfasında, Keşfet sayfaları "Haber Konuları > Özel" altında.)
 const megaCols = [
-  { label: T('Haber bölümleri', 'News sections'), groups: [{ cls: 'two', items: [item(T('Tüm haberler', 'All news'), '/akis/'), ...groupOf('news').filter((i) => i.href.includes('/kategori/'))] }] },
-  { label: T('Keşfet', 'Explore'), groups: [{ items: [...groupOf('news').filter((i) => /haftalik|gelisme/.test(i.href)), ...groupOf('explore')] }] },
+  { label: T('Sayfalar', 'Pages'), groups: [{ items: [
+    item(T('Etkinlikler', 'Events'), '/etkinlikler/'),
+    item(T('Yerli modeller', 'Turkish models'), '/yerli-yapay-zeka/'),
+    item(T('Ücretsiz araçlar', 'Free tools'), '/ucretsiz-yapay-zeka-araclari/'),
+    item(T('Yeni çıkan araçlar', 'New tools'), '/yeni-araclar/'),
+    item(T('API maliyet hesaplayıcı', 'API cost calculator'), '/api-maliyet-hesaplayici/'),
+    item(T('Arşiv', 'Archive'), '/sayfa/2/'),
+  ] }] },
+  { label: 'YZ Gündemi', groups: [{ items: [
+    item(T('Hakkımızda', 'About us'), '/hakkimizda/'),
+    item(T('Yayın ilkeleri', 'Editorial standards'), '/hakkimizda/#ilkeler'),
+    item(T('Düzeltmeler', 'Corrections'), '/duzeltmeler/'),
+    item(T('Hata bildir', 'Report an error'), '/hata-bildir/'),
+    item(T('Künye', 'Masthead'), '/kunye/'),
+  ] }] },
 ];
 const isHome = Astro.url.pathname.replace(/\/$/, '') === L.u('/').replace(/\/$/, '');
 const footerCats = CATEGORIES.filter((c) => counts.get(c.slug));
