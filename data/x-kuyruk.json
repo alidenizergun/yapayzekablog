@@ -1270,5 +1270,29 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-01T23:02:06+03:00"
+  },
+  {
+    "slug": "spacex-starmind-veri-merkezini-siki-hava-kirliligi-kurallarina-takilmadan",
+    "title": "SpaceX, Starmind veri merkezini sıkı hava kirliliği kurallarına takılmadan çalıştırmak istiyor",
+    "text": "SpaceX, Starmind veri merkezini 4,3 gigavatlık yakıt hücreleriyle besleyecek. Emisyonlar federal sınırın hemen altında; bitişikteki gaz türbinleri eklenirse sınır aşılıyor.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-02T00:03:26+03:00"
+  },
+  {
+    "slug": "trump-jensen-huang-in-kongre-ifadesini-cok-dogru-buldu",
+    "title": "Trump, Jensen Huang'ın Kongre ifadesini \"çok doğru\" buldu ve işine dönmesini istedi",
+    "text": "Trump, Jensen Huang'ın Kongre'ye verdiği ifadeyi \"çok doğru\" buldu ve milletvekillerinin Huang'ı işine bırakmasını istedi. Huang perşembe günü Senato'da ifade verecek.",
+    "importance": 70,
+    "featured": false,
+    "date": "2026-12-02T00:02:26+03:00"
+  },
+  {
+    "slug": "hugging-face-raporu-robot-verileri-platformda-en-cok-paylasilan",
+    "title": "Hugging Face raporu: Robot verileri platformda en çok paylaşılan ikinci veri türü oldu",
+    "text": "Hugging Face raporuna göre robotik veri, platformda 2026'da metin üretiminden sonra en popüler ikinci veri seti türü oldu. #HuggingFace",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-02T00:01:26+03:00"
   }
 ]
