@@ -21,6 +21,14 @@ byNumbers:
     label: "Varsayılan aylık harcama sınırı"
   - value: "100"
     label: "Model başına dakikalık başlangıç istek sınırı"
+photo:
+  id: "pixabay-838384"
+  url: "/foto/px-838384"
+  alt: "it, server, server cabinet, network, cable"
+  author: "blickpixel"
+  authorUrl: "https://pixabay.com/users/blickpixel-52945/"
+  link: "https://pixabay.com/photos/it-server-server-cabinet-network-838384/"
+  source: "pixabay"
 sources:
   - title: "Hetzner Launches EU-Hosted Inference API With Zero Data Retention"
     url: "https://www.unite.ai/hetzner-launches-eu-hosted-inference-api-with-zero-data-retention/"

@@ -20,6 +20,13 @@ byNumbers:
     label: "Görev başına çıktı jetonundaki azalma"
   - value: "1 milyon jeton"
     label: "Bağlam penceresi"
+photo:
+  id: "OqtafYT5kTw"
+  url: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MXx8Y29tcHV0ZXIlMjBjb2RlJTIwc2NyZWVufGVufDF8MHx8fDE3OTYwNzU0NzJ8MA&ixlib=rb-4.1.0"
+  alt: "monitor showing Java programming"
+  author: "Ilya Pavlov"
+  authorUrl: "https://unsplash.com/@ilyapavlov"
+  link: "https://unsplash.com/photos/monitor-showing-java-programming-OqtafYT5kTw"
 sources:
   - title: "StepFun Releases Step 5 and Reports Higher Scores With Fewer Tokens"
     url: "https://www.unite.ai/stepfun-releases-step-5-and-reports-higher-scores-with-fewer-tokens/"
