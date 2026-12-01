@@ -998,5 +998,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-01T12:02:02+03:00"
+  },
+  {
+    "slug": "hetzner-verileri-avrupa-da-tutan-ve-saklamayan-yapay-zeka",
+    "title": "Hetzner, verileri Avrupa'da tutan ve saklamayan yapay zeka API'sini ticari olarak başlattı",
+    "text": "Hetzner, Inference API'sini dört açık ağırlıklı modelle ticari olarak başlattı. İstekler yalnızca Avrupa'daki veri merkezlerinde işleniyor ve kalıcı olarak saklanmıyor. #Hetzner",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-01T13:03:29+03:00"
+  },
+  {
+    "slug": "manchester-li-veridox-sigorta-hasarlarindaki-sahte-gorselleri-bulmak-icin",
+    "title": "Manchester'lı Veridox, sigorta hasarlarındaki sahte görselleri bulmak için 6,5 milyon dolar aldı",
+    "text": "Manchester'lı Veridox, sigorta hasar dosyalarındaki sahte belge ve görselleri yapay zekayla yakalamak için 6,5 milyon dolar tohum yatırımı aldı. Tura PXN Ventures liderlik etti.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-01T13:02:29+03:00"
   }
 ]
