@@ -958,5 +958,29 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-01T10:02:09+03:00"
+  },
+  {
+    "slug": "ingiliz-girisim-aries-yazilim-sirketleri-satin-almak-icin-general",
+    "title": "İngiliz girişim Aries, yazılım şirketleri satın almak için General Catalyst'ten 500 milyon dolar aldı",
+    "text": "İngiliz girişim Aries Global, yapay zekayla yenilediği yazılım şirketlerini satın almak için General Catalyst'ten 500 milyon dolarlık finansman aldı.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T11:03:30+03:00"
+  },
+  {
+    "slug": "alman-girisim-reonic-kurulum-sirketlerine-yapay-zeka-ajanlari-sunmak",
+    "title": "Alman girişim Reonic, kurulum şirketlerine yapay zeka ajanları sunmak için 40 milyon avro topladı",
+    "text": "Alman girişim Reonic, güneş paneli ve ısı pompası kurulum şirketleri için geliştirdiği yapay zeka ajanları platformuna 40 milyon avrodan fazla yatırım aldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-01T11:02:30+03:00"
+  },
+  {
+    "slug": "isvicreli-visium-ilac-ve-kimya-sektorune-yapay-zeka-ajanlari",
+    "title": "İsviçreli Visium, ilaç ve kimya sektörüne yapay zeka ajanları için 9 milyon dolar yatırım aldı",
+    "text": "İsviçreli Visium, ilaç ve özel kimya şirketleri için yapay zeka ajanları kuran çalışmalarını büyütmek üzere ilk kurumsal turunda 9 milyon dolar yatırım aldı.",
+    "importance": 22,
+    "featured": false,
+    "date": "2026-12-01T11:01:30+03:00"
   }
 ]
