@@ -1468,11 +1468,14 @@ html, body { overflow-x: clip; }
   .nav-links .nav-drop a { min-height: 44px; }
 }
 
-/* Telefon: menü çubuğunun tamamı (bağlantılar, Diğer, arama) tek satırda birlikte kayar */
+/* Telefon: tüm menü (bağlantılar + Diğer) kaydırma olmadan tek satıra sığar; yazı boyutu ekrana göre küçülür */
 @media (max-width: 760px) {
-  .catbar .wrap { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
-  .catbar .wrap::-webkit-scrollbar { display: none; }
-  .nav-links { flex: 0 0 auto; overflow: visible; -webkit-mask-image: none !important; mask-image: none !important; }
-  .catbar .catbar-search { margin-left: 20px; margin-right: 12px; }
+  .catbar .wrap { overflow: visible; padding-inline: 12px; justify-content: space-between; }
+  .nav-links { flex: 1 1 auto; min-width: 0; overflow: visible; justify-content: space-between; gap: 0; margin: 0; -webkit-mask-image: none !important; mask-image: none !important; }
+  .nav-links a { font-size: clamp(12px, 3.5vw, 14px); letter-spacing: -.01em; white-space: nowrap; }
+  .nav-all { margin-left: clamp(6px, 2.5vw, 12px); }
+  .nav-all > summary { font-size: clamp(12px, 3.5vw, 14px); letter-spacing: -.01em; }
+  .catbar .drop-caret { width: 10px; height: 10px; margin-left: 2px; }
+  .catbar .catbar-search { display: none; }
   .nav-all .mega { position: fixed; top: var(--mega-top, 96px); left: 12px; right: 12px; }
 }
