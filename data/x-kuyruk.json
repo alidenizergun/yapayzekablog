@@ -1038,5 +1038,29 @@
     "importance": 58,
     "featured": false,
     "date": "2026-12-01T14:01:34+03:00"
+  },
+  {
+    "slug": "deepseek-openrouter-da-bir-haftada-100-trilyon-token-isleyerek",
+    "title": "DeepSeek, OpenRouter'da bir haftada 100 trilyon token işleyerek rekor kırdı",
+    "text": "OpenRouter verilerine göre DeepSeek V4.1 Flash 1017 bir haftada 100 trilyon token işledi. Çinli modeller platformdaki kullanımda ABD'li modellerin yaklaşık dokuz katına ulaştı. #DeepSeek",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-01T15:03:33+03:00"
+  },
+  {
+    "slug": "cerebras-ve-nvidia-yapay-zeka-ajanlarinin-cikarim-isini-iki",
+    "title": "Cerebras ve Nvidia, yapay zeka ajanlarının çıkarım işini iki donanım arasında bölecek",
+    "text": "Cerebras ve Nvidia çok yıllık iş birliği duyurdu: istem işleme Nvidia GB300 NVL72'de, yanıt üretimi Cerebras CS-3'te yapılacak. İlk çözümün 2026 sonunda bulutta olması bekleniyor. #Nvidia",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-01T15:02:33+03:00"
+  },
+  {
+    "slug": "hut-8-adi-aciklanmayan-bir-yapay-zeka-sirketine-7",
+    "title": "Hut 8, adı açıklanmayan bir yapay zeka şirketine 7,2 milyar dolarlık kiralamayla veri merkezi kuracak",
+    "text": "Hut 8, öncü yapay zeka modelleri geliştiren isimsiz bir şirketle 18 yıllık, 7,2 milyar dolarlık kira sözleşmesi imzaladı. Şirket ilk kez kendi yapay zeka veri merkezini inşa edecek.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T15:01:33+03:00"
   }
 ]
