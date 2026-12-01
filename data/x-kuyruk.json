@@ -942,5 +942,21 @@
     "importance": 52,
     "featured": false,
     "date": "2026-12-01T09:02:53+03:00"
+  },
+  {
+    "slug": "huawei-cloud-ascend-950-yapay-zeka-hesaplama-hizmetini-yurt",
+    "title": "Huawei Cloud, Ascend 950 yapay zeka hesaplama hizmetini yurt dışı müşterilere açtı",
+    "text": "Huawei Cloud, Ascend 950 yapay zeka hesaplama hizmetini 30 Kasım'da yurt dışı müşterilere açtı. Hizmet Çin'de 30 Eylül'de satışa çıkmıştı. #Huawei",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-01T10:03:09+03:00"
+  },
+  {
+    "slug": "xpeng-sattigimiz-her-arac-kendi-gelistirdigimiz-turing-yapay-zeka",
+    "title": "Xpeng: Sattığımız her araç kendi geliştirdiğimiz Turing yapay zeka çipiyle çalışıyor",
+    "text": "Xpeng Başkanı Brian Gu: Şirketin sattığı tüm araçlar kendi geliştirdiği Turing çipini kullanıyor. Xpeng çip ve yapay zeka sistemlerini rakiplere de sunmaya açık.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T10:02:09+03:00"
   }
 ]
