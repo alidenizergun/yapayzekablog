@@ -28,6 +28,14 @@ photo:
   authorUrl: "https://pixabay.com/users/geralt-9301/"
   link: "https://pixabay.com/photos/transformation-digital-visualization-3746922/"
   source: "pixabay"
+photo2:
+  id: "pixabay-2688938"
+  url: "/foto/px-2688938"
+  alt: "castle, padlock, security, secure, protection"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/castle-padlock-security-secure-2688938/"
+  source: "pixabay"
 sources:
   - title: "Salesforce's Missionforce Foundry lets government and regulated customers build custom agents they control"
     url: "https://siliconangle.com/2026/12/01/855889/"

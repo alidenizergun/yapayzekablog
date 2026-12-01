@@ -28,6 +28,14 @@ photo:
   authorUrl: "https://pixabay.com/users/dlohner-4631193/"
   link: "https://pixabay.com/photos/sever-digitization-mainframe-3100049/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1857236"
+  url: "/foto/px-1857236"
+  alt: "programming, computer, environment, syntax highlight, program"
+  author: "3844328"
+  authorUrl: "https://pixabay.com/users/3844328-3844328/"
+  link: "https://pixabay.com/photos/programming-computer-environment-1857236/"
+  source: "pixabay"
 sources:
   - title: "Yapay zekâ pazarında Çin rüzgarı sürüyor: DeepSeek bir haftada 100 trilyon token işledi"
     url: "https://www.donanimhaber.com/deepseek-ten-tarihi-rekor-bir-haftada-100-trilyon-token-isledi--213603"

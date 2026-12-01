@@ -1174,5 +1174,45 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-01T20:01:58+03:00"
+  },
+  {
+    "slug": "amazon-ilk-acik-agirlikli-yapay-zeka-modeli-ergo-yu",
+    "title": "Amazon, ilk açık ağırlıklı yapay zeka modeli Ergo'yu 1,1 trilyon parametreyle yayımladı",
+    "text": "Amazon, kendi geliştirdiği ilk açık ağırlıklı modeli Ergo'yu tanıttı: 1,1 trilyon parametre, uzun süren ajan görevlerine odaklı. #AWS",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-01T21:05:08+03:00"
+  },
+  {
+    "slug": "openai-siber-guvenlik-modeli-gpt-6-cyber-i-amazon",
+    "title": "OpenAI, siber güvenlik modeli GPT-6 Cyber'i Amazon Bedrock'a getirdi, 25 milyon dolarlık kredi verecek",
+    "text": "OpenAI, yazılım açıklarını bulan GPT-6 Cyber modelini Amazon Bedrock'a getirdi ve temel hizmet şirketleri için 25 milyon dolarlık AWS kredisi ayırdı. #OpenAI",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-01T21:04:08+03:00"
+  },
+  {
+    "slug": "mercedes-benz-suruculerin-meta-yapay-zeka-gozluklerinden-arama-ve",
+    "title": "Mercedes-Benz, sürücülerin Meta yapay zeka gözlüklerinden arama ve yol tarifi dinlemesini sağlayacak",
+    "text": "Mercedes-Benz, Meta yapay zeka gözlüklerini araçlarına bağlıyor: sürücüler arama, mesaj ve yol tarifini gözlükten dinleyecek. Özellik 2027'de ABD'deki MB.OS'lu modellere geliyor. #Meta",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-01T21:03:08+03:00"
+  },
+  {
+    "slug": "waymo-surucusuz-arac-bilgisayarlari-icin-amd-ile-cok-yilli",
+    "title": "Waymo, sürücüsüz araç bilgisayarları için AMD ile çok yıllı anlaşma imzaladı",
+    "text": "Waymo, sürücüsüz araç platformu için AMD'nin gömülü x86 işlemcilerini kullanacak. Çok yıllı anlaşmanın mali koşulları açıklanmadı. #Waymo #AMD",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T21:02:08+03:00"
+  },
+  {
+    "slug": "google-family-link-uygulamasina-ebeveynlere-ekran-suresini-anlatan-gemini",
+    "title": "Google, Family Link uygulamasına ebeveynlere ekran süresini anlatan Gemini sohbet botu ekledi",
+    "text": "Google, Family Link'e Gemini destekli Ask Family Link sohbet botunu ekledi. Ebeveynler ekran süresini ve cihaz kilidini konuşarak yönetebilecek; özellik önce ABD'de. #Google",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-01T21:01:08+03:00"
   }
 ]
