@@ -20,6 +20,14 @@ byNumbers:
     label: "İki saatlik eğitim sonrası doğruluk"
   - value: "2 saat"
     label: "İnce ayar eğitim süresi"
+photo:
+  id: "pixabay-3746922"
+  url: "/foto/px-3746922"
+  alt: "transformation, digital, visualization, digitization, gear"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/transformation-digital-visualization-3746922/"
+  source: "pixabay"
 sources:
   - title: "Salesforce's Missionforce Foundry lets government and regulated customers build custom agents they control"
     url: "https://siliconangle.com/2026/12/01/855889/"

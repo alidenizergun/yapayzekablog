@@ -1094,5 +1094,37 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-01T17:06:42+03:00"
+  },
+  {
+    "slug": "jensen-huang-kongre-ye-konustu-alice-huang-in-cin",
+    "title": "Jensen Huang Kongre'ye konuştu: Alice Huang'ın Çin casusu olduğuna inanmadım",
+    "text": "Nvidia CEO'su Jensen Huang, Kongre'ye sunduğu ifadede Megaspeed yöneticisi Alice Huang'ın Çin casusu olduğuna inanmadığını söyledi ve eşine sadakatsizlik ettiği için özür diledi. #Nvidia",
+    "importance": 80,
+    "featured": false,
+    "date": "2026-12-01T18:04:21+03:00"
+  },
+  {
+    "slug": "ingiltere-basbakani-burnham-sosyal-yardim-sistemine-saldiriyi-yapay-zeka",
+    "title": "İngiltere Başbakanı Burnham: Sosyal yardım sistemine saldırıyı yapay zeka araçları kolaylaştırdı",
+    "text": "İngiltere Başbakanı Andy Burnham, Çalışma ve Emeklilik Bakanlığı'na yönelik saldırıda hackerların yapay zeka araçlarından yararlandığını söyledi. G20 için ortak bir yapay zeka güvenliği anlaşması öneriyor.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-01T18:03:21+03:00"
+  },
+  {
+    "slug": "oxford-2026-nin-yilin-kelimesi-olarak-yapay-zeka-propagandasini",
+    "title": "Oxford, 2026'nın yılın kelimesi olarak yapay zeka propagandasını anlatan \"slopaganda\"yı seçti",
+    "text": "Oxford University Press, 2026 yılın kelimesi olarak yapay zeka içeriğiyle propagandayı birleştiren \"slopaganda\"yı seçti. Kelimenin kullanımı geçen yıl yüzde 1.300 arttı.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T18:02:21+03:00"
+  },
+  {
+    "slug": "nvidia-yapay-zeka-ajanlari-icin-vera-rtx-pro-server",
+    "title": "Nvidia, yapay zeka ajanları için Vera RTX PRO Server'ı ve ajan denetim yazılımını tanıttı",
+    "text": "Nvidia, GTC Washington'da yapay zeka ajanları için Vera RTX PRO Server'ı tanıttı. Şirket, ajan araçlarını x86 sunuculara göre 200 kata kadar hızlı çalıştırdığını söylüyor. #Nvidia",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-01T18:01:21+03:00"
   }
 ]

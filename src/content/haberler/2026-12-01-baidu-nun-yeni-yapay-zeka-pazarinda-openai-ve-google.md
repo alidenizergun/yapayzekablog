@@ -13,6 +13,22 @@ keyPoints:
   - "Token Exchange'de 8 OpenAI ve 18 Gemini modeli listelenmişti."
   - "OpenAI listelemelerin yetkisiz olduğunu doğruladı."
   - "Modeller Semafor'un soruları üzerine pazartesi günü kaldırıldı."
+photo:
+  id: "pixabay-3575280"
+  url: "/foto/px-3575280"
+  alt: "ecommerce, online shopping, online, shop, shopping"
+  author: "Tumisu"
+  authorUrl: "https://pixabay.com/users/Tumisu-148124/"
+  link: "https://pixabay.com/photos/ecommerce-online-shopping-online-3575280/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-2140604"
+  url: "/foto/px-2140604"
+  alt: "ecommerce, selling online, online sales, e-commerce, buy"
+  author: "Mediamodifier"
+  authorUrl: "https://pixabay.com/users/Mediamodifier-1567646/"
+  link: "https://pixabay.com/photos/ecommerce-selling-online-2140604/"
+  source: "pixabay"
 sources:
   - title: "OpenAI and Google models vanish from Baidu's new AI marketplace"
     url: "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace"
