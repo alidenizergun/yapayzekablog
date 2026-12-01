@@ -34,6 +34,13 @@ photo:
   authorUrl: "https://pixabay.com/users/Tho-Ge-113537/"
   link: "https://pixabay.com/photos/server-technology-computer-7014547/"
   source: "pixabay"
+photo2:
+  id: "oZPwn40zCK4"
+  url: "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTJ8fGRhdGElMjBjZW50ZXIlMjBzZXJ2ZXIlMjByYWNrc3xlbnwxfDB8fHwxNzk2MDc2MDM4fDA&ixlib=rb-4.1.0"
+  alt: "photo of computer cables"
+  author: "Kvistholt Photography"
+  authorUrl: "https://unsplash.com/@freeche"
+  link: "https://unsplash.com/photos/photo-of-computer-cables-oZPwn40zCK4"
 sources:
   - title: "Nvidia and partners will put 200,000 AI chips in Israel by 2030"
     url: "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds"

@@ -1390,5 +1390,61 @@
  "simonwillison.net/2026/nov/30/week-progress": {
   "at": "2026-11-30T23:01:09.547Z",
   "title": "Week Progress"
+ },
+ "digg.com/ai/r3ml58z6": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "New York Times reports Trump family investments in Nvidia-partnered AI and data-center firms"
+ },
+ "digg.com/ai/3mxbtk1v": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Eight Sleep says ChatGPT can now cool your side of the bed"
+ },
+ "scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at "
+ },
+ "cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft"
+ },
+ "siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Demo isn’t production: Why Elastic is moving to the center of the AI agent stack"
+ },
+ "digg.com/ai/0gz1y99m": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "The Information: No customer list, no Nvidia GPUs for neoclouds"
+ },
+ "digg.com/ai/urml8sx8": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Anthropic reports a theoretical cryptography speedup—with a giant key-size catch"
+ },
+ "x.com/anthropicai": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no pr"
+ },
+ "9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving"
+ },
+ "siliconangle.com/2026/11/30/hpe-deliveranceai-autonomous-agents-hpeaimomentum": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "From copilots to autonomous agents: HPE and Deliverance AI build in governance"
+ },
+ "businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "SpaceX rebrands Cursor as Grok Build in its push to own AI coding"
+ },
+ "theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "A mystery cybersecurity paper is sowing panic in the AI world"
+ },
+ "mashable.com/tech/nov-30-chatplayground-ai-unlimited-plan-lifetime-subscriptions": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Compare replies from ChatGPT, Gemini, and more with this $54.97 ChatPlayground Cyber Monday offer"
+ },
+ "cirg.org/statements/1?dedupe": {
+  "at": "2026-12-01T00:01:19.386Z",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)"
  }
 }
