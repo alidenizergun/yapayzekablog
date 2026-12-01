@@ -1,0 +1,77 @@
+---
+// Haber konuları (/kategori/): bütün haber bölümlerinin tek sayfada listesi. Her bölüm için ne anlattığı,
+// kaç haber olduğu ve son başlıkları. Üst menüdeki "Haber Konuları" buraya açılır.
+import Base from '../../layouts/Base.astro';
+import { CATEGORIES } from '../../lib/site.js';
+import { getNews, newsUrl, url } from '../../lib/news.js';
+import { i18n, locNewsList } from '../../i18n/index.js';
+
+const L = await i18n(Astro);
+const { lang, T, S } = L;
+const news = locNewsList(await getNews(), lang, L.m);
+const fmtDate = (d) => new Intl.DateTimeFormat(L.locale, { day: 'numeric', month: 'long', timeZone: 'Europe/Istanbul' }).format(d);
+
+const cats = CATEGORIES.map((c) => {
+  const items = news.filter((n) => n.data.category === c.slug);
+  return { ...c, name: S(`cat.${c.slug}.name`, c.name), intro: S(`cat.${c.slug}.intro`, c.intro), count: items.length, latest: items.slice(0, 3) };
+}).filter((c) => c.count).sort((a, b) => b.count - a.count);
+
+const total = cats.reduce((a, c) => a + c.count, 0);
+const pageUrl = new URL(url('/kategori/'), Astro.site).href;
+const jsonLd = {
+  '@type': 'CollectionPage', name: T('Haber konuları', 'News sections'), url: pageUrl, inLanguage: L.locale,
+  mainEntity: { '@type': 'ItemList', itemListElement: cats.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(url(`/kategori/${c.slug}/`), Astro.site).href, name: c.name })) },
+};
+---
+<Base title={T('Haber konuları: yapay zeka haberlerini bölümlere göre okuyun', 'News sections: read AI news by topic')}
+  description={T('Modeller, ajanlar, regülasyon, donanım, güvenlik, yatırım ve Türkiye: yapay zeka haberlerinin bütün bölümleri, her birinde kaç haber olduğu ve son başlıklar.', 'Models, agents, regulation, hardware, security, funding and Turkey: every section of our AI news, with story counts and the latest headlines.')}
+  jsonLd={jsonLd} breadcrumbs={[{ name: 'Ana sayfa', path: '/' }, { name: T('Haber konuları', 'News sections'), path: '/kategori/' }]}>
+  <div class="kat-hub">
+    <header class="hub-head">
+      <span class="cat">{T('Haberler', 'News')}</span>
+      <h1 class="page-h">{T('Haber konuları', 'News sections')}</h1>
+      <p class="spot">{T('Yapay zeka gündemini bölümlere ayırıyoruz. Hangi konuyu takip ediyorsan oradan devam et; her bölümde o alandaki son haberler var.', 'We split the AI agenda into sections. Follow the one you care about: each has the latest stories in that area.')}</p>
+      <p class="hub-meta"><span><strong>{cats.length}</strong> {T('bölüm', 'sections')}</span><span><strong>{total}</strong> {T('haber', 'stories')}</span></p>
+    </header>
+
+    <ul class="kat-grid">
+      {cats.map((c) => (
+        <li class="kat-card">
+          <div class="kat-head">
+            <h2><a href={url(`/kategori/${c.slug}/`)}>{c.name}</a></h2>
+            <span class="meta">{c.count} {T('haber', c.count === 1 ? 'story' : 'stories')}</span>
+          </div>
+          {c.intro && <p class="kat-intro">{c.intro}</p>}
+          {c.latest.length > 0 && (
+            <ul class="kat-latest">
+              {c.latest.map((n) => (
+                <li>
+                  <a href={url(newsUrl(n))}>{n.data.title}</a>
+                  <time datetime={n.data.date.toISOString()}>{fmtDate(n.data.date)}</time>
+                </li>
+              ))}
+            </ul>
+          )}
+          {c.links?.length > 0 && (
+            <p class="kat-links">{c.links.map((l, i) => <>{i > 0 && ' · '}<a href={url(l.href)}>{S(`cat.${c.slug}.link.${i}`, l.label)}</a></>)}</p>
+          )}
+        </li>
+      ))}
+    </ul>
+
+    <p class="ai-note">{T('Bütün haberleri tarihe göre okumak için', 'To read every story by date, see the')} <a href={url('/akis/')}>{T('akışa', 'feed')}</a> {T('bakabilirsin.', '.')}</p>
+  </div>
+</Base>
+
+<style>
+  .kat-grid { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .kat-card { border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
+  .kat-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .kat-head h2 { font-size: var(--fs-h3); margin: 0; }
+  .kat-intro { color: var(--muted); font-size: var(--fs-sm); margin: 8px 0 0; }
+  .kat-latest { list-style: none; margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: grid; gap: 8px; }
+  .kat-latest li { display: grid; gap: 2px; }
+  .kat-latest a { font-size: var(--fs-sm); font-weight: 500; }
+  .kat-latest time { color: var(--muted); font-size: var(--fs-xs); }
+  .kat-links { margin: 12px 0 0; font-size: var(--fs-sm); }
+</style>
