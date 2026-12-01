@@ -1150,5 +1150,29 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-01T19:01:29+03:00"
+  },
+  {
+    "slug": "google-deepmind-kanser-ilac-arastirmalari-icin-acik-agirlikli-cellgemma",
+    "title": "Google DeepMind, kanser ilaç araştırmaları için açık ağırlıklı CellGemma modelini yayımladı",
+    "text": "Google DeepMind, hücrelerin ilaçlara tepkisini tahmin eden açık ağırlıklı CellGemma modelini yayımladı. Model tek GPU'lu bir iş istasyonunda çalışabiliyor. #GoogleDeepMind",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-01T20:03:58+03:00"
+  },
+  {
+    "slug": "yapay-zeka-ajanlarina-bulutta-tarayici-sunan-kernel-60-milyon",
+    "title": "Yapay zeka ajanlarına bulutta tarayıcı sunan KERNEL, 60 milyon dolar yatırım aldı",
+    "text": "Yapay zeka ajanları için bulutta tarayıcı işleten KERNEL, Lightspeed liderliğinde 60 milyon dolar yatırım aldı. Şirketin değerlemesi 600 milyon dolar oldu.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-01T20:02:58+03:00"
+  },
+  {
+    "slug": "google-arama-trafigi-dusen-yayincilar-icin-favoriler-ozelligini-ve",
+    "title": "Google, arama trafiği düşen yayıncılar için Favoriler özelliğini ve yapay zeka analizlerini genişletti",
+    "text": "Google, Tercih Edilen Kaynaklar özelliğini Favoriler adıyla genişletti ve Search Console'a yapay zeka aramasından gelen tıklama verilerini ekledi. #Google",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-01T20:01:58+03:00"
   }
 ]
