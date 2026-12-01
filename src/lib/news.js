@@ -200,6 +200,10 @@ const BATCH_GAP_MS = 15 * 60e3;
 export function pickLead(news) {
   const sorted = [...news].sort((a, b) => b.data.date - a.data.date);
   if (!sorted.length) return undefined;
+  // Elle manşet (leadPin): sabitlendiği andan sonra yeni haber gelmediyse o haber manşettir
+  const pinned = sorted.filter((n) => n.data.leadPin && n.data.leadPin >= sorted[0].data.date)
+    .sort((a, b) => b.data.leadPin - a.data.leadPin)[0];
+  if (pinned) return pinned;
   const batch = [sorted[0]];
   for (let i = 1; i < sorted.length; i++) {
     if (sorted[i - 1].data.date - sorted[i].data.date > BATCH_GAP_MS) break;

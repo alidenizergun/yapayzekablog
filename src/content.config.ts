@@ -72,6 +72,8 @@ const haberler = defineCollection({
       )
       .min(1, 'Her haberde en az bir kaynak olmalı'),
     featured: z.boolean().default(false),
+    // Elle manşet: bu tarihten sonra yeni haber gelmediyse haber manşette kalır; sonraki tur gelince kendiliğinden düşer
+    leadPin: z.coerce.date().optional(),
     // Okunma potansiyeli (1-100): ana sayfa manşeti ve X paylaşımı buna göre seçilir
     popularity: z.number().int().min(1).max(100).optional(),
     draft: z.boolean().default(false),

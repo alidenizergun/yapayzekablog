@@ -6,6 +6,7 @@ tags: ["SoketAI", "Hindistan", "IndiaAIMission", "Yatırım"]
 date: 2026-12-01T12:03:02+03:00
 image: girisim
 popularity: 38
+leadPin: 2026-12-01T13:15:00+03:00
 imageQuery: "Bengaluru city skyline"
 photo:
   id: "t6Azxyo3zJI"
