@@ -10,7 +10,7 @@ const L = await i18n(Astro);
 const { lang, T, S } = L;
 const EN = lang === 'en';
 
-const all = locNewsList(await getNews(), lang, L.m).slice(0, 120);
+const all = locNewsList(await getNews(), lang, L.m).slice(0, 200);
 const IST = 3 * 3600e3;
 const dayKey = (d) => new Date(d.valueOf() + IST).toISOString().slice(0, 10);
 const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
@@ -112,7 +112,7 @@ const activeStories = [...new Map(all.map((n) => storyOf(n)).filter(Boolean).map
 <script>
   const root = document.querySelector<HTMLElement>('[data-river]');
   if (root) {
-    const PAGE = 30;
+    const PAGE = 50;
     const items = [...root.querySelectorAll<HTMLElement>('[data-item]')];
     const daysEls = [...root.querySelectorAll<HTMLElement>('[data-day]')];
     const btns = [...root.querySelectorAll<HTMLButtonElement>('[data-river-filters] button')];
@@ -150,9 +150,13 @@ const activeStories = [...new Map(all.map((n) => storyOf(n)).filter(Boolean).map
         if (vis) shown++;
       });
       daysEls.forEach((d) => {
-        const vis = d.querySelectorAll('[data-item]:not([hidden])').length;
+        const dayItems = [...d.querySelectorAll<HTMLElement>('[data-item]')];
+        const vis = dayItems.filter((li) => !li.hidden).length;
         d.hidden = vis === 0;
-        const c = d.querySelector('[data-day-count]'); if (c) c.textContent = String(vis);
+        // Başlıktaki sayı o günün toplam haberi olmalı; sayfalama yüzünden henüz
+        // görünmeyenler de sayılır, yoksa "30 haber" gibi yanıltıcı bir sayı çıkar
+        const inDay = dayItems.filter((li) => !filter || (filter === 'kisa' ? li.dataset.kind === 'kisa' : `c:${li.dataset.cat}` === filter)).length;
+        const c = d.querySelector('[data-day-count]'); if (c) c.textContent = String(inDay);
       });
       moreBtn.hidden = matched <= limit;
       empty.hidden = matched > 0;
