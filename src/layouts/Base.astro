@@ -158,7 +158,7 @@ const topLinks = [
 // "Menü" paneli artık üst menüyü tekrarlamaz: yalnızca üst menüde yeri olmayan sayfalar burada.
 // (Haber bölümleri /kategori/ sayfasında, Keşfet sayfaları "Haber Konuları > Özel" altında.)
 const megaCols = [
-  { label: T('Sayfalar', 'Pages'), groups: [{ items: [
+  { label: T('Diğer', 'More'), groups: [{ items: [
     item(T('Etkinlikler', 'Events'), '/etkinlikler/'),
     item(T('Yerli modeller', 'Turkish models'), '/yerli-yapay-zeka/'),
     item(T('Ücretsiz araçlar', 'Free tools'), '/ucretsiz-yapay-zeka-araclari/'),
@@ -318,9 +318,26 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
   <nav class="catbar" aria-label={T('Ana menü', 'Main menu')} data-catbar>
     <div class="wrap">
       <a class="catbar-logo" href={L.u('/')} aria-label={T('YZ Gündemi ana sayfa', 'YZ Gündemi home')} tabindex="-1"><span class="wm-badge" aria-hidden="true">YZ</span><span class="wm-beta cb-beta" aria-hidden="true">BETA</span></a>
-      {/* Menü: en çok okunan bölümler doğrudan bağlantı (açılır menü yok); tüm bölümler tek "Menü" panelinde, sütunlar hâlinde */}
+      <ul class="nav-links" data-catbar-scroll>
+        {topLinks.map((l, i) => (
+          <li class:list={[{ 'nav-sep-before': l.sep, 'has-drop': l.drop }]}>
+            <a href={l.href} aria-current={l.current ? 'page' : undefined} aria-haspopup={l.drop ? 'true' : undefined}>{l.label}{l.drop && <svg class="drop-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>}</a>
+            {l.drop && (
+              <div class="nav-drop">
+                {l.drop.map((g) => (
+                  <div class="nav-drop-col">
+                    {g.label && <p class="nav-drop-h">{g.label}</p>}
+                    <ul>{g.items.map((i) => <li><a href={i.href} aria-current={i.current ? 'page' : undefined}>{i.label}</a></li>)}</ul>
+                  </div>
+                ))}
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+      {/* "Diğer": üst menüde yeri olmayan sayfalar. Öğren'in sağında, diğer bağlantılarla aynı görünümde. */}
       <details class={`nav-all${''}`} data-nav-group>
-        <summary><svg class="nav-all-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>{T('Menü', 'Menu')}</summary>
+        <summary>{T('Diğer', 'More')}</summary>
         <div class="mega" role="region" aria-label={T('Tüm bölümler', 'All sections')}>
           <form class="menu-search" role="search" action={L.u('/ara/')} method="get">
             <label class="sr-only" for="menu-q">{T('Sitede ara', 'Search the site')}</label>
@@ -351,23 +368,6 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
           </div>
         </div>
       </details>
-      <ul class="nav-links" data-catbar-scroll>
-        {topLinks.map((l, i) => (
-          <li class:list={[{ 'nav-sep-before': l.sep, 'has-drop': l.drop }]}>
-            <a href={l.href} aria-current={l.current ? 'page' : undefined} aria-haspopup={l.drop ? 'true' : undefined}>{l.label}{l.drop && <svg class="drop-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>}</a>
-            {l.drop && (
-              <div class="nav-drop">
-                {l.drop.map((g) => (
-                  <div class="nav-drop-col">
-                    {g.label && <p class="nav-drop-h">{g.label}</p>}
-                    <ul>{g.items.map((i) => <li><a href={i.href} aria-current={i.current ? 'page' : undefined}>{i.label}</a></li>)}</ul>
-                  </div>
-                ))}
-              </div>
-            )}
-          </li>
-        ))}
-      </ul>
       <a class="catbar-search" href={L.u('/ara/')} aria-label={T('Haberlerde ara', 'Search')} title={T('Haberlerde ara', 'Search')} aria-current={Astro.url.pathname.startsWith(L.u('/ara/')) ? 'page' : undefined}>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       </a>
