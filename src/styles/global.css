@@ -1061,7 +1061,7 @@ img.thumb { color: transparent; font-size: 0; }
 .nav-links.fade-l { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 48px), transparent); }
 .nav-links.fade-l.fade-r { -webkit-mask-image: linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
 
-.nav-all { flex: 0 0 auto; display: flex; align-self: stretch; margin-left: 22px; }
+.nav-all { flex: 0 0 auto; display: flex; align-self: stretch; margin-left: 22px; margin-right: auto; }
 .nav-all > summary { list-style: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0; font-weight: 600; font-size: var(--fs-base); color: var(--fg); cursor: pointer; border-radius: 6px; white-space: nowrap; }
 .nav-all > summary::-webkit-details-marker { display: none; }
 .nav-all > summary:hover, .nav-all[open] > summary { color: var(--accent-text); }

@@ -493,6 +493,14 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
     const groups = [...document.querySelectorAll<HTMLDetailsElement>('[data-nav-group]')];
     groups.forEach((g) => g.addEventListener('toggle', () => { if (g.open) groups.forEach((o) => { if (o !== g) o.open = false; }); }));
     document.addEventListener('click', (e) => groups.forEach((g) => { if (g.open && !g.contains(e.target as Node)) g.open = false; }));
+    // Fare ile üzerine gelince açılır, çıkınca kapanır (dokunmatikte tıklama yeter)
+    if (matchMedia('(hover: hover) and (min-width: 761px)').matches) {
+      groups.forEach((g) => {
+        let t: number;
+        g.addEventListener('mouseenter', () => { clearTimeout(t); groups.forEach((o) => { if (o !== g) o.open = false; }); g.open = true; });
+        g.addEventListener('mouseleave', () => { t = window.setTimeout(() => { g.open = false; }, 180); });
+      });
+    }
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
       const g = groups.find((x) => x.open);
