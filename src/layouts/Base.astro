@@ -302,7 +302,7 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
   <header class="site">
     <div class="wrap masthead">
       <a class="logo" href={L.u('/')} aria-label={T('YZ Gündemi ana sayfa', 'YZ Gündemi home')}>
-        <span class="wm" aria-hidden="true"><span class="wm-badge">YZ</span><span class="wm-text"><span class="wm-sub">{T('YAPAY ZEKA', 'AI NEWS')}</span><span class="wm-main">Gündemi</span></span><span class="wm-beta">BETA</span></span>
+        <span class="wm" aria-hidden="true"><span class="wm-badge">YZ</span><span class="wm-text"><span class="wm-sub">{T('YAPAY ZEKA', 'AI NEWS')}</span><span class="wm-main">{T('Gündemi', 'Gundemi')}</span></span><span class="wm-beta">BETA</span></span>
       </a>
       <div class="head-actions">
         <form class="head-search" role="search" action={L.u('/ara/')} method="get">
@@ -403,7 +403,7 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
   <footer class="site">
     <div class="wrap foot-main">
       <div class="foot-about">
-        <a class="logo" href={L.u('/')} aria-label={T('YZ Gündemi ana sayfa', 'YZ Gündemi home')}><span class="wm" aria-hidden="true"><span class="wm-badge">YZ</span><span class="wm-text"><span class="wm-sub">{T('YAPAY ZEKA', 'AI NEWS')}</span><span class="wm-main">Gündemi</span></span></span></a>
+        <a class="logo" href={L.u('/')} aria-label={T('YZ Gündemi ana sayfa', 'YZ Gündemi home')}><span class="wm" aria-hidden="true"><span class="wm-badge">YZ</span><span class="wm-text"><span class="wm-sub">{T('YAPAY ZEKA', 'AI NEWS')}</span><span class="wm-main">{T('Gündemi', 'Gundemi')}</span></span></span></a>
         <p>{SITE_DESC}</p>
         <p class="foot-ai">{T('Haberler yapay zeka desteğiyle, belirtilen kaynaklardan derlenir; her haberin altında kaynak bağlantıları yer alır.', 'Stories are compiled with AI assistance from the cited sources; every article links to its sources.')} <a href={L.u('/hakkimizda/')}>{T('Nasıl çalışıyoruz?', 'How we work')}</a></p>
         <ul class="foot-follow" aria-label={T('Bağlantılar', 'Links')}>
