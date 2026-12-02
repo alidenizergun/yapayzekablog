@@ -10,7 +10,7 @@ const L = await i18n(Astro);
 const { lang, T, S } = L;
 const EN = lang === 'en';
 
-const all = locNewsList(await getNews(), lang, L.m).slice(0, 200);
+const all = locNewsList(await getNews(), lang, L.m);
 const IST = 3 * 3600e3;
 const dayKey = (d) => new Date(d.valueOf() + IST).toISOString().slice(0, 10);
 const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
