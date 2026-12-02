@@ -1334,5 +1334,13 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-02T03:02:24+03:00"
+  },
+  {
+    "slug": "google-gemini-4-neon-ajan-ekibiyle-tek-fotografi-google",
+    "title": "Google, Gemini 4 Neon ajan ekibiyle tek fotoğrafı Google Sheets'te 100.000 hücreye çevirdi",
+    "text": "Google, Gemini 4 Neon'un Antigravity'deki /swarm komutuyla tek bir fotoğrafı Google Sheets'te 100.000 hücrelik bir görüntüye çevirdiğini gösterdi. Gömülü resim ve Apps Script yok. #Gemini",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-02T04:02:29+03:00"
   }
 ]

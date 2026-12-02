@@ -35,6 +35,14 @@ photo:
   authorUrl: "https://pixabay.com/users/sakibmia24-57634147/"
   link: "https://pixabay.com/photos/business-meeting-discussion-office-10503602/"
   source: "pixabay"
+photo2:
+  id: "pixabay-10503578"
+  url: "/foto/px-10503578"
+  alt: "meeting, conference, teamwork, discussion, business meeting"
+  author: "sakibmia24"
+  authorUrl: "https://pixabay.com/users/sakibmia24-57634147/"
+  link: "https://pixabay.com/photos/meeting-conference-teamwork-10503578/"
+  source: "pixabay"
 sources:
   - title: "KERNEL raises $60M at a $600M valuation to run browsers for AI agents"
     url: "https://thenextweb.com/news/kernel-60m-series-b-lightspeed-ai-agent-browsers"
