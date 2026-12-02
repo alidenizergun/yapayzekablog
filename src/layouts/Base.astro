@@ -132,6 +132,7 @@ const navGroups = [
 ];
 // Menü çubuğunda ayrıca kısayolu olan sayfalar (Son haberler) açıldığında grup başlığı da işaretlenmesin
 const groupCur = (i) => i.current && i.href !== L.u('/akis/');
+const sortAz = (list) => [...list].sort((a, b) => a.label.localeCompare(b.label, lang === 'en' ? 'en' : 'tr'));
 const groupOf = (k) => navGroups.find((g) => g.key === k)?.items ?? [];
 // Menü çubuğu: yalnızca dört doğrudan bağlantı; geri kalan her şey "Menü" panelinde
 const onNews = ['/akis/', '/kategori/', '/haber/', '/haftalik/', '/gelisme/'].some((p) => path.startsWith(L.u(p)));
@@ -143,8 +144,8 @@ const topLinks = [
   // Haber Konuları: konuya göre okuma (bölümler + konu sayfaları)
   { ...item(T('Konular', 'Topics'), '/kategori/'), current: path.startsWith(L.u('/kategori/')) || ['/turkiye-yapay-zeka/', '/yatirimlar/', '/raporlar/', '/konular/', '/yapay-zeka-kullanim-paylari/'].some((p) => path.startsWith(L.u(p))),
     drop: [
-      { label: T('Konular', 'Topics'), items: groupOf('news').filter((i) => i.href.includes('/kategori/')) },
-      { label: T('Özel', 'Special'), items: groupOf('explore') },
+      { label: T('Haber konuları', 'News topics'), items: sortAz(groupOf('news').filter((i) => i.href.includes('/kategori/'))) },
+      { label: T('Özel sayfalar', 'Special pages'), items: sortAz(groupOf('explore')) },
     ] },
   { ...item(T('Araçlar', 'AI tools'), '/arac/'), current: ['/arac/', '/arac-secici/', '/en-iyi', '/ucretsiz-yapay-zeka-araclari/', '/yeni-araclar/', '/karsilastir/', '/modeller-karsilastirma/', '/yapay-zeka-abonelikleri/', '/api-maliyet-hesaplayici/'].some((p) => path.startsWith(L.u(p))),
     drop: [
