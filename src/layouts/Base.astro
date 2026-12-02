@@ -5,7 +5,7 @@ import '../styles/fonts.css';
 import '../styles/marka-renkleri.css';
 import '../styles/global.css';
 import { SITE, NAV, CATEGORIES, categoryBySlug } from '../lib/site.js';
-import { getNews, newsUrl, catUrl, url, slugOf } from '../lib/news.js';
+import { getNews, newsUrl, catUrl, url, slugOf, pickLead } from '../lib/news.js';
 import { i18n, locNewsList, OG_LOCALE, SITE_DESC_EN } from '../i18n/index.js';
 import { getCollection } from 'astro:content';
 import { SECTORS } from '../lib/sectors.js';
@@ -37,8 +37,10 @@ const description = rawDescription.length > 160 ? rawDescription.slice(0, 157).r
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const allNews = locNewsList(await getNews(), lang, L.m);
 const latest = allNews[0];
-// Son dakika şeridi: en yeni 5 haber, 3 saniyede bir sırayla gösterilir
-const tickerNews = allNews.slice(0, 5);
+// Son dakika şeridi: en yeni 5 haber, 3 saniyede bir sırayla gösterilir.
+// Ana sayfadaki manşetle aynı haberi tekrarlamamak için manşet haber şeritten çıkarılır.
+const headline = pickLead(allNews);
+const tickerNews = allNews.filter((n) => n !== headline).slice(0, 5);
 const og = new URL(ogImage ?? url('/og/site.png'), Astro.site).href;
 const abs = (p: string) => new URL(url(p), Astro.site).href;
 // Site geneli yapılandırılmış veri: yayın kuruluşu + web sitesi; sayfa şemaları bunlara @id ile bağlanır
@@ -194,7 +196,8 @@ const year = new Intl.DateTimeFormat(L.locale, { year: 'numeric', timeZone: SITE
 const newsletterOn = Boolean(import.meta.env.PUBLIC_NEWSLETTER_ACTION);
 // "Son dakika" yalnızca son 6 saatteki haber için; sayfadaki betik ziyaret anına göre günceller
 const BREAKING_MS = 6 * 3600e3;
-const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_MS;
+const tickerFirst = tickerNews[0];
+const isBreaking = tickerFirst && Date.now() - tickerFirst.data.date.valueOf() < BREAKING_MS;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -287,9 +290,9 @@ const isBreaking = latest && Date.now() - latest.data.date.valueOf() < BREAKING_
 <body id="ust">
   <a class="skip-link" href="#icerik">{T('İçeriğe geç', 'Skip to content')}</a>
   <aside class="ticker" aria-label={T('Son haber', 'Latest story')}><div class="wrap">
-    {latest ? (
+    {tickerFirst ? (
       <>
-        <span class="badge" data-breaking={latest.data.date.toISOString()}>{isBreaking ? T('Son dakika', 'Breaking') : T('Son haber', 'Latest')}</span>
+        <span class="badge" data-breaking={tickerFirst.data.date.toISOString()}>{isBreaking ? T('Son dakika', 'Breaking') : T('Son haber', 'Latest')}</span>
         <div class="tick-items" data-ticker aria-live="off">
           {tickerNews.map((n, i) => (
             <a href={L.u(`/haber/${slugOf(n)}/`)} data-date={n.data.date.toISOString()} hidden={i > 0 ? true : undefined}>{n.data.title}</a>
