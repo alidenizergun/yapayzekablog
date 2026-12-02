@@ -1469,6 +1469,12 @@ html, body { overflow-x: clip; }
   .nav-links .nav-drop a { min-height: 44px; }
 }
 
+/* Masaüstü: "tümünü gör" satırı küçük ve sönük, diğer bağlantıların üstünde ince bir başlık gibi durur */
+@media (hover: hover) and (min-width: 761px) {
+  .nav-links .nav-drop a.drop-all { min-height: 26px; align-items: center; padding: 0 10px; font-size: var(--fs-xs); font-weight: 600; color: var(--muted); border-radius: 0; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+  .nav-links .nav-drop a.drop-all:hover { color: var(--accent-text); background: transparent; }
+}
+
 /* Telefon: tüm menü (bağlantılar + Diğer) kaydırma olmadan tek satıra sığar; yazı boyutu ekrana göre küçülür */
 @media (max-width: 760px) {
   .catbar .wrap { overflow: visible; padding-inline: 12px; justify-content: space-between; }
