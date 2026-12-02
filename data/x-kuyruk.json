@@ -1550,5 +1550,45 @@
     "importance": 66,
     "featured": false,
     "date": "2026-12-02T19:02:45+03:00"
+  },
+  {
+    "slug": "instagram-yapay-zeka-etiketi-tasimayan-gercekci-icerikleri-oneri-akisindan",
+    "title": "Instagram, yapay zeka etiketi taşımayan gerçekçi içerikleri öneri akışından çıkarıyor",
+    "text": "Instagram, yapay zeka etiketi taşımayan gerçekçi içerikleri öneri akışından çıkarıyor. Etiketsiz paylaşımı tekrarlayan hesaplar da öneri dışında kalacak. #Instagram",
+    "importance": 68,
+    "featured": false,
+    "date": "2026-12-02T20:04:29+03:00"
+  },
+  {
+    "slug": "google-georgia-da-17-milyar-dolarlik-yeni-veri-merkezi",
+    "title": "Google, Georgia'da 17 milyar dolarlık yeni veri merkezi kampüsü kuracak",
+    "text": "Google, Georgia'nın Columbia County bölgesinde en az 17 milyar dolarlık veri merkezi kampüsü kuracak. Yatırımla birlikte elektrik faturası desteği ve elektrikçi eğitimi fonu da geliyor. #Google",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-02T20:03:29+03:00"
+  },
+  {
+    "slug": "subquadratic-4-milyon-token-baglam-penceresi-sunan-savant-modelini",
+    "title": "Subquadratic, 4 milyon token bağlam penceresi sunan Savant modelini yayımladı",
+    "text": "Subquadratic, 4 milyon token'lık bağlam penceresine sahip Savant modelini yayımladı. Şirket, milyon girdi token'ı için 0,10 dolar fiyat istiyor.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-02T20:02:29+03:00"
+  },
+  {
+    "slug": "cloudflare-yapay-zeka-destekli-kodlamada-gizli-anahtarlari-korumak-icin",
+    "title": "Cloudflare, yapay zeka destekli kodlamada gizli anahtarları korumak için Varlock'u satın aldı",
+    "text": "Cloudflare, ortam değişkenlerini ve gizli anahtarları yöneten açık kaynak araç Varlock'u bünyesine kattı. Amaç kodlama ajanlarının gizli bilgi sızdırmadan çalışması. #Cloudflare",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-02T20:01:29+03:00"
+  },
+  {
+    "slug": "ai2-web-sitelerini-kullanan-acik-kaynakli-ajan-modeli-molmoweb",
+    "title": "Ai2, web sitelerini kullanan açık kaynaklı ajan modeli MolmoWeb 2'yi yayımladı",
+    "text": "Ai2, web sitelerinde iş yapan açık kaynaklı MolmoWeb 2 ajanlarını yayımladı. Ağırlıklar, veri ve eğitim kodu da paylaşıldı.",
+    "importance": 34,
+    "featured": false,
+    "date": "2026-12-02T20:00:29+03:00"
   }
 ]
