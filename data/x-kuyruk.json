@@ -1414,5 +1414,13 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-02T10:37:48+03:00"
+  },
+  {
+    "slug": "berkeley-yapay-zeka-ajanlarini-makalelerin-yazarlariyla-yaristiran-frontiercs-2",
+    "title": "Berkeley, yapay zeka ajanlarını makalelerin yazarlarıyla yarıştıran FrontierCS 2'yi tanıttı",
+    "text": "Berkeley'nin yeni testi FrontierCS 2, ajanlardan 48 makalenin silinen ana katkısını baştan yazmasını istiyor. Claude Opus 5.5 görevlerin 28'ini geçerek ilk sırada.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-02T11:03:06+03:00"
   }
 ]
