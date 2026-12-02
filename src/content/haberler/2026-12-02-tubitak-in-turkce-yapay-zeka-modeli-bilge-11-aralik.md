@@ -28,6 +28,13 @@ photo:
   author: "Ivan Aleksic"
   authorUrl: "https://unsplash.com/@ivalex"
   link: "https://unsplash.com/photos/white-and-brown-dome-building-HywGjvT39Dk"
+photo2:
+  id: "5gxl1xt-dSw"
+  url: "https://images.unsplash.com/photo-1759173214279-61d177954a40?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8aXN0YW5idWwlMjBza3lsaW5lfGVufDF8MHx8fDE3OTYyMjc1MDd8MA&ixlib=rb-4.1.0"
+  alt: "Cityscape with mosques and boats on the water"
+  author: "Pourya Gohari"
+  authorUrl: "https://unsplash.com/@_pourya_"
+  link: "https://unsplash.com/photos/cityscape-with-mosques-and-boats-on-the-water-5gxl1xt-dSw"
 sources:
   - title: "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı"
     url: "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674"
