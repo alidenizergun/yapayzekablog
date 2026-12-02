@@ -1590,5 +1590,37 @@
     "importance": 34,
     "featured": false,
     "date": "2026-12-02T20:00:29+03:00"
+  },
+  {
+    "slug": "google-ilk-sesi-0-39-saniyede-veren-gemini-4",
+    "title": "Google, ilk sesi 0,39 saniyede veren Gemini 4 Live ve canlı çeviri modelini tanıttı",
+    "text": "Google, ilk sesi 0,39 saniyede veren Gemini 4 Live'ı ve 70'ten fazla dilde canlı çeviri yapan Gemini 4 Live Translate'i duyurdu. #Gemini",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-02T21:04:17+03:00"
+  },
+  {
+    "slug": "ticaret-bakani-lutnick-nvidia-cip-ihracati-icin-17-aralik",
+    "title": "Ticaret Bakanı Lutnick, Nvidia çip ihracatı için 17 Aralık'ta Senato'ya yeminli ifade verecek",
+    "text": "Ticaret Bakanı Lutnick, Nvidia çip ihracatı soruşturmasında 17 Aralık'ta Senato Bankacılık Komitesi'ne yeminli ifade verecek. #Nvidia",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-02T21:03:17+03:00"
+  },
+  {
+    "slug": "jeff-dean-in-kurucu-ortagi-oldugu-discovery-loop-arastirmayi",
+    "title": "Jeff Dean'in kurucu ortağı olduğu Discovery Loop, araştırmayı otomatikleştirmek için 1,2 milyar dolar aldı",
+    "text": "Jeff Dean'in kurucu ortağı olduğu Discovery Loop, deney yürüten yapay zeka ajanları geliştirmek için 1,2 milyar dolarlık tohum yatırım aldı.",
+    "importance": 70,
+    "featured": false,
+    "date": "2026-12-02T21:02:17+03:00"
+  },
+  {
+    "slug": "the-information-openai-bu-yil-45-milyar-dolar-nakit",
+    "title": "The Information: OpenAI bu yıl 45 milyar dolar nakit yakacak, tahminin yüzde 80 üzerinde",
+    "text": "The Information'a göre OpenAI bu yıl 45 milyar dolar nakit yakacak; bu, önceki tahminden yaklaşık yüzde 80 fazla. #OpenAI",
+    "importance": 78,
+    "featured": false,
+    "date": "2026-12-02T21:01:17+03:00"
   }
 ]
