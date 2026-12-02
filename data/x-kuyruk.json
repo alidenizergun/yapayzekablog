@@ -1422,5 +1422,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-02T11:03:06+03:00"
+  },
+  {
+    "slug": "amazon-yapay-zeka-ve-robotlarin-yeni-malzeme-aradigi-laboratuvarlara",
+    "title": "Amazon, yapay zeka ve robotların yeni malzeme aradığı laboratuvarlara 100 milyon dolara kadar ayıracak",
+    "text": "Amazon, yapay zekanın deney seçtiği ve robotların uyguladığı laboratuvarlara 100 milyon dolara kadar harcayacak. Ortağı Lila Sciences. #Amazon",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-02T13:03:39+03:00"
+  },
+  {
+    "slug": "lizbonlu-opami-yapay-zeka-okumadan-once-kisisel-verileri-gizleyen",
+    "title": "Lizbonlu Opami, yapay zeka okumadan önce kişisel verileri gizleyen modelini çıkardı",
+    "text": "Lizbonlu Opami, kişisel verileri yapay zeka okumadan önce gizleyen Opami Protect'i çıkardı. Şirketin kendi testinde bilgilerin yüzde 8,3'ü kaçıyor. #Gizlilik",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-02T13:02:39+03:00"
+  },
+  {
+    "slug": "aws-yapay-zeka-ajanlarinin-veri-sorgularini-hizlandirmak-icin-athena",
+    "title": "AWS, yapay zeka ajanlarının veri sorgularını hızlandırmak için Athena'ya DuckDB'yi ekledi",
+    "text": "AWS, S3 verisini sorgulayan Athena'ya DuckDB'yi ekledi. Şirkete göre yapay zeka ajanlarının sorguları iki kata kadar hızlanıyor. #AWS #DuckDB",
+    "importance": 25,
+    "featured": false,
+    "date": "2026-12-02T13:01:39+03:00"
   }
 ]
