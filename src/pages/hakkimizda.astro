@@ -61,14 +61,6 @@ import { BLOCKED_DOMAINS } from '../lib/blocked-sources.js';
       </ul>
     </section>
 
-    <section class="about-sec" id="imza" aria-labelledby="byline-h">
-      <div class="sechead"><h2 id="byline-h">{T('Haberlerde neden imza yok?', 'Why our stories carry no byline')}</h2></div>
-      <div class="prose">
-        <p>{T('Haberlerimiz tek bir muhabirin değil, yukarıda anlatılan editoryal sürecin ürünüdür: gelişmeler yapay zeka desteğiyle taranır, seçilir ve yazılır; kaynak ve kalite kontrollerinden geçer. Bu yüzden haberlerde kişi imzası yerine yayının adı yer alır.', 'Our stories are the product of the editorial process described above rather than of a single reporter: developments are found, selected and written with AI assistance and pass source and quality checks. That is why stories carry the publication’s name instead of a personal byline.')}</p>
-        <p>{T("Yayınlanan her haberin sorumluluğu YZ Gündemi'ne aittir. Yayın bilgileri", 'YZ Gündemi takes responsibility for every story it publishes. Publication details are in the')} <a href={url('/kunye/')}>{T('Künye', 'Masthead')}</a>{T("'de, hata bildirimi için", '; to report an error, use the')} <a href={url('/hata-bildir/')}>{T('Hata bildir', 'Report an error')}</a> {T('formunu kullanabilirsiniz.', 'form.')}</p>
-      </div>
-    </section>
-
     {topPublishers.length > 0 && (
       <section class="about-sec" aria-labelledby="pub-h">
         <div class="sechead"><h2 id="pub-h">{T('En çok kaynak gösterdiğimiz yayınlar', 'Our most-cited publications')}</h2><span class="meta">{T('Kaynak bağlantısı sayısı', 'Number of source links')}</span></div>
