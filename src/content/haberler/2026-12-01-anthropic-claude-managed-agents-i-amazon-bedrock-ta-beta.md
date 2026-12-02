@@ -26,6 +26,14 @@ photo:
   authorUrl: "https://pixabay.com/users/wige-1579892/"
   link: "https://pixabay.com/photos/cloud-data-technology-server-2946152/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1235959"
+  url: "/foto/px-1235959"
+  alt: "server, cloud, development, business, network"
+  author: "ColossusCloud"
+  authorUrl: "https://pixabay.com/users/ColossusCloud-2086276/"
+  link: "https://pixabay.com/photos/server-cloud-development-business-1235959/"
+  source: "pixabay"
 sources:
   - title: "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock"
     url: "https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/"
