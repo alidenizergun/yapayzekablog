@@ -1502,5 +1502,21 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-02T16:00:45+03:00"
+  },
+  {
+    "slug": "fish-audio-sesli-yapay-zeka-asistanlari-icin-telaffuzu-iyilestirilmis",
+    "title": "Fish Audio, sesli yapay zeka asistanları için telaffuzu iyileştirilmiş S3 Pro modelini çıkardı",
+    "text": "Fish Audio, sesli asistanlar için S3 Pro modelini çıkardı. Şirkete göre zor metinlerde doğru telaffuz oranı yüzde 88,1'den yüzde 95,8'e yükseldi, fiyat değişmedi.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-02T17:04:31+03:00"
+  },
+  {
+    "slug": "serve-robotics-kaldirim-robotlari-icin-tek-bir-yapay-zeka",
+    "title": "Serve Robotics, kaldırım robotları için tek bir yapay zeka modeline geçti",
+    "text": "Serve Robotics, kaldırım teslimat robotları için tek bir yapay zeka modeline geçti. Şirkete göre gözetmen müdahaleleri yaklaşık üçte bir azaldı.",
+    "importance": 33,
+    "featured": false,
+    "date": "2026-12-02T17:03:31+03:00"
   }
 ]

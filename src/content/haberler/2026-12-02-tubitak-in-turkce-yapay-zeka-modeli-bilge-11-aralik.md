@@ -21,6 +21,13 @@ byNumbers:
     label: "Türkçe ham veri havuzundaki kelime sayısı"
   - value: "yaklaşık 44"
     label: "Kültürel çeviri testindeki puan (100 üzerinden)"
+photo:
+  id: "HywGjvT39Dk"
+  url: "https://images.unsplash.com/photo-1583014458773-7c633737edc9?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8NHx8aXN0YW5idWwlMjBza3lsaW5lfGVufDF8MHx8fDE3OTYyMjAyNzJ8MA&ixlib=rb-4.1.0"
+  alt: "white and brown dome building"
+  author: "Ivan Aleksic"
+  authorUrl: "https://unsplash.com/@ivalex"
+  link: "https://unsplash.com/photos/white-and-brown-dome-building-HywGjvT39Dk"
 sources:
   - title: "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı"
     url: "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674"
