@@ -45,7 +45,32 @@ import { runNewsroom, fetchPage } from './news-agents.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT_DIR = path.join(ROOT, 'src/content/haberler');
-const GUIDELINES = fs.readFileSync(path.join(ROOT, 'scripts/editorial-guidelines.md'), 'utf8');
+let GUIDELINES = fs.readFileSync(path.join(ROOT, 'scripts/editorial-guidelines.md'), 'utf8');
+
+// Dolar dışı para birimi geçen haberlerde dolar karşılığını yazmak için TCMB günlük kurundan çapraz kur tablosu.
+// Ağ yoksa tablo boş kalır; yazara kur uydurmaması söylenir (karşılık yazılmaz).
+async function fxTable() {
+  try {
+    const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 8000);
+    const res = await fetch('https://www.tcmb.gov.tr/kurlar/today.xml', { signal: ctrl.signal }); clearTimeout(timer);
+    if (!res.ok) return '';
+    const xml = await res.text();
+    const date = (xml.match(/Tarih="([\d.]+)"/) || [])[1] || '';
+    const rows = new Map();
+    for (const m of xml.matchAll(/<Currency[^>]*CurrencyCode="([A-Z]{3})"[^>]*>([\s\S]*?)<\/Currency>/g)) {
+      const unit = Number((m[2].match(/<Unit>(\d+)<\/Unit>/) || [])[1] || 1);
+      const sell = Number((m[2].match(/<ForexSelling>([\d.]+)<\/ForexSelling>/) || [])[1]);
+      if (sell > 0) rows.set(m[1], sell / unit);
+    }
+    const usd = rows.get('USD'); if (!usd) return '';
+    const per = ['EUR', 'GBP', 'JPY', 'CNY', 'KRW', 'INR', 'CHF', 'CAD', 'AUD', 'SAR', 'AED', 'SEK', 'NOK', 'DKK'].filter((c) => rows.has(c))
+      .map((c) => `1 ${c} = ${(rows.get(c) / usd).toPrecision(4)} dolar`);
+    per.push(`1 TRY = ${(1 / usd).toPrecision(4)} dolar`);
+    return `\n\n## Dolar karşılığı (kur tablosu, TCMB ${date})\n- Kaynakta tutar dolar dışında bir para biriminde (euro, sterlin, yuan, won, rupi, yen, TL vb.) verilmişse, metinde ilk geçtiği yerde tutarın yanına parantez içinde yaklaşık dolar karşılığını yaz: "130 milyar won (yaklaşık 95 milyon dolar)". Hesabı aşağıdaki tabloyla yap; kaynağın kendi verdiği dolar karşılığı varsa onu kullan.\n- Tablodaki para birimi dışında bir birim geçerse ya da kur hesaplanamıyorsa karşılık yazma; kur uydurma. Karşılık "yaklaşık" ve yuvarlanmış (iki anlamlı basamak) verilir; başlığa ve spota yazılmaz, gövdeye ve "Rakamlarla" kutusuna yazılır.\n- Kaynak yazının kendi dolar rakamı varsa ikinci kez dönüştürme.\n${per.map((x) => `- ${x}`).join('\n')}\n`;
+  } catch { return ''; }
+}
+const FX_BLOCK = await fxTable();
+GUIDELINES += FX_BLOCK;
 
 const DRY = process.argv.includes('--dry-run');
 // Maliyet düzeni: araştırma (web araması + sayfa okuma, maliyetin büyük kısmı) ucuz modelde,
@@ -904,7 +929,7 @@ async function ccBrief(existing, feedItems, feedsOk) {
 Şu an: ${istanbulIso()} (İstanbul). Son ${LOOKBACK_HOURS} saatin yapay zeka gelişmelerini haberleştir. En fazla ${MAX_ARTICLES} haber.
 
 ## Nasıl çalışacaksın
-1. Önce \`scripts/editorial-guidelines.md\` dosyasını baştan sona oku. Bütün yazım ve kaynak kuralları orada; harfiyen uy.
+1. Önce \`scripts/editorial-guidelines.md\` dosyasını baştan sona oku. Bütün yazım ve kaynak kuralları orada; harfiyen uy.${FX_BLOCK ? '\n   Ayrıca bu briefin sonundaki "Dolar karşılığı" kur tablosunu uygula.' : ''}
 2. Aşağıdaki "YENİ BAŞLIKLAR" listesinden ve gerekirse WebSearch ile en önemli gelişmeleri seç. Sitede zaten olan konuları ("SİTEDE SON 7 GÜN") tekrar etme; yalnızca gerçekten yeni bilgi varsa yaz.
 3. Her haber için birincil kaynağı (şirketin duyurusu, resmi açıklama, makale) ya da güvenilir bir haber kuruluşunu WebFetch ile AÇIP OKU. Yalnızca okuduğun sayfalarda yazan bilgileri kullan. Rakam, tarih, isim ve alıntıları kaynaktaki gibi aktar; tahmin ve yorum ekleme.
 4. Kaynağın yayın tarihine bak: gelişme son ${LOOKBACK_HOURS} saatten eskiyse yazma.
@@ -915,7 +940,7 @@ async function ccBrief(existing, feedItems, feedsOk) {
 
 Alan notları: image alanı için anahtarlar: ${Object.keys(IMAGES).join(', ')} · category: ${CATEGORIES.map((c) => c.slug).join(', ')} · brand (tek şirketle ilgiliyse): ${BRAND_SLUGS.join(', ')} · story (süren hikâye): ${STORIES.map((x) => x.slug).join(', ') || 'yok'} · image_query: haberi temsil eden somut bir fotoğraf sahnesi, İngilizce (kişi adı, logo yok).
 
-${styleBrief()}
+${styleBrief()}${FX_BLOCK}
 
 ## YENİ BAŞLIKLAR (haber akışlarından, kod tarafından süzüldü)
 ${formatFeedsForPrompt(fresh) || '(akış okunamadı; WebSearch ile ara)'}

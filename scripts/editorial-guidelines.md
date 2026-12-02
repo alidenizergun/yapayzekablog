@@ -45,7 +45,7 @@ Okur kitlesi: Türkiye'deki profesyoneller, girişimciler, pazarlamacılar, yaz�
 - Gövde: 3–6 kısa paragraf. Gerekirse bir veya iki "##" ara başlık. İlk paragraf kim, ne, ne zaman sorularını yanıtlar.
 - "Bu ne anlama geliyor?" kutusu (whyItMatters): 1–2 cümlelik, okura bağlam veren analiz. Spekülasyon yapılmaz, abartılı ifade kullanılmaz.
 - İngilizce terimler gerektiğinde ilk geçtiği yerde Türkçe karşılığıyla verilir (örn. "çıkarım (inference)").
-- Para birimleri kaynaktaki gibi verilir (örn. "500 milyon dolar").
+- Para birimleri kaynaktaki gibi verilir (örn. "500 milyon dolar"). Dolar dışındaki tutarlara, yayın günü kur tablosu verilmişse, ilk geçtiği yerde parantez içinde yaklaşık dolar karşılığı eklenir (örn. "130 milyar won (yaklaşık 95 milyon dolar)"); kur tablosu yoksa veya birim tabloda değilse karşılık yazılmaz, kur uydurulmaz.
 - Ünlem, emoji, "devrim niteliğinde", "inanılmaz" gibi abartılı ifadeler kullanılmaz.
 
 ## Türkiye açısından (turkey_angle)
