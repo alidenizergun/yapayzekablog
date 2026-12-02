@@ -1654,5 +1654,45 @@
     "importance": 42,
     "featured": false,
     "date": "2026-12-02T22:02:10+03:00"
+  },
+  {
+    "slug": "meta-google-in-yapay-zeka-ciplerini-kiralamak-icin-on",
+    "title": "Meta, Google'ın yapay zeka çiplerini kiralamak için on milyarlarca dolarlık anlaşmaya yaklaştı",
+    "text": "Bloomberg: Meta, Blackstone ve Alphabet destekli Crux AI'dan yaklaşık 375 megavatlık Google TPU kapasitesi kiralamaya yakın. Anlaşmanın değeri on milyarlarca dolar olabilir. #Meta",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-02T23:04:55+03:00"
+  },
+  {
+    "slug": "perplexity-bulut-hesabini-ele-gecirmeye-calisan-yapay-zeka-destekli",
+    "title": "Perplexity, bulut hesabını ele geçirmeye çalışan yapay zeka destekli saldırıyı püskürttü",
+    "text": "Perplexity, Cairn adlı açık kaynak araçla yürütülen yapay zeka destekli saldırıyı engelledi. Hedef, şirketin Amazon Bedrock hesabını ele geçirmekti. #Perplexity",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-02T23:03:55+03:00"
+  },
+  {
+    "slug": "microsoft-yapay-zeka-baskani-suleyman-anthropic-in-claude-refah",
+    "title": "Microsoft yapay zeka başkanı Suleyman: Anthropic'in Claude refah çalışması \"çok tehlikeli\"",
+    "text": "Microsoft AI CEO'su Mustafa Suleyman, Anthropic'in Claude refah çalışmasını \"çok tehlikeli\" diye niteledi ve Microsoft'un benzerini yapmayacağını söyledi. #Microsoft #Anthropic",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-02T23:02:55+03:00"
+  },
+  {
+    "slug": "anthropic-arastirmasi-claude-u-bilincli-kullanmak-ne-kadar-kullanildigindan",
+    "title": "Anthropic araştırması: Claude'u bilinçli kullanmak, ne kadar kullanıldığından daha çok iyi oluşla ilişkili",
+    "text": "Anthropic'in 2.192 kullanıcıyla yaptığı çalışmaya göre Claude'u bilinçli kullanmak iyi oluşla bağlantılı; harcanan süre ise neredeyse ilişkisiz. #Anthropic #Claude",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-02T23:01:55+03:00"
+  },
+  {
+    "slug": "reuters-megaspeed-kayitlari-cin-e-ihracati-kisitli-nvidia-donanimi",
+    "title": "Reuters: Megaspeed kayıtları, Çin'e ihracatı kısıtlı Nvidia donanımı için 13,3 milyar dolarlık sözleşme gösteriyor",
+    "text": "Reuters: Megaspeed kayıtlarında, ABD'nin Çin'e ihracatını kısıtladığı Nvidia donanımı için yaklaşık 13,3 milyar dolarlık sözleşme var. Belgeler Çin'e sevkiyatı göstermiyor. #Nvidia",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-02T23:00:55+03:00"
   }
 ]

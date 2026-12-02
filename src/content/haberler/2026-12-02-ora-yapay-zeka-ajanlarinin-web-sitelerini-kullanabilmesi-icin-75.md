@@ -37,6 +37,14 @@ photo:
   authorUrl: "https://pixabay.com/users/u_w24h9b9v3p-29069534/"
   link: "https://pixabay.com/photos/meeting-company-colleagues-7366206/"
   source: "pixabay"
+photo2:
+  id: "pixabay-8499960"
+  url: "/foto/px-8499960"
+  alt: "team, team work, group, speaking, meeting"
+  author: "This_is_Engineering"
+  authorUrl: "https://pixabay.com/users/This_is_Engineering-11384528/"
+  link: "https://pixabay.com/photos/team-team-work-group-speaking-8499960/"
+  source: "pixabay"
 sources:
   - title: "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents"
     url: "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
