@@ -1694,5 +1694,21 @@
     "importance": 66,
     "featured": false,
     "date": "2026-12-02T23:00:55+03:00"
+  },
+  {
+    "slug": "anthropic-ajan-tabanli-kod-incelemesi-mantik-hatalarini-fuzzing-den",
+    "title": "Anthropic: Ajan tabanlı kod incelemesi, mantık hatalarını fuzzing'den çok daha iyi buldu",
+    "text": "Anthropic: İpucu verilmeyen ajan tabanlı kod incelemesi 21 eski mantık hatasının 11'ini buldu; yapay zeka destekli fuzzing ve sembolik yürütme hiçbirini bulamadı. #Anthropic",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-03T00:04:25+03:00"
+  },
+  {
+    "slug": "amazon-onaysiz-markalarin-yapay-zeka-oyuncaklarini-satistan-kaldiriyor",
+    "title": "Amazon, onaysız markaların yapay zeka oyuncaklarını satıştan kaldırıyor",
+    "text": "Amazon, onaylanmamış markaların yapay zeka destekli oyuncaklarını satıştan kaldırıyor; bu tür oyuncak satacak markalardan artık ön onay isteniyor. #Amazon",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-03T00:03:25+03:00"
   }
 ]
