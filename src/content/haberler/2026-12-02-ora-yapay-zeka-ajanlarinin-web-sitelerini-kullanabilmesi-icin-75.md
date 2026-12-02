@@ -29,6 +29,14 @@ byNumbers:
     label: "İnsan odaklı sitelerde ajanların ek token harcaması"
   - value: "yüzde 270"
     label: "MongoDB'de ajan kaynaklı kayıt ve kullanım artışı"
+photo:
+  id: "pixabay-7366206"
+  url: "/foto/px-7366206"
+  alt: "meeting, company, colleagues, coworkers, employees"
+  author: "u_w24h9b9v3p"
+  authorUrl: "https://pixabay.com/users/u_w24h9b9v3p-29069534/"
+  link: "https://pixabay.com/photos/meeting-company-colleagues-7366206/"
+  source: "pixabay"
 sources:
   - title: "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents"
     url: "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"

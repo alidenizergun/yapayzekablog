@@ -1622,5 +1622,37 @@
     "importance": 78,
     "featured": false,
     "date": "2026-12-02T21:01:17+03:00"
+  },
+  {
+    "slug": "playtika-calisanlarin-yuzde-15-ini-daha-isten-cikariyor-ceo",
+    "title": "Playtika çalışanların yüzde 15'ini daha işten çıkarıyor, CEO yapay zeka ajanlarını gerekçe gösterdi",
+    "text": "İsrailli oyun şirketi Playtika çalışanlarının yaklaşık yüzde 15'ini işten çıkaracak. CEO Robert Antokol gerekçelerden biri olarak yapay zeka ajanlarını gösterdi.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-02T22:05:10+03:00"
+  },
+  {
+    "slug": "legion-health-17-milyon-dolar-aldi-utah-ta-yapay",
+    "title": "Legion Health 17 milyon dolar aldı, Utah'ta yapay zeka psikiyatri reçetelerini yenileyecek",
+    "text": "Sanal psikiyatri kliniği Legion Health 17 milyon dolar yatırım aldı. Şirket Utah'ta yapay zekanın mevcut psikiyatri reçetelerini yenilediği bir pilot başlatacak.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-02T22:04:10+03:00"
+  },
+  {
+    "slug": "clay-matematik-enstitusu-claude-un-katkida-bulundugu-riemann-kanitinin",
+    "title": "Clay Matematik Enstitüsü, Claude'un katkıda bulunduğu Riemann kanıtının 1 milyon dolarlık ödülü alıp almayacağını belirleyemiyor",
+    "text": "Clay Matematik Enstitüsü, Claude'un büyük pay aldığı Riemann kanıtı için 1 milyon dolarlık ödülün kime verileceğini bilmiyor. Kurallar yapay zeka öncesinden kalma.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-02T22:03:10+03:00"
+  },
+  {
+    "slug": "hugging-face-ve-github-a-binlerce-sahte-oyun-hilesi",
+    "title": "Hugging Face ve GitHub'a binlerce sahte oyun hilesi sayfası yüklendi, kullanıcılar zararlı yazılıma yönlendiriliyor",
+    "text": "JFrog: Saldırganlar Hugging Face ve GitHub'a binlerce sahte oyun hilesi sayfası yükledi. Sayfalar kullanıcıları şifre ve oturum bilgisi çalan bir zararlıya yönlendiriyor.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-02T22:02:10+03:00"
   }
 ]
