@@ -106,8 +106,8 @@ const navGroups = [
     item(T('Son haberler', 'Latest news'), '/akis/'),
     item(T('Haftalık özet', 'Weekly roundup'), '/haftalik/'),
     item(T('Gelişen hikâyeler', 'Developing stories'), '/gelisme/'),
-    // "Araçlar" haber bölümü, Yapay zeka araçları rehberiyle karışmasın diye "Araç haberleri" olarak gösterilir
-    ...nav.map((slug) => ({ ...item(slug === 'araclar' ? T('Araç haberleri', 'Tool news') : S(`cat.${slug}.name`, categoryBySlug(slug)?.name), `/kategori/${slug}/`), current: slug === currentCat })),
+    // "Araçlar" haber bölümü, Yapay zeka araçları rehberiyle karışmasın diye ayrı bir bölüm olarak "Araçlar" adıyla Konular altında gösterilir
+    ...nav.map((slug) => ({ ...item(slug === 'araclar' ? T('Araçlar', 'Tools') : S(`cat.${slug}.name`, categoryBySlug(slug)?.name), `/kategori/${slug}/`), current: slug === currentCat })),
   ] },
   // Sıra kullanıcının yolculuğunu izler: aracı bul ve seç → karşılaştır → maliyetini gör → öğren (kavramdan uygulamaya, sonra derinleş)
   { key: 'tools', label: T('Araçlar ve öğren', 'Tools and learning'), items: [
