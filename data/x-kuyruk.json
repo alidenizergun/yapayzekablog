@@ -1326,5 +1326,13 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-02T02:02:53+03:00"
+  },
+  {
+    "slug": "anthropic-claude-u-sesle-kullanmayi-saglayan-apple-watch-uygulamasini",
+    "title": "Anthropic, Claude'u sesle kullanmayı sağlayan Apple Watch uygulamasını çıkardı",
+    "text": "Anthropic, Claude için Apple Watch'a özel bir uygulama çıkardı. Saatten sesli komutlarla kullanılabiliyor ve ücretsiz plan dahil tüm planlarda açık. #Claude",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-02T03:02:24+03:00"
   }
 ]

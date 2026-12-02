@@ -35,6 +35,14 @@ photo:
   authorUrl: "https://pixabay.com/users/sakibmia24-57634147/"
   link: "https://pixabay.com/photos/office-collaboration-technology-10503597/"
   source: "pixabay"
+photo2:
+  id: "pixabay-10215054"
+  url: "/foto/px-10215054"
+  alt: "teamwork, business, collaboration, innovation, meeting"
+  author: "Ayajiw"
+  authorUrl: "https://pixabay.com/users/Ayajiw-51047487/"
+  link: "https://pixabay.com/photos/teamwork-business-collaboration-10215054/"
+  source: "pixabay"
 sources:
   - title: "Eon raises $250M at $7B valuation"
     url: "https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/"
