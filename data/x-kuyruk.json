@@ -1518,5 +1518,21 @@
     "importance": 33,
     "featured": false,
     "date": "2026-12-02T17:03:31+03:00"
+  },
+  {
+    "slug": "groq-un-yeni-ceo-su-google-cloud-dan-gelen",
+    "title": "Groq'un yeni CEO'su, Google Cloud'dan gelen Sachin Gupta oldu",
+    "text": "Groq, Google Cloud'un eski altyapı yöneticisi Sachin Gupta'yı CEO olarak atadı. Şirket yaklaşık 54 megavatlık kapasitesini 2027'de Nvidia sistemleriyle büyütmeyi planlıyor. #Groq",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-02T18:04:03+03:00"
+  },
+  {
+    "slug": "bernie-sanders-senato-da-yapay-zekayi-ulusal-acil-durum",
+    "title": "Bernie Sanders, Senato'da yapay zekayı ulusal acil durum ilan etmeye hazırlanıyor",
+    "text": "Axios'a göre Senatör Bernie Sanders, yapay zekayı Senato kürsüsünde ulusal acil durum ilan edecek. Sanders 2027'de gelişmiş yapay zeka geliştirmeyi durduracak yasayı yeniden sunmak istiyor.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-02T18:03:03+03:00"
   }
 ]
