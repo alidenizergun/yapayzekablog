@@ -29,6 +29,13 @@ byNumbers:
     label: "Değerlendirilen model sayısı"
   - value: "5 saat"
     label: "Ajanlara verilen süre"
+photo2:
+  id: "x04SkKlZ8ho"
+  url: "https://images.unsplash.com/photo-1659366647666-6a25b39d3a24?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8Y29tcHV0ZXIlMjBzY2llbmNlJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTYxOTg1Njd8MA&ixlib=rb-4.1.0"
+  alt: "a room with computers and chairs"
+  author: "AMMAR YASSER"
+  authorUrl: "https://unsplash.com/@amyas"
+  link: "https://unsplash.com/photos/a-room-with-computers-and-chairs-x04SkKlZ8ho"
 sources:
   - title: "Delete the Paper, Beat the Authors: Introducing FrontierCS 2"
     url: "http://bair.berkeley.edu/blog/2026/12/02/fcs2/"
