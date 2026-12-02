@@ -4238,5 +4238,61 @@
  "latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": {
   "at": "2026-12-02T01:01:12.269Z",
   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?"
+ },
+ "scmp.com/tech/big-tech/article/3376471/analysts-dispute-claim-anthropic-does-not-hiring-chinese-people": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Analysts dispute claim that Anthropic ‘does not like hiring Chinese people’"
+ },
+ "digg.com/ai/zw27ifmf": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "METR’s lenishor says team used unintended agent behavior for investigation practice"
+ },
+ "digg.com/ai/ak83t7uz": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Gakkuai’s ‘Allow’ asks why we’d still choose hard things, says @rohanpaul_ai"
+ },
+ "nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion"
+ },
+ "digg.com/ai/kxex2ml1": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Quadrillion says it’s launching with $18.5M to put AI agents on research duty"
+ },
+ "yourstory.com/2026/12/4basecare-indian-cancer-data-ai-treatment": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "4baseCare uses cancer data to build diagnostic tests and an AI treatment platform"
+ },
+ "canaryinstitute.ai/blog/most-important-problem": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Distributed AI training is less scary than I thought"
+ },
+ "digg.com/ai/nstohmry": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Runway says Seed Audio 1.5 is live for speech, music and sound effects"
+ },
+ "digg.com/ai/rjp3s7xh": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Sampler Replay paper flips the script: train the sampler, not the trainer"
+ },
+ "scmp.com/opinion/world-opinion/article/3376311/hong-kongs-children-are-befriending-chatbots-are-we-ready": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Hong Kong’s children are befriending chatbots. Are we ready?"
+ },
+ "blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+ },
+ "siliconangle.com/2026/12/01/agentic-coding-puts-enterprise-software-delivery-to-the-test-awsreinvent": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Agentic coding puts enterprise software delivery to the test"
+ },
+ "zdnet.com/tech/pop_os-26-04-release-favorite-os": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Pop!_OS just became my favorite OS, hands down – here’s why"
+ },
+ "theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls": {
+  "at": "2026-12-02T02:01:10.667Z",
+  "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them"
  }
 }
