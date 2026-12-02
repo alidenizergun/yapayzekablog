@@ -30,6 +30,22 @@ byNumbers:
     label: "Blackstone'un özkaynak yatırımı"
   - value: "29 milyar dolar"
     label: "Crux AI'ın istediği kredi tutarı"
+photo:
+  id: "pixabay-581597"
+  url: "/foto/px-581597"
+  alt: "mother board, electronics, computer, board, components"
+  author: "Magnascan"
+  authorUrl: "https://pixabay.com/users/Magnascan-653134/"
+  link: "https://pixabay.com/photos/mother-board-electronics-computer-581597/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-5315089"
+  url: "/foto/px-5315089"
+  alt: "circuit, electric, trace, computer, circuit board"
+  author: "analogicus"
+  authorUrl: "https://pixabay.com/users/analogicus-8164369/"
+  link: "https://pixabay.com/photos/circuit-electric-trace-computer-5315089/"
+  source: "pixabay"
 sources:
   - title: "Meta nears deals worth tens of billions to rent Google's AI chips"
     url: "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg"

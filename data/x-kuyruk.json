@@ -1734,5 +1734,21 @@
     "importance": 22,
     "featured": false,
     "date": "2026-12-03T01:01:54+03:00"
+  },
+  {
+    "slug": "telegram-macos-icin-yapay-zeka-ajani-dictator-i-beta",
+    "title": "Telegram, macOS için yapay zeka ajanı Dictator'ı beta olarak sundu",
+    "text": "Telegram, macOS için yapay zeka ajanı Dictator'ı beta olarak duyurdu. Ajan Mac'te yalıtılmış bir sanal makinede çalışıyor; API anahtarı ya da yerel modellerle kullanılabiliyor.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-03T02:03:07+03:00"
+  },
+  {
+    "slug": "microsoft-store-a-sizan-sahte-dogrulama-ve-yapay-zeka",
+    "title": "Microsoft Store'a sızan sahte doğrulama ve yapay zeka uygulamaları zararlı yazılım yüklüyordu",
+    "text": "Unit 42, Microsoft Store'da sahte iki adımlı doğrulama ve yapay zeka görüntü büyütme uygulamaları gibi görünen dört zararlı yazılım yükleyicisi buldu. Uygulamalar kaldırıldı.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-03T02:02:07+03:00"
   }
 ]
