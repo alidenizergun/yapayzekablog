@@ -1710,5 +1710,29 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-03T00:03:25+03:00"
+  },
+  {
+    "slug": "zeta-global-veri-sirketi-tealium-u-525-milyon-dolara",
+    "title": "Zeta Global, veri şirketi Tealium'u 525 milyon dolara satın alacak",
+    "text": "Zeta Global, müşteri verisi şirketi Tealium'u peşin 525 milyon dolara satın alıyor; hedeflere bağlı ödemelerle toplam bedel 725 milyon dolara çıkabilecek.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-03T01:03:54+03:00"
+  },
+  {
+    "slug": "snowflake-geliri-beklentiyi-asinca-yukseldi-ve-yazilimini-oracle-bulutuna",
+    "title": "Snowflake, geliri beklentiyi aşınca yükseldi ve yazılımını Oracle bulutuna getiriyor",
+    "text": "Snowflake'in çeyrek geliri 1,74 milyar dolarla beklentiyi aştı, hisse işlem sonrası yaklaşık yüzde 10 yükseldi. Yazılım Oracle bulutuna da geliyor. #Snowflake",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-03T01:02:54+03:00"
+  },
+  {
+    "slug": "ayar-labs-ve-mediatek-yapay-zeka-cipleri-icin-optik",
+    "title": "Ayar Labs ve MediaTek, yapay zeka çipleri için optik veri bağlantı motorlarını üretime hazırladı",
+    "text": "Ayar Labs ve MediaTek, TSMC'nin COUPE platformunda ortak geliştirdikleri optik motorların tasarımını tamamladı. Hedef, yapay zeka çipleri arası veri aktarımını hızlandırmak. #TSMC",
+    "importance": 22,
+    "featured": false,
+    "date": "2026-12-03T01:01:54+03:00"
   }
 ]
