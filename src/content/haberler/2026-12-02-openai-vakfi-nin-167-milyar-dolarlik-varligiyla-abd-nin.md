@@ -22,6 +22,14 @@ byNumbers:
     label: "Geçen yıl verilen hibeler"
   - value: "yaklaşık yüzde 26"
     label: "Vakfın tutacağı şirket payı"
+photo:
+  id: "pixabay-2252316"
+  url: "/foto/px-2252316"
+  alt: "accountant, programmer, guys, joy, boys"
+  author: "polyankakul"
+  authorUrl: "https://pixabay.com/users/polyankakul-5176825/"
+  link: "https://pixabay.com/photos/accountant-programmer-guys-joy-2252316/"
+  source: "pixabay"
 sources:
   - title: "OpenAI is Burning Billions, Yet it is America's Biggest Charity: Report"
     url: "https://analyticsindiamag.com/ai-news/openai-is-burning-through-billions-but-it-is-now-americas-richest-charity"

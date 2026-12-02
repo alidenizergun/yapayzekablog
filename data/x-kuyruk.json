@@ -1374,5 +1374,29 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-02T08:02:22+03:00"
+  },
+  {
+    "slug": "deepseek-huawei-ascend-ciplerinde-kullandigi-cikarim-kodunu-acik-kaynak",
+    "title": "DeepSeek, Huawei Ascend çiplerinde kullandığı çıkarım kodunu açık kaynak yaptı",
+    "text": "DeepSeek, V4.1 Flash modelini Huawei Ascend çiplerinde çalıştırmak için kullandığı üretim çıkarım kodunu Apache 2.0 lisansıyla açtı. #DeepSeek",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-02T09:03:54+03:00"
+  },
+  {
+    "slug": "insansi-robot-ureticisi-agibot-un-9-milyar-dolari-asan",
+    "title": "İnsansı robot üreticisi AgiBot'un 9 milyar doları aşan değerlemeyle yatırım aldığı bildirildi",
+    "text": "Çinli insansı robot şirketi AgiBot'un birkaç milyar yuanlık yeni tur tamamladığı ve değerlemesinin yaklaşık 9 milyar doları aştığı bildirildi.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-02T09:02:54+03:00"
+  },
+  {
+    "slug": "baidu-gorselleri-duzenlenebilir-vektor-grafige-ceviren-acik-kaynak-modeli",
+    "title": "Baidu, görselleri düzenlenebilir vektör grafiğe çeviren açık kaynak modeli yayımladı",
+    "text": "Baidu, görselleri düzenlenebilir SVG koduna çeviren açık kaynak modeli Unlimited-SVG'yi MIT lisansıyla yayımladı. #Baidu",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-02T09:01:54+03:00"
   }
 ]
