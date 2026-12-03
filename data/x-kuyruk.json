@@ -1774,5 +1774,21 @@
     "importance": 28,
     "featured": false,
     "date": "2026-12-03T04:02:09+03:00"
+  },
+  {
+    "slug": "musteri-gorusmelerini-yapay-zekayla-yapan-outset-80-milyon-dolar",
+    "title": "Müşteri görüşmelerini yapay zekayla yapan Outset 80 milyon dolar yatırım aldı",
+    "text": "Yapay zeka moderatörle müşteri görüşmesi yapan Outset, Scale Venture Partners liderliğinde 80 milyon dolar yatırım aldı. Toplam fon 131 milyon dolara çıktı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-03T05:03:23+03:00"
+  },
+  {
+    "slug": "automattic-wordpress-sitesi-tasarlayan-yapay-zeka-ajani-miles-i",
+    "title": "Automattic, WordPress sitesi tasarlayan yapay zeka ajanı Miles'ı satın aldı",
+    "text": "Automattic, WordPress siteleri tasarlayan yapay zeka ajanı Miles'ı satın aldı. Kurucu Andy Peatling şirkete geri dönüyor; bedel açıklanmadı.",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-03T05:02:23+03:00"
   }
 ]

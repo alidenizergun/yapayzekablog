@@ -13,6 +13,13 @@ keyPoints:
   - "Mistral Multimodal Embed görüntü, video ve metni tek bir gömme uzayında birleştiriyor."
   - "Model 1,24 milyar parametreli ve Apache 2.0 lisansıyla Hugging Face'te yayımlandı."
   - "Tek bir H100 veya H200 GPU'da çalışabiliyor."
+photo:
+  id: "kJb6IoKk7d8"
+  url: "https://images.unsplash.com/photo-1613448701454-58603376c9d5?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fHBob3RvJTIwbGlicmFyeSUyMGFyY2hpdmUlMjBzZWFyY2h8ZW58MXwwfHx8MTc5NjI0OTA5OHww&ixlib=rb-4.1.0"
+  alt: "grayscale photo of books on shelves"
+  author: "William Schilling"
+  authorUrl: "https://unsplash.com/@wil119"
+  link: "https://unsplash.com/photos/grayscale-photo-of-books-on-shelves-kJb6IoKk7d8"
 sources:
   - title: "Introducing Mistral Multimodal Embed"
     url: "https://mistral.ai/news/mistral-multimodal-embed"
