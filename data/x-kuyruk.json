@@ -1790,5 +1790,21 @@
     "importance": 28,
     "featured": false,
     "date": "2026-12-03T05:02:23+03:00"
+  },
+  {
+    "slug": "belcika-izinsiz-insaat-nedeniyle-google-in-yapay-zeka-veri",
+    "title": "Belçika, izinsiz inşaat nedeniyle Google'ın yapay zeka veri merkezinin yapımını durdurdu",
+    "text": "Belçika'nın Valon bölgesi, izin almadan inşaata devam eden Google'ın yapay zeka veri merkezindeki çalışmaların durdurulmasını istedi. Yaklaşık 300 işçi çalışmayı askıya aldı. #Google",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-03T06:04:22+03:00"
+  },
+  {
+    "slug": "aws-yapay-zeka-ajanlarinin-kurallara-uymasini-matematiksel-dogrulamayla-denetley",
+    "title": "AWS, yapay zeka ajanlarının kurallara uymasını matematiksel doğrulamayla denetleyen Greenlight'ı tanıttı",
+    "text": "AWS, yapay zeka ajanlarının her araç çağrısını önceden onaylı kurallara göre denetleyen ve kuralları matematiksel olarak sınayan Greenlight'ı önizleme olarak tanıttı. #AWS",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-03T06:03:22+03:00"
   }
 ]
