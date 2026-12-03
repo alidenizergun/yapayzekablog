@@ -37,6 +37,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Tumisu-148124/"
   link: "https://pixabay.com/photos/computer-statistics-traffic-5837248/"
   source: "pixabay"
+photo2:
+  id: "pixabay-10207454"
+  url: "/foto/px-10207454"
+  alt: "crm, analytics dashboard, business analytics, office environment, digital tools"
+  author: "konkapo"
+  authorUrl: "https://pixabay.com/users/konkapo-55292388/"
+  link: "https://pixabay.com/photos/crm-analytics-dashboard-10207454/"
+  source: "pixabay"
 sources:
   - title: "Zeta Global Agrees to Acquire Tealium for AI Data Infrastructure"
     url: "https://www.unite.ai/zeta-global-agrees-to-acquire-tealium-for-ai-data-infrastructure/"
