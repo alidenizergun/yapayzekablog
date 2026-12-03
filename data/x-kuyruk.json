@@ -1838,5 +1838,13 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-03T10:02:49+03:00"
+  },
+  {
+    "slug": "xiaomi-robotlarin-kamera-goruntulerini-duzenleyen-acik-kaynak-modeli-yayimladi",
+    "title": "Xiaomi, robotların kamera görüntülerini düzenleyen açık kaynak modeli yayımladı",
+    "text": "Xiaomi, robotun kamera görüntülerini üreten ve düzenleyen 34 milyar parametreli Xiaomi-Robotics-U1 modelini açık kaynak olarak yayımladı. #Xiaomi",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-03T11:02:46+03:00"
   }
 ]
