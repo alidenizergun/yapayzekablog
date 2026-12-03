@@ -1758,5 +1758,21 @@
     "importance": 28,
     "featured": false,
     "date": "2026-12-03T03:02:49+03:00"
+  },
+  {
+    "slug": "openai-ve-spacex-anlasti-openai-modelleri-grok-build-de",
+    "title": "OpenAI ve SpaceX anlaştı: OpenAI modelleri Grok Build'de kalacak",
+    "text": "OpenAI ve SpaceX anlaştı: OpenAI modelleri, eski adıyla Cursor olan Grok Build'de kalacak, Astra modellerine erişim genişleyecek. OpenAI daha önce erişimi kesmeyi planlıyordu. #OpenAI",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-03T04:03:09+03:00"
+  },
+  {
+    "slug": "nvidia-sogutucusuz-veri-merkezi-sogutma-vaat-eden-iki-kisilik",
+    "title": "Nvidia, soğutucusuz veri merkezi soğutma vaat eden iki kişilik girişime yatırım yaptı",
+    "text": "Nvidia, veri merkezlerini soğutucu (chiller) olmadan soğutacağını söyleyen iki kişilik Y Combinator girişimi Madrone'a pay aldı. Girişimin 500.000 dolarlık tohum turu var. #Nvidia",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-03T04:02:09+03:00"
   }
 ]
