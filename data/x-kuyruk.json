@@ -1750,5 +1750,13 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-03T02:02:07+03:00"
+  },
+  {
+    "slug": "gelistirici-linux-u-kaldirip-yapay-zeka-modelini-yuzde-54",
+    "title": "Geliştirici Linux'u kaldırıp yapay zeka modelini yüzde 54 hızlandırdı, kazancın çoğu Linux'ta da var",
+    "text": "Geliştirici Alexey Fateev'in assembly ile yazdığı çekirdek, küçük bir modeli llama.cpp'den yüzde 54 hızlı çalıştırdı; kazancın yaklaşık üçte ikisi Linux açıkken de elde edildi.",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-03T03:02:49+03:00"
   }
 ]
