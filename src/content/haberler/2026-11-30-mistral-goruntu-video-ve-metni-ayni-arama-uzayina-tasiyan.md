@@ -20,6 +20,13 @@ photo:
   author: "William Schilling"
   authorUrl: "https://unsplash.com/@wil119"
   link: "https://unsplash.com/photos/grayscale-photo-of-books-on-shelves-kJb6IoKk7d8"
+photo2:
+  id: "5utYi64hnJ0"
+  url: "https://images.unsplash.com/photo-1762627105132-f6ed848a23bf?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fHBob3RvJTIwbGlicmFyeSUyMGFyY2hpdmUlMjBzZWFyY2h8ZW58MXwwfHx8MTc5NjI4MTQ5OHww&ixlib=rb-4.1.0"
+  alt: "Rows of white archive boxes on wooden shelves"
+  author: "Luke Caunt"
+  authorUrl: "https://unsplash.com/@lukec1778"
+  link: "https://unsplash.com/photos/rows-of-white-archive-boxes-on-wooden-shelves-5utYi64hnJ0"
 sources:
   - title: "Introducing Mistral Multimodal Embed"
     url: "https://mistral.ai/news/mistral-multimodal-embed"
