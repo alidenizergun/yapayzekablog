@@ -1,108 +1,4 @@
 {
- "latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": {
-  "at": "2026-11-30T22:09:25.140Z",
-  "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\""
- },
- "engadget.com/2331630/cursor-has-been-officially-grok-ified": {
-  "at": "2026-11-30T22:09:25.140Z",
-  "title": "Cursor has been officially Grok-ified"
- },
- "scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go": {
-  "at": "2026-11-30T22:09:25.140Z",
-  "title": "After Nvidia’s crisis, how high will the US chip wall against China go?"
- },
- "digg.com/ai/1natr8o4": {
-  "at": "2026-11-30T22:09:25.140Z",
-  "title": "Lightsage launches agent usability testing, says 44% of its runs failed"
- },
- "thenextweb.com/news/anthropic-cryptography-result-theoretical-not-rsa": {
-  "at": "2026-11-30T22:09:25.140Z",
-  "title": "Anthropic’s cryptography result is real but theoretical, cryptographers say"
- },
- "9to5google.com/2026/11/30/nothing-essential-app": {
-  "at": "2026-11-30T22:16:35.898Z",
-  "title": "Nothing teases ‘Essential’ app launching soon with its new earbuds – here’s what it can do"
- },
- "arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware": {
-  "at": "2026-11-30T22:16:35.898Z",
-  "title": "China’s new export rules may block US access to robotics hardware"
- },
- "cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html": {
-  "at": "2026-11-30T22:16:35.898Z",
-  "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses"
- },
- "arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos": {
-  "at": "2026-11-30T22:24:08.916Z",
-  "title": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos"
- },
- "unite.ai/mara-closes-long-ridge-acquisition-to-advance-ai-campus-plans": {
-  "at": "2026-11-30T22:24:08.916Z",
-  "title": "MARA Closes Long Ridge Acquisition to Advance AI Campus Plans"
- },
- "nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html": {
-  "at": "2026-11-30T22:33:38.028Z",
-  "title": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump'"
- },
- "digitaltrends.com/computing/nvidia-board-shake-up-jensen-huang-crisis": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "NVIDIA’s Jensen Huang crisis may trigger a boardroom shake-up"
- },
- "digg.com/ai/3ida2avb": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "Arena: Inkling 2 Small makes Thinking Machines the top U.S. open-weight lab in Agent Arena"
- },
- "digg.com/ai/zcek6dah": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "@willdepue flags an alleged OpenAI codename leak; @eliebakouch replies with a “strawberry” joke"
- },
- "digg.com/ai/wdibj9ik": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "Hazy Research says Plato’s Key lets LLMs borrow each other’s memory keys"
- },
- "9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3"
- },
- "digitaltrends.com/computing/amd-ryzen-air-medusa-point-leak": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "AMD may be launching Ryzen AIR chips because Ryzen AI wasn’t confusing enough"
- },
- "unite.ai/valve-cancels-february-steam-next-fest-to-rework-reviews-and-discovery": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "Valve Cancels February Steam Next Fest to Rework Reviews and Discovery"
- },
- "testingcatalog.com/aws-unveils-quick-docs-sheets-and-slides-built-for-ai-agents": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "AWS unveils Quick Docs, Sheets and Slides for AI agents"
- },
- "mashable.com/tech/ai-powered-cyberattacks-overwhelm-cybersecurity-firms": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "AI is taking jobs, but creating them in the cybersecurity field"
- },
- "lesswrong.com/posts/y5u4dhxcqx5mzc7az/ai-safety-has-been-getting-polarization-wrong": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "AI safety has been getting polarization wrong"
- },
- "axios.com/2026/11/30/fbi-program-ai-cyberattacks": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "Exclusive: New FBI program targets AI cyberattacks"
- },
- "unite.ai/u-s-agencies-warn-chinese-decrees-raise-semiconductor-ip-risks": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "U.S. Agencies Warn Chinese Decrees Raise Semiconductor IP Risks"
- },
- "digg.com/ai/ou6bwv4r": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "Google Research says Gemini helped crack the 70-year-old 3D Hadwiger conjecture"
- },
- "huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "State of Open Source on Hugging Face: Fall 2026"
- },
- "simonwillison.net/2026/nov/30/week-progress": {
-  "at": "2026-11-30T23:01:09.547Z",
-  "title": "Week Progress"
- },
  "digg.com/ai/r3ml58z6": {
   "at": "2026-12-01T00:01:19.386Z",
   "title": "New York Times reports Trump family investments in Nvidia-partnered AI and data-center firms"
@@ -7638,5 +7534,85 @@
  "mashable.com/tech/crypto-stocks-bitcoin-price-ai-fears": {
   "at": "2026-12-03T22:01:18.009Z",
   "title": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today."
+ },
+ "digg.com/ai/oh1ah7yk": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Apollo Research’s new paper asks how reinforcement learning reshapes AI"
+ },
+ "bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an Oc"
+ },
+ "9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app"
+ },
+ "digg.com/ai/nsbptdwx": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Alex Meinke: OpenAI interprets assessment scope as one part of one model’s training"
+ },
+ "digg.com/ai/8pqpj2s3": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Post relays unconfirmed rumor of Brockman replacing Altman as OpenAI CEO"
+ },
+ "testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Google prepares Computer Use for Antigravity on macOS"
+ },
+ "unite.ai/mit-study-identifies-where-ai-pregnancy-risk-prediction-could-help": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "MIT Study Identifies Where AI Pregnancy Risk Prediction Could Help"
+ },
+ "techradar.com/vehicle-tech/car-infotainment/people-dont-always-want-their-phone-calls-coming-through-every-speaker-mercedes-teams-up-with-meta-to-bring-ai-smart-glasses-into-its-cars": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Mercedes is bringing AI glasses into the driving experience, but not every state is on board"
+ },
+ "digg.com/ai/7faut060": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "MAI-Transcribe-2.5 hits 1.95% word error rate in Artificial Analysis testing"
+ },
+ "digg.com/ai/juv8om1w": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "ChatGPT says Figma’s canvas is moving in"
+ },
+ "techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Vibe-coding startups look to advertising for growth, but spam risks loom"
+ },
+ "nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Jensen Huang’s New Jackets"
+ },
+ "digg.com/ai/ylzipd2q": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Fireworks AI says its Specialized Intelligence Index has more than doubled to 134 benchmarks"
+ },
+ "digg.com/ai/5p6ssuoi": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "@drewproudx says they built Goblin Town to escape the text-box grind"
+ },
+ "wired.com/story/jensen-huangs-story-keeps-changing": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Jensen Huang’s Story Keeps Changing"
+ },
+ "digg.com/ai/810vwvi7": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Reuters: Anthropic claws back above its $111.50 debut opening price"
+ },
+ "digg.com/ai/9s5kkujn": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Amazon’s Ergo takes Agent Arena’s U.S. open-model crown, Arena says"
+ },
+ "redwoodresearch.org/blog/how-should-we-define-capabilities": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Narrow monitoring and security carveout for compute use definitions"
+ },
+ "digg.com/ai/jjdrc68j": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Rox says Revenue Bench’s top five models have similar pass rates—but a roughly 22× cost gap"
+ },
+ "digg.com/ai/1r1glwwg": {
+  "at": "2026-12-03T23:01:24.328Z",
+  "title": "Aaron Roth says his AI alignment course has held its last class, with notes and videos online"
  }
 }
