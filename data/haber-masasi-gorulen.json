@@ -1,172 +1,4 @@
 {
- "digg.com/ai/9ay1m2x4": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Perplexity Computer’s 3D/CAD tool sessions nearly quadrupled, AravSrinivas says"
- },
- "digg.com/ai/v58tpuv9": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "@rowlsmanthorpe calls AI Security Institute letter to prime minister “striking”"
- },
- "digg.com/ai/srrii113": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "@kpetrovvic says NeurIPS 2026’s diffusion circle is back in Sydney"
- },
- "techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for "
- },
- "digg.com/ai/e5arol5w": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "George Hotz says AI now beats him at small coding tasks and GPU kernel writing"
- },
- "digg.com/ai/8nlvwqxo": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "AgentCloak says new Pre-Router can disguise customer data and cut AI bills up to 80%"
- },
- "digg.com/ai/jk1v743p": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Rhosie is free if a human pilots it, @jacobshenn promises"
- },
- "digg.com/ai/pfhxqfnq": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "NUVACORE says it’s finalizing a $200M-plus Series A for new CPUs"
- },
- "digg.com/ai/85ixzolw": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Verne Robotics pitches Ardan as a work robot you’ll want to hug"
- },
- "testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Anthropic prepares new memory controls for Claude"
- },
- "digg.com/ai/uev4xeyr": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "UK PM links DWP cyberattack to AI as benefits portals stay offline"
- },
- "arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
- },
- "x.com/openrouter": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model m"
- },
- "techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "New AI-driven chemistry discovery points the way to ‘alien science’"
- },
- "digg.com/ai/w5u8061w": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "AI’s public-vote debate gets a ‘mud huts’ rebuttal"
- },
- "digg.com/ai/8l5tqg2d": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Restore Britain calls for an international frontier AI pause, Rupert Lowe says"
- },
- "bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard"
- },
- "digg.com/ai/96tixlqq": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Arena ranks Seedream 5.5 No. 8 in multi-image editing"
- },
- "digg.com/ai/vo39l82h": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Pangram consent dispute: WKCosmo says submitting for review means accepting scrutiny"
- },
- "digg.com/ai/ft9u3fjf": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Pangram’s no-training promise isn’t a permission slip"
- },
- "aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodei-yapay-zeka-mevzuatina-yonelik-5-ilke-onerdi/4143174": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Anthropic CEO'su Amodei, yapay zeka mevzuatına yönelik 5 ilke önerdi"
- },
- "theinformation.com": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Sources: as part of publisher deals, Apple will pay them based on how much of their content is used in Siri AI answers, out of a pool of mon"
- },
- "techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Dario Amodei says Anthropic is working \"to replace as many third-party dependencies as we can\" with internally built software (Rebecca Bella"
- },
- "digg.com/ai/mzrvm3bw": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Sabrina Halper’s Will DePue episode puts AI sycophancy and Planet Nine on the same itinerary"
- },
- "digg.com/ai/47b8c7pn": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Researchers say Fable 5.2 put names to 55% of anonymous ICML reviews"
- },
- "huggingface.co/blog/allenai/olmicro": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
- },
- "techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Nvidia tightens chip controls with new hires and tracking requirements"
- },
- "x.com/rogoswami": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism about its handling of Huang"
- },
- "aa.com.tr/tr/bilim-teknoloji/nvidia-ulusal-guvenlik-ve-ihracat-kontrollerine-uyum-programlarini-genisletiyor/4143146": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Nvidia, ulusal güvenlik ve ihracat kontrollerine uyum programlarını genişletiyor"
- },
- "digg.com/ai/k5xdq6hu": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "EU blueprint bets on physical AI over frontier models, post says"
- },
- "digg.com/ai/2v3ar6fv": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "A new AI scaling paper wants the whole training run, not just the final checkpoint"
- },
- "techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia"
- },
- "ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the s"
- },
- "reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantl"
- },
- "digg.com/ai/tshdheyo": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Bel-0 takes on encrypted AI. Keep your secrets out of the demo."
- },
- "theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI"
- },
- "huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
- },
- "theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls"
- },
- "blog.google/products-and-platforms/products/search/search-services-history-controls": {
-  "at": "2026-11-30T18:06:24.988Z",
-  "title": "We're rolling out a new model training control for Search Services History."
- },
- "scottaaronson.blog?p=10405": {
-  "at": "2026-11-30T18:24:56.664Z",
-  "title": "Now It Can Be Told"
- },
- "apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe": {
-  "at": "2026-11-30T18:24:56.664Z",
-  "title": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced c"
- },
- "claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
-  "at": "2026-11-30T18:24:56.664Z",
-  "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud"
- },
  "techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future": {
   "at": "2026-11-30T20:13:29.110Z",
   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future."
@@ -7862,5 +7694,161 @@
  "thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips": {
   "at": "2026-12-03T18:01:30.243Z",
   "title": "MiniMax shares jump 19% as its M4 model targets Huawei’s AI chips"
+ },
+ "siliconangle.com/2026/12/03/agent-orchestration-ibm-ties-ai-costs-workloads-agents-awsreinvent": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Agent orchestration becomes the harder AI problem as agents multiply"
+ },
+ "bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "China seeks to regulate relationships between humans and robots"
+ },
+ "donanimhaber.com/tahminin-yuzde-80-uzerinde-openai-45-milyar-dolar-yakacak--213724": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Tahminin yüzde 80 üzerinde: OpenAI, 45 milyar dolar yakacak"
+ },
+ "unite.ai/langchain-adds-engine-goals-to-tie-agent-fixes-to-business-outcomes": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "LangChain Adds Engine Goals to Tie Agent Fixes to Business Outcomes"
+ },
+ "digg.com/ai/xx3v9w8t": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Argus ranks No. 1 on EnterpriseRAG, @dimakhanarin claims"
+ },
+ "digg.com/ai/qazpkl7z": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Robot Memo hits 99.8% autonomy folding laundry, @tonyzzhao says"
+ },
+ "digg.com/ai/heysh4hc": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Phoebe Yao says Pareto’s team is joining Arcfront"
+ },
+ "blog.google/innovation-and-ai/technology/health/medgemma-2": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B "
+ },
+ "digg.com/ai/857eeso4": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "ElevenLabs says its Interaction Engine will help AI agents know when to stop talking"
+ },
+ "unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Cognition Raises Over $3B at $78B Valuation to Scale AI Agents"
+ },
+ "siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Supabase rebuilds its backend for agent-native governance"
+ },
+ "engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Meta won't rule out a phone-like device for Muse AI"
+ },
+ "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
+ },
+ "unite.ai/salesforce-releases-open-weight-sov-omni-1-mini-for-voice-agents": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Salesforce Releases Open-Weight SOV-Omni-1-Mini for Voice Agents"
+ },
+ "digg.com/ai/kisgmpwj": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Mistral’s Crashtral promises frontal-crash predictions in seconds. The tests stay."
+ },
+ "digg.com/ai/amgn6zvc": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Tesla’s public Cybercab rides launch in Miami December 10, Sawyer Merritt says"
+ },
+ "thenextweb.com/news/cognition-3b-round-78b-valuation-devin": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Cognition raises over $3B at a $78B valuation, its third round this year"
+ },
+ "eukaryotewritesblog.com": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Did AI synthesize novel viruses? …Not really"
+ },
+ "nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Jensen Huang admits under questioning that he has held a federal security clearance but he did not disclose his affair with Alice Huang to t"
+ },
+ "unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Black Forest Labs Releases FLUX 3.1 Image with 4K Editing"
+ },
+ "forbes.com/sites/rashishrivastava/2026/12/03/nvidias-jensen-huang-finally-admits-how-its-advanced-ai-chips-ended-up-in-china": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers' "
+ },
+ "siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Salesforce releases open-weight AI model that turns spoken requests into actions"
+ },
+ "unite.ai/google-adds-mid-conversation-instructions-to-gemini-api-preserving-cache": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Google Adds Mid-Conversation Instructions to Gemini API, Preserving Cache"
+ },
+ "digg.com/ai/zz60ne12": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "ElliotC1 says hunger strike outside Anthropic reaches day 10"
+ },
+ "siliconangle.com/2026/12/03/aws-executives-provable-trust-ai-agents-production-awsreinvent": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "8 insights from AWS executives: Provable trust is moving AI agents into production"
+ },
+ "unite.ai/google-announces-pillowfort-for-ai-assisted-game-creation": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Google Announces Pillowfort for AI-Assisted Game Creation"
+ },
+ "thenextweb.com/news/koah-sail-ad-funded-free-ai-inference-alpha": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Koah and Sail want ads to pay for AI apps’ model costs"
+ },
+ "siliconangle.com/2026/12/03/ai-agents-dell-customer-zero-thecube-aifactoriesdatacenters": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "From Customer Zero to the agentic enterprise: Dell charts the economics of AI"
+ },
+ "digg.com/ai/ha42gy0s": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Francesco Orabona announces new optimizers and schedule-free support for his PyTorch library"
+ },
+ "donanimhaber.com/steam-de-en-populer-10-ekran-karti--213726": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "En popüler ekran kartları belli oldu: İşte Steam'de ilk 10"
+ },
+ "unite.ai/atif-khan-co-founder-and-cto-of-alkira-interview-series": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Atif Khan, Co-Founder and CTO of Alkira – Interview Series"
+ },
+ "digg.com/ai/202iea0c": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "OpenClaw says ShellBench now tests 19 models, with little breathing room at the top"
+ },
+ "unite.ai/chalk-snowflake-marketplace-real-time-ai-context": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Chalk Brings Live Context to Snowflake Models and Agents"
+ },
+ "digg.com/ai/djqcmk3j": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Epochal introduces Live Search for agents"
+ },
+ "digg.com/ai/fnw5uu9h": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Mirdain opens presales for a 3D printer it says clears its own bed"
+ },
+ "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Introducing mid-conversation instructions in the Gemini API"
+ },
+ "finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "Goldman Sachs is seeing the first signs of AI taking American jobs"
+ },
+ "zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself"
+ },
+ "theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography": {
+  "at": "2026-12-03T19:01:17.349Z",
+  "title": "What are the concerns about encryption and what secrets are at stake?"
  }
 }
