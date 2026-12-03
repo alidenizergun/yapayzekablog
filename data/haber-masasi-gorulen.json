@@ -1,520 +1,4 @@
 {
- "techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future."
- },
- "digg.com/ai/oya194tt": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Anthropic’s safety-eval advice: check the grader before trusting the grade"
- },
- "digg.com/ai/oehpl2zd": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "MRPD authors report faster AI expert consolidation by putting training logs on replay"
- },
- "unite.ai/nielsen-closes-doubleverify-deal-to-support-agentic-ai-advertising": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nielsen Closes DoubleVerify Deal to Support Agentic AI Advertising"
- },
- "the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August"
- },
- "digg.com/ai/xuxjdg1s": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Gemini 4 Neon’s weekly OpenRouter usage jumped 524%, @_philschmid says"
- },
- "teknoblog.com/riverlane-kuantum-hata-duzeltme": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia ve AMD, Riverlane’in 140 milyon dolarlık turuna katıldı"
- },
- "digg.com/ai/gn1xpgwx": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "@jsngr says more Mainframe invites start rolling out the week of November 30"
- },
- "cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "House intelligence panel leadership dropped from Huang interview"
- },
- "theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre"
- },
- "unite.ai/google-research-details-genfocal-for-local-climate-risk-assessment": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Google Research Details GenFocal for Local Climate Risk Assessment"
- },
- "digg.com/ai/31zw0ykz": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia chip rental rates fall 20% or more, The Information reports"
- },
- "shiftdelete.net/capcut-chatgpt-eklentisi-acildi": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "CapCut ChatGPT eklentisi kullanıma açıldı"
- },
- "theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Burnham calls for global action on AI to avoid ‘significant harm’"
- },
- "businessinsider.com/google-search-history-ai-training-2026-11": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Google is changing how it uses your search history for AI training"
- },
- "the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
- },
- "digg.com/ai/altb3i2g": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Reports say Anthropic plans post-quantum encryption announcement"
- },
- "engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse"
- },
- "cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
- },
- "thenextweb.com/news/building-with-ai-after-production-procesio": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "The hardest part of building with AI starts after production"
- },
- "research.google/blog/bringing-climate-risk-into-focus-with-genfocal": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Bringing climate risk into focus with GenFocal"
- },
- "washingtonpost.com/technology/2026/11/30/nvidia-is-hiring-top-executive-be-its-in-house-export-cop": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia is hiring a top executive to be its in-house export cop"
- },
- "thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenAI wants limits on how much smarter than people AI can get"
- },
- "unite.ai/openai-proposes-shared-limits-on-superintelligence-development": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenAI Proposes Shared Limits on Superintelligence Development"
- },
- "theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenAI countersues Apple for allegedly stealing trade secrets"
- },
- "digg.com/ai/s65sufey": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Cursor becomes Grok Build, but it’s not going Grok-only"
- },
- "aa.com.tr/tr/bilim-teknoloji/nvidia-israilde-200-binin-uzerinde-cipin-kullanilacagi-yapay-zeka-fabrikasi-kuracagini-duyurdu/4143265": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia, İsrail'de 200 binin üzerinde çipin kullanılacağı \"yapay zeka fabrikası\" kuracağını duyurdu"
- },
- "thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "An unreleased Anthropic model found an 18-year-old flaw in server firmware"
- },
- "digg.com/ai/o5kjx01a": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenAI wants a ceiling on superintelligence—but hasn't said how high"
- },
- "openai.com/index/people-must-remain-in-control-of-the-future": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared"
- },
- "digg.com/ai/gq2urspx": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Your account, remixed: @miaaowing says they built a tweet generator"
- },
- "zdnet.com/home-and-office/how-to-get-free-dunkin-coffee": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Dunkin’ is giving away 1 million free coffees – how to get yours"
- },
- "unite.ai/anthropic-plans-disclosure-on-post-quantum-encryption-security": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Anthropic Plans Disclosure on Post-Quantum Encryption Security"
- },
- "engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription"
- },
- "9to5mac.com/2026/11/30/daily-november-30-2026": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay"
- },
- "9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "SpaceX gives Cursor a new name and faster interface"
- },
- "unite.ai/salesforce-brings-seller-workflows-to-aws-quick-with-beta-plugin": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Salesforce Brings Seller Workflows to AWS Quick with Beta Plugin"
- },
- "aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
- },
- "axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing"
- },
- "geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" "
- },
- "cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride"
- },
- "latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research"
- },
- "digg.com/ai/e1p92q3e": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Many biotechs won’t sell Anthropic their data, The Information reports"
- },
- "reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia says three new oversight roles, including compliance chief, will report to Jensen Huang, after previously saying the chief would repo"
- },
- "digg.com/ai/l4zk01nj": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Isaac Flath introduces LaundryBench, where OCR meets the spin cycle"
- },
- "donanimhaber.com/yapay-zeka-ve-muhendislik-icin-64-gb-ram-li-en-iyi-laptoplar--213479": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "64 GB RAM'li en iyi laptoplar: Yapay zeka ve mühendislik için hangisi alınır?"
- },
- "fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "AI agents want to cut out the middleman, but they still need one"
- },
- "teknoblog.com/lucid-gravity-nuro-uber-surucusuz-test": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Lucid Gravity robotaksiler San Francisco’da sürücüsüz teste çıktı"
- },
- "semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism that it doesn't have substa"
- },
- "theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Anthropic to announce it has cracked advanced data protection encryption"
- },
- "digg.com/ai/4vevvpbc": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Srinivas says Perplexity agents built a Quake 3-inspired browser shooter for about $1,240"
- },
- "digg.com/ai/wtjz9x6n": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Taylor Lorenz calls Gentlr’s AI breakup pitch a parody"
- },
- "testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Mistral releases Clipstral open multimodal embedding model"
- },
- "digg.com/ai/74vkcbl6": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "“Modeling tabular data using conditional GAN” has over 4,000 citations, co-author @skoularidou says"
- },
- "digg.com/ai/7vf8a9nw": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Sydney Runkle says human attention is the hard part of building proactive agents"
- },
- "bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=rss&at_campaign=rss": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "DWP cyber attack likely carried out using AI, says Burnham"
- },
- "eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do"
- },
- "technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "AI has helped crack the No. 1 problem in math. What now?"
- },
- "digg.com/ai/0lzkyxle": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "OpenRouter says Google models topped Anthropic’s in daily spending for the first time in 2026"
- },
- "digg.com/ai/g1mo374j": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Chemistry announces $500M Fund II with a bigger appetite for frontier tech"
- },
- "digg.com/ai/llki4wft": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Embo unveils Cortex, a robot brain still wrestling with the dishwasher"
- },
- "digg.com/ai/mlopwyvc": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Ai2 announces Olmicro: five small models, 1,707 checkpoints"
- },
- "thenextweb.com/news/apple-siri-ai-news-publishers-partnerships": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Apple signs news deals with the BBC, CNN and others to improve Siri AI"
- },
- "careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "DoorDash reduced LLM search costs by 98% without losing accuracy"
- },
- "teknoblog.com/anthropic-yeni-yapay-zeka-modelinin-egitimini-erteledi": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Anthropic, yeni yapay zekâ modelinin eğitimini ocak ayına erteledi"
- },
- "wired.com/story/anthropic-lattice-post-quantum-encryption-research": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat"
- },
- "manifund.org/funds/sunlight": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Sunlight Fund: for fast AI safety grants"
- },
- "thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia and partners will put 200,000 AI chips in Israel by 2030"
- },
- "unite.ai/anthropic-model-finds-18-year-old-pre-boot-firmware-flaw": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Anthropic Model Finds 18-Year-Old Pre-Boot Firmware Flaw"
- },
- "businessinsider.com/house-intel-committee-dropped-from-jensen-huang-hearing-2026-11": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "House Intel Committee dropped from Jensen Huang hearing"
- },
- "gentable.ai": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Compare AI models side by side in a spreadsheet format"
- },
- "thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Meshy’s AI agent turns a sentence into a 3D-printable toy with moving parts"
- },
- "unite.ai/datadog-automates-incident-response-and-adds-controls-for-ai-agents": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Datadog Automates Incident Response and Adds Controls for AI Agents"
- },
- "zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out"
- },
- "unite.ai/vuon-raises-10m-seed-to-expand-checks-on-ai-agent-answers": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Vuon Raises $10M Seed to Expand Checks on AI Agent Answers"
- },
- "engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Amazon's AI workspace launches docs, sheets and slides apps"
- },
- "unite.ai/erin-witmer-vp-of-data-science-machine-learning-and-ai-at-pluralsight-interview-series": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Erin Witmer, VP of Data Science, Machine Learning, and AI at Pluralsight – Interview Series"
- },
- "github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
- },
- "zdnet.com/innovation/google-search-to-become-ai-agent": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Google Search may become the world’s first mainstream AI agent in 2027"
- },
- "thenextweb.com/news/rival-security-10m-seed-pay-per-success-ai-agents": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Rival raises $10M for security AI agents that only charge when they succeed"
- },
- "unite.ai/nvidia-and-partners-deploy-over-200-000-gpus-for-israeli-ai-factories": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "NVIDIA and Partners Deploy Over 200,000 GPUs for Israeli AI Factories"
- },
- "pacingthefrontier.com": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Safety-case-based pacing is not the right way to pace right now"
- },
- "donanimhaber.com/uctan-uca-sifreli-ilk-yapay-zeka-sohbet-robotu-bel-0-tanitildi--213586": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Uçtan uca şifreli ilk yapay zeka sohbet robotu Bel-0 tanıtıldı"
- },
- "thenextweb.com/news/pwc-aws-intelligent-cloud-group-agentic-ai": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "PwC and AWS form a new group to put AI agents to work inside companies"
- },
- "microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Forgotten, or just hidden? Stress testing how AI models unlearn"
- },
- "siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "AWS and Salesforce bring trusted business data and AI agents together"
- },
- "newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "A Visual Guide to Agent Harnesses"
- },
- "engadget.com/2327922/google-photos-settings-might-want-to-change": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "3 Google Photos settings you might want to change"
- },
- "tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off"
- },
- "shiftdelete.net/anthropic-modeli-erteledi": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Anthropic modeli erteledi: Yeni güvenlik adımı"
- },
- "technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Here’s what you need to know about AI’s potential threat to encryption"
- },
- "shiftdelete.net/yeni-apple-tv-4k-inceleme-22-499-tl-yi-hak-ediyor-mu": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Yeni Apple TV 4K inceleme: 22.499 TL'yi hak ediyor mu?"
- },
- "engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "NVIDIA's new chief compliance officer will report directly to Jensen Huang"
- },
- "engadget.com/2327920/how-to-set-up-a-dedicated-email-address-for-your-muse": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "How to set up a dedicated email address for your Muse"
- },
- "techradar.com/pro/aws-launches-its-rival-office-software-to-topple-microsoft-and-google-in-the-ai-boosted-workplace": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "AWS launches its rival office software to topple Microsoft and Google in the AI-boosted workplace"
- },
- "nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software"
- },
- "siliconangle.com/2026/11/30/aws-introduces-ai-native-office-suite-and-kiro-integration-for-quick": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "AWS introduces AI-native office suite and Kiro integration for Quick"
- },
- "cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress"
- },
- "businessinsider.com/dario-amodei-essay-pacing-frontier-part-2-speed-limits-rsi-2026-11": {
-  "at": "2026-11-30T20:13:29.110Z",
-  "title": "Dario Amodei is back with a new 4,300-word essay. Here are 8 takeaways."
- },
- "digg.com/ai/1fxxno86": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "ProximalHQ says perplexity can help tell whether post-training is pulling its weight"
- },
- "bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B"
- },
- "teknoblog.com/nvidia-jensen-huang-kongre-durusmasi": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Nvidia CEO’su Jensen Huang, aralıkta ABD Kongresi’ne çıkıyor"
- },
- "digg.com/ai/u0yxhh0e": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Hamel Husain asks Florian Brand how much we should trust AI benchmarks"
- },
- "digg.com/ai/con6hbmt": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Ten AI teams beat one mega-team in researchers’ tests"
- },
- "digg.com/ai/nxh3h47d": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "A post touts $500-a-month Cursor promos. antoniogm sees crypto déjà vu."
- },
- "digg.com/ai/1sz3x72f": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Modal says Model APIs passed an independent zero-data-retention audit"
- },
- "digg.com/ai/m10ze7yn": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "@abhiramiyer asks: Can models keep learning through weight updates alone?"
- },
- "digg.com/ai/0exl3kj6": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "@bindureddy says Anthropic plans to ditch third-party SaaS for AI-built software"
- },
- "digg.com/ai/pl2gu229": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "TeleAI’s dashboard offers a peek at pretraining on 8,192 NPUs"
- },
- "unite.ai/rival-security-announces-10m-seed-round-and-stealth-exit": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Rival Security Announces $10M Seed Round and Stealth Exit"
- },
- "digg.com/ai/q2ohn07x": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "CapCut says its video-making ChatGPT plugin is live in the U.S."
- },
- "digg.com/ai/bjqpoeon": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "VideoCoS researchers find Blender code helps video AI with geometry—not photorealism"
- },
- "siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents"
- },
- "theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "UK's Burnham confirms AI enabled hack on government - video"
- },
- "theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chin"
- },
- "teknoblog.com/waymo-robotaksi-yazilim-geri-cagirma": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Waymo’nun 4.488 robotaksisini iki yazılım sorunu etkiledi"
- },
- "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "The College Board says SAT test taker data was breached with help from AI"
- },
- "mashable.com/tech/openai-joins-antrhopic-in-calling-for-ai-limits": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "On ChatGPTs 4th bday, OpenAI calls for AI limits"
- },
- "washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Anthropic CEO says Congress should act to slow down self-improving AI"
- },
- "digg.com/ai/xzr380z0": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Foresight says it’s hiring a CEO to lead its next decade"
- },
- "digg.com/ai/l8z773yw": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Truffle pitches an AI computer that does its homework overnight"
- },
- "donanimhaber.com/fabrikalarda-8-saat-mesai-yapabilen-insansi-robot-uretildi--213573": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Fabrikalarda 8 saat mesai yapabilen insansı robot üretildi"
- },
- "grok.com/news/cursor-is-now-grok-build": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and th"
- },
- "unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window"
- },
- "arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Amazon takes another shot at productivity software, this time with AI agents"
- },
- "businessinsider.com/leave-google-search-alone-2026-11": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Leave Google Search alone!"
- },
- "aa.com.tr/tr/bilim-teknoloji/openai-super-zekanin-gelistirilmesine-yonelik-iki-ilke-onerdi/4143316": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "OpenAI, süper zekanın geliştirilmesine yönelik iki ilke önerdi"
- },
- "axios.com/2026/11/30/new-essay-pacing-ai-delay": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "Anthropic CEO delays model training, urges AI guardrails"
- },
- "blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
-  "at": "2026-11-30T21:01:15.520Z",
-  "title": "How agents are reshaping software engineering"
- },
  "digg.com/ai/7o3cduvx": {
   "at": "2026-11-30T21:48:41.009Z",
   "title": "Greg Isenberg says Wi-Fi can locate people in a room, no cameras needed"
@@ -7998,5 +7482,121 @@
  "news.ycombinator.com/item?id=50749041": {
   "at": "2026-12-03T20:01:20.516Z",
   "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator"
+ },
+ "the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman"
+ },
+ "siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Voice brings AI agent orchestration closer to customers"
+ },
+ "businessinsider.com/jensen-huang-admits-affair-senior-nvidia-employee-2026-12": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Jensen Huang publicly admits to affair with senior Nvidia employee for first time"
+ },
+ "cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'"
+ },
+ "businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto"
+ },
+ "digg.com/ai/ojt37sh5": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "GenoPix creator says Gemini is the pixel judge, not the painter"
+ },
+ "siliconangle.com/2026/12/03/data-agents-citizen-developers-shadow-it-awsreinvent": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Data agents and citizen developers advance shadow IT"
+ },
+ "ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Sources: OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not com"
+ },
+ "thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Method Security raises $140M at a $1.4B valuation to scale AI cyber defence"
+ },
+ "digg.com/ai/e4akcl9x": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Perplexity says its Teammates can ride shotgun via CarPlay"
+ },
+ "digg.com/ai/0tmfw60g": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Perplexity says Code Mode swaps tool-call ping-pong for JavaScript in its Agent API"
+ },
+ "teknoblog.com/meta-yapay-zeka-etiketi-olmayan-hesaplari-kisitlayacak": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Meta gerçekçi yapay zekâ içeriklerini etiketlemeyenlerin erişimini kısıtlayacak"
+ },
+ "axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+ },
+ "digg.com/ai/y7tpowlp": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "DeepMind’s AGI economics director: Who would get the gains?"
+ },
+ "digg.com/ai/wbzvx56u": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Synchro’s authors say their 1.3B world model can juggle up to four views in real time"
+ },
+ "digg.com/ai/4cqhpx93": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Sabi says BrainLLM can tell what people were thinking from EEG"
+ },
+ "businessinsider.com/jensen-huang-hearing-notes-caught-on-camera-photos-2026-12": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Photo of Jensen Huang's handwritten notes reveals his congressional hearing talking points"
+ },
+ "theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution"
+ },
+ "techradar.com/pro/microsoft-will-now-sell-business-copilot-without-you-needing-a-microsoft-365-subscription": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Microsoft will now sell business Copilot without you needing a Microsoft 365 subscription"
+ },
+ "siliconangle.com/2026/12/03/poor-resource-utilization-ai-capacity-idle-awsreinvent": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Poor resource utilization leaves AI capacity idle amid shortages"
+ },
+ "unite.ai/openai-reports-rising-evaluation-awareness-across-model-generations": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "OpenAI Reports Rising Evaluation Awareness Across Model Generations"
+ },
+ "bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing"
+ },
+ "digg.com/ai/tazw7k8p": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Researchers say NeurIPS 2026 accepted their work on testing conditional generative models"
+ },
+ "digg.com/ai/keg8jf87": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "MorphGen accepted at NeurIPS 2026, says @berkerdemirel97"
+ },
+ "digg.com/ai/9mz2xvt2": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "FLUX 3.1 Image arrives with a three-second pitch and cheaper pixels"
+ },
+ "9to5mac.com/2026/12/03/apple-calendars-tentpole-ios-27-feature-isnt-for-everyone-heres-how-to-disable-it": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Apple Calendar’s tentpole iOS 27 feature isn’t for everyone, here’s how to disable it"
+ },
+ "digg.com/ai/lhvw3c0q": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Thomas Sheppard says UFO helpers make transformers ‘grok’ over 10 times faster"
+ },
+ "digg.com/ai/9idzvfc9": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Macron says Europe can win the AI race; @antonosika says it’s moving too slowly"
+ },
+ "bfl.ai/blog/flux-3-1": {
+  "at": "2026-12-03T21:01:19.833Z",
+  "title": "Flux 3.1 Image"
  }
 }
