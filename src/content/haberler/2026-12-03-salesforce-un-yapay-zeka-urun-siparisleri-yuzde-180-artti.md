@@ -20,6 +20,21 @@ byNumbers:
     label: "Üçüncü çeyrek geliri"
   - value: "12,29 milyar dolar"
     label: "Dördüncü çeyrek gelir tahmininin üst sınırı"
+photo:
+  id: "ovSmyt3wa1Y"
+  url: "https://images.unsplash.com/photo-1760235513422-d3c297eda784?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8M3x8b2ZmaWNlJTIwc2t5c2NyYXBlciUyMGZpbmFuY2lhbCUyMGRpc3RyaWN0fGVufDF8MHx8fDE3OTYyODEzNjl8MA&ixlib=rb-4.1.0"
+  alt: "Modern skyscrapers against a clear blue sky"
+  author: "Fabio Sasso"
+  authorUrl: "https://unsplash.com/@abduzeedo"
+  link: "https://unsplash.com/photos/modern-skyscrapers-against-a-clear-blue-sky-ovSmyt3wa1Y"
+photo2:
+  id: "pixabay-4764064"
+  url: "/foto/px-4764064"
+  alt: "city, san francisco, market street, urban, architecture"
+  author: "QI_Jeffrey"
+  authorUrl: "https://pixabay.com/users/QI_Jeffrey-14355034/"
+  link: "https://pixabay.com/photos/city-san-francisco-market-street-4764064/"
+  source: "pixabay"
 sources:
   - title: "Salesforce's Agentforce Push Runs into Questions over AI Revenue Growth"
     url: "https://analyticsindiamag.com/ai-news/salesforces-agentforce-push-runs-into-questions-over-ai-revenue-growth"
