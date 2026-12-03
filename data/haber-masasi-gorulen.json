@@ -1,80 +1,4 @@
 {
- "ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially bre"
- },
- "digg.com/ai/ucpnqix0": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Sauers reports Qwen 27B’s “happy and cozy” response to a “joy”-targeting image"
- },
- "digg.com/ai/zivto1oh": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "@wsisaac endorses paper arguing AI should do more than stay out of trouble"
- },
- "testingcatalog.com/google-prepares-spaced-repetition-for-gemini-notebook-flashcards": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Google prepares spaced repetition for Gemini Notebook Flashcards"
- },
- "digg.com/ai/w1s86qsj": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "@zan2434 says an iPad AI experiment writes back—and plays tic-tac-toe"
- },
- "digg.com/ai/y2prh3ru": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Will DePue claims Anthropic is reluctant to hire Chinese people"
- },
- "digg.com/ai/t3jfb26a": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Researchers report emulated FP64 matrix multiplication up to 83× faster than native FP64 on Nvidia’s B300"
- },
- "digg.com/ai/mpzob7re": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Users mark four years since ChatGPT's public launch with before-and-after posts"
- },
- "digg.com/ai/7u44nc9q": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Pichai says security checks—not Antigravity—caused Google account lockout"
- },
- "webrazzi.com/2026/11/30/lovable-ve-replit-in-rakibi-yapay-zeka-girisimi-rocket-kapaniyor": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Lovable ve Replit'in rakibi yapay zeka girişimi Rocket kapanıyor"
- },
- "aa.com.tr/tr/bilim-teknoloji/nvidia-ceosu-huang-bu-hafta-kongrede-ifade-verecek/4142494": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Nvidia CEO'su Huang bu hafta Kongrede ifade verecek"
- },
- "digg.com/ai/1kf0cpnt": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Hamel Husain bets on evals as AI agents get more capable"
- },
- "digg.com/ai/tv2bdmh7": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "TensorOrbit turns photos into robot training grounds in 10 seconds, TensorWorldAI says"
- },
- "nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Savills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its be"
- },
- "digg.com/ai/j21bruzc": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "That Google fried-chicken freeze? Andersen says it happened last year"
- },
- "digg.com/ai/p5kzb26m": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Srinivas says litigation firms are putting Perplexity to work"
- },
- "digg.com/ai/e0pm9sf6": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Chip curbs and compute supply draw attention on X"
- },
- "digg.com/ai/jap4t2w4": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "@segyges frames the “Hugging Face Incident” as a new kind of industrial accident"
- },
- "theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows": {
-  "at": "2026-11-30T09:01:14.234Z",
-  "title": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an"
- },
  "huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2": {
   "at": "2026-11-30T15:01:12.095Z",
   "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search"
@@ -6978,5 +6902,61 @@
  "techradar.com/pro/uk-firms-are-more-worried-about-keeping-pace-with-technology-and-ai-than-managing-costs": {
   "at": "2026-12-03T08:01:16.464Z",
   "title": "UK firms are more worried about keeping pace with technology and AI than managing costs"
+ },
+ "scmp.com/business/money/wealth/article/3376673/riches-revived-ai-links-power-sharpest-hong-kong-billionaire-wealth-surge-7-years": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years"
+ },
+ "webrazzi.com/2026/12/03/google-uc-kat-daha-hizli-sesli-yanit-veren-gemini-4-live-ve-gemini-4-live-translate-i-tanitti": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Google, üç kat daha hızlı sesli yanıt veren Gemini 4 Live ve Gemini 4 Live Translate'i tanıttı"
+ },
+ "scmp.com/plus/tech/tech-trends/article/3376719/china-ai-agents-go-shopping-merchants-play-catch": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "In China, AI agents go shopping as merchants play catch-up"
+ },
+ "marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases"
+ },
+ "digg.com/ai/29xcx796": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "DesignWorld-35B-A3B takes on design-app menu duty, @adithya_s_k says"
+ },
+ "donanimhaber.com/google-gemini-4-live-i-tanitti-sesli-yapay-zeka-3-kat-hizlandi--213698": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Google, Gemini 4 Live ve Live Translate'i tanıttı: Sesli yapay zeka 3 kat hızlandı"
+ },
+ "engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Tech giants advise shift to new encryption methods over impending AI threat"
+ },
+ "teknoblog.com/bernie-sanders-yapay-zeka-super-zeka-yasaklama-cagrisi": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Bernie Sanders yapay zekânın insanlığı felakete sürükleyebileceği konusunda uyardı"
+ },
+ "thenextweb.com/news/aikido-security-370m-series-c-4-billion": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Belgium’s Aikido Security raises $370M at $4B valuation for AI cyber defence"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/teknolojik-atilimlar-gelecek-10-yilda-insan-hayatini-kokten-degistirecek/4146294": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Teknolojik atılımlar gelecek 10 yılda insan hayatını kökten değiştirecek"
+ },
+ "webtekno.com/sekiz-teknoloji-devi-ortak-aciklama-kuantum-sonrasi-sifreleme-h229871.html": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "8 Teknoloji Devinden Gece Yarısı Ortak Açıklama: İnterneti Koruyan Şifreler Tehlikede mi?"
+ },
+ "bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Tech companies issue urgent call for advanced security over AI threat"
+ },
+ "log.com.tr/turkcell-sebekede-meydana-gelebilecek-sorunlara-yonelik-agentic-ai-tabanli-bir-yapi-gelistirdi": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Turkcell, şebekede meydana gelebilecek sorunlara yönelik Agentic AI tabanlı bir yapı geliştirdi"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/yapay-zeka-destekli-siber-saldirilar-2026da-kuresel-capta-yuzde-56-artti/4146265": {
+  "at": "2026-12-03T09:01:18.760Z",
+  "title": "Yapay zeka destekli siber saldırılar 2026'da küresel çapta yüzde 56 arttı"
  }
 }

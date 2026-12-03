@@ -21,6 +21,13 @@ photo:
   author: "path digital"
   authorUrl: "https://unsplash.com/@pathdigital"
   link: "https://unsplash.com/photos/black-and-silver-laptop-computer-tR0jvlsmCuQ"
+photo2:
+  id: "lYnGCjTCRj4"
+  url: "https://images.unsplash.com/photo-1613203713323-feb0a4b6fb19?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTV8fGxhcHRvcCUyMGF1dG9tYXRpb24lMjB3b3JrZmxvd3xlbnwxfDB8fHwxNzk2Mjc3ODgwfDA&ixlib=rb-4.1.0"
+  alt: "macbook pro on white table"
+  author: "Artem R"
+  authorUrl: "https://unsplash.com/@asci_en"
+  link: "https://unsplash.com/photos/macbook-pro-on-white-table-lYnGCjTCRj4"
 sources:
   - title: "AWS tackles AI agents' permission problem with a new mathematical enforcement layer"
     url: "https://www.computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html"
