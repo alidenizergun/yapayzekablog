@@ -14,6 +14,13 @@ keyPoints:
   - "Kurallar ajanın dışında duruyor ve yürürlüğe girmeden önce çözücüyle doğrulanıyor."
   - "Ürün önizlemede; Kiro, Claude Code ve Codex içinde çalışıyor."
 whatsNext: "AWS, çoklu ajan sistemleri desteğini ve AWS Context ile daha derin entegrasyonu planlıyor."
+photo:
+  id: "tR0jvlsmCuQ"
+  url: "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OXx8bGFwdG9wJTIwYXV0b21hdGlvbiUyMHdvcmtmbG93fGVufDF8MHx8fDE3OTYyNjcwNTZ8MA&ixlib=rb-4.1.0"
+  alt: "black and silver laptop computer"
+  author: "path digital"
+  authorUrl: "https://unsplash.com/@pathdigital"
+  link: "https://unsplash.com/photos/black-and-silver-laptop-computer-tR0jvlsmCuQ"
 sources:
   - title: "AWS tackles AI agents' permission problem with a new mathematical enforcement layer"
     url: "https://www.computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html"
