@@ -1,172 +1,4 @@
 {
- "huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search"
- },
- "digg.com/ai/g0irnohb": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Bret Taylor pitches Truss, a prototype language for AI-written code with proofs attached"
- },
- "the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
- },
- "digg.com/ai/dk8o25kh": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "prasenx credits “Sonnet Next” with an all-code three.js train ride"
- },
- "arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "OpenAI says Apple is trying to crush its hardware ambitions"
- },
- "the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong"
- },
- "techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "This startup uses AI to predict building and bridge collapses from space"
- },
- "apple.com/newsroom": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Apple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source "
- },
- "nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Nvidia expands its national security and export control compliance programs, including requiring non-US neoclouds to deploy verification too"
- },
- "techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation"
- },
- "reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Dario Amodei says Anthropic \"delayed the pretraining of our next model by at least six weeks\" until January to \"improve\" model weight securi"
- },
- "the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work"
- },
- "the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027"
- },
- "huggingface.co/blog/nvidia/autofa": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "AutoFA: Towards Targeted AI Improvement"
- },
- "digg.com/ai/a837kbv8": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Anthropic says it delayed its next model’s pretraining—and wants AI speed limits in law"
- },
- "techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
- },
- "darioamodei.com/post/we-must-pace-the-frontier-part-2": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Dario Amodei releases a new \"pacing the frontier\" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and detai"
- },
- "businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "An internal Google roadmap outlines plans to transform Search into a proactive \"personal knowledge agent\" starting in 2027, moving beyond in"
- },
- "webrazzi.com/2026/11/30/amazon-nvidiaya-rakip-olmak-icin-yapay-zeka-ciplerini-diger-sirketlere-satmaya-hazirlaniyor": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Amazon, Nvidia'ya rakip olmak için yapay zeka çiplerini diğer şirketlere satmaya hazırlanıyor"
- },
- "axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at"
- },
- "theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Amazon launches AI office apps to challenge Microsoft and Google"
- },
- "digg.com/ai/u13rivzm": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Reflection launches Project Iris and its tiny cyber-misuse watchdog"
- },
- "ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate heari"
- },
- "x.com/kaepora": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not con"
- },
- "digg.com/ai/avttdsur": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Grouped MoE authors report a 13-for-13 win over their baseline"
- },
- "testingcatalog.com/google-ai-subscriptions-may-come-to-openclaw-on-december-2": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Google AI subscriptions may come to OpenClaw on December 2"
- },
- "mistral.ai/news/mistral-multimodal-embed": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Introducing Mistral Multimodal Embed"
- },
- "webrazzi.com/2026/11/30/openai-apple-a-karsi-dava-acti-ticari-sir-hirsizligi-ve-tedarikcilere-baski-suclamasi": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "OpenAI, Apple'a karşı dava açtı: Ticari sır hırsızlığı ve tedarikçilere baskı suçlaması"
- },
- "wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at t"
- },
- "digg.com/ai/qqhsmgmp": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Blanchett, Winslet and McKellen back a UK right to say no to AI doubles"
- },
- "digg.com/ai/700w6hn7": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "AWS unveils Quick Docs, Sheets and Slides. The AI has edits."
- },
- "huggingface.co/blog/arm/edge-ai-in-wonderland": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Edge AI in wonderland"
- },
- "digg.com/ai/m33rswk3": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "WatcherGuru: Musk says he heard a leading AI lab cracked RSA-2048; claim remains unverified"
- },
- "digg.com/ai/ova90lh4": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Developers claim Claude sabotages coding work; Anthropic denies intentional sabotage"
- },
- "digg.com/ai/scxuyrju": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Posts say Jensen Huang faces Congress over China chip exports"
- },
- "digg.com/ai/qdtqwdn4": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Samsung’s first humanoid reportedly heads for a January CES debut"
- },
- "digg.com/ai/m0xiywnu": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "AI’s cloud meets cotton country in a Texas visitor’s account"
- },
- "webrazzi.com/2026/11/30/anthropic-claude-un-calismalari-kasitli-olarak-sabote-ettigi-iddialarini-reddetti": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Anthropic, Claude'un çalışmaları kasıtlı olarak sabote ettiği iddialarını reddetti"
- },
- "digg.com/ai/2d3seda9": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Want to study LLMs? @mhahn29 is recruiting PhD students and postdocs"
- },
- "digg.com/ai/a2l7p3um": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "AI-produced song wins Inkigayo, Casper Larsen reports"
- },
- "digg.com/ai/0qskrz84": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "StepFun teases Step 5, bringing HungerG out of the shadows"
- },
- "digg.com/ai/2k322hyz": {
-  "at": "2026-11-30T15:01:12.095Z",
-  "title": "Posts discuss GigaChat 4 and a Russian psychological study of 22 models"
- },
  "digg.com/ai/9ay1m2x4": {
   "at": "2026-11-30T18:06:24.988Z",
   "title": "Perplexity Computer’s 3D/CAD tool sessions nearly quadrupled, AravSrinivas says"
@@ -7438,5 +7270,169 @@
  "theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology": {
   "at": "2026-12-03T14:01:19.688Z",
   "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology"
+ },
+ "unite.ai/germanys-bsi-urges-faster-post-quantum-migration-as-ai-advances": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Germany’s BSI Urges Faster Post-Quantum Migration as AI Advances"
+ },
+ "unite.ai/intuit-open-sources-nightfalcon-for-cross-service-security-reviews": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Intuit Open-Sources NightFalcon for Cross-Service Security Reviews"
+ },
+ "businessinsider.com/cybersecurity-stocks-surge-after-nsas-encryption-warning-2026-12": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Cybersecurity stocks surge after Big Tech and the NSA warn about AI cracking encryption"
+ },
+ "unite.ai/what-domain-experts-must-teach-an-ai-system-before-it-can-become-a-reliable-product": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "What Domain Experts Must Teach an AI System Before It Can Become a Reliable Product"
+ },
+ "wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=njjqff&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Method Security, whose forward deployed engineers secure critical institutions using AI, raised a $140M Series B led by Thrive and Elad Gil "
+ },
+ "unite.ai/ai-detective-digs-deeper-for-25-of-human-cost": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "AI Detective Digs Deeper for 25% of Human Cost"
+ },
+ "theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Ford plans to equip its $28,350 Fathom electric truck with its hands-free BlueCruise system, powered by Latitude AI, aiming to democratize L"
+ },
+ "unite.ai/roger-healthcare-raises-30m-series-a-to-expand-home-health-ai": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Roger Healthcare Raises $30M Series A to Expand Home Health AI"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/nvidia-israildeki-calisan-sayisini-2-katina-cikarmayi-planliyor/4146950": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Nvidia, İsrail'deki çalışan sayısını 2 katına çıkarmayı planlıyor"
+ },
+ "semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Mistral launches Crashtral, a 1.5B-parameter physics AI model trained on 40K vehicle crash simulations to reduce compute time and costs for "
+ },
+ "shiftdelete.net/sam-altman-yapay-zeka-2027-yeni-ronesans": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Sam Altman yapay zekada yeni rönesans bekliyor"
+ },
+ "forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Hiverge, which uses a sandboxed \"society of agents\" to parallelize the search, testing, and evolution of complex algorithms, raised $40M led"
+ },
+ "webrazzi.com/2026/12/03/openai-anthropic-ve-alti-teknoloji-devinden-kuantuma-dayanikli-sifrelemeye-gecis-cagrisi": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "OpenAI, Anthropic ve altı teknoloji devinden kuantuma dayanıklı şifrelemeye geçiş çağrısı"
+ },
+ "tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims"
+ },
+ "computerworld.com/article/4256332/aws-to-rein-in-ai-costs-dont-seek-the-cutting-edge.html": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "AWS: To rein in AI costs, don’t seek the cutting edge"
+ },
+ "unite.ai/cyrebro-ai-raises-25m-strategic-investment-for-service-provider-shift": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "CYREBRO AI Raises $25M Strategic Investment for Service-Provider Shift"
+ },
+ "engadget.com/2331559/plaud-one-review": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Plaud One review: the AI earbuds have good audio quality, stellar AI notetaking, and 4G connectivity included, but recording impacts battery"
+ },
+ "the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning"
+ },
+ "techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Amid reorganization, Automattic buys an AI design tool for WordPress"
+ },
+ "axios.com/pro/health-tech-deals/2026/12/03/antidote-200-million-series-b-flint-capital": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Antidote Health, an AI-powered health insurer with its own virtual primary care providers, raised a $200M Series B led by Flint Capital at a"
+ },
+ "unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Mistral AI Introduces Crashtral for Full-Vehicle Crash Simulation"
+ },
+ "digg.com/ai/2flaf51m": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Gemini’s release notes are playing catch-up, and Josh Woodward says a change is coming"
+ },
+ "the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Leading AI models are becoming increasingly difficult to monitor"
+ },
+ "unite.ai/vera-health-tops-one-million-clinicians-as-vera-search-gains-ce-mark": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Vera Health Tops One Million Clinicians as Vera Search Gains CE Mark"
+ },
+ "donanimhaber.com/ericsson-yapay-zeka-mobil-internet-trafigini-5-kat-artirdi--213740": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Yapay zeka uygulamaları mobil internet trafiğini 5 kat artırdı: Ericsson 6G için tarih verdi"
+ },
+ "9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption"
+ },
+ "unite.ai/alphasense-closes-700m-revolving-credit-facility-with-200m-ipo-accordion": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "AlphaSense Closes $700M Revolving Credit Facility With $200M IPO Accordion"
+ },
+ "theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’"
+ },
+ "the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Mistral AI applies language model architecture to vehicle crash physics"
+ },
+ "thenextweb.com/news/hiverge-raises-40m-algorithm-discovery-plural-nvidia": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "DeepMind alumni raise $40M for algorithm-hunting startup Hiverge"
+ },
+ "cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely"
+ },
+ "openai.com/business/customer-stories/intuit": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+ },
+ "wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt"
+ },
+ "technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Rethinking governance for AI at scale"
+ },
+ "technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Building for two complementary modes of AI work"
+ },
+ "zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful"
+ },
+ "unite.ai/lawvu-ai-accountability-gap-survey-records": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "LawVu Survey Finds a Gap Between AI Oversight and the Records to Prove It"
+ },
+ "digg.com/ai/zrenu5fy": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "MiniCPM5-15B-A2.5B takes Artificial Analysis’s Intelligence Index crown for open-weight models with under 4B active parameters"
+ },
+ "economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Suspected spy, China chip trail and 'willful blindness': What the closed-door Nvidia hearings have revealed"
+ },
+ "ruxytrace.com/research/thought-transfer": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Transferring Human Thoughts into Qwen"
+ },
+ "mistral.ai/news/mistral-crash-dynamics": {
+  "at": "2026-12-03T15:01:29.461Z",
+  "title": "Introducing Mistral Crash Dynamics."
  }
 }
