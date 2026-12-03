@@ -30,6 +30,14 @@ byNumbers:
     label: "Kuruluşundan beri toplanan yatırım"
   - value: "200.000'den fazla"
     label: "Platformu kullanan ekip"
+photo:
+  id: "pixabay-6521720"
+  url: "/foto/px-6521720"
+  alt: "software developer, web developer, programmer, software engineer, technology"
+  author: "Innovalabs"
+  authorUrl: "https://pixabay.com/users/Innovalabs-22783312/"
+  link: "https://pixabay.com/photos/software-developer-web-developer-6521720/"
+  source: "pixabay"
 sources:
   - title: "Belgium's Aikido Security raises $370M at $4B valuation for AI cyber defence"
     url: "https://thenextweb.com/news/aikido-security-370m-series-c-4-billion"
