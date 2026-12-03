@@ -1814,5 +1814,21 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-03T07:03:17+03:00"
+  },
+  {
+    "slug": "abd-kurumlari-kuantum-sonrasi-sifrelemeye-gecisin-hizlanmasini-istedi-sekiz",
+    "title": "ABD kurumları kuantum sonrası şifrelemeye geçişin hızlanmasını istedi, sekiz büyük şirket destekledi",
+    "text": "ABD'nin siber güvenlik kurumları kuantum sonrası şifrelemeye geçişin hızlanmasını istedi; Anthropic, OpenAI, Google ve Microsoft dahil sekiz şirket çağrıyı destekledi. Şifreleme için acil tehdit yok.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-03T09:03:06+03:00"
+  },
+  {
+    "slug": "salesforce-un-yapay-zeka-urun-siparisleri-yuzde-180-artti",
+    "title": "Salesforce'un yapay zeka ürün siparişleri yüzde 180 arttı ama son çeyrek tahmini beklentinin altında kaldı",
+    "text": "Salesforce'un yapay zeka ürün siparişleri üçüncü çeyrekte yüzde 180 arttı; ancak dördüncü çeyrek gelir tahmini analist beklentisinin biraz altında kaldı. #Salesforce",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-03T09:02:06+03:00"
   }
 ]
