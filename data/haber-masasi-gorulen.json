@@ -1,88 +1,4 @@
 {
- "blog.aifutures.org/p/q35-timelines-update-looks-like-the": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Buy Ahead of an Intelligence Explosion"
- },
- "unite.ai/stepfun-releases-step-5-and-reports-higher-scores-with-fewer-tokens": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "StepFun Releases Step 5 and Reports Higher Scores With Fewer Tokens"
- },
- "ai-2040.com/supplements/verification-plan": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Why we shouldn’t go all-in for inference-only verification to pace frontier AI development"
- },
- "unite.ai/lg-electronics-previews-bipedal-cloid-ahead-of-ces-2027-press-event": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "LG Electronics Previews Bipedal CLOiD Ahead of CES 2027 Press Event"
- },
- "cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Nvidia names new compliance chief role reporting to Jensen Huang"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-delays-training-of-its-latest-ai-model-over-safety-concerns/articleshow/136311764.cms": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Anthropic delays training of its latest AI model over safety concerns"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-says-it-found-theoretical-way-to-crack-encryption-that-protects-internet/articleshow/136311687.cms": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Anthropic says it found theoretical way to crack encryption that protects internet"
- },
- "digg.com/ai/3cai1uar": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "China plans export controls on some advanced legged robots, Bloomberg reports"
- },
- "digg.com/ai/nthdqb42": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Sakana AI says its enterprise API platform is live, with Hitachi and FujiSoft already aboard"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/articleshow/136311594.cms": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline"
- },
- "digg.com/ai/6b2m8zvo": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Divergent Labs says Plato’s Imprint makes AI fact transplants stick"
- },
- "digg.com/ai/msennabp": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Richard Socher’s pitch: automate science, starting with AI itself"
- },
- "technode.com/2026/12/01/are-excavators-and-mining-trucks-becoming-robots-sany-wants-to-give-construction-machinery-an-ai-brain": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain"
- },
- "anthropic.com/research/automated-alignment-researchers": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "We need to evaluate handoff-readiness in alignment research"
- },
- "unite.ai/fbi-launches-countershift-to-defend-against-automated-intrusions": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "FBI Launches Countershift to Defend Against Automated Intrusions"
- },
- "digg.com/ai/j79ja88a": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "NVIDIARTXSpark says Hermes juggles architecture apps on one local workstation"
- },
- "pandaily.com/triplay-rl-acl-2026-qihoo-360-peking-university": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Researchers Present TriPlay-RL for LLM Safety Alignment at ACL 2026"
- },
- "pandaily.com/stepfun-formal-step-5-api-qoder-command-code": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "StepFun Lists Formal Step 5 on Its Official API, Qoder and Command Code"
- },
- "digg.com/ai/02641h0f": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "@clarejtbirch’s one-word answer to NeurIPS “in Australian”: “nips”"
- },
- "digg.com/ai/4zqj7ciq": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "Transluce proposes an AI watchdog with an inside view"
- },
- "digg.com/ai/vlalqqq0": {
-  "at": "2026-12-01T03:01:13.320Z",
-  "title": "HubSpot’s Halligan invites fellow “refounders” into his DMs"
- },
  "unite.ai/aws-gives-coding-agents-shared-memory-and-concurrency-bug-checks": {
   "at": "2026-12-01T04:01:13.325Z",
   "title": "AWS Gives Coding Agents Shared Memory and Concurrency Bug Checks"
@@ -7630,5 +7546,97 @@
  "drawsolve.com/blog/building-with-ai": {
   "at": "2026-12-04T02:01:11.697Z",
   "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong"
+ },
+ "digg.com/ai/nzl4hf3x": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "@dfeinition introduces Claude’s changelog: one home for what’s new"
+ },
+ "digg.com/ai/w7ftd5v9": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Google Labs introduces Pillowfort, its sketch-to-game AI experiment"
+ },
+ "digg.com/ai/m0cgefpe": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Nous Research says OpenShell puts Hermes in a sandbox—and leaves your API keys out"
+ },
+ "digg.com/ai/vrg40g0o": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Don Knuth’s 30th Christmas lecture is “Claude and the Art of Computer Programming,” @ahall_research says"
+ },
+ "digg.com/ai/oznsvy5c": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Safety Nudges gives AI chats an AI chaperone, its creators say"
+ },
+ "digg.com/ai/vm3pnk54": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Together AI announces post-training for Kimi K3.1 Pro"
+ },
+ "cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American techn"
+ },
+ "techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Palantir signs another major government defense deal — Poland picks controversial AI firm for military decision-making"
+ },
+ "jefftk.com/p/not-getting-hacked": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Probably Set Up Security Keys"
+ },
+ "unite.ai/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines"
+ },
+ "digg.com/ai/8tyl5t97": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Kaggle unveils QualsBench: AI research without the training wheels"
+ },
+ "digg.com/ai/pwhhay1e": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Pictor-27B writes JavaScript to make images, its team says"
+ },
+ "bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion afte"
+ },
+ "unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules"
+ },
+ "lesswrong.com/posts/8tbacevia3czodkrg/you-know-sometimes-i-think-about-the-proof-to-the-riemann": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "You know sometimes I think about the proof to the Riemann Hypothesis"
+ },
+ "computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide"
+ },
+ "digg.com/ai/4polgrph": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Decagon says Arcus matches frontier reliability at 2–3× the speed"
+ },
+ "huggingface.co/qwen/qwen4-35b-a3b": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Qwen4-35B-A3B"
+ },
+ "axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Bill Gates warns major cyberattacks could become a weekly reality"
+ },
+ "digg.com/ai/b8i47tj8": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Anthropic reportedly set to join the Nasdaq 100 on December 21"
+ },
+ "digg.com/ai/hnb7a7vf": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "U.S. agencies say frontier AI findings affect some cryptography, urging post-quantum migration"
+ },
+ "news.ycombinator.com/item?id=50754860": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "I quit big tech to build with AI"
+ },
+ "huggingface.co/blog/qwen4": {
+  "at": "2026-12-04T03:01:16.065Z",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
  }
 }
