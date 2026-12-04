@@ -1,60 +1,4 @@
 {
- "digg.com/ai/r3ml58z6": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "New York Times reports Trump family investments in Nvidia-partnered AI and data-center firms"
- },
- "digg.com/ai/3mxbtk1v": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Eight Sleep says ChatGPT can now cool your side of the bed"
- },
- "scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at "
- },
- "cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft"
- },
- "siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Demo isn’t production: Why Elastic is moving to the center of the AI agent stack"
- },
- "digg.com/ai/0gz1y99m": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "The Information: No customer list, no Nvidia GPUs for neoclouds"
- },
- "digg.com/ai/urml8sx8": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Anthropic reports a theoretical cryptography speedup—with a giant key-size catch"
- },
- "x.com/anthropicai": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no pr"
- },
- "9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving"
- },
- "siliconangle.com/2026/11/30/hpe-deliveranceai-autonomous-agents-hpeaimomentum": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "From copilots to autonomous agents: HPE and Deliverance AI build in governance"
- },
- "businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "SpaceX rebrands Cursor as Grok Build in its push to own AI coding"
- },
- "theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "A mystery cybersecurity paper is sowing panic in the AI world"
- },
- "mashable.com/tech/nov-30-chatplayground-ai-unlimited-plan-lifetime-subscriptions": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Compare replies from ChatGPT, Gemini, and more with this $54.97 ChatPlayground Cyber Monday offer"
- },
- "cirg.org/statements/1?dedupe": {
-  "at": "2026-12-01T00:01:19.386Z",
-  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)"
- },
  "digg.com/ai/roz92ifh": {
   "at": "2026-12-01T01:01:10.746Z",
   "title": "‘Patchwork AGI’ author announces safety paper: intelligence as an ensemble, not a solo act"
@@ -7614,5 +7558,77 @@
  "digg.com/ai/1r1glwwg": {
   "at": "2026-12-03T23:01:24.328Z",
   "title": "Aaron Roth says his AI alignment course has held its last class, with notes and videos online"
+ },
+ "axios.com/2026/12/03/scott-wiener-rep-elect-ai": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress"
+ },
+ "siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform"
+ },
+ "digg.com/ai/32abhn8g": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Linux gets the boot: @superalesha says Qwen runs without an OS"
+ },
+ "digg.com/ai/nl9a83o0": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "SlackBench authors: Most tested agents score below 66% on workplace tasks"
+ },
+ "blogs.nvidia.com/blog/grid-data-centers": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
+ },
+ "digg.com/ai/6vws0q7y": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Variadic has raised $4 million for devtools, @colinhacks says"
+ },
+ "digg.com/ai/uloz3tfg": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "@snewmanpv announces AI Watersheds, a map of AI’s unknowns"
+ },
+ "digg.com/ai/eqvt39uj": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "DeepMind says Gemini 4 helped crack the Cohen–Lenstra 5-torsion prediction"
+ },
+ "digg.com/ai/nczw44sn": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "alphaXiv announces Mengye Ren talk on JEPA maps that keep the details"
+ },
+ "unite.ai/f5-plans-zenity-acquisition-to-add-ai-agent-intent-controls": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "F5 Plans Zenity Acquisition to Add AI Agent Intent Controls"
+ },
+ "businessinsider.com/former-big-tech-worker-now-limit-child-tech-use-2026-12": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "I moved to San Francisco to be part of the tech revolution. Now I'm trying to protect my daughter from it."
+ },
+ "techradar.com/pro/security/flood-cybercriminals-out-of-the-system-japanese-artist-baits-hackers-with-600-million-fake-personal-records-hosted-on-a-vulnerable-website-to-devalue-stolen-data": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Flood cybercriminals out of the system: Japanese web developer baits hackers with 600 million fake personal records hosted on a vulnerable w"
+ },
+ "digg.com/ai/jbhx1ewf": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Tesla says 1.7 million customers have paid for or subscribe to FSD Supervised"
+ },
+ "theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Silicon Valley, is this your king?"
+ },
+ "digg.com/ai/a12kds0q": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "BenchGate: Hugo Bowne-Anderson says Hamel Husain won the game—and designed the benchmark"
+ },
+ "siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games"
+ },
+ "theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Rumors of the encryption AI apocalypse keep coming"
+ },
+ "github.com/nebusec/artexpot": {
+  "at": "2026-12-04T00:01:25.545Z",
+  "title": "Honeypots that hack the hacking agent back"
  }
 }
