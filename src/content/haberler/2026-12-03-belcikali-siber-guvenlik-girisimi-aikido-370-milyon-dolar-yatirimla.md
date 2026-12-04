@@ -38,6 +38,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Innovalabs-22783312/"
   link: "https://pixabay.com/photos/software-developer-web-developer-6521720/"
   source: "pixabay"
+photo2:
+  id: "pixabay-8004870"
+  url: "/foto/px-8004870"
+  alt: "control center, internet, cybersecurity, science fiction, network"
+  author: "cliff1126"
+  authorUrl: "https://pixabay.com/users/cliff1126-2330376/"
+  link: "https://pixabay.com/photos/control-center-internet-8004870/"
+  source: "pixabay"
 sources:
   - title: "Belgium's Aikido Security raises $370M at $4B valuation for AI cyber defence"
     url: "https://thenextweb.com/news/aikido-security-370m-series-c-4-billion"

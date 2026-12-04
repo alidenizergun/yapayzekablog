@@ -1,80 +1,4 @@
 {
- "digg.com/ai/roz92ifh": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "‘Patchwork AGI’ author announces safety paper: intelligence as an ensemble, not a solo act"
- },
- "theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"m"
- },
- "en.wikipedia.org/wiki/cryptography": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Some background on the possibility of an impending cryptographic disaster"
- },
- "digg.com/ai/ml704rfr": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "OpenAI researchers told to avoid AI work that could break encryption, The Information reports"
- },
- "washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "AI finds a theoretical weakness in U.S. government recommended encryption"
- },
- "openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "GPT-6 Astra sabotages AI safety efforts"
- },
- "digg.com/ai/mtfr8wgi": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Nvidia partners plan 200,000-plus GPUs in Israel, Unusual Whales reports"
- },
- "digg.com/ai/a9vyiayc": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Sable’s Aidan is now generally available, @Nim_Ravid1 says"
- },
- "9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "OpenAI’s dots are everything Siri AI should (and could) be"
- },
- "digg.com/ai/k58h26zo": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Kaggle hands humans the keys to AI-built racing games"
- },
- "cirg.org": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards,"
- },
- "digg.com/ai/jvhdmcqm": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "spcxGOD says SpaceX Starbase AI data-center filing pairs a roughly $24B site with about 4.3 GW of Bloom fuel cells"
- },
- "techradar.com/pro/asrock-unveils-a-mini-pc-for-factories-and-industrial-robots-and-its-panther-lake-powered-machine-even-comes-with-two-robot-arms": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "ASRock unveils a mini PC for factories and industrial robots — and its Panther Lake-powered machine even comes with two robot arms"
- },
- "bbc.co.uk/news/articles/cmlywr43871do?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts"
- },
- "digg.com/ai/9yhcjtg9": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Rohan Paul: CIRG finds Anthropic’s reported quantum attack falls short of breaking NIST standards"
- },
- "digg.com/ai/wkhwb0gj": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "NickATomlin says his TTIC lab is recruiting 1–2 PhD students"
- },
- "x.com/anthropicai/status/2127538548119339339": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no pr"
- },
- "bel.belfortlabs.com": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second"
- },
- "theguardian.com": {
-  "at": "2026-12-01T01:01:10.746Z",
-  "title": "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard"
- },
  "digg.com/ai/wythb7jo": {
   "at": "2026-12-01T02:01:11.475Z",
   "title": "Garry Tan’s five-minute car ride came with an AutoBot hire, Vorflux says"
@@ -7630,5 +7554,69 @@
  "github.com/nebusec/artexpot": {
   "at": "2026-12-04T00:01:25.545Z",
   "title": "Honeypots that hack the hacking agent back"
+ },
+ "unite.ai/analysts-weigh-the-business-case-for-amazons-open-weight-ai-push": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Analysts Weigh the Business Case for Amazon’s Open-Weight AI Push"
+ },
+ "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+ },
+ "arxiv.org/abs/2507.11473": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Chain-of-thought helps alignment, not just monitoring"
+ },
+ "digg.com/ai/hj9fbunr": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "@robinomial says they’ve joined Transluce as a part-time scientific advisor"
+ },
+ "claude.com/resources/articles/introducing-personal-finance-in-claude": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Personal Finance in Claude"
+ },
+ "digg.com/ai/xdqsvklc": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Coding agents lift average robot-task success to 98% in simulation, @XinyueZhuXY reports"
+ },
+ "techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+ },
+ "digg.com/ai/bptjs853": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Bengio’s new paper warns AI can treat safety rules as a cost of doing business"
+ },
+ "digg.com/ai/ff09bh5r": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Sharing a row with RRT is “absolutely surreal,” says @chichengcc"
+ },
+ "digg.com/ai/c01d3llq": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "AI can largely handle proof-writing, Avigad says in porto_bro’s Princeton talk recap"
+ },
+ "canaryinstitute.ai/about": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Black magic and crayons: zero-knowledge proofs"
+ },
+ "techradar.com/pro/an-exit-interview-is-an-expensive-time-to-discover-a-management-problem-new-report-claims-workers-would-be-more-honest-with-ai-than-a-human-during-an-exit-interview": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "'An exit interview is an expensive time to discover a management problem': New report claims workers would be more honest with AI than a hum"
+ },
+ "digg.com/ai/cvmxsdmn": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Anthropic’s IPO gave NYC a $60 million-plus tax payday, comptroller says"
+ },
+ "cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers"
+ },
+ "blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’"
+ },
+ "reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03": {
+  "at": "2026-12-04T01:01:40.960Z",
+  "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal"
  }
 }
