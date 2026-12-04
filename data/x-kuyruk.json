@@ -1894,5 +1894,29 @@
     "importance": 78,
     "featured": false,
     "date": "2026-12-04T08:03:40+03:00"
+  },
+  {
+    "slug": "mistral-arac-carpisma-sonuclarini-saniyeler-icinde-tahmin-eden-crashtral",
+    "title": "Mistral, araç çarpışma sonuçlarını saniyeler içinde tahmin eden Crashtral modelini tanıttı",
+    "text": "Mistral, araçların ön çarpışmadaki deformasyonunu saniyeler içinde tahmin eden Crashtral modelini tanıttı. Açık ağırlıklı ön sürüm Ocak 2027'de gelecek. #Mistral",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-04T09:03:44+03:00"
+  },
+  {
+    "slug": "google-saglik-uygulamalari-icin-arac-cagirabilen-acik-agirlikli-medgemma",
+    "title": "Google, sağlık uygulamaları için araç çağırabilen açık ağırlıklı MedGemma 2'yi çıkardı",
+    "text": "Google, Gemma 4 tabanlı MedGemma 2'yi yayımladı. Açık ağırlıklı model hasta kayıtlarını sorgulayabiliyor ve klinik hesaplamalar yapabiliyor. #Google",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-04T09:02:44+03:00"
+  },
+  {
+    "slug": "dalga-enerjisiyle-yapay-zeka-hesaplamasi-yapacak-panthalassa-250-milyon",
+    "title": "Dalga enerjisiyle yapay zeka hesaplaması yapacak Panthalassa 250 milyon dolar yatırım aldı",
+    "text": "Dalga enerjisiyle denizde yapay zeka hesaplaması yapmayı hedefleyen Panthalassa, 250 milyon dolarlık yatırım turunu kapattı.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-04T09:01:44+03:00"
   }
 ]
