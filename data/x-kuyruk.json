@@ -2150,5 +2150,21 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-04T22:00:54+03:00"
+  },
+  {
+    "slug": "openai-halka-arz-oncesi-calisanlara-kullanici-sayisi-yerine-gelire",
+    "title": "OpenAI, halka arz öncesi çalışanlara kullanıcı sayısı yerine gelire odaklanmalarını söyledi",
+    "text": "OpenAI Başkanı Greg Brockman çalışanlara, şirketin en önemli ölçütünün artık haftalık kullanıcı değil kısa vadeli gelir olduğunu bildirdi. Planlama ufku iki yıldan altı aya çekiliyor. #OpenAI",
+    "importance": 70,
+    "featured": false,
+    "date": "2026-12-04T23:03:32+03:00"
+  },
+  {
+    "slug": "aws-yapay-zeka-ajanlarina-ve-uygulamalara-tek-tek-kimlik",
+    "title": "AWS, yapay zeka ajanlarına ve uygulamalara tek tek kimlik veren özelliği önizlemeye açtı",
+    "text": "AWS, her yapay zeka ajanına ve iş yüküne benzersiz kimlik veren IAM özelliğini önizlemeye açtı. Uzun ömürlü şifreler yerine kısa süreli kimlik bilgileri kullanılıyor. #AWS",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-04T23:02:32+03:00"
   }
 ]
