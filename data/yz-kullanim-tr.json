@@ -2,19 +2,8 @@
   "source": "Statcounter Global Stats — AI Chatbot Market Share, Türkiye (masaüstü + mobil + tablet)",
   "sourceUrl": "https://gs.statcounter.com/ai-chatbot-market-share/all/turkey",
   "license": "CC BY-SA 3.0",
-  "fetched": "2026-11-21",
+  "fetched": "2026-12-04",
   "months": [
-    {
-      "month": "2025-10",
-      "shares": {
-        "ChatGPT": 91.23,
-        "Google Gemini": 4.88,
-        "Microsoft Copilot": 1.77,
-        "Perplexity": 1.64,
-        "Claude": 0.48,
-        "Other": 0
-      }
-    },
     {
       "month": "2025-11",
       "shares": {
@@ -144,6 +133,17 @@
         "Microsoft Copilot": 1.52,
         "Perplexity": 3.28,
         "Claude": 2.73,
+        "Other": 0
+      }
+    },
+    {
+      "month": "2026-11",
+      "shares": {
+        "ChatGPT": 2.46,
+        "Google Gemini": 88.68,
+        "Microsoft Copilot": 0.1,
+        "Perplexity": 4.92,
+        "Claude": 3.84,
         "Other": 0
       }
     }
