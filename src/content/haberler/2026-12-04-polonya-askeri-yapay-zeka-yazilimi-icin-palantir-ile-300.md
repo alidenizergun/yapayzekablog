@@ -27,6 +27,14 @@ keyPoints:
   - "Polonya, Palantir ile yaklaşık 300 milyon dolarlık beş yıllık anlaşma imzaladı."
   - "Maven Smart System, Polonya'da Saturn adıyla çalışacak."
   - "Bakan, anahtarların ve verilerin Polonya'da kalacağını söyledi."
+photo2:
+  id: "pixabay-469503"
+  url: "/foto/px-469503"
+  alt: "war, soldiers, parachutes, paratroopers, warrior"
+  author: "ThePixelman"
+  authorUrl: "https://pixabay.com/users/ThePixelman-406384/"
+  link: "https://pixabay.com/photos/war-soldiers-parachutes-469503/"
+  source: "pixabay"
 sources:
   - title: "Palantir signs another major government defense deal — Poland picks controversial AI firm for military decision-making"
     url: "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making"
