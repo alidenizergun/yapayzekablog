@@ -1950,5 +1950,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-04T12:03:00+03:00"
+  },
+  {
+    "slug": "openai-in-gelirinin-ic-hedefin-yaklasik-yuzde-20-altinda",
+    "title": "OpenAI'ın gelirinin iç hedefin yaklaşık yüzde 20 altında kaldığı bildirildi",
+    "text": "WSJ'ye göre OpenAI'ın yıllıklandırılmış geliri kasım sonunda yaklaşık 50 milyar dolarda kaldı; bu, dördüncü çeyrek iç hedefinin yaklaşık yüzde 20 altında. #OpenAI",
+    "importance": 78,
+    "featured": false,
+    "date": "2026-12-04T13:02:49+03:00"
+  },
+  {
+    "slug": "yapay-zeka-cikarim-platformu-baseten-30-milyar-dolar-degerlemeyle",
+    "title": "Yapay zeka çıkarım platformu Baseten, 30 milyar dolar değerlemeyle 3 milyar dolar yatırım aldı",
+    "text": "Yapay zeka çıkarım platformu Baseten, Sands Capital ve Altimeter Capital liderliğindeki G serisi turda 3 milyar dolar yatırım aldı. Değerleme 30 milyar dolara ulaştı.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-04T13:01:49+03:00"
   }
 ]
