@@ -2086,5 +2086,37 @@
     "importance": 18,
     "featured": false,
     "date": "2026-12-04T20:02:15+03:00"
+  },
+  {
+    "slug": "nvidia-nin-uc-aylik-raporunu-sec-e-gec-verecegi",
+    "title": "Nvidia'nın üç aylık raporunu SEC'e geç vereceği bildirildi, hisse düştü",
+    "text": "Semafor'a göre Nvidia, üç aylık raporunu SEC'e 4 Aralık'taki son tarihte vermeyecek. Mali işler başkanı günler önce süreye uyacaklarını söylemişti; hisse yüzde 8,5 düştü. #Nvidia",
+    "importance": 80,
+    "featured": false,
+    "date": "2026-12-04T21:04:17+03:00"
+  },
+  {
+    "slug": "cbs-nvidia-nin-guneydogu-asya-daki-cekirdek-ortagi-vstecs",
+    "title": "CBS: Nvidia'nın Güneydoğu Asya'daki \"çekirdek ortağı\" VSTECS'in Çin devlet bağlantıları var",
+    "text": "CBS News: Nvidia'nın Güneydoğu Asya'daki \"çekirdek ortağı\" VSTECS kısmen Çin devletiyle bağlantılı bir şirkete ait. VSTECS ihracat ihlaliyle suçlanmıyor; Nvidia yorum yapmadı. #Nvidia",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-04T21:03:17+03:00"
+  },
+  {
+    "slug": "black-forest-labs-1-megapiksellik-gorseli-3-saniyede-ureten",
+    "title": "Black Forest Labs, 1 megapiksellik görseli 3 saniyede üreten FLUX 3.1 Image'ı çıkardı",
+    "text": "Black Forest Labs, FLUX 3.1 Image'ı duyurdu: 1 megapiksellik görsel yaklaşık üç saniyede üretiliyor ya da düzenleniyor. Fiyat hızlı modda 1,5 sentten başlıyor.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-04T21:02:17+03:00"
+  },
+  {
+    "slug": "ab-ve-sekiz-buyuk-sirket-avrupa-nin-cip-ve",
+    "title": "AB ve sekiz büyük şirket, Avrupa'nın çip ve sanayi yapay zekası açığını kapatmak için sekiz proje başlattı",
+    "text": "AB ve ASML, SAP, Siemens, Mistral gibi sekiz şirket, Avrupa'nın çip ve sanayi yapay zekası açığını kapatmak için sekiz proje başlattı. Tutarlar henüz açıklanmadı. #AB",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-04T21:01:17+03:00"
   }
 ]
