@@ -1,36 +1,4 @@
 {
- "digg.com/ai/wythb7jo": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "Garry Tan’s five-minute car ride came with an AutoBot hire, Vorflux says"
- },
- "unite.ai/apple-seeks-to-amend-openai-lawsuit-with-481-asserted-trade-secrets": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets"
- },
- "digg.com/ai/81gy31ri": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "Jason Calacanis says he’ll chase $10 million in conference revenue with Grok Bot"
- },
- "businessinsider.com/ai-encryption-post-quantum-cryptography-internet-secrets-safe-rsa-anthropic-2026-11": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "The internet's secrets are still safe — at least, for now"
- },
- "bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them \"the tip of the iceberg\", and seeks "
- },
- "siliconangle.com/2026/11/30/watsonx-orchestrate-ibm-s-four-pillar-ai-operating-model-awsreinvent": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production"
- },
- "techradar.com/pro/a-chinese-reseller-is-pitching-nvidia-b300-servers-stored-in-malaysia-to-russian-buyers-and-a-new-us-rule-has-it-rattled": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian buyers, and a new US rule has it rattled"
- },
- "unite.ai/anthropics-claude-discovers-lattice-algorithms-with-practical-limits": {
-  "at": "2026-12-01T02:01:11.475Z",
-  "title": "Anthropic’s Claude Discovers Lattice Algorithms With Practical Limits"
- },
  "blog.aifutures.org/p/q35-timelines-update-looks-like-the": {
   "at": "2026-12-01T03:01:13.320Z",
   "title": "Buy Ahead of an Intelligence Explosion"
@@ -7618,5 +7586,49 @@
  "reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03": {
   "at": "2026-12-04T01:01:40.960Z",
   "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal"
+ },
+ "scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs"
+ },
+ "cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
+ },
+ "digg.com/ai/tlm6jo27": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Tesla says its Fremont Optimus production line is commissioned"
+ },
+ "digg.com/ai/ra9pnkqf": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Harvey says fine-tuned Nemotron helped an AI agent cite over 30% more relevant cases in tests"
+ },
+ "digg.com/ai/fw19h7jm": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "swyx says Latent Space is hiring as Josh Constine warns of a startup-coverage vacuum"
+ },
+ "semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't"
+ },
+ "semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engag"
+ },
+ "digg.com/ai/je7h8j6k": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Google’s Gemini 4 invite: demos, swag and a December 10 meetup in San Francisco"
+ },
+ "digg.com/ai/p4wzytn4": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Polymarket says Chinese AI experts rejected OpenAI and Anthropic’s calls for an AI slowdown"
+ },
+ "techradar.com/pro/kioxia-says-enterprise-ssds-can-serve-as-a-viable-alternative-to-hbm-and-its-signed-up-nvidia-for-an-intense-new-demo-showing-off-144-ssds-that-expand-gpu-memory-past-1-petabyte-in-a-gb200-nvl72-rack": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "Kioxia says enterprise SSDs can serve as a viable alternative to HBM — and it's signed up Nvidia for an intense new demo showing off 144 SSD"
+ },
+ "drawsolve.com/blog/building-with-ai": {
+  "at": "2026-12-04T02:01:11.697Z",
+  "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong"
  }
 }
