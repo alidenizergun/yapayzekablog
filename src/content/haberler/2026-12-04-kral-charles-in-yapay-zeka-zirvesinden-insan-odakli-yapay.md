@@ -25,6 +25,14 @@ photo:
   author: "Brett Jordan"
   authorUrl: "https://unsplash.com/@brett_jordan"
   link: "https://unsplash.com/photos/brown-wooden-blocks-on-white-surface-ZoZJLgAIvGc"
+photo2:
+  id: "pixabay-4771746"
+  url: "/foto/px-4771746"
+  alt: "house, king, architecture, building, tourism"
+  author: "Minaliza"
+  authorUrl: "https://pixabay.com/users/Minaliza-4896074/"
+  link: "https://pixabay.com/photos/house-king-architecture-building-4771746/"
+  source: "pixabay"
 sources:
   - title: "King Charles's AI summit produces 10 principles for human-centred AI"
     url: "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai"

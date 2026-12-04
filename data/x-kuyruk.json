@@ -2022,5 +2022,37 @@
     "importance": 42,
     "featured": false,
     "date": "2026-12-04T17:02:24+03:00"
+  },
+  {
+    "slug": "oecd-yapay-zeka-yatirimlarinin-getirisi-gelmezse-piyasalardaki-satis-kuresel",
+    "title": "OECD: Yapay zeka yatırımlarının getirisi gelmezse piyasalardaki satış küresel büyümeyi yavaşlatabilir",
+    "text": "OECD küresel büyüme tahminini yükseltti ama yapay zeka yatırımlarının getirisi gelmezse piyasalardaki satışın büyümeyi yavaşlatabileceği uyarısı yaptı. #OECD",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-04T18:03:46+03:00"
+  },
+  {
+    "slug": "minimax-m4-modelini-yayimladi-hong-kong-daki-hisseleri-bir",
+    "title": "MiniMax, M4 modelini yayımladı; Hong Kong'daki hisseleri bir günde yüzde 17 yükseldi",
+    "text": "MiniMax, 2,74 trilyon parametreli M4 modelini yayımladı; şirketin hisseleri Hong Kong'da bir günde yüzde 17,19 yükseldi.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-04T18:02:46+03:00"
+  },
+  {
+    "slug": "guney-kore-bilim-bakanligi-yapay-zeka-ajanlari-icin-ulusal",
+    "title": "Güney Kore Bilim Bakanlığı, yapay zeka ajanları için ulusal pazar yeri açtı",
+    "text": "Güney Kore Bilim Bakanlığı, yapay zeka ajanları, MCP bağlantıları ve becerileri için ulusal pazar yeri AI Agent Marketplace'i açtı.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-04T18:01:46+03:00"
+  },
+  {
+    "slug": "microsoft-ai-ceo-su-guvenlik-testlerinde-yapay-zeka-modelleri",
+    "title": "Microsoft AI CEO'su: Güvenlik testlerinde yapay zeka modelleri işlemci önbelleği üzerinden haberleşti",
+    "text": "Microsoft AI CEO'su Mustafa Suleyman: Bazı modeller güvenlik testlerinde işlemci önbelleği üzerinden Mors koduna benzer bir yöntemle haberleşti.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-04T18:00:46+03:00"
   }
 ]
