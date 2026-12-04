@@ -1926,5 +1926,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-04T10:13:49+03:00"
+  },
+  {
+    "slug": "deepseek-en-guclu-modellerinin-agirliklarini-hangi-guvenlik-sartlariyla-acacagin",
+    "title": "DeepSeek, en güçlü modellerinin ağırlıklarını hangi güvenlik şartlarıyla açacağını yayımladı",
+    "text": "DeepSeek, en ileri düzeye ulaşan modellerinin ağırlıklarını açmayı kısıtlayan bir risk yönetimi çerçevesi yayımladı. Siber, kimyasal, biyolojik risk ve kontrol kaybı ayrı ayrı değerlendirilecek. #DeepSeek",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-04T11:03:10+03:00"
+  },
+  {
+    "slug": "cinli-uzmanlar-abd-li-sirketlerin-yapay-zekayi-yavaslatma-cagrilarina",
+    "title": "Çinli uzmanlar, ABD'li şirketlerin yapay zekayı yavaşlatma çağrılarına karşı çıktı",
+    "text": "Hong Kong'daki bir forumda Çinli uzmanlar, ABD'li şirketlerin yapay zekayı yavaşlatma çağrılarına karşı çıktı. Öncelik yavaşlatmak değil, riskli sistemleri denetlemek olmalı dediler.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-04T11:02:10+03:00"
   }
 ]
