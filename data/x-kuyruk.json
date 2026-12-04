@@ -1974,5 +1974,13 @@
     "importance": 72,
     "featured": false,
     "date": "2026-12-04T14:03:09+03:00"
+  },
+  {
+    "slug": "google-kod-bilmeden-2d-ve-3d-oyun-yapilmasini-saglayan",
+    "title": "Google, kod bilmeden 2D ve 3D oyun yapılmasını sağlayan Pillowfort aracını tanıttı",
+    "text": "Google Labs, Gemini 4 tabanlı oyun geliştirme aracı Pillowfort'u tanıttı. Kod bilmeden tarayıcıda 2D ve 3D oyun yapılabiliyor; araç şimdilik yedi ülkede kullanılabiliyor. #Google",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-04T15:02:49+03:00"
   }
 ]
