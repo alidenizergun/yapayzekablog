@@ -1,140 +1,4 @@
 {
- "techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst"
- },
- "webrazzi.com/2026/12/01/apple-siri-ai-icin-bbc-ve-cnn-in-de-aralarinda-bulundugu-haber-yayincilariyla-anlasti": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Apple, Siri AI için BBC ve CNN'in de aralarında bulunduğu haber yayıncılarıyla anlaştı"
- },
- "donanimhaber.com/anthropic-yeni-yapay-zeka-modellerini-en-az-6-hafta-erteledi--213595": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Anthropic, yeni yapay zeka modellerini en az 6 hafta erteledi"
- },
- "80000hours.org/podcast/episodes/tom-milton-verification-technology-ai-slowdown": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Recent work on AI workload verification & how it differs from Plan A"
- },
- "digg.com/ai/4ohcj5wd": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Sam McCandlish says to expect Anthropic’s progress report before the holidays"
- },
- "bloomberg.com/news/features/2026-11-30/singapore-draws-dozens-of-ai-firms-in-asia-hub-push": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Over 40 AI firms opened or announced offices in Singapore in 2026 with ~50% from the US and ~20% from Europe; most US firms chose it as thei"
- },
- "digg.com/ai/ig39xemq": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Nicolas Keller says Neon hits 89% success opening a toolbox with a screwdriver"
- },
- "aa.com.tr/tr/bilim-teknoloji/anthropic-internet-guvenligini-saglayan-sifreleme-yontemlerinde-teorik-acik-tespit-etti/4143528": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Anthropic, internet güvenliğini sağlayan şifreleme yöntemlerinde teorik açık tespit etti"
- },
- "digg.com/ai/1uql449z": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Simile says @mihikapoor joined Itaú’s Design Week 2026 in Brazil"
- },
- "pandaily.com/limx-dynamics-skill-store-skill-studio-rnv": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "LimX Dynamics Launches Skill Store and Skill Studio, Introduces RNV"
- },
- "digg.com/ai/v24qllmb": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "METR researcher reports roughly 2× faster scripts with Fable 5 than Opus 4.6—but the result isn’t statistically significant"
- },
- "thenextweb.com/news/reonic-40m-series-b-ai-installers": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Reonic raises €40M to put AI agents to work for installers"
- },
- "unite.ai/visium-9m-funding-agentic-ai-biopharma-specialty-chemicals": {
-  "at": "2026-12-01T08:01:19.876Z",
-  "title": "Visium Raises $9M to Scale Agentic AI for Biopharma and Specialty Chemicals"
- },
- "siliconangle.com/2026/12/01/interhuman-launches-inter-2-deep-an-ai-model-that-explains-how-it-reads-social-signals": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals"
- },
- "webrazzi.com/2026/12/01/amazon-yapay-zeka-destekli-docs-sheets-ve-slides-uygulamalarini-tanitti": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Amazon, yapay zeka destekli Docs, Sheets ve Slides uygulamalarını tanıttı"
- },
- "log.com.tr/bakan-kacir-10-bin-ileri-duzey-yapay-zeka-uzmani-ile-guvenilir-cozumler-gelistirecegiz": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Bakan Kacır: “10 bin ileri düzey yapay zeka uzmanı ile güvenilir çözümler geliştireceğiz”"
- },
- "ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "The MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals a"
- },
- "digg.com/ai/eaj41440": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Active Vision Transformers cut token counts through foveation, team says"
- },
- "digg.com/ai/usmzguoo": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "alphaXiv announces NeurIPS panel on self-improving AI for science"
- },
- "bbc.co.uk/news/articles/c6y80vl349zko?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Anthropic says it has found theoretical weaknesses in encryption technology"
- },
- "thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Anthropic says Claude found theoretical attack on post-quantum encryption"
- },
- "cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
- },
- "techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions"
- },
- "webtekno.com/yapay-zeka-sansur-kaldirma-aracinin-gelistiricisi-evinde-olu-bulundu-h229726.html": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Yapay Zekâ Sansür Kaldırma Aracının Geliştiricisi Evinde Ölü Bulundu"
- },
- "digg.com/ai/s6qmsmyx": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "RES wants DiffusionGemma to stop polishing already-clean tokens"
- },
- "asteriskmag.substack.com/p/before-he-wrote-ai-2027-he-predicted": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Forecasting alpha is running out."
- },
- "log.com.tr/yapay-zeka-odakli-nothing-ear-note-icin-essential-uygulamasi-duyuruldu": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Yapay zeka odaklı Nothing Ear (note) için “Essential” uygulaması duyuruldu"
- },
- "webtekno.com/ios-27-3-beta-3-yayinlandi-h229717.html": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "iOS 27.3 Beta 3 Yayınlandı: İşte iPhone'lara Gelen Yeni Özellikler!"
- },
- "yourstory.com/2026/12/startup-india-fund-of-funds-20-to-be-anchor-investor-in-capria-ventures-rs-800-cr-fund-iii": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Startup India Fund of Funds 2.0 to be anchor investor in Capria Ventures Rs 800 Cr Fund III"
- },
- "bloomberg.com": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General C"
- },
- "teknoblog.com/cursor-grok-build-spacex-yapay-zeka-kodlama": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "SpaceX’in satın aldığı Cursor artık Grok Build oldu"
- },
- "log.com.tr/deepmindin-lideri-koray-kavukcuoglu-googlein-kisa-surede-dort-yeni-yapay-zeka-modeli-cikarabilmesini-rsia-bagladi": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "DeepMind’ın lideri Koray Kavukçuoğlu, Google’ın kısa sürede dört yeni yapay zeka modeli çıkarabilmesini RSI’a bağladı"
- },
- "marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway"
- },
- "teknoblog.com/google-yapay-zeka-egitimi-icin-gizlilik-ayari-sunuyor": {
-  "at": "2026-12-01T09:01:12.031Z",
-  "title": "Google arama geçmişini silmeden yapay zekâ eğitimini engellemek mümkün olacak"
- },
  "webrazzi.com/2026/12/01/anthropic-yeni-modelini-ertelerken-openai-ortak-guvenlik-standartlari-istiyor": {
   "at": "2026-12-01T10:01:14.972Z",
   "title": "Anthropic yeni modelini ertelerken OpenAI ortak güvenlik standartları istiyor"
@@ -7606,5 +7470,73 @@
  "technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights": {
   "at": "2026-12-04T08:01:14.702Z",
   "title": "DeepSeek sets safety conditions for releasing its most capable model weights"
+ },
+ "scmp.com/plus/tech/tech-war/article/3376860/jensen-huang-grilling-kim-state-visit-china-economy-meeting": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Jensen Huang grilling, Kim state visit, China economy meeting"
+ },
+ "log.com.tr/cin-insanlarin-insansi-robotlara-asik-olmasinin-onune-gecmek-istiyor": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Çin, insanların “insansı robotlara” aşık olmasının önüne geçmek istiyor"
+ },
+ "analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "LTM Opens Gemini Experience Centre in Bengaluru"
+ },
+ "digitaltrends.com/computing/ai-was-supposed-to-help-you-work-faster-but-a-survey-shows-its-actually-slowing-you-down": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "AI was supposed to help you work faster, but a survey shows it’s actually slowing you down"
+ },
+ "sifted.eu/articles/ai-neolabs-benevolent-capital-podcast": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds"
+ },
+ "digg.com/ai/wth8jhyc": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Google says Gemini can take new rules mid-chat without trashing the cache"
+ },
+ "log.com.tr/mustafa-suleyman-bir-testte-yapay-zeka-modelleri-islemci-onbellegi-uzerinden-mors-alfabesine-benzer-yontemle-haberlesti": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Mustafa Suleyman: “Bir testte yapay zeka modelleri işlemci önbelleği üzerinden Mors alfabesine benzer yöntemle haberleşti”"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/bill-gates-tarihte-daha-once-hic-gorulmemis-duzeyde-cok-sayida-siber-saldiriyla-karsilasacagiz/4147538": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Bill Gates: Tarihte daha önce hiç görülmemiş düzeyde, çok sayıda siber saldırıyla karşılaşacağız"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/sanayinin-yukunu-yerli-robotlar-tasiyor-/4147528": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Sanayinin yükünü yerli robotlar taşıyor"
+ },
+ "marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling"
+ },
+ "digg.com/ai/yzf1uyzs": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "The top teleoperation trigger at Sunday’s deployment? Floor bumps, lecture notes say"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/yapay-zekanin-hizli-gelisimi-kriptografik-sistemlerin-guvenilirligini-sorgulatiyor/4147499": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Yapay zekanın hızlı gelişimi kriptografik sistemlerin güvenilirliğini sorgulatıyor"
+ },
+ "digg.com/ai/ta5sann6": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "RunAnywhereAI says TrnRT 0.4.0 packs 753B-parameter GLM-5.3 into one trn2 box"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/dijital-dunyanin-sifreleri-yapay-zekaya-karsi-yeniden-yaziliyor/4147484": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Dijital dünyanın şifreleri yapay zekaya karşı yeniden yazılıyor"
+ },
+ "letters.lossfunk.com/p/how-our-ai-agents-discovered-something": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "How our AI agents discovered something new about an asteroid"
+ },
+ "digg.com/ai/hhdbggb3": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Krier’s new AI safety paper: less alien species, more systems engineering"
+ },
+ "noemamag.com/intellectual-debt-after-generative-ai": {
+  "at": "2026-12-04T09:01:21.458Z",
+  "title": "Intellectual Debt After Generative AI"
  }
 }
