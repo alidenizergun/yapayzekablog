@@ -1982,5 +1982,29 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-04T15:02:49+03:00"
+  },
+  {
+    "slug": "chrome-15-mart-2027-den-itibaren-ecdsa-p-256",
+    "title": "Chrome, 15 Mart 2027'den itibaren ECDSA P-256 kullanan sertifika zincirlerine güvenmeyecek",
+    "text": "Chrome, 15 Mart 2027'den itibaren ECDSA P-256 anahtarlı kök veya ara sertifika zincirlerine güvenmeyecek; etkilenen sitelerde tam sayfa uyarı çıkacak. #Chrome",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-04T16:03:42+03:00"
+  },
+  {
+    "slug": "amb-den-vujcic-yapay-zekanin-hizli-benimsenmesi-euro-bolgesi",
+    "title": "AMB'den Vujčić: Yapay zekanın hızlı benimsenmesi euro bölgesi verimliliğini artırabilir",
+    "text": "AMB'den Boris Vujčić: Yapay zekanın hızlı benimsenmesi önümüzdeki on yılda euro bölgesinin yıllık verimlilik artışına 0,3-0,4 puan ekleyebilir.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-04T16:02:42+03:00"
+  },
+  {
+    "slug": "douyin-yapay-zeka-ajanlarinin-hesap-yonetmesi-icin-komut-satiri",
+    "title": "Douyin, yapay zeka ajanlarının hesap yönetmesi için komut satırı araçları yayımladı",
+    "text": "Douyin, yapay zeka ajanlarının yetkili hesapları analiz etmesi ve avatar oluşturması için komut satırı araçları yayımladı. Yazma işlemleri kullanıcı onayı gerektiriyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-04T16:01:42+03:00"
   }
 ]

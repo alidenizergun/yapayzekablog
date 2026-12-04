@@ -21,6 +21,14 @@ byNumbers:
     label: "Tau Voice v2 puanı"
   - value: "70'ten fazla"
     label: "Canlı çevirinin desteklediği dil"
+photo:
+  id: "pixabay-932327"
+  url: "/foto/px-932327"
+  alt: "dictionary, online, technology, internet, learning"
+  author: "tookapic"
+  authorUrl: "https://pixabay.com/users/tookapic-1386459/"
+  link: "https://pixabay.com/photos/dictionary-online-technology-932327/"
+  source: "pixabay"
 sources:
   - title: "Gemini 4 Live and Gemini 4 Live Translate"
     url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
