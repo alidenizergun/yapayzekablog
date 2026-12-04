@@ -2070,5 +2070,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-04T19:02:57+03:00"
+  },
+  {
+    "slug": "openai-kaliforniya-kamu-kurumlarina-chatgpt-enterprise-i-indirimli-sunuyor",
+    "title": "OpenAI, Kaliforniya kamu kurumlarına ChatGPT Enterprise'ı indirimli sunuyor",
+    "text": "OpenAI, Kaliforniya'daki uygun kamu kurumlarına ChatGPT Enterprise'ı eyalet sözleşmesiyle sunuyor: kullanıcı başına aylık platform ücreti yok, ölçülü kullanımda yüzde 50 indirim var. #OpenAI",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-04T20:03:15+03:00"
+  },
+  {
+    "slug": "google-arastirma-akil-yurutme-modellerini-gerekce-ornegi-olmadan-egiten",
+    "title": "Google Araştırma, akıl yürütme modellerini gerekçe örneği olmadan eğiten yöntemi tanıttı",
+    "text": "Google Research, akıl yürütme modellerini gerekçe örneği olmadan, yalnızca soru-cevap çiftleriyle eğitmeyi hedefleyen commitment tuning yöntemini tanıttı. Sonuçlar şimdilik metin tabanlı üç testle sınırlı. #Google",
+    "importance": 18,
+    "featured": false,
+    "date": "2026-12-04T20:02:15+03:00"
   }
 ]
