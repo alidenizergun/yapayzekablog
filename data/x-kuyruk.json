@@ -2166,5 +2166,21 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-04T23:02:32+03:00"
+  },
+  {
+    "slug": "anthropic-claude-enterprise-a-dosyalari-depolanmadan-once-denetleme-ozelligi",
+    "title": "Anthropic, Claude Enterprise'a dosyaları depolanmadan önce denetleme özelliği ekledi",
+    "text": "Anthropic, Claude Enterprise'a dosya denetimi ekledi: kurumun güvenlik sunucusu, yüklenen dosyayı Claude saklamadan önce reddedebiliyor. Özellik beta ve varsayılan olarak kapalı. #Anthropic",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-05T00:03:29+03:00"
+  },
+  {
+    "slug": "ibm-yapay-zeka-modellerini-ucuz-yoldan-ayarlamak-guvenlik-onlemlerini",
+    "title": "IBM: Yapay zeka modellerini ucuz yoldan ayarlamak güvenlik önlemlerini zayıflatıyor",
+    "text": "IBM Research: Modeli yeniden eğitmeden ayarlayan yöntem, zararsız amaçla kullanılsa bile güvenliği zayıflatıyor. Jailbreak araçları birçok testte yüzde 80'in üzerinde başarılı oldu. #IBM",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-05T00:02:29+03:00"
   }
 ]
