@@ -21,7 +21,6 @@ const all = Astro.props.all.map((x) => locGuide(x, lang, L.m)).filter(Boolean);
 const { Content, headings } = await render(g.en ?? g);
 const d = g.data;
 const topic = lang === 'en' ? TOPIC_EN[d.topic] ?? d.topic : d.topic;
-const level = lang === 'en' ? LEVEL_EN[d.level] ?? d.level : d.level;
 const pageUrl = new URL(url(`/rehber/${g.id}/`), Astro.site).href;
 const sector = d.sector ? sectorBySlug(d.sector) : null;
 const sectorTitle = sector && (lang === 'en' ? sector.en.title : sector.title);
@@ -60,7 +59,7 @@ const jsonLd = [
       <span class="badge" data-pagefind-ignore>{T('Rehber', 'Guide')} · {sector ? sectorTitle : topic}</span>
       <h1 data-pagefind-meta="title">{d.title}</h1>
       <p class="spot">{d.description}</p>
-      <p class="byline" data-pagefind-ignore>{d.updated ? `${T('Güncellendi', 'Updated')}: ${formatDate(d.updated, false, L.locale)}` : formatDate(d.date, false, L.locale)} · {minutes} {T('dk okuma', 'min read')} · {T('Seviye', 'Level')}: {level}</p>
+      <p class="byline" data-pagefind-ignore>{d.updated ? `${T('Güncellendi', 'Updated')}: ${formatDate(d.updated, false, L.locale)}` : formatDate(d.date, false, L.locale)} · {minutes} {T('dk okuma', 'min read')}</p>
       <aside class="why guide-summary" aria-label={T('Kısaca', 'Key points')}>
         <strong>{T('Kısaca', 'Key points')}</strong>
         <ul>{d.summary.map((s) => <li>{s}</li>)}</ul>
