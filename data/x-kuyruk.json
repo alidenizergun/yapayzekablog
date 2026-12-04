@@ -2054,5 +2054,21 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-04T18:00:46+03:00"
+  },
+  {
+    "slug": "bill-gates-yapay-zeka-destekli-siber-saldiri-dalgasi-bankalari",
+    "title": "Bill Gates: Yapay zeka destekli siber saldırı dalgası bankaları ve hastaneleri vuracak",
+    "text": "Bill Gates, yapay zeka kodunun beş altı yılda güvensiz insan kodunun yerini alacağını ama o zamana kadar bankaların ve hastanelerin ciddi siber saldırılarla karşılaşacağını söyledi.",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-04T19:03:57+03:00"
+  },
+  {
+    "slug": "multiverse-computing-robot-modeli-0-5-i-sikistirip-8",
+    "title": "Multiverse Computing, robot modeli π0.5'i sıkıştırıp 8 GB'lık kartlarda çalışan Ash'i çıkardı",
+    "text": "Multiverse Computing, π0.5 robot modelini yaklaşık yüzde 60 küçülten Ash-Droid ve Ash-Libero'yu yayımladı. Modeller 8 GB'lık Jetson Orin Nano Super kartında çalışıyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-04T19:02:57+03:00"
   }
 ]
