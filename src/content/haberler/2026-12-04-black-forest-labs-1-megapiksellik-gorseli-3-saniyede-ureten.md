@@ -27,6 +27,13 @@ byNumbers:
     label: "Kalite modunda görsel fiyatı"
   - value: "16 megapiksel"
     label: "15 saniyenin altında işlenebilen azami çözünürlük"
+photo2:
+  id: "uekNxBHpUU8"
+  url: "https://images.unsplash.com/photo-1647427854253-b92bb40c9330?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTF8fHBob3RvZ3JhcGh5JTIwc3R1ZGlvJTIwY2FtZXJhfGVufDF8MHx8fDE3OTY0MDc0Mzd8MA&ixlib=rb-4.1.0"
+  alt: "a photo studio with a pink backdrop and a yellow chair"
+  author: "KOBU Agency"
+  authorUrl: "https://unsplash.com/@kobuagency"
+  link: "https://unsplash.com/photos/a-photo-studio-with-a-pink-backdrop-and-a-yellow-chair-uekNxBHpUU8"
 sources:
   - title: "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015"
     url: "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"

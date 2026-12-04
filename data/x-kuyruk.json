@@ -2118,5 +2118,37 @@
     "importance": 42,
     "featured": false,
     "date": "2026-12-04T21:01:17+03:00"
+  },
+  {
+    "slug": "meta-reklam-onerilerinde-kullanicinin-uzun-gecmisini-secerek-tarayan-yeni",
+    "title": "Meta, reklam önerilerinde kullanıcının uzun geçmişini seçerek tarayan yeni yöntemi anlattı",
+    "text": "Meta, reklam öneri modellerinin kullanıcının uzun geçmişinden yalnızca ilgili kayıtları seçmesini sağlayan yöntemi anlattı. Facebook Feed ve Reels'te tıklama oranı yüzde 1 arttı. #Meta",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-04T22:03:54+03:00"
+  },
+  {
+    "slug": "fidye-yazilimi-grubu-nvidia-dan-650-gb-veri-caldigini",
+    "title": "Fidye yazılımı grubu Nvidia'dan 650 GB veri çaldığını iddia etti, şirket sızma izi bulmadı",
+    "text": "Fidye yazılımı grubu Inc Ransom, Nvidia'dan yaklaşık 650 GB veri çaldığını iddia etti. Nvidia sistemlerinin ele geçirildiğine dair işaret görmediğini söylüyor; iddia doğrulanmadı. #Nvidia",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-04T22:02:54+03:00"
+  },
+  {
+    "slug": "ibm-parametre-sayisini-yuzde-30-50-azaltan-cofrnets-katmanlarini",
+    "title": "IBM, parametre sayısını yüzde 30-50 azaltan CoFrNets katmanlarını açık kaynak yaptı",
+    "text": "IBM Research, dil modellerinde yüzde 30-50 daha az parametreyle rekabetçi sonuç bildirdiği CoFrNets katmanlarını açık kaynak yaptı. Kod Apache 2.0 lisanslı. #IBM",
+    "importance": 25,
+    "featured": false,
+    "date": "2026-12-04T22:01:54+03:00"
+  },
+  {
+    "slug": "sabi-nin-brain-llm-modeli-kafa-derisinden-alinan-beyin",
+    "title": "Sabi'nin Brain-LLM modeli, kafa derisinden alınan beyin sinyallerinden algılanan kavramı yüzde 36 doğrulukla buldu",
+    "text": "Sabi'nin Brain-LLM modeli, ameliyatsız EEG kayıtlarından kişinin algıladığı kavram kategorisini tek 10 saniyelik kayıtta yaklaşık yüzde 36 doğrulukla tahmin ediyor.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-04T22:00:54+03:00"
   }
 ]
