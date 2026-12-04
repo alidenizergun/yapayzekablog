@@ -2006,5 +2006,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-04T16:01:42+03:00"
+  },
+  {
+    "slug": "anthropic-claude-un-web-arayuzu-icin-yeni-tasarimi-beta",
+    "title": "Anthropic, Claude'un web arayüzü için yeni tasarımı beta olarak denemeye açıyor",
+    "text": "Anthropic, Claude'un web arayüzü için sabitlenen öğeler, özel bölümler ve Library içeren yeni bir tasarımı beta olarak sunmaya başladı. Kullanıcılar eski görünüme dönebiliyor. #Claude",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-04T17:03:24+03:00"
+  },
+  {
+    "slug": "kral-charles-in-yapay-zeka-zirvesinden-insan-odakli-yapay",
+    "title": "Kral Charles'ın yapay zeka zirvesinden insan odaklı yapay zeka için 10 ilke çıktı",
+    "text": "Ditchley Vakfı, Kral Charles'ın Eylül'deki özel yapay zeka zirvesinin ardından insan odaklı yapay zeka için 10 ilke yayımladı. Metin bağlayıcı bir düzenleme değil, bir değerler çerçevesi.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-04T17:02:24+03:00"
   }
 ]

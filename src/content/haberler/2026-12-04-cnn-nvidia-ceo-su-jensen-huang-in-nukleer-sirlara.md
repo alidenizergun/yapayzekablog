@@ -14,6 +14,13 @@ keyPoints:
   - "Huang'ın 2019-2025 arasında Q seviyesi güvenlik izni olduğu bildirildi."
   - "İzin Enerji Bakanlığı tarafından Los Alamos kapsamında verilmişti ve yakın zamanda iptal edildi."
   - "Huang, izni ulusal laboratuvarlara erişim için aldığını söyledi."
+photo:
+  id: "3U-0SEoE0v0"
+  url: "https://images.unsplash.com/photo-1573181759662-1c146525b21f?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTF8fGdvdmVybm1lbnQlMjBidWlsZGluZyUyMGxhd3xlbnwxfDB8fHwxNzk2Mzg5NDM3fDA&ixlib=rb-4.1.0"
+  alt: "beige concrete building"
+  author: "Karson"
+  authorUrl: "https://unsplash.com/@karson_"
+  link: "https://unsplash.com/photos/beige-concrete-building-3U-0SEoE0v0"
 sources:
   - title: "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance"
     url: "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/"
