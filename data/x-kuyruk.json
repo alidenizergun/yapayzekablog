@@ -2198,5 +2198,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-05T01:02:27+03:00"
+  },
+  {
+    "slug": "nvidia-uc-aylik-raporunu-zamaninda-veremedi-ic-denetimde-onemli",
+    "title": "Nvidia üç aylık raporunu zamanında veremedi, iç denetimde \"önemli zayıflıklar\" buldu",
+    "text": "Nvidia, üç aylık raporunu (10-Q) süresinde veremeyeceğini açıkladı ve mali raporlamada önemli denetim zayıflıkları bulduğunu söyledi. Hisse yüzde 8 düştü. #Nvidia",
+    "importance": 80,
+    "featured": false,
+    "date": "2026-12-05T02:03:05+03:00"
+  },
+  {
+    "slug": "jensen-huang-in-nukleer-sirlara-erisim-saglayan-guvenlik-izni",
+    "title": "Jensen Huang'ın nükleer sırlara erişim sağlayan güvenlik izni kasımda iptal edilmiş",
+    "text": "CBS'e göre Enerji Bakanlığı'na bağlı NNSA, Jensen Huang'ın Q düzeyi güvenlik iznini istifasından kısa süre sonra iptal etti; izin iade edilmedi. #Nvidia",
+    "importance": 78,
+    "featured": false,
+    "date": "2026-12-05T02:02:05+03:00"
   }
 ]
