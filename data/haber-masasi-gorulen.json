@@ -1,148 +1,4 @@
 {
- "unite.ai/aws-gives-coding-agents-shared-memory-and-concurrency-bug-checks": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "AWS Gives Coding Agents Shared Memory and Concurrency Bug Checks"
- },
- "digg.com/ai/5jlrvsle": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Rylan Schaeffer announces peer-review preprint, calling acceptances a “coin toss”"
- },
- "digg.com/ai/svdblk2k": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "@BaldassarreFe announces Clipstral: images, video and text in one shared embedding space"
- },
- "digg.com/ai/p7jc928k": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Antigravity terms penalties won’t touch your broader Google account, _mohansolo says"
- },
- "shiftdelete.net/nvidia-gpu-konum-kontrolu-neocloud": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Nvidia GPU konum kontrolü zorunlu oluyor"
- },
- "computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Google wants to turn Search into an AI agent that knows you, and acts for you"
- },
- "metr.org/hugging-face-incident-report-aug-2026.pdf": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Discovering Interpretable Failure Modes of Coding Agents"
- },
- "aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "AWS builds new paths from idea to app for developers"
- },
- "siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents"
- },
- "lesswrong.com/posts/uhibdbdb8jgs4z5uc/the-best-blindfold-chess-player-doesn-t-think": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "The best blindfold chess player doesn't think"
- },
- "commons.wikimedia.org/wiki/file:disassembly_of_a_car_(2).jpg": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "AI is a technology like wheat and horses"
- },
- "theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack"
- },
- "digg.com/ai/pmslj9jo": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "NaveenGRao says an AI chip cost metric could make a resistor look like a bargain"
- },
- "bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Core Scientific says it has secured a $1.1B bridge loan to finance its data center buildout, as elevated yields on AI debt narrow long-term "
- },
- "digg.com/ai/mx2upclw": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Juan Benet announces Martin Borch Jensen podcast on speeding up drug discovery"
- },
- "cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "China restricts exports of humanoid robots — and underlying tech"
- },
- "economictimes.indiatimes.com/tech/technology/can-an-ai-shopping-assistant-make-santas-job-easier/articleshow/136311971.cms": {
-  "at": "2026-12-01T04:01:13.325Z",
-  "title": "Can an AI shopping assistant make Santa's job easier?"
- },
- "arxiv.org/abs/2611.35062": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
- },
- "arxiv.org/abs/2611.35069": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner"
- },
- "arxiv.org/abs/2611.35150": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems"
- },
- "arxiv.org/abs/2611.35156": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B"
- },
- "arxiv.org/abs/2611.35158": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models"
- },
- "arxiv.org/abs/2611.35160": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "ForecastBench-Sim: Forecasting Simulated Worlds"
- },
- "arxiv.org/abs/2611.35183": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Silicon Formalism: Rules, Standards, and Judge AI"
- },
- "arxiv.org/abs/2611.35187": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Judge AI: A Case-Study of Large Language Models as Judges"
- },
- "arxiv.org/abs/2611.35233": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions"
- },
- "arxiv.org/abs/2611.35247": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions"
- },
- "digg.com/ai/bncnne1h": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "xlr8harder calls AI “the next battleground on speech”"
- },
- "yourstory.com/2026/12/from-analytics-autonomy-how-enterprises-can-let-ai-act-without-losing-control": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "From analytics to autonomy: How enterprises can let AI act without losing control"
- },
- "teknoblog.com/amazon-aws-quick-e-ofis-araclari-ekliyor": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Amazon, AWS Quick’e belgeler, tablolar ve sunumlar ekliyor"
- },
- "yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital"
- },
- "digg.com/ai/djpoxhim": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Holosoma-Tracker gives Unitree G1 two ways to follow your lead, developers say"
- },
- "wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?st=uiedb4&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "A profile of Nvidia General Counsel Tim Teter, who made $14.3M in FY 2026 and is likely to face congressional scrutiny over chip exports and"
- },
- "bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involvi"
- },
- "digg.com/ai/1h24qsu5": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "U.S. warns China’s new decrees could punish companies for following American law"
- },
- "rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html": {
-  "at": "2026-12-01T05:01:20.258Z",
-  "title": "From one Claude Code session to a team of agents"
- },
  "analyticsindiamag.com/ai-news/anthropic-claude-finds-mathematical-weakness-in-two-post-quantum-encryption-standards": {
   "at": "2026-12-01T06:01:14.417Z",
   "title": "Anthropic Claude Finds Mathematical Weakness in 2 Post-Quantum Encryption Standards"
@@ -7706,5 +7562,57 @@
  "economictimes.indiatimes.com/tech/artificial-intelligence/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/articleshow/136438458.cms": {
   "at": "2026-12-04T04:01:12.234Z",
   "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang"
+ },
+ "scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "DeepSeek may keep its most powerful AI models closed-source for safety"
+ },
+ "teknoblog.com/jensen-huang-senato-ifadesi-nvidia-cin-cip-satislari": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Jensen Huang’ın Senato’da verdiği ifade NVIDIA hakkında yeni sorular doğurdu"
+ },
+ "donanimhaber.com/sirketler-yapay-zekayi-artik-kendi-sunucularinda-calistirabilecek--213703": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Şirketler artık yapay zeka modellerini kendi veri merkezlerinde çalıştırabilecek"
+ },
+ "scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows"
+ },
+ "latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!"
+ },
+ "bbc.co.uk/news/articles/cw5y12262y5no?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Bitcoin hits two-year low over AI encryption fears"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/dumbphones-offer-gen-z-solution-to-ai-fatigue/articleshow/136439986.cms": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Dumbphones offer Gen Z solution to 'AI fatigue'"
+ },
+ "digg.com/ai/zmr25a9m": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Artificial Analysis: Octen Search Premier debuts at No. 1"
+ },
+ "latent.space/p/deep_dive_on_grok_bot_1_0": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Deep Dive on Grok Bot 1.0"
+ },
+ "aistatement.com/work/statement-on-ai-extinction-risk": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "AI companies should report misalignment incidents that inform us about how close we are to AI takeover"
+ },
+ "scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips"
+ },
+ "digg.com/ai/t1afc01b": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "AndrewCurran_ says DoorDash hackers used AI to access customer data"
+ },
+ "wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzgwv": {
+  "at": "2026-12-04T05:01:28.689Z",
+  "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outl"
  }
 }

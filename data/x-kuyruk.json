@@ -1854,5 +1854,45 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-03T12:02:45+03:00"
+  },
+  {
+    "slug": "devin-in-gelistiricisi-cognition-78-milyar-dolar-degerlemeyle-3",
+    "title": "Devin'in geliştiricisi Cognition, 78 milyar dolar değerlemeyle 3 milyar dolardan fazla yatırım aldı",
+    "text": "Yapay zeka kodlama aracı Devin'in geliştiricisi Cognition, 78 milyar dolar değerlemeyle 3 milyar dolardan fazla yatırım aldı. Yıllık yinelenen gelir üç ayda 1,4 milyar dolara çıktı.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-04T08:07:40+03:00"
+  },
+  {
+    "slug": "doordash-saldirganlarin-yapay-zeka-araclariyla-kullanici-verilerine-eristigini-a",
+    "title": "DoorDash, saldırganların yapay zeka araçlarıyla kullanıcı verilerine eriştiğini açıkladı",
+    "text": "DoorDash, yetkisiz kişilerin otomatik yapay zeka araçlarıyla ABD, Kanada, Avustralya ve Yeni Zelanda'daki kullanıcı bilgilerine eriştiğini açıkladı. Kart bilgisi ve parolalar etkilenmedi.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-04T08:06:40+03:00"
+  },
+  {
+    "slug": "anthropic-21-aralik-ta-nasdaq-100-endeksine-giriyor",
+    "title": "Anthropic, 21 Aralık'ta Nasdaq-100 endeksine giriyor",
+    "text": "Nasdaq, Anthropic'in 21 Aralık'ta piyasa açılmadan Nasdaq-100 endeksine ekleneceğini duyurdu. Hisse perşembe günü yüzde 8 yükselerek 121,04 dolardan kapandı. #Anthropic",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-12-04T08:05:40+03:00"
+  },
+  {
+    "slug": "polonya-askeri-yapay-zeka-yazilimi-icin-palantir-ile-300",
+    "title": "Polonya, askeri yapay zeka yazılımı için Palantir ile 300 milyon dolarlık anlaşma imzaladı",
+    "text": "Polonya, askeri planlama için Palantir'in yapay zeka yazılımını kullanmak üzere yaklaşık 300 milyon dolarlık beş yıllık anlaşma imzaladı. Yazılım ülkede Saturn adıyla çalışacak. #Palantir",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-04T08:04:40+03:00"
+  },
+  {
+    "slug": "jensen-huang-senato-da-uc-saat-sorguya-cekildi-ciplerin",
+    "title": "Jensen Huang Senato'da üç saat sorguya çekildi, çiplerin Çin'e kaçırıldığını kabul etti",
+    "text": "Nvidia CEO'su Jensen Huang, Senato Bankacılık Komitesi'nde yaklaşık üç saat ifade verdi ve Nvidia çiplerinin Çin'e kaçırıldığına inandığını söyledi. #Nvidia",
+    "importance": 78,
+    "featured": false,
+    "date": "2026-12-04T08:03:40+03:00"
   }
 ]
