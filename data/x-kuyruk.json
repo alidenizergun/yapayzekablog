@@ -2182,5 +2182,21 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-05T00:02:29+03:00"
+  },
+  {
+    "slug": "tsmc-arizona-daki-cip-kampusune-100-milyar-dolar-daha",
+    "title": "TSMC, Arizona'daki çip kampüsüne 100 milyar dolar daha ekledi, toplam 265 milyar dolara çıktı",
+    "text": "TSMC, Arizona'daki çip kampüsünün beşinci fabrikasının temelini attı ve yatırıma 100 milyar dolar daha ekledi. Kampüsün toplam yatırımı 265 milyar dolara çıktı. #TSMC",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-05T01:03:27+03:00"
+  },
+  {
+    "slug": "temyiz-mahkemesi-raw-story-ve-alternet-in-openai-aleyhindeki",
+    "title": "Temyiz mahkemesi, Raw Story ve AlterNet'in OpenAI aleyhindeki telif yönetimi davasının sürmesine izin verdi",
+    "text": "ABD İkinci Daire Temyiz Mahkemesi, Raw Story ve AlterNet'in OpenAI'a açtığı DMCA davasındaki reddi kararını bozdu. Mahkeme, OpenAI'ın yasayı ihlal edip etmediğine karar vermedi. #OpenAI",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-05T01:02:27+03:00"
   }
 ]

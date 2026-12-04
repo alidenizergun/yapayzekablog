@@ -19,6 +19,21 @@ byNumbers:
     label: "Birçok testte jailbreak başarısı"
   - value: "yüzde 99'a yakın"
     label: "Bazı testlerde jailbreak başarısı"
+photo:
+  id: "pixabay-1841550"
+  url: "/foto/px-1841550"
+  alt: "coding, computer, hacker, hacking, html"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/coding-computer-hacker-hacking-1841550/"
+  source: "pixabay"
+photo2:
+  id: "Tfu57xTVUgU"
+  url: "https://images.unsplash.com/photo-1754414266760-f21ba503ce9f?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTF8fHBhZGxvY2slMjBjaXJjdWl0JTIwYm9hcmR8ZW58MXwwfHx8MTc5NjQyMTgwN3ww&ixlib=rb-4.1.0"
+  alt: "A combination lock sits amongst organic debris"
+  author: "Andy Kennedy"
+  authorUrl: "https://unsplash.com/@packetdiscards"
+  link: "https://unsplash.com/photos/a-combination-lock-sits-amongst-organic-debris-Tfu57xTVUgU"
 sources:
   - title: "A cheap way to tweak AI models makes them easier to jailbreak, IBM finds"
     url: "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk"
