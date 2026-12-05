@@ -6082,5 +6082,45 @@
  "wired.com/story/ai-vagueposting-is-fueling-encryption-panic": {
   "at": "2026-12-05T14:01:23.815Z",
   "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
+ },
+ "theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron"
+ },
+ "testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints"
+ },
+ "siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "Cloud 2.0 builds AI primitives as agents become developers"
+ },
+ "9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI"
+ },
+ "the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists"
+ },
+ "cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "AI notetakers are spreading at work. The legal risks are growing"
+ },
+ "techradar.com/pro/the-return-of-cheese-grater-cheeky-startup-recycles-old-gpus-into-personal-ai-inference-station-using-apples-iconic-mac-pro-chassis": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "The return of Cheese Grater: cheeky startup recycles old GPUs into 'personal AI inference station' using Apple's iconic Mac Pro chassis"
+ },
+ "unite.ai/workplace-ai-in-2027-companies-will-redesign-jobs-around-tasks-agents-can-do": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do"
+ },
+ "cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show"
+ },
+ "github.com/openai/mcpfs": {
+  "at": "2026-12-05T15:01:17.804Z",
+  "title": "OpenAI mcpfs: MCP Filesystem Tools"
  }
 }
