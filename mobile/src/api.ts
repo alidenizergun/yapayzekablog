@@ -13,11 +13,27 @@ export type Feed = { leadId: string | null; items: ListItem[]; fromCache: boolea
 
 export class NotFoundError extends Error { name = 'NotFoundError'; }
 
+export const TIMEOUT_MS = 10000;
+
 async function getJson<T>(path: string): Promise<T> {
-  const res = await fetch(`${BASE}${path}`, { headers: { Accept: 'application/json' } });
+  // Zayıf bağlantıda istek uzun süre asılı kalmasın.
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  let res: Response;
+  try { res = await fetch(`${BASE}${path}`, { headers: { Accept: 'application/json' }, signal: ctrl.signal }); }
+  finally { clearTimeout(timer); }
   if (res.status === 404) throw new NotFoundError(path);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.json()) as T;
+}
+
+export async function readCachedFeed(): Promise<Feed | null> {
+  try {
+    const cached = await AsyncStorage.getItem(FEED_KEY);
+    if (!cached) return null;
+    const { leadId, items } = JSON.parse(cached);
+    return { leadId: leadId ?? null, items, fromCache: true };
+  } catch { return null; }
 }
 
 export async function fetchFeed(): Promise<Feed> {
@@ -26,10 +42,9 @@ export async function fetchFeed(): Promise<Feed> {
     await AsyncStorage.setItem(FEED_KEY, JSON.stringify({ leadId, items }));
     return { leadId: leadId ?? null, items, fromCache: false };
   } catch (err) {
-    const cached = await AsyncStorage.getItem(FEED_KEY);
+    const cached = await readCachedFeed();
     if (!cached) throw err;
-    const { leadId, items } = JSON.parse(cached);
-    return { leadId, items, fromCache: true };
+    return cached;
   }
 }
 

@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { FlatList, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, FlatList, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
-import { fetchFeed, type Feed, type ListItem } from '@/api';
+import { fetchFeed, readCachedFeed, type Feed, type ListItem } from '@/api';
 import { NewsCard } from '@/components/NewsCard';
 import { fonts, useColors } from '@/theme';
 
@@ -16,7 +16,12 @@ export default function Gundem() {
   const load = useCallback(async () => {
     try { setFeed(await fetchFeed()); setError(false); } catch { setError(true); }
   }, []);
-  useEffect(() => { load(); }, [load]);
+  useEffect(() => {
+    // Önce telefondaki son liste (varsa) hemen gösterilir, ağdan gelen sonra yerine geçer.
+    let fresh = false;
+    readCachedFeed().then((cached) => { if (cached && !fresh) setFeed(cached); });
+    fetchFeed().then((f) => { fresh = true; setFeed(f); setError(false); }, () => { fresh = true; setError(true); });
+  }, []);
   const refresh = async () => { setRefreshing(true); await load(); setRefreshing(false); };
 
   const cats = useMemo(() => {
@@ -68,7 +73,8 @@ export default function Gundem() {
           </View>
         }
         renderItem={({ item }) => <NewsCard item={item} onPress={() => open(item)} />}
-        ListEmptyComponent={feed && !lead ? <Text style={[s.p, { color: c.muted }]}>Bu kategoride haber yok.</Text> : undefined}
+        ListEmptyComponent={!feed ? <ActivityIndicator testID="loading" color={c.muted} style={{ marginTop: 40 }} />
+          : !lead ? <Text style={[s.p, { color: c.muted }]}>Bu kategoride haber yok.</Text> : undefined}
       />
     </SafeAreaView>
   );

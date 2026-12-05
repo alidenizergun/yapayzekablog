@@ -2,6 +2,8 @@ import { render, screen, fireEvent, waitFor } from '@testing-library/react-nativ
 import Gundem from '../app/(tabs)/index';
 import * as api from '../api';
 
+beforeEach(() => { jest.restoreAllMocks(); jest.spyOn(api, 'readCachedFeed').mockResolvedValue(null); });
+
 jest.mock('expo-router', () => ({ router: { push: jest.fn() } }));
 jest.mock('expo-image', () => ({ Image: () => null }));
 
@@ -31,4 +33,14 @@ test('hiç veri yoksa hata ve yeniden dene', async () => {
   render(<Gundem />);
   await waitFor(() => expect(screen.getByText('Haberler yüklenemedi')).toBeTruthy());
   expect(screen.getByText('Tekrar dene')).toBeTruthy();
+});
+
+test('yüklenirken gösterge, önbellek anında görünür', async () => {
+  let release!: (f: api.Feed) => void;
+  jest.spyOn(api, 'readCachedFeed').mockReturnValue(new Promise((r) => { release = r; }));
+  jest.spyOn(api, 'fetchFeed').mockReturnValue(new Promise(() => {}));
+  await render(<Gundem />);
+  expect(screen.getByTestId('loading')).toBeTruthy();
+  release({ leadId: null, items: [item('k', 'ajanlar')], fromCache: true });
+  await waitFor(() => expect(screen.getByText('Başlık k')).toBeTruthy());
 });
