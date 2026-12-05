@@ -2398,5 +2398,13 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-05T22:02:40+03:00"
+  },
+  {
+    "slug": "openai-ve-anthropic-modellerinin-internet-sifrelemesinde-zayiflik-buldugunu-dogr",
+    "title": "OpenAI ve Anthropic, modellerinin internet şifrelemesinde zayıflık bulduğunu doğruladı",
+    "text": "OpenAI ve Anthropic, henüz yayımlanmamış modellerinin internet şifrelemesinde zayıflık bulduğunu doğruladı. Şirketler kendi sistemlerinin kuantum sonrası şifrelemeye geçişini 2027'nin ilk yarısına çekti.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-05T23:02:36+03:00"
   }
 ]

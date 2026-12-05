@@ -28,6 +28,14 @@ photo:
   authorUrl: "https://pixabay.com/users/jamesmarkosborne-1640589/"
   link: "https://pixabay.com/photos/code-html-digital-coding-web-1076536/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1084923"
+  url: "/foto/px-1084923"
+  alt: "code, programming, python, programming code, coding"
+  author: "JohnsonMartin"
+  authorUrl: "https://pixabay.com/users/JohnsonMartin-724525/"
+  link: "https://pixabay.com/photos/code-programming-python-1084923/"
+  source: "pixabay"
 sources:
   - title: "Copilot can now build that app idea you’ve been sitting on, but there’s a catch"
     url: "https://www.digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch/"

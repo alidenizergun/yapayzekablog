@@ -21,6 +21,14 @@ photo:
   authorUrl: "https://pixabay.com/users/ChristophMeinersmann-1576342/"
   link: "https://pixabay.com/photos/privacy-policy-it-computer-security-2117996/"
   source: "pixabay"
+photo2:
+  id: "pixabay-3592023"
+  url: "/foto/px-3592023"
+  alt: "internet, cyber, network, finger, touch screen"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/internet-cyber-network-finger-3592023/"
+  source: "pixabay"
 sources:
   - title: "OpenAI is restricting its independent evaluators, Apollo Research exec says"
     url: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
