@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "383360939230",
+    "project_id": "yzgundemi-f015a",
+    "storage_bucket": "yzgundemi-f015a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383360939230:android:f0228f7a8f7ad4efe83e4f",
+        "android_client_info": {
+          "package_name": "com.yzgundemi.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClBaMbHFPNCEdx8i6szlf65QSmLb0YHvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
