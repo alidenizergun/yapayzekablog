@@ -27,6 +27,14 @@ byNumbers:
     label: "Yıllık ortalama net işletme geliri"
   - value: "yaklaşık 21,3 milyar dolar"
     label: "Yenilemelerle toplam sözleşme değeri"
+photo:
+  id: "pixabay-3341001"
+  url: "/foto/px-3341001"
+  alt: "hallway, corridor, building, lobby, indoors"
+  author: "HarryJBurgess"
+  authorUrl: "https://pixabay.com/users/HarryJBurgess-8767331/"
+  link: "https://pixabay.com/photos/hallway-corridor-building-lobby-3341001/"
+  source: "pixabay"
 sources:
   - title: "Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease"
     url: "https://www.unite.ai/hut-8-to-build-200-mw-ai-data-center-in-house-under-18-year-lease/"
