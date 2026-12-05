@@ -1,100 +1,4 @@
 {
- "scmp.com/business/companies/article/3376524/customers-become-rivals-hong-kong-listed-insilico-pivots-bigger-ai-drug-deals": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "As customers become rivals, Hong Kong-listed Insilico pivots to bigger AI drug deals"
- },
- "log.com.tr/anthropic-claude-icin-hazirladigi-resmi-apple-watch-uygulamasini-yayinladi": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Anthropic, Claude için hazırladığı resmi Apple Watch uygulamasını yayınladı"
- },
- "reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Sources: Tencent, Alibaba, and ByteDance shift some of their 2027 Nvidia chip lease and purchase budgets to local suppliers as US tightens r"
- },
- "digg.com/ai/6b6ikd3d": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "ZhijingJin says code transparency can fuel AI collusion in game-theory models"
- },
- "shiftdelete.net/cellgemma-google-deepmind-kanser-yapay-zeka": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "CellGemma kansere çözüm olabilir mi?"
- },
- "digg.com/ai/0cr94rzf": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "One’s launch pitch: give AI agents permission, not your credentials"
- },
- "arxiv.org/abs/1401.5577": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "The problem with modal agents is the first action"
- },
- "teknoblog.com/openai-aws-daybreak-bedrock-kredi-programi": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "OpenAI ve AWS, siber savunma için 25 milyon dolara kadar kredi ayırdı"
- },
- "analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Amazon Unveils Trainium3SR Chip to Speed Up AI Inference"
- },
- "shiftdelete.net/intel-nova-lake-beklentiler-rakipler": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Intel Nova Lake geliyor: Beklentiler ve rakipler"
- },
- "digg.com/ai/b9l16fz0": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "xlr8harder says they backed up the gpt-4chan dataset ‘just to be safe’"
- },
- "digg.com/ai/d6tiudhl": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "AfterMath turns video models into 3D motion forecasters, researchers say"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/articleshow/136360257.cms": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Amazon unveils new open-weight AI model Ergo, faster chip at annual conference"
- },
- "analyticsindiamag.com/ai-news/openai-is-giving-away-25-million-in-aws-credits-to-help-businesses-fight-cyber-threats": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "OpenAI is Giving Away $25 Million in AWS Credits to Help Businesses Fight Cyber Threats"
- },
- "analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Anthropic Investor Amazon Unveils Ergo, a 1.1-Trillion-Parameter Open-Weights Model"
- },
- "aisafetyfounders.com/cofounding-sprint": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Setting up an AI Safety program in 5 days, from scratch"
- },
- "technode.com/2026/12/02/baidu-opens-image-to-vector-model-built-on-deepseek-ocr": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Baidu opens image-to-vector model built on DeepSeek-OCR"
- },
- "technode.com/2026/12/02/xpeng-plans-to-sell-turing-chips-to-rival-automakers-and-robotics-companies": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Xpeng plans to sell Turing chips to rival automakers and robotics companies"
- },
- "technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "AgiBot reportedly raises billions of yuan at valuation above $9 billion"
- },
- "technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "DeepSeek opens production inference code for Huawei Ascend chips"
- },
- "analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies"
- },
- "businessinsider.com/waymo-robotaxi-service-paused-california-los-angeles-san-francisco-storms-2026-12": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Waymo’s robotaxi service repeatedly marred by California storms"
- },
- "sifted.eu/articles/devotion-labs-founding-team": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab"
- },
- "sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears": {
-  "at": "2026-12-02T06:01:19.288Z",
-  "title": "UK's AI ambitions collide with mounting safety fears"
- },
  "analyticsindiamag.com/ai-highlights/building-genai-apps-and-ai-agents-intel-can-tell-how-to-do-it-on-your-laptop": {
   "at": "2026-12-02T07:01:18.861Z",
   "title": "Building GenAI Apps and AI Agents? Intel Can Tell How to Do It On Your Laptop"
@@ -6566,5 +6470,37 @@
  "digg.com/ai/zgf7r0ge": {
   "at": "2026-12-05T05:01:12.102Z",
   "title": "NYT: Officials suspect China-linked hackers in AI-assisted U.S. agency breaches"
+ },
+ "scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning"
+ },
+ "teknoblog.com/jensen-huang-in-kongre-ifadesi-nvidia-ya-yeni-sorusturma": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "Nvidia CEO’su Jensen Huang’ın kongre ifadesi yeni soruşturmaların önünü açtı"
+ },
+ "siepr.stanford.edu/publications/policy-brief/what-really-happening-jobs-separating-ai-hype-reality": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "A very basic take on AI safety comms"
+ },
+ "digg.com/ai/9aw1q97z": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "OpenAI Dot user says agent nudged a math bound from 630 codewords to 633"
+ },
+ "digg.com/ai/ol0zkg7w": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "Stephen Casper calls SAFE AI Act the strongest frontier AI draft yet—but flags holes"
+ },
+ "digg.com/ai/kuduudc0": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "Researchers say robot planning got up to 4.8× faster by adding variables, not removing them"
+ },
+ "digg.com/ai/ri7yui5a": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "nathanrs reports 33% average speedup in tests of Lean-verified LLM assembly rewrites"
+ },
+ "washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows": {
+  "at": "2026-12-05T06:01:20.968Z",
+  "title": "Lawmakers pressed Huang on his memory in private interview, transcript shows"
  }
 }
