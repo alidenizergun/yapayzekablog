@@ -1,0 +1,89 @@
+# Günlük rapor taraması: her sabah 06:47 (İstanbul) yeni yapay zeka raporu var mı bakar.
+# Yöntem: Claude aboneliği (claude-code-action); API kullanılmaz, abonelik çalışmazsa iş sessizce boş biter.
+# Ajan yalnızca src/lib/reports.js dosyasını değiştirebilir; kayıtlar denetim betiğinden ve derlemeden geçmezse geri alınır.
+name: Rapor taraması
+
+on:
+  schedule:
+    - cron: '47 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.check.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Önceki hali sakla
+        run: cp src/lib/reports.js "$RUNNER_TEMP/reports-base.js"
+
+      - name: Claude Code ile yeni rapor ara (abonelik)
+        id: cc
+        continue-on-error: true
+        timeout-minutes: 30
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1.0.290
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: 'scripts/reports-brief.md dosyasını oku ve talimatlara göre yeni rapor taraması yap. Yalnızca src/lib/reports.js dosyasını değiştirebilirsin.'
+          claude_args: |
+            --model ${{ vars.CC_MODEL || 'claude-sonnet-5-5' }}
+            --max-turns ${{ vars.CC_MAX_TURNS || '40' }}
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+
+      - name: Değişiklikleri denetle
+        id: check
+        run: |
+          if [ "${{ steps.cc.outcome }}" != success ]; then echo "::warning::Claude Code adımı tamamlanamadı (abonelik limiti ya da anahtar sorunu olabilir); API'ye geçilmedi."; fi
+          # reports.js dışında değişen her şey geri alınır
+          git ls-files -m -o --exclude-standard | grep -v '^src/lib/reports.js$' | xargs -r git checkout -- 2>/dev/null || true
+          git clean -fdq -e node_modules
+          if git diff --quiet -- src/lib/reports.js; then echo "changed=0" >> "$GITHUB_OUTPUT"; echo "Yeni rapor yok."; exit 0; fi
+          if ! node scripts/validate-reports.mjs --base="$RUNNER_TEMP/reports-base.js" || ! npm run build; then
+            echo "::error::Eklenen kayıt denetimden geçmedi; geri alınıyor."
+            git checkout -- src/lib/reports.js
+            echo "changed=0" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+
+      - name: Kaydet
+        if: steps.check.outputs.changed == '1'
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "yzgundemi-bot"
+          git config user.email "yzgundemi-bot@users.noreply.github.com"
+          git add src/lib/reports.js
+          git commit -m "Yeni rapor eklendi ($(TZ=Europe/Istanbul date '+%d.%m.%Y'))"
+          git pull --rebase origin "$BRANCH"
+          git push
+
+  deploy:
+    needs: scan
+    if: needs.scan.outputs.changed == '1'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ github.ref_name }}
+    secrets:
+      REPORT_FORM_KEY: ${{ secrets.REPORT_FORM_KEY }}
