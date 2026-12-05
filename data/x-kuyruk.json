@@ -2230,5 +2230,21 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-05T02:44:23+03:00"
+  },
+  {
+    "slug": "meta-muse-yapay-zeka-ajani-icin-telefon-benzeri-buyuk",
+    "title": "Meta, Muse yapay zeka ajanı için telefon benzeri büyük ekranlı bir cihazı değerlendiriyor",
+    "text": "Bloomberg'e göre Meta, Muse yapay zeka ajanı için telefon benzeri büyük ekranlı bir cihazı değerlendiriyor. Bosworth: \"Düşünürüm.\" #Meta",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-05T03:08:18+03:00"
+  },
+  {
+    "slug": "anthropic-on-egitim-kayip-egrisini-paylasti-ve-yapay-zekanin",
+    "title": "Anthropic, ön eğitim kayıp eğrisini paylaştı ve yapay zekanın hızını tek ölçüyle sınırlamaya karşı çıktı",
+    "text": "Anthropic ön eğitim kayıp eğrisini yayımladı. Jared Kaplan, yapay zekanın hızını yalnızca kayıpla değil, birden çok yetenek ve risk ölçüsüyle sınırlamayı öneriyor. #Anthropic",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-05T03:07:18+03:00"
   }
 ]
