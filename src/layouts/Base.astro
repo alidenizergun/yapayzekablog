@@ -5,7 +5,7 @@ import '../styles/fonts.css';
 import '../styles/marka-renkleri.css';
 import '../styles/global.css';
 import { SITE, NAV, CATEGORIES, categoryBySlug } from '../lib/site.js';
-import { getNews, newsUrl, catUrl, url, slugOf, pickLead } from '../lib/news.js';
+import { getNews, newsUrl, catUrl, url, slugOf, pickLead, getTags, tagSlug, tagUrl } from '../lib/news.js';
 import { i18n, locNewsList, OG_LOCALE, SITE_DESC_EN } from '../i18n/index.js';
 import { getCollection } from 'astro:content';
 import { SECTORS } from '../lib/sectors.js';
@@ -39,6 +39,11 @@ const allNews = locNewsList(await getNews(), lang, L.m);
 const latest = allNews[0];
 // Son dakika şeridi: en yeni 5 haber, 3 saniyede bir sırayla gösterilir.
 // Ana sayfadaki manşetle aynı haberi tekrarlamamak için manşet haber şeritten çıkarılır.
+// Arama kutusunun önerileri: son 3 günde en çok geçen etiketler
+const hotTags = await getTags();
+const hotCount = new Map();
+for (const n of allNews.filter((x) => x.data.date.valueOf() > Date.now() - 3 * 86400e3)) for (const sl of new Set(n.data.tags.map(tagSlug))) if (sl) hotCount.set(sl, (hotCount.get(sl) ?? 0) + 1);
+const searchHints = lang === 'en' ? [] : [...hotCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([sl]) => hotTags.get(sl)).filter(Boolean);
 const headline = pickLead(allNews);
 const tickerNews = allNews.filter((n) => n !== headline).slice(0, 5);
 const og = new URL(ogImage ?? url('/og/site.png'), Astro.site).href;
@@ -309,9 +314,16 @@ const isBreaking = tickerFirst && Date.now() - tickerFirst.data.date.valueOf() <
       <div class="head-actions">
         <form class="head-search" role="search" action={L.u('/ara/')} method="get">
           <label class="sr-only" for="head-q">{T('Sitede ara', 'Search the site')}</label>
-          <input id="head-q" name="q" type="search" autocomplete="off" placeholder={T('Haber, araç veya terim ara', 'Search news, tools, terms')} data-search-input />
-          <button type="submit" aria-label={T('Ara', 'Search')}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+          <svg class="hs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="head-q" name="q" type="search" autocomplete="off" placeholder={T('Ara', 'Search')} data-search-input />
           <kbd aria-hidden="true">/</kbd>
+          <button type="submit" class="sr-only">{T('Ara', 'Search')}</button>
+          {searchHints.length > 0 && (
+            <div class="hs-hints" role="group" aria-label={T('Gündemdeki aramalar', 'Trending searches')}>
+              <span class="hs-hints-h">{T('Gündemde', 'Trending')}</span>
+              {searchHints.map((t) => <a href={tagUrl(t.name)}>#{t.name}</a>)}
+            </div>
+          )}
         </form>
         {/* Telefonda: arama, dil ve tema logonun sağında */}
         <div class="head-quick">

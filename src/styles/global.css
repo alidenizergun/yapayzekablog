@@ -1020,15 +1020,24 @@ img.thumb { color: transparent; font-size: 0; }
 .cols.gap-wide { gap: 56px; }
 
 /* Üst bilgi araması (geniş ekran) ve telefon menüsündeki arama + hızlı bağlantılar */
-.head-search { position: relative; display: flex; align-items: center; width: min(360px, 34vw); }
-.head-search input { width: 100%; height: 44px; padding: 0 76px 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--soft); color: var(--fg); font: inherit; font-size: var(--fs-base); }
+/* Arama: sade çizgi alan; simge solda, odaklanınca genişler, altında gündemdeki etiketler açılır */
+.head-search { position: relative; display: flex; align-items: center; width: 190px; transition: width .18s ease; }
+.head-search:focus-within { width: min(340px, 34vw); }
+.head-search .hs-ico { position: absolute; left: 2px; width: 18px; height: 18px; color: var(--muted); pointer-events: none; }
+.head-search input { width: 100%; height: 40px; padding: 0 34px 0 28px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--fg); font: inherit; font-size: var(--fs-base); }
 .head-search input::placeholder { color: var(--muted); }
-.head-search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; background: var(--bg); }
-.head-search button { position: absolute; right: 4px; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; background: transparent; color: var(--fg); cursor: pointer; }
-.head-search button:hover { background: var(--line); }
-.head-search button svg { width: 18px; height: 18px; }
-.head-search kbd { position: absolute; right: 44px; font: 600 12px/1 var(--body); color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px; background: var(--bg); pointer-events: none; }
+.head-search input:hover { border-bottom-color: var(--muted); }
+.head-search input:focus { outline: none; border-bottom: 2px solid var(--accent); padding-bottom: 0; }
+.head-search:focus-within .hs-ico { color: var(--accent-text); }
+.head-search input::-webkit-search-cancel-button { display: none; }
+.head-search kbd { position: absolute; right: 2px; font: 600 12px/1 var(--body); color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px; background: var(--bg); pointer-events: none; }
 .head-search input:focus ~ kbd, .head-search input:not(:placeholder-shown) ~ kbd { display: none; }
+.head-search .hs-hints { display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 45; padding: 10px 12px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.12); flex-wrap: wrap; gap: 6px; }
+.head-search:focus-within .hs-hints { display: flex; }
+.head-search input:not(:placeholder-shown) ~ .hs-hints { display: none; }
+.hs-hints-h { flex: 0 0 100%; font-size: var(--fs-xs); font-weight: 700; color: var(--muted); }
+.hs-hints a { padding: 4px 10px; border-radius: 999px; background: var(--soft); color: var(--fg); font-size: var(--fs-sm); }
+.hs-hints a:hover { background: var(--line); }
 @media (max-width: 760px) { .head-search { display: none; } }
 .menu-search { grid-column: 1 / -1; display: flex; gap: 8px; padding: 4px 4px 0; }
 .menu-search input { flex: 1 1 auto; min-width: 0; height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--fg); font: inherit; font-size: var(--fs-base); }
@@ -1422,7 +1431,7 @@ html, body { overflow-x: clip; }
 :root { --field-line: #8A8680; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --field-line: #757069; } }
 :root[data-theme="dark"] { --field-line: #757069; }
-.head-search input, .search-box, .report-form input, .report-form textarea, .report-form select { border-color: var(--field-line); }
+.search-box, .report-form input, .report-form textarea, .report-form select { border-color: var(--field-line); }
 /* Pasif düğme yalnızca soluklaşmaz: zemin, yazı ve imleç birlikte değişir */
 .report-submit:disabled { opacity: 1; background: var(--soft); color: var(--muted); border-color: var(--line); cursor: wait; }
 /* Koyu zeminli kutular yazı rengini kendisi belirler */
