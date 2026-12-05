@@ -2270,5 +2270,13 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-05T05:02:19+03:00"
+  },
+  {
+    "slug": "unity-oyunu-duz-yaziyla-tarif-ederek-yapmayi-saglayan-yapay",
+    "title": "Unity, oyunu düz yazıyla tarif ederek yapmayı sağlayan yapay zeka araçlarını tanıttı",
+    "text": "Unity, oyunların günlük dille anlatılarak yapılabildiği yapay zeka destekli vibe coding araçlarını öne çıkardı. Geliştiriciler düşük kaliteli oyun yığılmasından çekiniyor.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-05T08:07:18+03:00"
   }
 ]

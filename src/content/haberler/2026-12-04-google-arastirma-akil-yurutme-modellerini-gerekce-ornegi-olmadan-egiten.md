@@ -20,6 +20,14 @@ byNumbers:
     label: "pass@16'da GARL'ın üstünlüğü"
   - value: "yüzde 20"
     label: "Cevapları bilerek karıştırılan eğitim verisi"
+photo:
+  id: "pixabay-385348"
+  url: "/foto/px-385348"
+  alt: "lab, laboratory, research, scientific, science"
+  author: "felixioncool"
+  authorUrl: "https://pixabay.com/users/felixioncool-324952/"
+  link: "https://pixabay.com/photos/lab-laboratory-research-scientific-385348/"
+  source: "pixabay"
 sources:
   - title: "Google Research Uses Gradient Amplification to Skip Rationale Warmups"
     url: "https://www.unite.ai/google-research-uses-gradient-amplification-to-skip-rationale-warmups/"
