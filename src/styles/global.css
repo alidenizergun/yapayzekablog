@@ -1549,3 +1549,27 @@ html, body { overflow-x: clip; }
   :root[data-theme="dark"] .catbar .tb-moon { display: none; }
   .catbar .lang-switch:hover, .catbar .theme-btn:hover { background: var(--soft); }
 }
+
+/* Masaüstü: menü, logoyla soldan hizalı; açılır menüler (yumuşak açılış, sütun ayracı, alt satırda "tümünü gör") */
+@media (min-width: 761px) {
+  .nav-links { margin-left: 0; }
+}
+@media (hover: hover) and (min-width: 761px) {
+  .nav-drop { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, auto); column-gap: 0; align-items: start; margin-top: 0; padding: 8px; border-radius: 12px; border-color: var(--line); box-shadow: 0 18px 44px rgba(0,0,0,.16), 0 2px 6px rgba(0,0,0,.06); opacity: 0; visibility: hidden; transform: translateY(-6px); pointer-events: none; transition: opacity .14s ease, transform .14s ease, visibility 0s linear .14s; }
+  .nav-drop::before { content: ''; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
+  .has-drop:hover > .nav-drop, .has-drop:focus-within > .nav-drop { display: grid; opacity: 1; visibility: visible; transform: none; pointer-events: auto; transition-delay: 0s; }
+  .nav-drop-col { min-width: 0; padding: 4px 8px 6px; }
+  .nav-drop-col + .nav-drop-col { border-left: 1px solid var(--line); }
+  .nav-drop-h { margin: 6px 10px 6px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .nav-drop ul { gap: 1px; }
+  .nav-links .nav-drop a { min-height: 40px; align-items: center; padding: 0 10px; border-radius: 8px; font-size: var(--fs-base); font-weight: 500; color: var(--fg); transition: background .1s ease, color .1s ease; }
+  .nav-links .nav-drop a:hover, .nav-links .nav-drop a:focus-visible { background: var(--soft); color: var(--accent-text); }
+  .nav-links .nav-drop a[aria-current="page"] { color: var(--accent-text); font-weight: 700; background: var(--soft); }
+  .nav-links .nav-drop a.drop-all { grid-row: 2; grid-column: 1 / -1; min-height: 40px; margin: 4px 0 0; padding: 0 18px; border-top: 1px solid var(--line); border-bottom: 0; border-radius: 0 0 8px 8px; font-size: var(--fs-sm); font-weight: 600; color: var(--accent-text); justify-content: space-between; }
+  .nav-links .nav-drop a.drop-all::after { content: '→'; font-weight: 400; transition: transform .12s ease; }
+  .nav-links .nav-drop a.drop-all:hover { background: var(--soft); color: var(--accent-text); }
+  .nav-links .nav-drop a.drop-all:hover::after { transform: translateX(3px); }
+  .nav-links > li > a:hover, .has-drop:hover > a { color: var(--accent-text); }
+  .mega { border-radius: 12px; box-shadow: 0 18px 44px rgba(0,0,0,.16), 0 2px 6px rgba(0,0,0,.06); }
+}
+@media (prefers-reduced-motion: reduce) { .nav-drop { transition: none !important; } }
