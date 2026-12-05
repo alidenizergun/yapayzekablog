@@ -2374,5 +2374,21 @@
     "importance": 52,
     "featured": false,
     "date": "2026-12-05T20:02:42+03:00"
+  },
+  {
+    "slug": "mi6-baskani-yapay-zeka-sirketlerinden-modelleri-yayimlamadan-once-bagimsiz",
+    "title": "MI6 başkanı, yapay zeka şirketlerinden modelleri yayımlamadan önce bağımsız teste açmalarını istedi",
+    "text": "MI6 başkanı Blaise Metreweli, yapay zeka geliştiricilerinden modellerini yayımlamadan önce bağımsız testçilere açmalarını ve Çin'le kriz hatları kurulmasını istedi. #YapayZeka",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-05T21:03:18+03:00"
+  },
+  {
+    "slug": "cin-insansi-robotlar-icin-duygusal-modu-tek-tusla-kapatan",
+    "title": "Çin, insansı robotlar için duygusal modu tek tuşla kapatan zorunlu etik standart önerdi",
+    "text": "Çin, insansı robotların duygusal modunu tek dokunuşla kapatmayı ve kullanıcıyı duygusal bağımlılığa itmemeyi zorunlu kılacak bir etik standart taslağı yayımladı.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-05T21:02:18+03:00"
   }
 ]

@@ -27,6 +27,14 @@ photo:
   authorUrl: "https://pixabay.com/users/geralt-9301/"
   link: "https://pixabay.com/photos/blockchain-globe-network-3537389/"
   source: "pixabay"
+photo2:
+  id: "pixabay-525732"
+  url: "/foto/px-525732"
+  alt: "keys, open locks, security, unlock, secure"
+  author: "stevepb"
+  authorUrl: "https://pixabay.com/users/stevepb-282134/"
+  link: "https://pixabay.com/photos/keys-open-locks-security-unlock-525732/"
+  source: "pixabay"
 sources:
   - title: "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
     url: "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
