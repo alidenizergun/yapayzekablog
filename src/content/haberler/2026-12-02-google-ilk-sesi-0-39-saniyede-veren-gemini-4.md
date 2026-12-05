@@ -29,6 +29,14 @@ photo:
   authorUrl: "https://pixabay.com/users/tookapic-1386459/"
   link: "https://pixabay.com/photos/dictionary-online-technology-932327/"
   source: "pixabay"
+photo2:
+  id: "pixabay-605439"
+  url: "/foto/px-605439"
+  alt: "samsung, phone, music, play, earphones"
+  author: "Firmbee"
+  authorUrl: "https://pixabay.com/users/Firmbee-663163/"
+  link: "https://pixabay.com/photos/samsung-phone-music-play-earphones-605439/"
+  source: "pixabay"
 sources:
   - title: "Gemini 4 Live and Gemini 4 Live Translate"
     url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"

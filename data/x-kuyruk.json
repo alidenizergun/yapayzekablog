@@ -2350,5 +2350,21 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-05T18:07:12+03:00"
+  },
+  {
+    "slug": "bitcoin-yapay-zekanin-sifreleri-kirabilecegi-endisesiyle-41-000-dolarin",
+    "title": "Bitcoin, yapay zekanın şifreleri kırabileceği endişesiyle 41.000 doların altını gördü",
+    "text": "Bitcoin, yapay zekanın şifrelemeyi tehdit edebileceği endişesiyle 40.906 dolara kadar düştü; Ocak 2024'ten beri en düşük seviye. NSA şirketlere şifrelemelerini yükseltme çağrısı yaptı. #Bitcoin",
+    "importance": 70,
+    "featured": false,
+    "date": "2026-12-05T19:03:11+03:00"
+  },
+  {
+    "slug": "amazon-trainium4-yapay-zeka-cipi-icin-samsung-ve-sk",
+    "title": "Amazon, Trainium4 yapay zeka çipi için Samsung ve SK Hynix ile bellek görüşmesi yapıyor",
+    "text": "Amazon'un 2027'de çıkarmayı planladığı Trainium4 yapay zeka çipi için Samsung ve SK Hynix ile HBM4 bellek görüşmeleri yürüttüğü bildirildi. Anlaşma henüz kesinleşmedi. #Amazon",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-05T19:02:11+03:00"
   }
 ]

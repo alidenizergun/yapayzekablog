@@ -21,6 +21,14 @@ photo:
   author: "Karson"
   authorUrl: "https://unsplash.com/@karson_"
   link: "https://unsplash.com/photos/beige-concrete-building-3U-0SEoE0v0"
+photo2:
+  id: "pixabay-5319095"
+  url: "/foto/px-5319095"
+  alt: "capitol, building, architecture, landmark, government"
+  author: "10302144"
+  authorUrl: "https://pixabay.com/users/10302144-10302144/"
+  link: "https://pixabay.com/photos/capitol-building-architecture-5319095/"
+  source: "pixabay"
 sources:
   - title: "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance"
     url: "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/"
