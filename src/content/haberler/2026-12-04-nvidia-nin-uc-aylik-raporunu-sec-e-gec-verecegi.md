@@ -21,6 +21,13 @@ byNumbers:
     label: "SEC'e rapor verme son tarihi"
   - value: "25 Ekim"
     label: "Nvidia'nın çeyrek bitiş tarihi"
+photo:
+  id: "Fa9b57hffnM"
+  url: "https://images.unsplash.com/photo-1629904853716-f0bc54eea481?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fHN0YXJ0dXAlMjBvZmZpY2UlMjB0ZWFtfGVufDF8MHx8fDE3OTY0MTQ2MTl8MA&ixlib=rb-4.1.0"
+  alt: "people sitting on chair in front of computer monitor"
+  author: "Compagnons"
+  authorUrl: "https://unsplash.com/@sigmund"
+  link: "https://unsplash.com/photos/people-sitting-on-chair-in-front-of-computer-monitor-Fa9b57hffnM"
 sources:
   - title: "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang's DC testimony"
     url: "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
