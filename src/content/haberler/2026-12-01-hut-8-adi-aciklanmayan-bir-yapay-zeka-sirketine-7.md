@@ -35,6 +35,14 @@ photo:
   authorUrl: "https://pixabay.com/users/HarryJBurgess-8767331/"
   link: "https://pixabay.com/photos/hallway-corridor-building-lobby-3341001/"
   source: "pixabay"
+photo2:
+  id: "pixabay-2588137"
+  url: "/foto/px-2588137"
+  alt: "glass, reflection, lights, door, stock"
+  author: "StockSnap"
+  authorUrl: "https://pixabay.com/users/StockSnap-894430/"
+  link: "https://pixabay.com/photos/glass-reflection-lights-door-stock-2588137/"
+  source: "pixabay"
 sources:
   - title: "Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease"
     url: "https://www.unite.ai/hut-8-to-build-200-mw-ai-data-center-in-house-under-18-year-lease/"
