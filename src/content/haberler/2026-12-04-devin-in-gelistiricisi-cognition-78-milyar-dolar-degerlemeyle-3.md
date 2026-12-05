@@ -26,6 +26,13 @@ byNumbers:
     label: "Yeni yatırım tutarı"
   - value: "1,4 milyar dolar"
     label: "Yıllık yinelenen gelir"
+photo:
+  id: "AQTA5E6mCNU"
+  url: "https://images.unsplash.com/photo-1629904869392-ae2a682d4d01?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fHNvZnR3YXJlJTIwZGV2ZWxvcGVycyUyMGNvZGluZyUyMG9mZmljZXxlbnwxfDB8fHwxNzk2Mzc4NTgyfDA&ixlib=rb-4.1.0"
+  alt: "Four people working at computers in a sunlit office workspace"
+  author: "Compagnons"
+  authorUrl: "https://unsplash.com/@sigmund"
+  link: "https://unsplash.com/photos/people-working-in-sunlit-office-workspace-AQTA5E6mCNU"
 sources:
   - title: "Cognition raises $3B+ in funding for its Devin vibe coding platform"
     url: "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/"
