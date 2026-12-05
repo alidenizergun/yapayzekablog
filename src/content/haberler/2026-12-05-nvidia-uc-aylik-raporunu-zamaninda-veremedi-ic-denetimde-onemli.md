@@ -22,6 +22,13 @@ byNumbers:
     label: "Kasım ayındaki hisse kaybı"
   - value: "2006"
     label: "Son geç üç aylık raporun yılı"
+photo:
+  id: "rMILC1PIwM0"
+  url: "https://images.unsplash.com/photo-1603201667141-5a2d4c673378?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8NXx8c3RhcnR1cCUyMG9mZmljZSUyMHRlYW18ZW58MXwwfHx8MTc5NjMxMDIwNnww&ixlib=rb-4.1.0"
+  alt: "people sitting on chair in front of laptop computers"
+  author: "Cherrydeck"
+  authorUrl: "https://unsplash.com/@cherrydeck"
+  link: "https://unsplash.com/photos/people-sitting-on-chair-in-front-of-laptop-computers-rMILC1PIwM0"
 sources:
   - title: "Nvidia says quarterly earnings filing will be delayed"
     url: "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
