@@ -1,15 +1,15 @@
-// iOS uygulaması için son haberler akışı: uygulama arka planda bu dosyaya bakar, yeni haber varsa bildirim gösterir.
-// Yalnızca sitede zaten herkese açık olan bilgiler (başlık, özet, adres, tarih, kategori) yer alır.
-import { getNews, newsUrl, slugOf, catName } from '../../lib/news.js';
+// Mobil uygulama (ve eski iOS uygulaması) için son haberler akışı.
+// Yalnızca sitede zaten herkese açık olan bilgiler yer alır. leadId: ana sayfadaki manşet.
+import { getNews, pickLead } from '../../lib/news.js';
+import { toListItem } from '../../lib/app-feed.js';
+import { appCtx } from '../../lib/app-ctx.js';
 
 export async function GET(context) {
-  const items = (await getNews()).slice(0, 40).map((n) => ({
-    id: slugOf(n),
-    title: n.data.title,
-    spot: n.data.spot || '',
-    category: catName(n.data.category),
-    url: new URL(newsUrl(n), context.site).href,
-    date: n.data.date.toISOString(),
-  }));
-  return new Response(JSON.stringify({ version: 1, items }), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+  const news = await getNews();
+  const ctx = appCtx(context.site);
+  const lead = pickLead(news);
+  const items = news.slice(0, 40).map((n) => toListItem(n, ctx));
+  return new Response(JSON.stringify({ version: 2, leadId: lead ? ctx.slugOf(lead) : null, items }), {
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+  });
 }

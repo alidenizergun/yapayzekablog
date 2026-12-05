@@ -1,0 +1,44 @@
+# Mobil uygulama manşet bildirimi.
+# Yalnızca cron-job.org tetikler (workflow_dispatch): 09:00, 12:30, 18:30 İstanbul. Zamanlayıcı (schedule) bilerek yok.
+# Son manşet daha önce gönderilmediyse FCM "haberler" konusuna bildirim gider; gönderilen kimlik data/app-push-son.json'da tutulur.
+name: Uygulama bildirimi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: app-push
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Manşeti gönder
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+        run: node scripts/app-push.mjs
+      - name: Gönderilen haberi kaydet
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git diff --quiet -- data/app-push-son.json && exit 0
+          git config user.name "yzgundemi-bot"
+          git config user.email "yzgundemi-bot@users.noreply.github.com"
+          git add data/app-push-son.json
+          # [skip ci]: bu kayıt site derlemesini tetiklemesin
+          git commit -m "Uygulama bildirimi gönderildi [skip ci]"
+          for deneme in 1 2 3; do
+            git pull -q --rebase origin "$BRANCH" && git push -q && exit 0
+            sleep $((deneme * 5))
+          done
+          echo "::error::Bildirim kaydı gönderilemedi; sonraki turda aynı haber yeniden gidebilir"
+          exit 1
