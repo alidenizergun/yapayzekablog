@@ -282,7 +282,8 @@ const isBreaking = tickerFirst && Date.now() - tickerFirst.data.date.valueOf() <
   )}
   <script is:inline>
     // Sayfa çizilmeden önce kayıtlı temayı uygula (beyaz yanıp sönmeyi önler)
-    try { localStorage.removeItem('theme'); var t = sessionStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+    document.documentElement.dataset.theme = 'light';
+    try { localStorage.removeItem('theme'); var t = sessionStorage.getItem('theme'); document.documentElement.dataset.theme = (t === 'dark') ? 'dark' : 'light'; } catch (e) {}
     // Çerez tercihi daha önce verildiyse bant hiç çizilmez; verilmediyse ilk çizimde görünür (sonradan belirip sayfayı kaydırmaz)
     try { var c = localStorage.getItem('yz-cerez-izni'); if (c === 'granted' || c === 'denied') document.documentElement.classList.add('cerez-secildi'); } catch (e) {}
     // Çerçeveleme koruması: site başka bir sitenin çerçevesinde açılırsa içerik gizlenir ve kendi penceresine taşınmaya çalışılır
@@ -597,7 +598,7 @@ const isBreaking = tickerFirst && Date.now() - tickerFirst.data.date.valueOf() <
       e.preventDefault();
       box.focus();
     });
-    // Tema düğmesi (ikon): varsayılan cihaz ayarı; elle seçim yalnızca açık oturumda geçerli
+    // Tema düğmesi (ikon): varsayılan her zaman açık tema; elle seçim yalnızca açık oturumda geçerli
     const root = document.documentElement;
     const media = window.matchMedia('(prefers-color-scheme: dark)');
     const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : media.matches;
