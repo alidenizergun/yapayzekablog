@@ -354,7 +354,7 @@ const isBreaking = tickerFirst && Date.now() - tickerFirst.data.date.valueOf() <
             <a href={l.href} aria-current={l.current ? 'page' : undefined} aria-haspopup={l.drop ? 'true' : undefined}>{l.label}{l.drop && <svg class="drop-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>}</a>
             {l.drop && (
               <div class="nav-drop">
-                <a class="drop-all" href={l.href}>{l.label} — {T('tümünü gör', 'view all')}</a>
+                <a class="drop-all" href={l.href}>{T('Tümünü gör', 'View all')}</a>
                 {l.drop.map((g) => (
                   <div class="nav-drop-col">
                     {g.label && <p class="nav-drop-h">{g.label}</p>}
