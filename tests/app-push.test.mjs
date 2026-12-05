@@ -64,3 +64,9 @@ test('yeni haber yoksa send çağrılmaz', async () => {
   assert.equal(await run({ stateFile: f, getFeed: async () => feed, send: async () => { called = true; } }), 'skipped');
   assert.equal(called, false);
 });
+
+test('bozuk servis hesabı JSON içeriği hata mesajına sızmaz', async () => {
+  const { parseServiceAccount } = await import('../scripts/app-push.mjs');
+  assert.throws(() => parseServiceAccount('{"private_key":"GIZLI-PARCA'), (e) => !e.message.includes('GIZLI') && /geçerli JSON değil/.test(e.message));
+  assert.equal(parseServiceAccount('{"a":1}').a, 1);
+});

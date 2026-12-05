@@ -74,7 +74,7 @@ export default function Gundem() {
         }
         renderItem={({ item }) => <NewsCard item={item} onPress={() => open(item)} />}
         ListEmptyComponent={!feed ? <ActivityIndicator testID="loading" color={c.muted} style={{ marginTop: 40 }} />
-          : !lead ? <Text style={[s.p, { color: c.muted }]}>Bu kategoride haber yok.</Text> : undefined}
+          : !lead ? <Text style={[s.p, { color: c.muted }]}>{cat ? 'Bu kategoride haber yok.' : 'Henüz haber yok.'}</Text> : undefined}
       />
     </SafeAreaView>
   );

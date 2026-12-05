@@ -14,15 +14,17 @@ export default function Ayarlar() {
   const [stats, setStats] = useState(false);
   useFocusEffect(useCallback(() => { pushEnabled().then(setPush); analyticsConsent().then(setStats); }, []));
 
+  const fail = () => Alert.alert('Bildirim ayarı değiştirilemedi', 'İnternet bağlantını kontrol edip tekrar dene.');
   const togglePush = async (on: boolean) => {
-    if (!on) { await disablePush(); setPush(false); return; }
-    const ok = await enablePush();
+    if (!on) { try { await disablePush(); setPush(false); } catch { fail(); } return; }
+    let ok: boolean;
+    try { ok = await enablePush(); } catch { fail(); return; }
     setPush(ok);
     if (!ok) Alert.alert('Bildirim izni kapalı', 'Bildirimleri açmak için telefonun ayarlarından YZ Gündemi\'ne izin ver.', [
       { text: 'Vazgeç', style: 'cancel' }, { text: 'Ayarları aç', onPress: () => Linking.openSettings() },
     ]);
   };
-  const toggleStats = async (on: boolean) => { await setAnalyticsConsent(on); setStats(on); };
+  const toggleStats = async (on: boolean) => { try { await setAnalyticsConsent(on); setStats(on); } catch { /* bir sonraki açılışta yeniden uygulanır */ } };
 
   const Row = ({ title, note, value, onChange }: { title: string; note: string; value: boolean; onChange: (v: boolean) => void }) => (
     <View style={[s.row, { borderColor: c.line }]}>
@@ -34,7 +36,7 @@ export default function Ayarlar() {
     </View>
   );
   const Link = ({ label, path }: { label: string; path: string }) => (
-    <Pressable onPress={() => Linking.openURL(`${BASE}${path}`)} accessibilityRole="link" style={[s.row, { borderColor: c.line }]}>
+    <Pressable onPress={() => Linking.openURL(`${BASE}${path}`).catch(() => {})} accessibilityRole="link" style={[s.row, { borderColor: c.line }]}>
       <Text style={[s.title, { color: c.fg }]}>{label}</Text>
       <Text style={{ color: c.muted }}>›</Text>
     </Pressable>

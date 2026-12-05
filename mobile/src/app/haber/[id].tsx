@@ -78,12 +78,12 @@ export default function Haber() {
           {d.keyPoints.map((k) => <Text key={k} style={[s.point, { color: c.fg }]}>• {k}</Text>)}
         </View>
       ) : null}
-      <Markdown style={md} onLinkPress={(u) => { Linking.openURL(u); return false; }}>{d.body}</Markdown>
+      <Markdown style={md} onLinkPress={(u) => { Linking.openURL(u).catch(() => {}); return false; }}>{d.body}</Markdown>
       {d.sources.length ? (
         <View style={[s.sources, { borderColor: c.line }]}>
           <Text style={[s.boxTitle, { color: c.fg }]}>Kaynaklar</Text>
           {d.sources.map((src) => (
-            <Pressable key={src.url} onPress={() => Linking.openURL(src.url)} accessibilityRole="link" style={s.source}>
+            <Pressable key={src.url} onPress={() => Linking.openURL(src.url).catch(() => {})} accessibilityRole="link" style={s.source}>
               <Text style={[s.sourceText, { color: c.accentText }]}>{src.title}</Text>
               {src.publisher ? <Text style={[s.date, { color: c.muted }]}>{src.publisher}</Text> : null}
             </Pressable>

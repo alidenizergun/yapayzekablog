@@ -44,3 +44,9 @@ test('yüklenirken gösterge, önbellek anında görünür', async () => {
   release({ leadId: null, items: [item('k', 'ajanlar')], fromCache: true });
   await waitFor(() => expect(screen.getByText('Başlık k')).toBeTruthy());
 });
+
+test('boş akışta kategori değil genel mesaj', async () => {
+  jest.spyOn(api, 'fetchFeed').mockResolvedValue({ leadId: null, items: [], fromCache: false });
+  render(<Gundem />);
+  await waitFor(() => expect(screen.getByText('Henüz haber yok.')).toBeTruthy());
+});

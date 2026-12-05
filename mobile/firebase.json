@@ -3,6 +3,12 @@
     "analytics_auto_collection_enabled": false,
     "messaging_auto_init_enabled": true,
     "messaging_ios_auto_register_for_remote_messages": true,
-    "google_analytics_adid_collection_enabled": false
+    "google_analytics_adid_collection_enabled": false,
+    "messaging_ios_foreground_presentation_options": [
+      "badge",
+      "sound",
+      "list",
+      "banner"
+    ]
   }
 }

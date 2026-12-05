@@ -68,6 +68,10 @@ function fcmSender(sa) {
   };
 }
 
+export function parseServiceAccount(raw) {
+  try { return JSON.parse(raw); } catch { throw new Error('FCM_SERVICE_ACCOUNT geçerli JSON değil'); }
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const raw = process.env.FCM_SERVICE_ACCOUNT;
   if (!raw) { console.error('FCM_SERVICE_ACCOUNT secret eksik'); process.exit(1); }
@@ -76,7 +80,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (!res.ok) throw new Error(`Akış ${res.status}`);
     return res.json();
   };
-  run({ getFeed, send: fcmSender(JSON.parse(raw)) })
+  let sa;
+  try { sa = parseServiceAccount(raw); } catch (e) { console.error(e.message); process.exit(1); }
+  run({ getFeed, send: fcmSender(sa) })
     .then((r) => console.log(r === 'sent' ? 'Bildirim gönderildi' : 'Yeni manşet yok, bildirim gönderilmedi'))
     .catch((e) => { console.error(e.message); process.exit(1); });
 }
