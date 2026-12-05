@@ -1532,13 +1532,20 @@ html, body { overflow-x: clip; }
 .head-quick .lang-switch { min-width: 40px; padding: 0; }
 .head-quick .lang-switch .flag { width: 24px; height: 16px; border-radius: 3px; display: block; overflow: hidden; }
 
-/* Masaüstü: arama, dil ve tema telefondaki gibi logonun sağında tek ikon; menü çubuğundaki kopyalar gizlenir */
+/* Masaüstü: arama, dil ve tema tek ikon olarak menü çubuğunda "Diğer"in en sağında; başlıktaki kopyalar gizlenir */
 @media (min-width: 761px) {
-  .head-search { display: none; }
-  .head-quick { display: flex; align-items: center; gap: 4px; margin-left: auto; }
-  .head-quick .hq-search { width: 40px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: var(--fg); border-radius: 999px; }
-  .head-quick .hq-search:hover, .head-quick .lang-switch:hover, .head-quick .theme-btn:hover { background: var(--soft); }
-  .head-quick .hq-search svg { width: 20px; height: 20px; }
-  .head-quick .lang-switch { margin-left: 0; }
-  .catbar .catbar-search, .catbar .lang-switch, .catbar .theme-btn { display: none; }
+  .head-search, .head-quick { display: none; }
+  .catbar:not(.is-stuck) .catbar-search { display: inline-flex; }
+  .catbar .catbar-search { margin-left: auto; width: 40px; }
+  .catbar .lang-switch { min-width: 40px; padding: 0; margin-left: 2px; }
+  .catbar .lang-switch .flag { width: 24px; height: 16px; border-radius: 3px; display: block; overflow: hidden; }
+  .catbar .theme-btn { width: 40px; justify-content: center; margin-left: 2px; }
+  .catbar .tb-track { width: auto; height: auto; padding: 0; background: transparent; box-shadow: none; border-radius: 0; display: block; }
+  .catbar .theme-btn:hover .tb-track { box-shadow: none; }
+  .catbar .tb-knob { display: none; }
+  .catbar .tb-ico { width: 20px; height: 20px; color: var(--fg); }
+  .catbar .tb-sun { display: none; }
+  :root[data-theme="dark"] .catbar .tb-sun { display: block; color: var(--fg); }
+  :root[data-theme="dark"] .catbar .tb-moon { display: none; }
+  .catbar .lang-switch:hover, .catbar .theme-btn:hover { background: var(--soft); }
 }
