@@ -1,164 +1,4 @@
 {
- "blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year"
- },
- "siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic"
- },
- "siliconangle.com/2026/12/02/forward-deployed-engineering-moves-physical-ai-production-awsreinvent": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Forward-deployed engineering helps AWS move physical AI into production"
- },
- "digg.com/ai/05lmvlkt": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "thesephist says they’ve joined Engram to rethink how we work with knowledge"
- },
- "digg.com/ai/ziokp9fp": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "benitoz backs Huang’s AI acceleration pitch, challenges Amodei’s proposed speed limit"
- },
- "unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Salesforce Puts CRM Actions and Proactive Agents in ChatGPT"
- },
- "digg.com/ai/lyb4r49x": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Arash Vahdat invites NeurIPS attendees to meet NVIDIA’s GenAIR researchers in Sydney"
- },
- "siliconangle.com/2026/12/02/plcs-ai-industrial-automation-neo4jdatatoknowledge": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "AI brings new intelligence to legacy industrial automation systems"
- },
- "cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast"
- },
- "digg.com/ai/xt9l8vjw": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "shi_weiyan says an AI swarm’s math solve rate jumped from 35% to 78%"
- },
- "digg.com/ai/jmljy73f": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Meta says realistic AI needs a label to get recommended on Instagram"
- },
- "businessinsider.com/ai-slop-substack-youtube-tiktok-pinterest-facebook-instagram-threads-2026-7": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "From Meta to YouTube, here are the social platforms cracking down on AI slop"
- },
- "digg.com/ai/htlexlr0": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "OpenAI announces expanded Salesforce integration for ChatGPT workplace agents"
- },
- "salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "ChatGPTforce: The AI you love. The CRM you trust."
- },
- "lists.zx2c4.com/pipermail/wireguard/2026-december/009817.html": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
- },
- "digg.com/ai/iam9w5kv": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Capydotai says GPT-6.2 Astra tops Frontier Review’s bug hunt"
- },
- "digg.com/ai/ssnybqtf": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "LangChain announces December 10 webinar on ‘knowledge factories’ for AI agents"
- },
- "unite.ai/zeta-global-agrees-to-acquire-tealium-for-ai-data-infrastructure": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Zeta Global Agrees to Acquire Tealium for AI Data Infrastructure"
- },
- "digg.com/ai/xh7gx732": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Grant Slatton says his baby-rocker upgrade got a hand from Codex"
- },
- "digg.com/ai/yhnrllmw": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Arga Labs announces Pantheon, an all-in-one training stack for self-improving agents"
- },
- "digg.com/ai/8y4kdvmc": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Ragav Sachdeva pitches Teaflask as a one-day shortcut to AI-native SaaS"
- },
- "digg.com/ai/ttkf1cqy": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Ora exits stealth with $75M for an agent-ready world, @liadyosef says"
- },
- "yourstory.com/2026/12/data-infrastructure-is-second-child-of-ai-revolution-aws-agentic-ai-head": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Data infra is ‘second child’ of AI revolution: AWS agentic AI head"
- },
- "unite.ai/ayar-labs-and-mediatek-tape-out-optical-engines-for-ai-scale-up": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Ayar Labs and MediaTek Tape Out Optical Engines for AI Scale-Up"
- },
- "digitaltrends.com/computing/nsa-calls-for-quantum-resistant-encryption": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "NSA wants an urgent move to post-quantum encryption, and it seems AI is the big scare"
- },
- "donanimhaber.com/amazon-dan-yapay-zekayi-saha-kaldiracak-yeni-cip-trainium3sr--213667": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Amazon’dan yapay zekayı şaha kaldıracak yeni çip: Trainium3SR"
- },
- "digg.com/ai/osn553za": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Sarah Guo’s AI investing edge is a very human network, WSJ reports"
- },
- "conceptualreasoning.ai": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Claude is bad at Codenames despite being good at conceptual reasoning"
- },
- "digg.com/ai/tuqtxhh1": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Gemini says free Tasks access is expanding to hundreds of millions more eligible users"
- },
- "shiftdelete.net/gemini-4-live-translate-turkce": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Gemini 4 Live Translate Türkçe destekle geldi"
- },
- "digg.com/ai/fhx9gzpl": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Zero code to 1 trillion tokens a day in 120 days, Suhail says"
- },
- "businessinsider.com/zeta-global-acquire-tealium-725m-deal-2026-12": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Martech firm Zeta Global is making a $725 million deal as it looks to 'build the pipes' for the agentic internet"
- },
- "techradar.com/pro/amazon-is-bringing-its-mesh-wi-fi-to-the-workplace-new-eero-enterprise-has-already-been-proven-running-thousands-of-its-warehouse-robots": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Amazon is bringing its mesh Wi-Fi to the workplace — new eero Enterprise has already been proven running thousands of its warehouse robots"
- },
- "salesforce.com/news/stories/agents-pricing-packaging-update": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "How Agents Will Work with Salesforce, and What It Will Cost"
- },
- "salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT"
- },
- "fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "A thousand AI agents can still make a stupid company"
- },
- "therightsmonster.org": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood"
- },
- "zdnet.com/innovation/ai-entry-level-jobs-impact-hiring": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "AI isn’t killing entry-level jobs – it’s changing what employers want"
- },
- "dwarkesh.com/p/no-internal-external-gap": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Anthropic and OpenAI should release their secret internal models"
- },
- "theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech": {
-  "at": "2026-12-02T22:01:21.981Z",
-  "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech"
- },
  "digg.com/ai/81m0jqsw": {
   "at": "2026-12-02T23:01:21.317Z",
   "title": "Ziv Ravid: Falling junior hiring could be a cycle, not a permanent shift"
@@ -5322,5 +5162,45 @@
  "lesswrong.com/posts/drj97tmuiwf3e9xya/anthropic-is-not-living-up-to-its-ideals": {
   "at": "2026-12-05T22:01:10.659Z",
   "title": "Anthropic is not living up to its ideals"
+ },
+ "theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party"
+ },
+ "digg.com/ai/iox31kz7": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "Sundar Pichai cheers Antigravity’s Gemini quota reset announcement—with four exclamation marks"
+ },
+ "digg.com/ai/mhuqm77h": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "@MetaAgentWkshop announces December 11 panel on responsible meta-agent use"
+ },
+ "digg.com/ai/ed0mdk18": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "CoevCon’s AI art installation talked back, speaker viemccoy says"
+ },
+ "jefftk.com/looking-over-salt-river-canyon-edge-big.jpg": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "Why I'm Scared About AI"
+ },
+ "digg.com/ai/rkgmf61j": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "@beffjezos calls for the TITS conference to return"
+ },
+ "digg.com/ai/vogmzcs1": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "Macron says America’s AI giants may need the Standard Oil treatment"
+ },
+ "digg.com/ai/3mw4u2lm": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "Antigravity’s remote agents get a bigger toolkit, _mohansolo says"
+ },
+ "digg.com/ai/t23sqivw": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "Antigravity cache hits are improving, clmt says, with API gains expected"
+ },
+ "latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": {
+  "at": "2026-12-05T22:55:59.140Z",
+  "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
  }
 }
