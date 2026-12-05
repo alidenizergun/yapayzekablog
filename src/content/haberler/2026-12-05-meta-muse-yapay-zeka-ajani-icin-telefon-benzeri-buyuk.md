@@ -19,6 +19,20 @@ byNumbers:
     label: "Muse Charm fiyatı"
   - value: "yaklaşık 2 inç"
     label: "Muse Charm ekran boyutu"
+photo:
+  id: "DITy4aGY2CQ"
+  url: "https://images.unsplash.com/photo-1620144376627-00318418fefc?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fHNtYXJ0cGhvbmUlMjBvbiUyMGRlc2t8ZW58MXwwfHx8MTc5NjQzMjYwMHww&ixlib=rb-4.1.0"
+  alt: "a tablet computer sitting next to a phone on top of a wooden table"
+  author: "Nick Fewings"
+  authorUrl: "https://unsplash.com/@jannerboy62"
+  link: "https://unsplash.com/photos/a-tablet-computer-sitting-next-to-a-phone-on-top-of-a-wooden-table-DITy4aGY2CQ"
+photo2:
+  id: "CdciL2PSWVU"
+  url: "https://images.unsplash.com/photo-1621856751576-1ea064353795?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8c21hcnRwaG9uZSUyMG9uJTIwZGVza3xlbnwxfDB8fHwxNzk2NDMyNjAwfDA&ixlib=rb-4.1.0"
+  alt: "black android smartphone on white table"
+  author: "Homescreenify"
+  authorUrl: "https://unsplash.com/@homescreenify"
+  link: "https://unsplash.com/photos/black-android-smartphone-on-white-table-CdciL2PSWVU"
 sources:
   - title: "Meta, kendi akıllı telefonunu geliştirmeye hazırlanıyor"
     url: "https://www.donanimhaber.com/meta-kendi-akilli-telefonunu-gelistirmeye-hazirlaniyor--213775"

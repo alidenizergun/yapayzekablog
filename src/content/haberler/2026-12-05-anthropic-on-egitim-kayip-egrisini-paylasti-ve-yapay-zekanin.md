@@ -25,6 +25,13 @@ byNumbers:
     label: "Claude 3.5, 3.6 ve 3.7 Sonnet'in AECI puanları"
   - value: "137 ve 149"
     label: "GPT-4.5 ve o3'ün AECI puanları"
+photo2:
+  id: "JKUTrJ4vK00"
+  url: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8c2NhbGVzJTIwb2YlMjBiYWxhbmNlJTIwZGF0YSUyMGNoYXJ0c3xlbnwxfDB8fHwxNzk2NDMyNzc2fDA&ixlib=rb-4.1.0"
+  alt: "graphs of performance analytics on a laptop screen"
+  author: "Luke Chesser"
+  authorUrl: "https://unsplash.com/@lukechesser"
+  link: "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00"
 sources:
   - title: "Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing"
     url: "https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/"

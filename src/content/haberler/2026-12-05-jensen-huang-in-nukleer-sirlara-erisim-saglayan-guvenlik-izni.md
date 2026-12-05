@@ -23,6 +23,13 @@ photo:
   authorUrl: "https://pixabay.com/users/pierre9x6-10217214/"
   link: "https://pixabay.com/photos/washington-capitol-architecture-4663116/"
   source: "pixabay"
+photo2:
+  id: "MYnz09IPZFY"
+  url: "https://images.unsplash.com/photo-1776888732941-6de4402bd128?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTV8fGdvdmVybm1lbnQlMjBidWlsZGluZyUyMHNlY3VyaXR5fGVufDF8MHx8fDE3OTY0MzI3NzF8MA&ixlib=rb-4.1.0"
+  alt: "The pentagon building with surrounding parking lot and trees"
+  author: "Kevin “KevDoy” Doyle"
+  authorUrl: "https://unsplash.com/@kevdoy"
+  link: "https://unsplash.com/photos/the-pentagon-building-with-surrounding-parking-lot-and-trees-MYnz09IPZFY"
 sources:
   - title: "Jensen Huang's security clearance rescinded after resignation"
     url: "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/"

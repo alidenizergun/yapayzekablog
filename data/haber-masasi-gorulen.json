@@ -1,112 +1,4 @@
 {
- "siliconangle.com/2026/12/01/ai-fragmentation-tax-disconnected-infrastructure-awsreinvent": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "The AI fragmentation tax: why disconnected infrastructure is costing enterprises"
- },
- "digg.com/ai/biytscgg": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "TIME reporter says Amazon announced a new OpenAI partnership at re:Invent"
- },
- "techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "The unfolding Jensen Huang scandal: a timeline"
- },
- "digg.com/ai/nv4ymp58": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "Garry Tan says Pedro Franceschi “OpenClaw-pilled” him first"
- },
- "digg.com/ai/f78aspuo": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "Town for Business launches with shared AI skills and IT controls, @jgreze says"
- },
- "digg.com/ai/iz0xh7vv": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "Legion Health raised a $17M Series A and launched Utah AI renewals pilot, Arthur Macwaters says"
- },
- "techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "You can now use Claude by talking to your Apple Watch"
- },
- "digg.com/ai/13pnti8r": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "latakian_ says Inkling 2 Mini can get ears without fine-tuning"
- },
- "digg.com/ai/95pcicbq": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "Prime Agent v0.10.7 ships with durable inboxes, @sethkarten says"
- },
- "blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
- },
- "unite.ai/classiq-diraq-silicon-quantum-resource-estimates": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "Classiq and Diraq Put Quantum Resource Estimates to the Silicon Test"
- },
- "digg.com/ai/7on7ljwy": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "OpenAI says it’s hiring a product manager for ChatGPT for Clinicians"
- },
- "yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "An AI chip every 14 seconds: AWS chief details cloud blitz for the agentic era"
- },
- "digg.com/ai/q7wedvgm": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "CNBC: AI data centers are outbidding Abilene homebuilders for workers"
- },
- "mashable.com/tech/meta-muse-charm-available-now": {
-  "at": "2026-12-02T00:01:18.239Z",
-  "title": "Metas Muse Charm AI wearable launches for $299. Can it succeed where others failed?"
- },
- "nationalpost.com/news/canadian-politics/hackers-stole-at-least-125000-files-from-sensitive-government-military-export-system": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI"
- },
- "digg.com/ai/y0sm7cmt": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "Omni-Reason team says its video model tackles 100-plus computer vision tasks"
- },
- "digg.com/ai/0jj0cufm": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "Eric Schwitzgebel says Humanlike, his book on AI rights, will arrive in 2027"
- },
- "digg.com/ai/7i6bfdfp": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "OpenAI announces GPT-6.2 Cyber and up to $25 million in AWS security credits"
- },
- "digg.com/ai/4a1t8tte": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "Apple’s SeqSC kept 4B–30B RL training collapse-free, @onloglogn reports"
- },
- "yourstory.com/2026/12/amazon-unveils-ergo-custom-hardware-to-fuel-agentic-cloud-era": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "Amazon unveils Ergo, custom hardware to fuel agentic cloud era"
- },
- "digg.com/ai/oe72wwzy": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "SI Spotlight: Nvidia unveils Nemotron 4 models, Nemotron 3.5 Decision and robotics updates at GTC Washington"
- },
- "digg.com/ai/bk9iwkqd": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "X posts cite Anthropic lattice-cryptography papers and a next-model training delay"
- },
- "techradar.com/pro/yes-this-is-a-real-google-sheet-googles-gemini-4-neon-swarm-turned-one-photo-into-100-000-cells": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "'Yes, this is a real Google Sheet': Google's Gemini 4 Neon swarm turned one photo into 100,000 cells"
- },
- "digg.com/ai/cmelxf2y": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "Gemini 2.5 Pro’s AI Village run is ending, @aidigest_ says"
- },
- "siliconangle.com/2026/12/01/forget-tokens-aws-shifts-enterprise-ai-business-metrics-awsreinvent": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "Forget tokens: how AWS and enterprises are shifting AI ROI to real business metrics"
- },
- "latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": {
-  "at": "2026-12-02T01:01:12.269Z",
-  "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?"
- },
  "scmp.com/tech/big-tech/article/3376471/analysts-dispute-claim-anthropic-does-not-hiring-chinese-people": {
   "at": "2026-12-02T02:01:10.667Z",
   "title": "Analysts dispute claim that Anthropic ‘does not like hiring Chinese people’"
@@ -6718,5 +6610,65 @@
  "wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": {
   "at": "2026-12-05T00:01:18.176Z",
   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
+ },
+ "9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says"
+ },
+ "en.wikipedia.org/wiki/gpt-4.1": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "LLMs don’t know who they are"
+ },
+ "apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "Transcript summary: Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during his closed-door testimony on December "
+ },
+ "digg.com/ai/unhcm63q": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "Gemini 4 Neon crossed 100 trillion API tokens in two weeks, Pichai says"
+ },
+ "digg.com/ai/0rkn18in": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say"
+ },
+ "digg.com/ai/32tovr49": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "@viemccoy says they’ve resigned from OpenAI, warning of a future ruled by machines"
+ },
+ "digg.com/ai/ho9z0xtp": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "SkildAI says Steel 0.3.0 brings native Apple Silicon support"
+ },
+ "digg.com/ai/eoq7ko9j": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "Tuo Liu to present online conformal prediction paper at NeurIPS, @bremen79 says"
+ },
+ "reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony (Reuters)"
+ },
+ "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B"
+ },
+ "unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses"
+ },
+ "digg.com/ai/81x26d3a": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "TRIP makes limited pretraining data go further, its co-lead says"
+ },
+ "mashable.com/tech/ebay-removes-ai-toys-safety-issues": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "eBay prohibits sale of AI chatbot toys"
+ },
+ "nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "Nvidia Lays Out Internal Failures in Communications and Controls"
+ },
+ "archive.ph/vnsw4": {
+  "at": "2026-12-05T01:01:22.176Z",
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science"
  }
 }
