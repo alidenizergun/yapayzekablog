@@ -2390,5 +2390,13 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-05T21:02:18+03:00"
+  },
+  {
+    "slug": "microsoft-copilot-code-u-windows-insider-kullanicilarina-onizleme-olarak",
+    "title": "Microsoft, Copilot Code'u Windows Insider kullanıcılarına önizleme olarak açtı",
+    "text": "Microsoft, düz dille tarif edilen araçları bilgisayarda oluşturan Copilot Code'u ABD ve Kanada'daki Windows Insider kullanıcılarına önizleme olarak açtı. #Microsoft",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-05T22:02:40+03:00"
   }
 ]
