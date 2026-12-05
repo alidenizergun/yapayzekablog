@@ -1,56 +1,58 @@
-# Welcome to your Expo app 👋
+# YZ Gündemi mobil uygulaması
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+iPhone ve Android için tek kod (Expo, React Native). Site uygulamanın içinde açılmaz; haberler telefona özel ekranlarda gösterilir.
 
-## Get started
+- **Gündem:** Manşet, görselli haber listesi, kategori süzme, aşağı çekip yenileme. İnternet yoksa son indirilen liste gösterilir.
+- **Haber:** Başlık, spot, "Kısaca", gövde, kaynaklar (tarayıcıda açılır), kaydet, paylaş.
+- **Kaydedilenler:** Haberin tamamı telefonda saklanır, internet olmadan okunur.
+- **Ayarlar:** Manşet bildirimleri, izinli kullanım istatistiği, site bağlantıları.
+- **Bildirim:** Her gün 09:00, 12:30, 18:30'da (İstanbul) son manşet. Yeni manşet yoksa gönderilmez.
 
-1. Install dependencies
+Veri: `https://www.yzgundemi.com/uygulama/son-haberler.json` ve `/uygulama/haber/<id>.json` (site derlemesinde üretilir).
 
-   ```bash
-   npm install
-   ```
+## Ali'nin yapacakları (bir kez)
 
-2. Start the app
+1. **Apple Developer** (bireysel, 99 $/yıl): onay e-postasını bekle.
+2. **Expo hesabı:** expo.dev'de ücretsiz hesap aç.
+3. **Firebase projesi** (console.firebase.google.com, ücretsiz):
+   - "YZ Gündemi" adlı proje aç (Google Analytics: açık).
+   - iOS uygulaması ekle, paket kimliği `com.yzgundemi.app` → `GoogleService-Info.plist` dosyasını indir.
+   - Android uygulaması ekle, paket adı `com.yzgundemi.app` → `google-services.json` dosyasını indir.
+   - İki dosyayı Claude'a ver (ya da `mobile/` klasörüne koy). Bu dosyalar gizli değildir, repoda durabilir.
+4. **APNs anahtarı** (Apple onayından sonra): developer.apple.com › Certificates, IDs & Profiles › Keys › "+" › Apple Push Notifications service (APNs) → `.p8` dosyasını indir. Firebase › Proje ayarları › Cloud Messaging › Apple uygulaması › APNs kimlik doğrulama anahtarı'na yükle (Key ID ve Team ID ile).
+5. **Servis hesabı secret'ı:** Firebase › Proje ayarları › Hizmet hesapları › "Yeni özel anahtar oluştur" → JSON iner. GitHub › Settings › Secrets and variables › Actions › `FCM_SERVICE_ACCOUNT` adıyla JSON'un tamamını yapıştır. Bu dosya **gizlidir**; sohbete ya da repoya koyma.
+6. **cron-job.org:** 3 iş ekle (Europe/Istanbul saatiyle 09:00, 12:30, 18:30). Her biri:
+   - URL: `https://api.github.com/repos/alidenizergun/yapayzekablog/actions/workflows/app-push.yml/dispatches`
+   - Yöntem: POST, gövde: `{"ref":"main"}`
+   - Başlıklar: haber turu işlerindekiyle aynı (`Authorization: Bearer <token>`, `Accept: application/vnd.github+json`).
 
-   ```bash
-   npx expo start
-   ```
+## Derleme ve yayın (bulutta, Mac gerekmez)
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+cd mobile
+npm ci
+npx eas-cli@latest login
+npx eas-cli@latest init            # projeyi Expo hesabına bağlar
+npx expo install --fix             # SDK uyumlu sürümleri doğrular
+npx eas-cli@latest build -p android --profile preview      # telefona kurulacak APK (deneme)
+npx eas-cli@latest build -p ios --profile production       # App Store derlemesi (Apple hesabı ister)
+npx eas-cli@latest submit -p ios                           # App Store Connect'e gönderir
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Firebase yerel modül kullandığı için uygulama **Expo Go'da çalışmaz**; denemek için `--profile development` ya da `preview` derlemesi kurulur.
 
-### Other setup steps
+**Android:** Yeni kişisel Google Play hesaplarında herkese açık yayından önce 12 test kullanıcısıyla 14 günlük kapalı test zorunlu.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## App Store bilgileri
 
-## Learn more
+- **İnceleme notu:** "YZ Gündemi, Türkçe yapay zeka haberlerini okumak için yerel bir uygulamadır. Haberler telefona özel ekranlarda gösterilir; uygulamaya özel özellikler: günde 3 manşet bildirimi, internet olmadan okunabilen kaydedilen haberler, kategori süzme ve paylaşım. Giriş gerekmez."
+- **Gizlilik etiketi:** Takip yok. "Kullanım verisi › Ürün etkileşimi" ve "Tanımlayıcılar › Cihaz kimliği" (bildirim ve izinli analiz için), kimlikle eşleştirilmez, takip için kullanılmaz.
+- **Gizlilik politikası:** https://www.yzgundemi.com/gizlilik/
+- **Kategori:** Haberler. Yaş sınırı: 4+.
 
-To learn more about developing your project with Expo, look at the following resources:
+## Geliştirme
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```sh
+npm test            # jest
+npm run typecheck
+```
