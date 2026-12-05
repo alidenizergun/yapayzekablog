@@ -13,6 +13,14 @@ keyPoints:
   - "Apollo Research, OpenAI'ın erişim vaadini tutmadığını söylüyor."
   - "OpenAI, Apollo'nun ifadesini yanlış aktarım olarak niteliyor ve daha fazla erişim istenebileceğini belirtiyor."
   - "Apollo altı kişilik ekiple dört aylık bir iç değerlendirme planlıyordu."
+photo:
+  id: "pixabay-2117996"
+  url: "/foto/px-2117996"
+  alt: "privacy policy, it, computer, security, password"
+  author: "ChristophMeinersmann"
+  authorUrl: "https://pixabay.com/users/ChristophMeinersmann-1576342/"
+  link: "https://pixabay.com/photos/privacy-policy-it-computer-security-2117996/"
+  source: "pixabay"
 sources:
   - title: "OpenAI is restricting its independent evaluators, Apollo Research exec says"
     url: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"

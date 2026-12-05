@@ -28,6 +28,13 @@ photo:
   authorUrl: "https://pixabay.com/users/felixioncool-324952/"
   link: "https://pixabay.com/photos/lab-laboratory-research-scientific-385348/"
   source: "pixabay"
+photo2:
+  id: "bK5t_WPETow"
+  url: "https://images.unsplash.com/photo-1569653402334-2e98fbaa80ee?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MXx8Y29tcHV0ZXIlMjBzY2llbmNlJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY0Njg3MDV8MA&ixlib=rb-4.1.0"
+  alt: "A group of people working at computers in a brightly lit university workspace"
+  author: "sunrise University"
+  authorUrl: "https://unsplash.com/@alwarsunrise"
+  link: "https://unsplash.com/photos/people-working-at-university-computer-workspace-bK5t_WPETow"
 sources:
   - title: "Google Research Uses Gradient Amplification to Skip Rationale Warmups"
     url: "https://www.unite.ai/google-research-uses-gradient-amplification-to-skip-rationale-warmups/"

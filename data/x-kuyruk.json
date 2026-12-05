@@ -2302,5 +2302,13 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-05T12:02:49+03:00"
+  },
+  {
+    "slug": "openai-shkreli-nin-p-bqp-kaniti-bulundu-iddiasini-yalanladi",
+    "title": "OpenAI, Shkreli'nin \"P=BQP kanıtı bulundu\" iddiasını yalanladı",
+    "text": "OpenAI araştırmacıları, Martin Shkreli'nin şirketin P=BQP kanıtını ABD istihbaratına bildirdiği iddiasını yalanladı. Shkreli kanıt göstermedi. #OpenAI",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-05T14:02:28+03:00"
   }
 ]
