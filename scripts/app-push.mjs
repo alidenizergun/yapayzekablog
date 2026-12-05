@@ -29,7 +29,7 @@ export const toMessage = (d) => ({
   topic: TOPIC,
   notification: { title: d.title, body: d.body },
   data: { id: d.id },
-  android: { priority: 'high', notification: { channel_id: TOPIC } },
+  android: { priority: 'high' }, // kanal: uygulama kanal oluşturmadığı için FCM'nin varsayılan kanalı
   apns: { payload: { aps: { sound: 'default' } } },
 });
 

@@ -41,3 +41,5 @@ example
 # generated native folders
 /ios
 /android
+
+# Firebase yapılandırma dosyaları (Ali indirip ekler)
