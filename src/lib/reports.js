@@ -2,7 +2,7 @@
 // Her rakam raporun resmi sayfasından veya basın bülteninden alınmıştır; kaynak bağlantısı her kayıtta.
 // Yeni rapor eklerken: tarih (YYYY-MM-DD), resmi adres, yöntem (örneklem) ve 3-4 doğrulanmış bulgu.
 
-export const REPORTS_CHECKED = '2026-11-17';
+export const REPORTS_CHECKED = '2026-12-05';
 
 /** Konular (süzgeç) */
 export const REPORT_TOPICS = [
@@ -606,6 +606,26 @@ export const REPORTS = [
       { value: '280 kat', valueEn: '280x', tr: 'GPT-3.5 düzeyinde bir modeli kullanmanın maliyetindeki düşüş (Kasım 2022 - Ekim 2024)', en: 'Drop in the cost of querying a GPT-3.5-level model (Nov 2022 - Oct 2024)' },
       { value: '%55 → %78', valueEn: '55% → 78%', tr: 'Yapay zeka kullandığını söyleyen kurumlar, 2023’ten 2024’e', en: 'Organizations reporting AI use, 2023 to 2024' },
       { value: '40 - 15', valueEn: '40 vs 15', tr: "2024'te ABD ve Çin kaynaklı kayda değer model sayısı", en: 'Notable AI models from the US vs. China in 2024' },
+    ],
+  },
+  {
+    slug: 'capgemini-ai-economics-2026',
+    publisher: 'Capgemini Research Institute',
+    title: 'AI economics snapshot: The Era of AI Yield',
+    titleTr: 'Yapay zeka ekonomisi özeti: Yapay zeka getirisi çağı',
+    date: '2026-11-12',
+    topics: ['is-dunyasi'],
+    url: 'https://www.capgemini.com/news/press-releases/most-organizations-plan-to-adopt-a-multi-model-ai-strategy-as-nearly-six-in-ten-faced-significantly-higher-ai-costs-than-expected/',
+    method: { tr: 'Yıllık geliri 1 milyar doları aşan kuruluşlardan 500 üst düzey yönetici; 10 ülke, 13 sektör; Eylül 2026', en: '500 CXO-level executives at organizations with over $1B in revenue; 10 countries, 13 industries; September 2026' },
+    summary: {
+      tr: 'Capgemini’nin araştırması, büyük şirketlerin yapay zeka harcamalarının çoğu zaman bütçeyi aştığını ve maliyetin tam görülemediğini gösteriyor. Şirketler harcama denetimini sıkılaştırıp birden çok model kullanmaya yöneliyor.',
+      en: 'Capgemini’s research finds large companies’ AI spending often overshoots budgets while the full cost stays hard to see. Firms are tightening spending controls and moving toward multi-model strategies.',
+    },
+    findings: [
+      { value: '%59', tr: 'Son 12 ayda yapay zeka harcamasının beklenen ya da bütçelenenin belirgin biçimde üzerinde olduğunu söyleyen yöneticiler', en: 'Executives saying AI spending in the past 12 months was significantly higher than expected or budgeted', valueEn: '59%' },
+      { value: '%24', tr: 'Bütçeyi aşan kuruluşlarda harcamanın beklentinin ortalama ne kadar üzerinde kaldığı', en: 'Average overshoot versus expectation or budget among those affected', valueEn: '24%' },
+      { value: '%53', tr: 'Beklenmedik harcama üzerine harcama denetimini artıranlar', en: 'Increased expenditure controls in response to unexpected AI spend', valueEn: '53%' },
+      { value: '3 / 5 üzeri', tr: 'Bir yıl içinde çoklu model stratejisi izlemeyi bekleyen yöneticiler', en: 'Expect to adopt a multi-model strategy within 12 months', valueEn: 'Over 3 in 5' },
     ],
   },
 ];
