@@ -2406,5 +2406,13 @@
     "importance": 62,
     "featured": false,
     "date": "2026-12-05T23:02:36+03:00"
+  },
+  {
+    "slug": "raspberry-pi-5-in-16-gb-modeli-yapay-zeka",
+    "title": "Raspberry Pi 5'in 16 GB modeli, yapay zeka kaynaklı bellek krizi yüzünden lansman fiyatının 3 katını aştı",
+    "text": "Raspberry Pi 5'in 16 GB modeli 120 dolardan 385 dolara çıktı. Şirket zamları, yapay zeka veri merkezlerinin yol açtığı bellek sıkıntısına bağlıyor.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-06T00:02:19+03:00"
   }
 ]
