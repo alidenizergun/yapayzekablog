@@ -2254,5 +2254,21 @@
     "importance": 66,
     "featured": false,
     "date": "2026-12-05T04:03:14+03:00"
+  },
+  {
+    "slug": "jensen-huang-in-kongre-deki-kapali-oturumunun-253-sayfalik",
+    "title": "Jensen Huang'ın Kongre'deki kapalı oturumunun 253 sayfalık dökümü yayımlandı",
+    "text": "ABD Kongresi, Nvidia CEO'su Jensen Huang'ın kapalı oturumunun 253 sayfalık dökümünü yayımladı. Komiteye göre Huang 122 kez \"hatırlamıyorum\" ya da \"bilmiyorum\" dedi. #Nvidia",
+    "importance": 70,
+    "featured": false,
+    "date": "2026-12-05T05:03:19+03:00"
+  },
+  {
+    "slug": "openai-duzgun-dort-boyutlu-poincare-varsayimini-curuttugunu-one-suren",
+    "title": "OpenAI, düzgün dört boyutlu Poincaré varsayımını çürüttüğünü öne süren bir makale yayımladı",
+    "text": "OpenAI, düzgün dört boyutlu Poincaré varsayımını çürüttüğünü öne süren bir ön baskı yayımladı. Makale henüz hakem değerlendirmesinden geçmedi. #OpenAI",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-05T05:02:19+03:00"
   }
 ]
