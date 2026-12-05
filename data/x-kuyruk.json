@@ -2310,5 +2310,13 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-05T14:02:28+03:00"
+  },
+  {
+    "slug": "microsoft-copilot-ta-releak-tek-bir-e-postayla-veri",
+    "title": "Microsoft Copilot'ta ReLeak: tek bir e-postayla veri sızdıran üç açık kapatıldı",
+    "text": "Cato AI Labs, Microsoft Copilot'ta tek bir e-postayla veri sızdırmaya izin veren ReLeak adlı üç açık buldu. Microsoft açıkları Eylül-Kasım arasında kapattı. #Microsoft",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-05T15:06:35+03:00"
   }
 ]
