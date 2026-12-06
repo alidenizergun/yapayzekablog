@@ -1,6 +1,9 @@
-// X günlük özet: son 24 saatin haberlerini aday dosyasına yazar (hazirla) ve Claude'un yazdığı metni denetler (denetle).
-//   node scripts/x-gunluk.mjs hazirla   → .cc/gunun-haberleri.json (popülerliğe göre sıralı, en fazla 12)
-//   node scripts/x-gunluk.mjs denetle   → .cc/tweet.txt geçerliyse $GITHUB_OUTPUT'a metin ve görsel yazar
+// X günlük özet (uzun biçim): son 24 saatin henüz X'te günlük özetle paylaşılmamış tüm haberlerini bullet olarak dizer.
+//   node scripts/x-gunluk.mjs hazirla  → .cc/gunun-haberleri.json (aday haberler)
+//   node scripts/x-gunluk.mjs olustur  → .cc/siralama.json (Claude'un ilgi sırası, isteğe bağlı) ile metni kurar, denetler,
+//                                       $GITHUB_OUTPUT'a text, image, slugs yazar
+//   node scripts/x-gunluk.mjs kaydet   → paylaşılan haberleri data/x-gunluk.json'a işler (bir haber X'te iki kez yer almaz)
+// Kayıt: data/x-gunluk.json = { "YYYY-MM-DD": { "slugs": [...] } }  (LinkedIn ile ilişkisi yoktur)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,8 +11,19 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'src/content/haberler');
 const CC = path.join(ROOT, '.cc');
+const LOG = path.join(ROOT, 'data/x-gunluk.json');
+const LINK = 'www.yzgundemi.com';
+const MIN_ITEMS = 3;
 const mode = process.argv[2];
 const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}<<EOF_${k}\n${v}\nEOF_${k}\n`);
+const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+
+function postedSlugs() {
+  const log = readJson(LOG, {});
+  const set = new Set();
+  if (log && !Array.isArray(log)) for (const v of Object.values(log)) (v.slugs || []).forEach((s) => set.add(s));
+  return set;
+}
 
 function parse(file) {
   const raw = fs.readFileSync(path.join(DIR, file), 'utf8');
@@ -22,34 +36,47 @@ function parse(file) {
 
 if (mode === 'hazirla') {
   const since = Date.now() - 24 * 3600e3;
+  const posted = postedSlugs();
   const items = fs.readdirSync(DIR).filter((f) => f.endsWith('.md') && f >= new Date(since - 86400e3).toISOString().slice(0, 10))
-    .map(parse).filter((x) => x.title && new Date(x.date).valueOf() >= since)
-    .sort((a, b) => b.popularity - a.popularity).slice(0, 12);
+    .map(parse).filter((x) => x.title && new Date(x.date).valueOf() >= since && !posted.has(x.slug))
+    .sort((a, b) => b.popularity - a.popularity);
   fs.mkdirSync(CC, { recursive: true });
   fs.writeFileSync(path.join(CC, 'gunun-haberleri.json'), JSON.stringify(items, null, 2));
-  console.log(`${items.length} aday haber yazıldı.`);
+  console.log(`${items.length} aday haber (daha önce paylaşılanlar çıkarıldı).`);
   out('count', String(items.length));
-} else if (mode === 'denetle') {
-  const items = JSON.parse(fs.readFileSync(path.join(CC, 'gunun-haberleri.json'), 'utf8'));
-  let text = '';
-  try { text = fs.readFileSync(path.join(CC, 'tweet.txt'), 'utf8').trim(); } catch {}
-  const LINK = 'www.yzgundemi.com';
-  const weighted = [...text].length - LINK.length + 23;
-  const urls = text.match(/(https?:\/\/|www\.)\S+|\b[\w-]+\.(com|net|org|io|ai|co)\b/gi) || [];
-  const bullets = text.split('\n').filter((l) => l.trim().startsWith('•')).length;
+} else if (mode === 'olustur') {
+  const items = readJson(path.join(CC, 'gunun-haberleri.json'), []);
+  const bySlug = new Map(items.map((x) => [x.slug, x]));
+  const order = readJson(path.join(CC, 'siralama.json'), []);
+  const ranked = [];
+  for (const s of Array.isArray(order) ? order : []) if (bySlug.has(s) && !ranked.includes(s)) ranked.push(s);
+  if (ranked.length) console.log(`Claude sıralaması kullanıldı (${ranked.length}/${items.length}).`);
+  else console.log('Claude sıralaması yok; popülerlik sırası kullanılıyor.');
+  for (const x of items) if (!ranked.includes(x.slug)) ranked.push(x.slug); // listede olmayanlar popülerlik sırasıyla sona
+  const list = ranked.map((s) => bySlug.get(s));
+  const text = `Yapay zekada son 24 saat\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\nDaha fazlası için ${LINK}`;
+  const urls = text.match(/(https?:\/\/|www\.)\S+/gi) || [];
   const errs = [];
-  if (!text) errs.push('metin yok');
-  if (weighted > 270) errs.push(`çok uzun (${weighted})`);
-  if (bullets !== 5) errs.push(`madde sayısı ${bullets} (5 olmalı)`);
+  if (list.length < MIN_ITEMS) errs.push(`yalnızca ${list.length} haber var (en az ${MIN_ITEMS})`);
   if (urls.length !== 1 || urls[0] !== LINK) errs.push(`link kuralı bozuk: ${urls.join(', ')}`);
-  if (!text.endsWith(`Daha fazlası için ${LINK}`)) errs.push('metin "Daha fazlası için www.yzgundemi.com" ile bitmiyor');
-  if (/#|@/.test(text)) errs.push('hashtag/etiket var');
+  if (/#|@/.test(text)) errs.push('başlıklarda hashtag/etiket var');
   if (errs.length) { console.error('Metin reddedildi: ' + errs.join('; ')); process.exit(1); }
-  const top = items.find((x) => x.photo);
+  const top = list.find((x) => x.photo);
   const image = top ? top.photo + (top.photo.includes('?') ? '&' : '?') + 'w=1200&h=630&fit=crop&crop=entropy&auto=format&q=75' : '';
-  console.log(`Metin onaylandı (${weighted} karakter). Görsel: ${image ? 'var' : 'yok'}`);
+  console.log(`Metin hazır: ${list.length} haber, ${[...text].length} karakter, görsel: ${image ? 'var (' + top.slug + ')' : 'yok'}`);
+  fs.writeFileSync(path.join(CC, 'paylasilan-slugs.json'), JSON.stringify(list.map((x) => x.slug)));
   out('text', text);
   out('image', image);
+} else if (mode === 'kaydet') {
+  const slugs = readJson(path.join(CC, 'paylasilan-slugs.json'), []);
+  const raw = readJson(LOG, {});
+  const log = Array.isArray(raw) ? Object.fromEntries(raw.map((d) => [d, { slugs: [] }])) : raw;
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
+  log[today] = { slugs: [...new Set([...(log[today]?.slugs || []), ...slugs])] };
+  const keys = Object.keys(log).sort().slice(-30);
+  fs.mkdirSync(path.dirname(LOG), { recursive: true });
+  fs.writeFileSync(LOG, JSON.stringify(Object.fromEntries(keys.map((k) => [k, log[k]])), null, 2) + '\n');
+  console.log(`${slugs.length} haber X günlük kaydına işlendi (${today}).`);
 } else {
-  console.error('Kullanım: hazirla | denetle'); process.exit(2);
+  console.error('Kullanım: hazirla | olustur | kaydet'); process.exit(2);
 }
