@@ -2,7 +2,7 @@
 // Her rakam raporun resmi sayfasından veya basın bülteninden alınmıştır; kaynak bağlantısı her kayıtta.
 // Yeni rapor eklerken: tarih (YYYY-MM-DD), resmi adres, yöntem (örneklem) ve 3-4 doğrulanmış bulgu.
 
-export const REPORTS_CHECKED = '2026-12-05';
+export const REPORTS_CHECKED = '2026-12-06';
 
 /** Konular (süzgeç) */
 export const REPORT_TOPICS = [
@@ -626,6 +626,26 @@ export const REPORTS = [
       { value: '%24', tr: 'Bütçeyi aşan kuruluşlarda harcamanın beklentinin ortalama ne kadar üzerinde kaldığı', en: 'Average overshoot versus expectation or budget among those affected', valueEn: '24%' },
       { value: '%53', tr: 'Beklenmedik harcama üzerine harcama denetimini artıranlar', en: 'Increased expenditure controls in response to unexpected AI spend', valueEn: '53%' },
       { value: '3 / 5 üzeri', tr: 'Bir yıl içinde çoklu model stratejisi izlemeyi bekleyen yöneticiler', en: 'Expect to adopt a multi-model strategy within 12 months', valueEn: 'Over 3 in 5' },
+    ],
+  },
+  {
+    slug: 'kpmg-american-worker-survey-2026',
+    publisher: 'KPMG',
+    title: '2026 American Worker Survey',
+    titleTr: '2026 Amerikalı Çalışan Anketi',
+    date: '2026-12-01',
+    topics: ['is-gucu'],
+    url: 'https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html',
+    method: { tr: 'ABD’de çalışanların yapay zeka, işyeri dönüşümü ve beceriler üzerine görüşleri (örneklem büyüklüğü basın bülteninde belirtilmiyor)', en: 'US workers’ views on AI, workplace transformation and skills (sample size not stated in the press release)' },
+    summary: {
+      tr: 'KPMG’nin çalışan anketi, Amerikalı çalışanların yapay zekayı yoğun biçimde kullandığını ama yöneticilerin yönlendirmesinin azaldığını gösteriyor. Otomasyonun yeni kariyer fırsatları yaratacağına ve işe almada yapay zeka becerisinin öne çıkacağına olan inanç da geriledi.',
+      en: 'KPMG’s worker survey finds American workers using AI heavily while manager guidance on it has dropped. Belief that automation creates new career opportunities, and that hiring favors AI skills, has also fallen.',
+    },
+    findings: [
+      { value: '%40', valueEn: '40%', tr: 'Yapay zekayı her gün kullanan çalışanlar (üçte ikiden fazlası haftada birkaç kez kullanıyor)', en: 'Workers using AI daily (over two-thirds use it multiple times a week)' },
+      { value: '%72,6 → %57,5', valueEn: '72.6% → 57.5%', tr: 'Otomasyonun yeni kariyer fırsatları yarattığına inananlar', en: 'Believe automation creates new career opportunities' },
+      { value: '%76,5 → %63,6', valueEn: '76.5% → 63.6%', tr: 'İşe almada yapay zeka becerisinin öne çıktığını düşünenler', en: 'Agree that hiring favors AI skills' },
+      { value: '%68,8 → %55,5', valueEn: '68.8% → 55.5%', tr: 'Yöneticilerinin yapay zekanın nasıl kullanılacağını anlattığını söyleyenler', en: 'Say managers communicate how to use AI' },
     ],
   },
 ];
