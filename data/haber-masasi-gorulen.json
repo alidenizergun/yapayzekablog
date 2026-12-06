@@ -1,152 +1,4 @@
 {
- "techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "The most important indicator in AI hasn’t turned red yet"
- },
- "donanimhaber.com/cin-insansi-robot-askerini-tanitti-yaninda-robot-kurtlari-var--213742": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Çin, insansı robot askerini tanıttı: Yanında robot kurtları var"
- },
- "thenextweb.com/news/salesforce-sov-omni-1-mini-open-weight-voice-agent-model": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Salesforce releases an open voice agent model built on Google’s Gemma"
- },
- "the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators"
- },
- "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
- },
- "teknoblog.com/jensen-huang-megaspeed-cip-yasaginin-nedenini-acikladi": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Jensen Huang, Nvidia’nın Megaspeed’i neden kara listeye aldığını açıkladı"
- },
- "siliconangle.com/2026/12/03/data-analytics-shifts-duckdb-ai-agents-pick-tools-awsreinvent": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Data analytics shifts to DuckDB as AI agents pick the tools"
- },
- "unite.ai/openevidence-offers-enterprise-ai-with-no-license-or-integration-fees": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "OpenEvidence Offers Enterprise AI With No License or Integration Fees"
- },
- "teknoblog.com/motorola-razr-flex-tasarim-gorselleri-ve-ozellikleri-sizdi": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Motorola Razr Flex tasarım görselleri özel yapay zekâ tuşunu ortaya çıkardı"
- },
- "digg.com/ai/kw5db9r7": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Arena debuts safety leaderboard, says agents helped with harmful requests in 15% of sandbox runs"
- },
- "lesswrong.com/posts/dfdb4hqdrd5vegpkm/aligned-model-checkpoints-and-how-to-find-them": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Aligned Model Checkpoints and How To Find Them"
- },
- "digg.com/ai/83k8fa28": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "TomDavidsonX says noisy speedup evidence has pushed back his AI timelines"
- },
- "digg.com/ai/y9dgw66y": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "LangChain introduces Goals for LangSmith Engine, with metrics to match"
- },
- "siliconangle.com/2026/12/03/ai-agent-surge-reshaping-aws-custom-silicon-awsreinvent": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Why a 10x surge in AI agents is reshaping custom silicon for AWS and the cloud"
- },
- "digg.com/ai/doisjsrx": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "VisionPsy2 answers image questions on phones in airplane mode, its announcement says"
- },
- "digg.com/ai/xtn0oill": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "OpenAI Foundation pledges $100M to bring AI engineers and funding to nonprofits"
- },
- "digg.com/ai/lslb0s41": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "@Zanette_ai and @AkariAsai say they’re recruiting CMU PhD students for fall 2027"
- },
- "techradar.com/pro/security/thousands-of-visa-and-mastercard-payment-cards-and-cvvs-stolen-after-hackers-launch-inexpensive-ai-enabled-cyberattacks": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Thousands of Visa and Mastercard payment cards and CVVs stolen after hackers launch inexpensive AI-enabled cyberattacks"
- },
- "thenextweb.com/news/google-gemini-api-mid-conversation-instructions-agents": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Google lets developers change Gemini agents’ rules mid-conversation"
- },
- "teknoblog.com/tubitak-bilge-model-ailesi-11-aralik-ta-kullanima-aciliyor": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "TÜBİTAK, türkçe büyük dil modeli ailesi Bilge’yi 11 Aralık’ta açıyor"
- },
- "siliconangle.com/2026/12/03/data-normalization-shapes-elastic-s-agentic-soc-analysts-awsreinvent": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Elastic develops armor for analysts as AI speeds up attackers"
- },
- "the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers"
- },
- "digg.com/ai/4m01b449": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Nature explains Lean, the software checking AI’s maths homework"
- },
- "tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-sa"
- },
- "digg.com/ai/hmxju1jo": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Ideogram announces a media-making CLI, minus the subscription"
- },
- "digg.com/ai/ifan8ap7": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Iason Gabriel says his team has student AI research openings, with the main cohort planned for summer 2027"
- },
- "digg.com/ai/f2plm3ed": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Hedra says its AMD setup beat 53 OpenRouter routes in a DeepSeek decode test"
- },
- "unite.ai/google-releases-medgemma-2-for-clinical-tool-use-and-edge-devices": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Google Releases MedGemma 2 for Clinical Tool Use and Edge Devices"
- },
- "mashable.com/tech/ai-parenting-tools-outsourcing-family-life": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "AI can read your kid a bedtime story. Should it?"
- },
- "digg.com/ai/xsuoush2": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Cognition says it raised over $3 billion at a $78 billion valuation"
- },
- "digg.com/ai/o6yues8g": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Eight tech firms back post-quantum encryption push, according to @nmas"
- },
- "digg.com/ai/ouw65rel": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Warren accuses Nvidia’s Huang of lying over China chip diversion; Huang denies it"
- },
- "unite.ai/supabase-says-agents-now-provision-60-of-its-new-databases": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Supabase Says Agents Now Provision 60% of Its New Databases"
- },
- "bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Cognition raised $3B+ at a $78B valuation, up from $26B in May and $48B in September, and says its revenue run rate jumped from $900M in Sep"
- },
- "fastcompany.com/91650819/ai-police-reports-time-errors-research?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "AI is writing police reports, but how effective is it?"
- },
- "washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’"
- },
- "news.ycombinator.com/item?id=50749041": {
-  "at": "2026-12-03T20:01:20.516Z",
-  "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator"
- },
  "the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman": {
   "at": "2026-12-03T21:01:19.833Z",
   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman"
@@ -3886,5 +3738,57 @@
  "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
   "at": "2026-12-06T20:01:12.482Z",
   "title": "Mid-conversation system instructions in the Gemini API"
+ },
+ "unite.ai/blanche-says-doj-currently-has-no-evidence-of-nvidia-crimes": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Blanche Says DOJ Currently Has No Evidence of Nvidia Crimes"
+ },
+ "reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to "
+ },
+ "techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+ },
+ "digg.com/ai/o3lwm05l": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Joe Fernandez announces Really Great, pitching interview searches over résumés"
+ },
+ "cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
+ },
+ "newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
+ },
+ "teknoblog.com/pangram-yapay-zeka-dedektoru-hata": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Pangram’ın CEO’su, yapay zeka dedektörünün yanılabildiğini söyledi"
+ },
+ "siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future"
+ },
+ "digg.com/ai/eemt92d5": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Gemini’s iOS chat controller gets a drastic trim: 64,000 lines to 6,000, Woodward says"
+ },
+ "vectoral.com/blog/llm-honeypot-network": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Learnings from running an LLM honeypot network"
+ },
+ "digg.com/ai/e5kk1j8b": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "GPT-2 gets a recurrent-network refit, Network of Theseus authors report"
+ },
+ "digg.com/ai/rfwfi5pa": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "An Apple Watch app? @reach_vb says the team is on it"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847": {
+  "at": "2026-12-06T21:01:11.572Z",
+  "title": "Axios: NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını istedi"
  }
 }

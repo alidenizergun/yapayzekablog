@@ -13,6 +13,14 @@ keyPoints:
   - "Tallinn, BBC'ye yapay zeka eğitiminin durdurulması gerektiğini söyledi."
   - "Mevcut modellerin kullanımı moratoryum sırasında sürebilir."
   - "Anthropic ise ön eğitim kaybı yerine genel yetenek ve araştırma hızını izlemeyi öneriyor."
+photo:
+  id: "pixabay-6839248"
+  url: "/foto/px-6839248"
+  alt: "cameras, filming, media, reporters, conference"
+  author: "damianlopjus"
+  authorUrl: "https://pixabay.com/users/damianlopjus-13809472/"
+  link: "https://pixabay.com/photos/cameras-filming-media-reporters-6839248/"
+  source: "pixabay"
 sources:
   - title: "Anthropic investor Jaan Tallinn tells the BBC AI training should pause"
     url: "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100"
