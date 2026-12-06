@@ -17,7 +17,8 @@ async function call(path, init = {}) {
 
 if (process.env.CHECK_POST_ID) {
   const r = await call(`/posts/${process.env.CHECK_POST_ID}`);
-  console.log('Gönderi durumu:', JSON.stringify(r).slice(0, 1500));
+  const pp = (r.post || r);
+  console.log('Gönderi durumu:', pp.status, JSON.stringify((pp.platforms || []).map(({ accountId, ...rest }) => rest)).slice(0, 2500));
   process.exit(0);
 }
 
@@ -37,7 +38,7 @@ for (let i = 0; i < 6; i++) {
   await new Promise((r) => setTimeout(r, 5000));
   const r = await call(`/posts/${post._id || post.id}`);
   const p2 = r.post || r;
-  console.log('Durum:', p2.status, JSON.stringify(p2.platforms || p2.errors || '').slice(0, 800));
+  console.log('Durum:', p2.status, JSON.stringify((p2.platforms || []).map(({ accountId, ...rest }) => rest)).slice(0, 2500));
   if (!['scheduled', 'publishing', 'pending'].includes(p2.status)) break;
 }
 if (process.env.GITHUB_STEP_SUMMARY) {
