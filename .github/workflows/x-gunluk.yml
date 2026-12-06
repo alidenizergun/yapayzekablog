@@ -1,0 +1,83 @@
+# X'te günde 1 "günün özeti" paylaşımı (18:00 İstanbul = 15:00 UTC). Zernio ile paylaşır.
+# Metni Claude aboneliği (claude-code-action) yazar, API'ye düşülmez. Abonelik çalışmazsa paylaşım yapılmaz, iş hata verir.
+# Kapatmak için repo değişkeni X_GUNLUK = false.
+name: X günlük özet
+on:
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Bugün zaten paylaşılmış olsa da paylaş'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: x-gunluk
+  cancel-in-progress: false
+jobs:
+  post:
+    if: vars.X_GUNLUK != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Bugün paylaşıldı mı?
+        id: gate
+        run: |
+          today=$(TZ=Europe/Istanbul date +%F)
+          if [ "${{ inputs.force }}" != "true" ] && grep -q "\"$today\"" data/x-gunluk.json 2>/dev/null; then echo "run=0" >> "$GITHUB_OUTPUT"; echo "Bugün zaten paylaşıldı."; else echo "run=1" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Aday haberleri hazırla
+        if: steps.gate.outputs.run == '1'
+        id: prep
+        run: node scripts/x-gunluk.mjs hazirla
+
+      - name: Claude Code ile özet metnini yaz (abonelik)
+        if: steps.gate.outputs.run == '1' && steps.prep.outputs.count != '0'
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1.0.290
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: 'scripts/x-gunluk-brief.md dosyasını oku ve talimata göre .cc/tweet.txt dosyasını yaz.'
+          claude_args: |
+            --model ${{ vars.CC_MODEL || 'claude-sonnet-5-5' }}
+            --max-turns 10
+            --allowedTools "Read,Write"
+
+      - name: Metni denetle
+        if: steps.gate.outputs.run == '1' && steps.prep.outputs.count != '0'
+        id: check
+        run: node scripts/x-gunluk.mjs denetle
+
+      - name: X'te paylaş (Zernio)
+        if: steps.check.outcome == 'success'
+        id: post
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          POST_TEXT: ${{ steps.check.outputs.text }}
+          POST_IMAGE: ${{ steps.check.outputs.image }}
+          POST_PLATFORM: twitter
+        run: node scripts/zernio-post.mjs
+
+      - name: Kaydet
+        if: steps.post.outcome == 'success'
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          today=$(TZ=Europe/Istanbul date +%F)
+          mkdir -p data
+          node -e "const f='data/x-gunluk.json';let a=[];try{a=JSON.parse(require('fs').readFileSync(f,'utf8'))}catch{};a.push('$today');require('fs').writeFileSync(f,JSON.stringify(a.slice(-60),null,2)+'\n')"
+          git config user.name "yzgundemi-bot"
+          git config user.email "yzgundemi-bot@users.noreply.github.com"
+          git add data/x-gunluk.json
+          git commit -m "X günlük özet paylaşıldı ($today)"
+          git pull --rebase origin "$BRANCH"
+          git push
