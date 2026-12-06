@@ -220,6 +220,7 @@ const isBreaking = tickerFirst && Date.now() - tickerFirst.data.date.valueOf() <
   {altTr && altEn && <link rel="alternate" hreflang="en" href={altEn} />}
   {altTr && altEn && <link rel="alternate" hreflang="x-default" href={altTr} />}
   <link rel="sitemap" href={url('/sitemap-index.xml')} />
+  <link rel="alternate" type="application/rss+xml" title={lang === 'en' ? `${SITE.name} (English)` : SITE.name} href={url(lang === 'en' ? '/en/rss.xml' : '/rss.xml')} />
   <link rel="icon" href={url('/favicon.ico')} sizes="48x48" />
   <link rel="icon" href={url('/favicon-96.png')} sizes="96x96" type="image/png" />
   <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
@@ -375,11 +376,11 @@ const isBreaking = tickerFirst && Date.now() - tickerFirst.data.date.valueOf() <
             <button type="submit">{T('Ara', 'Search')}</button>
           </form>
           {megaCols.map((c) => (
-            <section>
-              <h2>{c.label}</h2>
+            <section aria-label={c.label}>
+              <p class="mega-h2">{c.label}</p>
               {c.groups.map((g) => (
                 <>
-                  {g.label && <h3>{g.label}</h3>}
+                  {g.label && <p class="mega-h3">{g.label}</p>}
                   <ul class={g.cls}>{g.items.map((i) => <li><a href={i.href} aria-current={i.current ? 'page' : undefined}>{i.label}</a></li>)}</ul>
                 </>
               ))}

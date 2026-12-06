@@ -13,3 +13,12 @@ updates:
     directory: /
     schedule:
       interval: monthly
+  # Mobil uygulama (Expo): güvenlik açığı bulunan paketler için öneri PR'ları
+  - package-ecosystem: npm
+    directory: /mobile
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    groups:
+      mobil-minor:
+        update-types: [minor, patch]
