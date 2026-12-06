@@ -1,72 +1,4 @@
 {
- "scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs"
- },
- "bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly impor"
- },
- "shiftdelete.net/kuantum-sonrasi-sifreleme-abd-gecis-turkiye": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "ABD'den acil kuantum sonrası şifreleme çağrısı"
- },
- "lesswrong.com/posts/rydl9hccdailaqx5e/when-will-it-become-safe-to-defer-to-ai": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "When will it become safe to defer to AI?"
- },
- "digg.com/ai/28rl3eol": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "AI Digest highlights Amazon Ergo going open and Claude running on-premises"
- },
- "digg.com/ai/fpn47hvq": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "DeepSeek updates DeepInfer and publishes inference stats, SemiAnalysis reports"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/us-commerce-secretary-lutnick-to-sit-for-transcribed-interview-about-nvidia-before-senate-banking/articleshow/136400921.cms": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "US Commerce Secretary Lutnick to sit for 'transcribed interview' about Nvidia before Senate Banking"
- },
- "digg.com/ai/buooqw02": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Arena: GLM-5.4 (Max) ranks No. 15 in WebDev, 21 spots above GLM-5.3 (Max)"
- },
- "digg.com/ai/ehxp7m8z": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Big Tech says hurry up on post-quantum cryptography"
- },
- "cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Prepared statement to the Senate Banking Committee: Jensen Huang vows to \"get to the bottom of\" the Megaspeed scandal and cooperate on any i"
- },
- "digg.com/ai/xmhxl4m2": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "voooooogel mocks AI safety test featuring a simulated delivery robot with a gun"
- },
- "teknoblog.com/google-gemini-tasks-ozelligi-190-ulkede-ucretsiz-oldu": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Google, Gemini Tasks özelliğini 190 ülkede ücretsiz kullanıma açtı"
- },
- "anthropic.com/news/joint-statement-post-quantum-cryptography": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-q"
- },
- "teknoblog.com/openai-ve-spacex-anlasti-gpt-6-astra-build-e-geliyor": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "OpenAI ve SpaceX anlaştı, GPT-6 Astra modelleri Build’e geliyor"
- },
- "digg.com/ai/8buy55qf": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Repligate disputes Suleyman’s reported “zero evidence” claim on AI distress-like states"
- },
- "9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Apple and other tech giants back US government’s new encryption guidance"
- },
- "siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter": {
-  "at": "2026-12-03T05:01:18.357Z",
-  "title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter"
- },
  "teknoblog.com/openai-gpt-6-2-astra-siber-guvenlik-testini-gecti": {
   "at": "2026-12-03T06:01:20.502Z",
   "title": "OpenAI GPT-6.2 Astra beş ayda hazırlanan siber güvenlik testini beş saatte geçti"
@@ -4982,5 +4914,13 @@
  "microsoft.ai/news/mai-transcribe-2-5": {
   "at": "2026-12-06T05:01:17.272Z",
   "title": "MAI Transcribe 2.5: The new frontier of speech recognition"
+ },
+ "latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": {
+  "at": "2026-12-06T06:01:15.365Z",
+  "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv"
+ },
+ "digg.com/ai/szhcool9": {
+  "at": "2026-12-06T06:01:15.365Z",
+  "title": "X posts claim a shift in AI chatbot referral share toward Gemini"
  }
 }
