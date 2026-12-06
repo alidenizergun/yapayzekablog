@@ -1,28 +1,4 @@
 {
- "computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html": {
-  "at": "2026-12-03T03:01:22.394Z",
-  "title": "AWS tackles AI agents’ permission problem with a new mathematical enforcement layer"
- },
- "digg.com/ai/rcst657n": {
-  "at": "2026-12-03T03:01:22.394Z",
-  "title": "Kaggle announces MedTerm-90 with Appen to test AI on doctors’ dictation"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/google-launches-gemini-4-live-live-translate-with-support-for-over-70-languages/articleshow/136397860.cms": {
-  "at": "2026-12-03T03:01:22.394Z",
-  "title": "Google launches Gemini 4 Live, Live Translate with support for over 70 languages"
- },
- "digg.com/ai/njq45ysh": {
-  "at": "2026-12-03T03:01:22.394Z",
-  "title": "RAD uses 70× fewer diffusion training iterations, @farrinsofian says"
- },
- "techradar.com/pro/google-ordered-to-stop-new-ai-data-center-after-building-without-a-permit-and-this-isnt-the-first-strike": {
-  "at": "2026-12-03T03:01:22.394Z",
-  "title": "Google ordered to stop new AI data center after building without a permit — and this isn't the first strike"
- },
- "latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": {
-  "at": "2026-12-03T03:01:22.394Z",
-  "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant"
- },
  "economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms": {
   "at": "2026-12-03T04:01:19.491Z",
   "title": "Tesla scraps AI4.5 chip over memory bandwidth issues"
@@ -5046,5 +5022,13 @@
  "ghollbeck.github.io/claude-coke-blog": {
   "at": "2026-12-06T03:01:20.887Z",
   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?"
+ },
+ "digg.com/ai/6di4foai": {
+  "at": "2026-12-06T03:42:27.412Z",
+  "title": "UC Berkeley’s Simons Institute announces two AI safety and alignment postdoctoral fellowships"
+ },
+ "hazyresearch.stanford.edu/blog/2026-11-25-platos-key": {
+  "at": "2026-12-06T03:42:27.412Z",
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
  }
 }
