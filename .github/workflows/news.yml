@@ -515,3 +515,24 @@ jobs:
           git commit -m "X paylaşım kaydı güncellendi"
           git pull --rebase origin "$BRANCH"
           git push
+
+  # X günlük özet tetikleyicisi: GitHub'ın zamanlanmış çalıştırmaları bu depoda güvenilir değil (haber turları da dışarıdan
+  # workflow_dispatch ile gelir). Saatlik tur çalışırken İstanbul saati 09, 13, 17 ya da 21 ise X özetini başlatır.
+  # Çift paylaşımı x-gunluk.yml içindeki 90 dakikalık koruma önler. Kapatmak için repo değişkeni X_GUNLUK = false.
+  x-ozet:
+    needs: [generate, deploy]
+    if: ${{ !cancelled() && needs.generate.result == 'success' && vars.X_GUNLUK != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Saat uygunsa X özetini başlat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          h=$(TZ=Europe/Istanbul date +%H)
+          case "$h" in
+            09|13|17|21) gh workflow run x-gunluk.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"; echo "X günlük özet başlatıldı (saat $h)";;
+            *) echo "Saat $h: X özet saati değil.";;
+          esac
