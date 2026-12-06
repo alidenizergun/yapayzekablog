@@ -2,7 +2,10 @@
 //
 // Kuyruk:   data/x-kuyruk.json      (haber hattı yazar: slug, metin, okunma potansiyeli)
 // Kayıt:    data/x-paylasilan.json  (paylaşılan her haber: tweet id ve zaman; aynı haber iki kez paylaşılmaz)
-// Anahtarlar (GitHub secrets, OAuth 1.0a, uygulama izni "Read and write"):
+// Yol 1 (varsayılan, tercih edilen): Zernio (https://zernio.com). GitHub secret: ZERNIO_API_KEY.
+//   X hesabı Zernio panelinden bağlanır; hesap kimliği otomatik bulunur (isteğe bağlı: ZERNIO_X_ACCOUNT_ID).
+//   X ücreti Zernio üzerinden aynen yansır (linksiz ~0,015 $, linkli ~0,20 $).
+// Yol 2 (Zernio anahtarı yoksa): doğrudan X API. Anahtarlar (GitHub secrets, OAuth 1.0a, uygulama izni "Read and write"):
 //   X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET
 // Ayarlar:  X_POSTS_PER_RUN (varsayılan 0 = paylaşım kapalı) · SITE_URL · BASE_PATH · --dry-run
 //
@@ -69,6 +72,46 @@ async function postTweet(text, keys) {
   return body.data;
 }
 
+// ------------------------------------------------------------ Zernio
+const ZERNIO = 'https://zernio.com/api/v1';
+let zernioAccount = process.env.ZERNIO_X_ACCOUNT_ID || '';
+
+async function zernioFetch(path, apiKey, init = {}) {
+  const res = await fetch(ZERNIO + path, {
+    ...init,
+    headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json', ...(init.headers || {}) },
+  });
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const msg = body.error || body.message || body.detail || JSON.stringify(body).slice(0, 200);
+    const err = new Error(`HTTP ${res.status}: ${msg}`);
+    err.duplicate = /duplicate/i.test(String(msg));
+    err.status = res.status;
+    throw err;
+  }
+  return body;
+}
+
+async function zernioXAccount(apiKey) {
+  if (zernioAccount) return zernioAccount;
+  const body = await zernioFetch('/accounts', apiKey);
+  const list = Array.isArray(body) ? body : (body.accounts || []);
+  const acc = list.find((a) => ['twitter', 'x'].includes(String(a.platform || '').toLowerCase()));
+  if (!acc) throw Object.assign(new Error('Zernio’da bağlı X hesabı yok (panelden X hesabını bağlayın)'), { status: 403 });
+  zernioAccount = acc._id || acc.id;
+  return zernioAccount;
+}
+
+async function postViaZernio(text, apiKey) {
+  const accountId = await zernioXAccount(apiKey);
+  const body = await zernioFetch('/posts', apiKey, {
+    method: 'POST',
+    body: JSON.stringify({ content: text, platforms: [{ platform: 'twitter', accountId }], publishNow: true }),
+  });
+  const post = body.post || body;
+  return { id: post._id || post.id || null };
+}
+
 // ------------------------------------------------------------ metin
 // Sınır 280 karakter; linkli modda link 23 karakter sayılır.
 // Güvenlik (LLM01/LLM06): tweet metni webden derlenen içerikten üretildiği için, bir kaynağa gizlenmiş talimat
@@ -119,7 +162,8 @@ async function main() {
     key: process.env.X_API_KEY, secret: process.env.X_API_SECRET,
     token: process.env.X_ACCESS_TOKEN, tokenSecret: process.env.X_ACCESS_SECRET,
   };
-  const hasKeys = Object.values(keys).every(Boolean);
+  const zernioKey = process.env.ZERNIO_API_KEY || '';
+  const hasKeys = Boolean(zernioKey) || Object.values(keys).every(Boolean);
 
   const fresh = queue.filter((q) => !posted[q.slug] && Date.now() - new Date(q.date).valueOf() < MAX_AGE_H * 3600e3);
   const picks = [...fresh]
@@ -128,7 +172,7 @@ async function main() {
 
   if (!queue.length) log('kuyruk boş, paylaşılacak yeni haber yok.');
   else if (PER_RUN <= 0) log('paylaşım kapalı (X_POSTS_PER_RUN = 0).');
-  else if (!hasKeys && !DRY) log('X yazma anahtarları yok (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET); paylaşım atlandı.');
+  else if (!hasKeys && !DRY) log('Paylaşım anahtarı yok (ZERNIO_API_KEY ya da X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET); paylaşım atlandı.');
 
   const base = siteBase();
   let sent = 0;
@@ -140,11 +184,12 @@ async function main() {
       if (DRY) { log(`(deneme) paylaşılacaktı [okunma potansiyeli ${item.importance}]:\n${text}\n`); continue; }
       if (!(await isLive(link))) { notLive.push(item); log(`sayfa henüz yayında değil, sonraki çalışmaya kaldı: ${link}`); summary.push(`- ⏭️ yayında değil: ${item.title}`); continue; }
       try {
-        const t = await postTweet(text, keys);
-        posted[item.slug] = { id: t.id, at: new Date().toISOString() };
+        const t = zernioKey ? await postViaZernio(text, zernioKey) : await postTweet(text, keys);
+        posted[item.slug] = { id: t.id, at: new Date().toISOString(), via: zernioKey ? 'zernio' : 'x' };
         sent++;
-        log(`PAYLAŞILDI [okunma potansiyeli ${item.importance}]: ${item.title} → https://x.com/i/status/${t.id}`);
-        summary.push(`- ✅ [${item.title}](https://x.com/i/status/${t.id}) (okunma potansiyeli ${item.importance})`);
+        const where = zernioKey ? `Zernio gönderi ${t.id}` : `https://x.com/i/status/${t.id}`;
+        log(`PAYLAŞILDI [okunma potansiyeli ${item.importance}]: ${item.title} → ${where}`);
+        summary.push(`- ✅ ${zernioKey ? item.title + ' (Zernio ' + t.id + ')' : `[${item.title}](${where})`} (okunma potansiyeli ${item.importance})`);
       } catch (err) {
         if (err.duplicate) { posted[item.slug] = { id: null, at: new Date().toISOString(), note: 'duplicate' }; continue; }
         log(`HATA: ${item.title} → ${err.message}`);

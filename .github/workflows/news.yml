@@ -491,6 +491,8 @@ jobs:
 
       - name: X'te paylaş
         env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_X_ACCOUNT_ID: ${{ vars.ZERNIO_X_ACCOUNT_ID }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
