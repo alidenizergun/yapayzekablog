@@ -2446,5 +2446,13 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-06T13:06:53+03:00"
+  },
+  {
+    "slug": "pangram-in-ceo-su-yapay-zeka-dedektorune-gereginden-fazla",
+    "title": "Pangram'ın CEO'su: Yapay zeka dedektörüne gereğinden fazla güveniliyor",
+    "text": "Pangram'ın CEO'su, yapay zeka dedektörüne gereğinden fazla güvenildiğini söyledi. Karma insan-yapay zeka metinlerinde şirketin kendi testinde doğru sınıflandırma oranı yüzde 65 oldu.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-06T15:02:37+03:00"
   }
 ]
