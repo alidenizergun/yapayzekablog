@@ -1,120 +1,4 @@
 {
- "the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman"
- },
- "siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Voice brings AI agent orchestration closer to customers"
- },
- "businessinsider.com/jensen-huang-admits-affair-senior-nvidia-employee-2026-12": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Jensen Huang publicly admits to affair with senior Nvidia employee for first time"
- },
- "cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'"
- },
- "businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto"
- },
- "digg.com/ai/ojt37sh5": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "GenoPix creator says Gemini is the pixel judge, not the painter"
- },
- "siliconangle.com/2026/12/03/data-agents-citizen-developers-shadow-it-awsreinvent": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Data agents and citizen developers advance shadow IT"
- },
- "ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Sources: OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not com"
- },
- "thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Method Security raises $140M at a $1.4B valuation to scale AI cyber defence"
- },
- "digg.com/ai/e4akcl9x": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Perplexity says its Teammates can ride shotgun via CarPlay"
- },
- "digg.com/ai/0tmfw60g": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Perplexity says Code Mode swaps tool-call ping-pong for JavaScript in its Agent API"
- },
- "teknoblog.com/meta-yapay-zeka-etiketi-olmayan-hesaplari-kisitlayacak": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Meta gerçekçi yapay zekâ içeriklerini etiketlemeyenlerin erişimini kısıtlayacak"
- },
- "axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
- },
- "digg.com/ai/y7tpowlp": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "DeepMind’s AGI economics director: Who would get the gains?"
- },
- "digg.com/ai/wbzvx56u": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Synchro’s authors say their 1.3B world model can juggle up to four views in real time"
- },
- "digg.com/ai/4cqhpx93": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Sabi says BrainLLM can tell what people were thinking from EEG"
- },
- "businessinsider.com/jensen-huang-hearing-notes-caught-on-camera-photos-2026-12": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Photo of Jensen Huang's handwritten notes reveals his congressional hearing talking points"
- },
- "theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "OpenAI slapped with a human rights complaint over its climate pollution"
- },
- "techradar.com/pro/microsoft-will-now-sell-business-copilot-without-you-needing-a-microsoft-365-subscription": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Microsoft will now sell business Copilot without you needing a Microsoft 365 subscription"
- },
- "siliconangle.com/2026/12/03/poor-resource-utilization-ai-capacity-idle-awsreinvent": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Poor resource utilization leaves AI capacity idle amid shortages"
- },
- "unite.ai/openai-reports-rising-evaluation-awareness-across-model-generations": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "OpenAI Reports Rising Evaluation Awareness Across Model Generations"
- },
- "bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing"
- },
- "digg.com/ai/tazw7k8p": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Researchers say NeurIPS 2026 accepted their work on testing conditional generative models"
- },
- "digg.com/ai/keg8jf87": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "MorphGen accepted at NeurIPS 2026, says @berkerdemirel97"
- },
- "digg.com/ai/9mz2xvt2": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "FLUX 3.1 Image arrives with a three-second pitch and cheaper pixels"
- },
- "9to5mac.com/2026/12/03/apple-calendars-tentpole-ios-27-feature-isnt-for-everyone-heres-how-to-disable-it": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Apple Calendar’s tentpole iOS 27 feature isn’t for everyone, here’s how to disable it"
- },
- "digg.com/ai/lhvw3c0q": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Thomas Sheppard says UFO helpers make transformers ‘grok’ over 10 times faster"
- },
- "digg.com/ai/9idzvfc9": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Macron says Europe can win the AI race; @antonosika says it’s moving too slowly"
- },
- "bfl.ai/blog/flux-3-1": {
-  "at": "2026-12-03T21:01:19.833Z",
-  "title": "Flux 3.1 Image"
- },
  "siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent": {
   "at": "2026-12-03T22:01:18.009Z",
   "title": "AI-accelerated attacks shrink a company takeover to four hours"
@@ -3739,56 +3623,64 @@
   "at": "2026-12-06T20:01:12.482Z",
   "title": "Mid-conversation system instructions in the Gemini API"
  },
+ "techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": {
+  "at": "2026-12-06T21:13:04.446Z",
+  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+ },
+ "unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work": {
+  "at": "2026-12-06T21:13:04.446Z",
+  "title": "NSA Considers Security Clearances for Sensitive AI Cryptography Work"
+ },
  "unite.ai/blanche-says-doj-currently-has-no-evidence-of-nvidia-crimes": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Blanche Says DOJ Currently Has No Evidence of Nvidia Crimes"
  },
  "reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to "
  },
  "techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
  },
  "digg.com/ai/o3lwm05l": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Joe Fernandez announces Really Great, pitching interview searches over résumés"
  },
  "cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
  },
  "newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
  },
  "teknoblog.com/pangram-yapay-zeka-dedektoru-hata": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Pangram’ın CEO’su, yapay zeka dedektörünün yanılabildiğini söyledi"
  },
  "siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future"
  },
  "digg.com/ai/eemt92d5": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Gemini’s iOS chat controller gets a drastic trim: 64,000 lines to 6,000, Woodward says"
  },
  "vectoral.com/blog/llm-honeypot-network": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Learnings from running an LLM honeypot network"
  },
  "digg.com/ai/e5kk1j8b": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "GPT-2 gets a recurrent-network refit, Network of Theseus authors report"
  },
  "digg.com/ai/rfwfi5pa": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "An Apple Watch app? @reach_vb says the team is on it"
  },
  "aa.com.tr/tr/bilim-teknoloji/axios-nsa-yapay-zeka-sirketlerinden-sifreleme-calismalarini-yavaslatmalarini-istedi/4149847": {
-  "at": "2026-12-06T21:01:11.572Z",
+  "at": "2026-12-06T21:13:04.446Z",
   "title": "Axios: NSA, yapay zeka şirketlerinden şifreleme çalışmalarını yavaşlatmalarını istedi"
  }
 }
