@@ -312,6 +312,8 @@ footer.site .foot-col a:hover { color: var(--band-accent); }
 footer.site .foot-follow a { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; color: var(--band-fg); font-size: var(--fs-sm); font-weight: 600; text-decoration: none; }
 footer.site .foot-follow a:hover { border-color: var(--band-accent); color: var(--band-accent); }
 .foot-follow svg { width: 15px; height: 15px; }
+footer.site .foot-follow a.foot-social { justify-content: center; width: 40px; height: 40px; min-height: 40px; padding: 0; }
+footer.site .foot-follow a.foot-social svg { width: 18px; height: 18px; }
 .foot-bottom { border-top: 1px solid rgba(255,255,255,.12); font-size: var(--fs-sm); }
 .foot-bottom .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-block: 18px; }
 .foot-bottom p { margin: 0; }
