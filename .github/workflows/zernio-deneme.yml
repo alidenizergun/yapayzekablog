@@ -1,0 +1,34 @@
+# Zernio ile elle deneme paylaşımı (X vb.). Anahtar yalnızca GitHub secret'ında durur.
+name: Zernio deneme paylaşımı
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: 'Paylaşım metni'
+        required: true
+      image_url:
+        description: 'Görsel adresi (herkese açık https, isteğe bağlı)'
+        required: false
+        default: ''
+      platform:
+        description: 'Platform (twitter, linkedin, instagram)'
+        required: false
+        default: 'twitter'
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Paylaş
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          POST_TEXT: ${{ inputs.text }}
+          POST_IMAGE: ${{ inputs.image_url }}
+          POST_PLATFORM: ${{ inputs.platform }}
+        run: node scripts/zernio-post.mjs
