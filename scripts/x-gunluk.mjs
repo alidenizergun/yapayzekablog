@@ -15,7 +15,7 @@ const CC = path.join(ROOT, '.cc');
 const LOG = path.join(ROOT, 'data/x-gunluk.json');
 // X, alan adı biçimindeki metni bağlantıya çevirir ve linkli gönderi ~0,20 $ (linksiz ~0,015 $) olur.
 // Bu yüzden gönderide hiç bağlantı olmaz; site adı noktasız yazılır.
-const FOOTER = 'Daha fazlası için yzgundemi com';
+const FOOTER = 'Yapay zeka gelişmelerini kaçırmamak için şimdi takip edin';
 const LINKISH = /(https?:\/\/|www\.)\S+|\b[\w-]+\.(com|net|org|io|ai|co|app|dev|tr|me|ly|gg|tv|xyz)\b/i;
 const MIN_ITEMS = 3; // yeni haber bundan azsa o saat atlanır, haberler sonraki paylaşıma kalır
 const GUARD_MIN = 90;
