@@ -4,8 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       text:
-        description: 'Paylaşım metni'
-        required: true
+        description: 'Paylaşım metni (durum sorgusunda boş bırakılabilir)'
+        required: false
+        default: ''
+      check_post_id:
+        description: 'Yalnızca bu gönderinin durumunu sorgula'
+        required: false
+        default: ''
       image_url:
         description: 'Görsel adresi (herkese açık https, isteğe bağlı)'
         required: false
@@ -29,6 +34,7 @@ jobs:
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           POST_TEXT: ${{ inputs.text }}
+          CHECK_POST_ID: ${{ inputs.check_post_id }}
           POST_IMAGE: ${{ inputs.image_url }}
           POST_PLATFORM: ${{ inputs.platform }}
         run: node scripts/zernio-post.mjs
