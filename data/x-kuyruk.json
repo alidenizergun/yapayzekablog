@@ -2494,5 +2494,29 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-06T19:01:38+03:00"
+  },
+  {
+    "slug": "abd-adalet-bakani-blanche-nvidia-ve-jensen-huang-in",
+    "title": "ABD Adalet Bakanı Blanche: Nvidia ve Jensen Huang'ın suç işlediğine dair delil yok",
+    "text": "ABD Adalet Bakanı Todd Blanche: Nvidia ve Jensen Huang'ın suç işlediğine dair delil yok. Bakanlık şirketi yine de soruşturuyor. #Nvidia",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-06T20:03:39+03:00"
+  },
+  {
+    "slug": "nadella-yapay-zeka-modelleri-gunluk-ofis-islerinin-cogu-icin",
+    "title": "Nadella: Yapay zeka modelleri günlük ofis işlerinin çoğu için zaten yeterince yetenekli",
+    "text": "Microsoft CEO'su Satya Nadella: Bugünkü yapay zeka modelleri günlük ofis işlerinin çoğu için yeterli. Şirketler en yeni modeli değil, işe uygun modeli seçmeli. #Microsoft",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-06T20:02:39+03:00"
+  },
+  {
+    "slug": "beyaz-saray-mutabakatini-imzalayan-alti-yapay-zeka-sirketi-31",
+    "title": "Beyaz Saray mutabakatını imzalayan altı yapay zeka şirketi 31 Aralık'a kadar harici güvenlik denetçisi tutacak",
+    "text": "Beyaz Saray'ın yapay zeka mutabakatını imzalayan altı şirket 31 Aralık'a kadar harici güvenlik denetçisi tutacak. Mutabakat gönüllü, yaptırım belirsiz.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-06T20:01:39+03:00"
   }
 ]

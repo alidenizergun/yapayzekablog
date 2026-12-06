@@ -1,124 +1,4 @@
 {
- "cnbc.com/2026/12/03/ai-quantum-encryption-security.html": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "AI, quantum computing and encryption security explained"
- },
- "huggingface.co/blog/allenai/molmo3": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
- },
- "bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Baseten raised $3B across two tranches, one at a $26B valuation and another at $30B, bringing its total funding to $5B+; it was last valued "
- },
- "axios.com/2026/12/03/jensen-huang-hearing": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China"
- },
- "unite.ai/pangram-raises-50m-series-a-at-250m-valuation-to-expand-ai-detection": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Pangram Raises $50M Series A at $250M Valuation to Expand AI Detection"
- },
- "techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
- },
- "bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Sources: Nscale pushed its IPO to 2027, likely March, as investor confidence in the AI buildout wavers; Nscale needs $30B+ for a data center"
- },
- "thenextweb.com/news/mike-anderson-tealium-ai-training-consent-tnw-podcast": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Tealium’s Mike Anderson says AI training consent will be law in 18 months"
- },
- "theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Is the UK government prepared for an AI attack? – podcast"
- },
- "unite.ai/huang-says-nvidia-is-investigating-megaspeed-diversion-questions": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Huang Says NVIDIA Is Investigating Megaspeed Diversion Questions"
- },
- "theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "China proposes ‘emotions kill switch’ for robot companions"
- },
- "unite.ai/lexisnexis-risk-solutions-adds-agent-screening-to-healthcare-tools": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "LexisNexis Risk Solutions Adds Agent Screening to Healthcare Tools"
- },
- "nsa.gov/press-room/press-releases-statements/press-release-view/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "AI #197: Beware the Handover"
- },
- "thezvi.wordpress.com/2026/12/03/ai-197-beware-the-handover": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "AI #197: Beware the Handover"
- },
- "digg.com/ai/wkfpeto7": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Inkling-2-Mini’s Codex adapter trims its inner monologue—in publisher tests"
- },
- "techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Dew’s new web browser is an Arc alternative with AI agents"
- },
- "unite.ai/vendavo-connects-gong-calls-to-quoting-and-adds-ai-rebate-analysis": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Vendavo Connects Gong Calls to Quoting and Adds AI Rebate Analysis"
- },
- "unite.ai/hiverge-raises-40m-to-scale-ai-algorithm-discovery-for-enterprises": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Hiverge Raises $40M to Scale AI Algorithm Discovery for Enterprises"
- },
- "digg.com/ai/r5mlgpl5": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "D. E. Shaw says its AI folded a tiny protein. Physics keeps its job."
- },
- "theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Bitcoin prices plunge after warnings of AI cryptography risks"
- },
- "blog.computationalcomplexity.org/2026/12/uneasy-lies-head-that-wears-crown.html": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Uneasy Lies the Head that Wears the Crown"
- },
- "lesswrong.com/posts/qa2rprsps6akx9qjn/ceos-have-more-leverage-over-ai-safety-than-they-re-using": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "CEOs have more leverage over AI safety than they're using"
- },
- "youtube.com/watch?v=khxsea4pg18": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "A livestream of Jensen Huang's testimony to the Senate Banking Committee (C-SPAN on YouTube)"
- },
- "digg.com/ai/z9bw58k9": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Amazon open-weight Ergo model and Claude on-prem via AWS feature in AI roundups"
- },
- "unite.ai/ford-details-in-house-hands-free-driving-system-for-fathom-truck": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Ford Details In-House Hands-Free Driving System for Fathom Truck"
- },
- "theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "The head of Zocdoc is preparing for a world without websites"
- },
- "zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use"
- },
- "digg.com/ai/x6f9u9h2": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Musk says Neuralink’s first Blindsight implant is coming ‘soon’—date not included"
- },
- "cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips"
- },
- "digitaltrends.com/home-theater/adobe-and-cornell-experimental-ai-tool-handles-tedious-video-cuts-so-that-you-can-focus-on-creativity": {
-  "at": "2026-12-03T16:01:34.615Z",
-  "title": "Adobe’s experimental AI tool handles tedious video cuts so that you can focus on creativity"
- },
  "siliconangle.com/2026/12/03/clipto-enables-chatgpt-and-claude-to-search-and-analyze-years-of-peoples-meetings-and-video-calls": {
   "at": "2026-12-03T17:01:22.638Z",
   "title": "Clipto enables ChatGPT and Claude to search and analyze years of people’s meetings and video calls"
@@ -4286,5 +4166,73 @@
  "thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure": {
   "at": "2026-12-06T16:01:13.639Z",
   "title": "FBI warns hackers are using AI agents against government and infrastructure"
+ },
+ "thezvi.wordpress.com/2026/12/06/congress-roasts-jensen-huang": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Congress Roasts Jensen Huang"
+ },
+ "mashable.com/tech/attorney-general-todd-blance-hasnt-seen-evidence-jensen-huang-nvidia-crime": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Attorney general says he doesnt believe Huang, Nvidia committed crimes"
+ },
+ "thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang"
+ },
+ "digg.com/ai/e1igv6b5": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "DynamicWebPaige shares Reddit claim that Gemini 4 Neon swarm exposed a scam syndicate"
+ },
+ "digg.com/ai/ns193gut": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Sequoia’s Alfred Lin wants $100 billion gains. No pressure."
+ },
+ "thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "YouTube stops paying subscription royalties for fully AI-made music"
+ },
+ "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+ },
+ "thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Satya Nadella says AI is already capable enough for much office work"
+ },
+ "theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "YouTube is demonetizing AI music"
+ },
+ "bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is"
+ },
+ "thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "AI labs agree to hire external safety auditors by 31 December"
+ },
+ "tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions"
+ },
+ "hy.tencent.ai/research/hymath?langversion=en": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "Tencent solves 65 unsolved math problems with open-weight models and traces"
+ },
+ "businessinsider.com/snl-jensen-huang-saturday-night-live-bowen-yang-kate-mckinnon-2026-12": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "'Saturday Night Live' roasts Nvidia's Jensen Huang: 'I have no idea how the company works'"
+ },
+ "thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "DeepSeek may stop releasing its most powerful AI models as open weights"
+ },
+ "twitter.com/ns123abc/status/2128911006709457268": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
+ },
+ "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+  "at": "2026-12-06T17:01:16.034Z",
+  "title": "LLM UI Smells and How to Avoid Them"
  }
 }
