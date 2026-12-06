@@ -1,15 +1,16 @@
-# X'te günde 1 "günün özeti" paylaşımı (09:00 İstanbul = 06:00 UTC, LinkedIn paylaşımıyla aynı saat). Zernio ile paylaşır.
+# X'te günde 4 özet paylaşımı: 09:00, 13:00, 17:00, 21:00 İstanbul (06, 10, 14, 18 UTC). Zernio ile paylaşır (linksiz gönderi ~0,015 $).
+# Her paylaşım, önceki paylaşımlardan sonra çıkan yeni haberleri içerir; 3'ten az yeni haber varsa o saat atlanır.
 # Son 24 saatin henüz X'te paylaşılmamış tüm haberlerinin başlıkları bullet olarak sıralanır (başlıklar olduğu gibi).
 # Claude aboneliği (claude-code-action) yalnızca ilgi sırasını belirler; çalışmazsa popülerlik sırasıyla yine paylaşılır. API kullanılmaz.
 # Kapatmak için repo değişkeni X_GUNLUK = false.
 name: X günlük özet
 on:
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '0 6,10,14,18 * * *'
   workflow_dispatch:
     inputs:
       force:
-        description: 'Bugün zaten paylaşılmış olsa da paylaş'
+        description: 'Koruma süresine ve pasif günlere bakmadan paylaş'
         type: boolean
         default: false
 permissions:
@@ -30,11 +31,10 @@ jobs:
         with:
           node-version: 22
 
-      - name: Bugün paylaşıldı mı?
+      - name: Paylaşılmalı mı?
         id: gate
         run: |
-          today=$(TZ=Europe/Istanbul date +%F)
-          if [ "${{ inputs.force }}" != "true" ] && grep -q "\"$today\"" data/x-gunluk.json 2>/dev/null; then echo "run=0" >> "$GITHUB_OUTPUT"; echo "Bugün zaten paylaşıldı."; else echo "run=1" >> "$GITHUB_OUTPUT"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then echo "run=1" >> "$GITHUB_OUTPUT"; else node scripts/x-gunluk.mjs kapi; fi
 
       - name: Aday haberleri hazırla
         if: steps.gate.outputs.run == '1'
@@ -42,7 +42,7 @@ jobs:
         run: node scripts/x-gunluk.mjs hazirla
 
       - name: Claude Code ile haberleri ilgi sırasına diz (abonelik)
-        if: steps.gate.outputs.run == '1' && steps.prep.outputs.count != '0'
+        if: steps.gate.outputs.run == '1' && fromJSON(steps.prep.outputs.count || '0') >= 3
         continue-on-error: true
         uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1.0.290
         with:
@@ -55,7 +55,7 @@ jobs:
             --allowedTools "Read,Write"
 
       - name: Metni kur ve denetle
-        if: steps.gate.outputs.run == '1' && steps.prep.outputs.count != '0'
+        if: steps.gate.outputs.run == '1' && fromJSON(steps.prep.outputs.count || '0') >= 3
         id: check
         run: node scripts/x-gunluk.mjs olustur
 
@@ -79,6 +79,6 @@ jobs:
           git config user.name "yzgundemi-bot"
           git config user.email "yzgundemi-bot@users.noreply.github.com"
           git add data/x-gunluk.json
-          git commit -m "X günlük özet paylaşıldı ($today)"
+          git commit -m "X özet paylaşıldı ($(TZ=Europe/Istanbul date '+%d.%m.%Y %H:%M'))"
           git pull --rebase origin "$BRANCH"
           git push

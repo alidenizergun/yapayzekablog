@@ -1,9 +1,10 @@
-// X günlük özet (uzun biçim): son 24 saatin henüz X'te günlük özetle paylaşılmamış tüm haberlerini bullet olarak dizer.
+// X günlük özet (uzun biçim): son 24 saatin henüz X'te paylaşılmamış tüm haberlerini bullet olarak dizer.
+//   node scripts/x-gunluk.mjs kapi     → bu çalışma paylaşmalı mı? ($GITHUB_OUTPUT run=0/1; günde 4 çalışma, 90 dk koruma, 'pasif' gün)
 //   node scripts/x-gunluk.mjs hazirla  → .cc/gunun-haberleri.json (aday haberler)
 //   node scripts/x-gunluk.mjs olustur  → .cc/siralama.json (Claude'un ilgi sırası, isteğe bağlı) ile metni kurar, denetler,
 //                                       $GITHUB_OUTPUT'a text, image, slugs yazar
 //   node scripts/x-gunluk.mjs kaydet   → paylaşılan haberleri data/x-gunluk.json'a işler (bir haber X'te iki kez yer almaz)
-// Kayıt: data/x-gunluk.json = { "YYYY-MM-DD": { "slugs": [...] } }  (LinkedIn ile ilişkisi yoktur)
+// Kayıt: data/x-gunluk.json = { "YYYY-MM-DD": { "slugs": [...], "posts": [ISO zamanlar], "pasif": true? } }  (LinkedIn ile ilişkisi yoktur)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,7 +17,8 @@ const LOG = path.join(ROOT, 'data/x-gunluk.json');
 // Bu yüzden gönderide hiç bağlantı olmaz; site adı noktasız yazılır.
 const FOOTER = 'Daha fazlası için yzgundemi com';
 const LINKISH = /(https?:\/\/|www\.)\S+|\b[\w-]+\.(com|net|org|io|ai|co|app|dev|tr|me|ly|gg|tv|xyz)\b/i;
-const MIN_ITEMS = 3;
+const MIN_ITEMS = 3; // yeni haber bundan azsa o saat atlanır, haberler sonraki paylaşıma kalır
+const GUARD_MIN = 90;
 const mode = process.argv[2];
 const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}<<EOF_${k}\n${v}\nEOF_${k}\n`);
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
@@ -37,7 +39,19 @@ function parse(file) {
   return { slug: file.replace(/\.md$/, ''), title: get('title'), spot: get('spot'), date: get('date'), popularity: Number(get('popularity')) || 0, photo: url };
 }
 
-if (mode === 'hazirla') {
+const today = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
+
+if (mode === 'kapi') {
+  const raw = readJson(LOG, {});
+  const log = Array.isArray(raw) ? {} : raw;
+  const d = log[today()] || {};
+  const last = (d.posts || []).map((t) => new Date(t).valueOf()).sort().pop() || 0;
+  let run = 1, why = '';
+  if (d.pasif) { run = 0; why = 'bugün pasif işaretli'; }
+  else if (Date.now() - last < GUARD_MIN * 60e3) { run = 0; why = `son paylaşımdan ${GUARD_MIN} dakika geçmedi`; }
+  console.log(run ? 'Paylaşım yapılacak.' : `Atlandı: ${why}.`);
+  out('run', String(run));
+} else if (mode === 'hazirla') {
   const since = Date.now() - 24 * 3600e3;
   const posted = postedSlugs();
   const items = fs.readdirSync(DIR).filter((f) => f.endsWith('.md') && f >= new Date(since - 86400e3).toISOString().slice(0, 10))
@@ -60,7 +74,7 @@ if (mode === 'hazirla') {
   const all = ranked.map((s) => bySlug.get(s));
   const list = all.filter((x) => !LINKISH.test(x.title));
   for (const x of all) if (LINKISH.test(x.title)) console.log(`Başlıkta alan adı var, bu gönderiden çıkarıldı: ${x.title}`);
-  const text = `Yapay zekada son 24 saat\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\n${FOOTER}`;
+  const text = `Yapay zekada son gelişmeler\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\n${FOOTER}`;
   const errs = [];
   if (list.length < MIN_ITEMS) errs.push(`yalnızca ${list.length} haber var (en az ${MIN_ITEMS})`);
   if (LINKISH.test(text)) errs.push('metinde bağlantı gibi görünen bir parça var');
@@ -76,12 +90,13 @@ if (mode === 'hazirla') {
   const slugs = readJson(path.join(CC, 'paylasilan-slugs.json'), []);
   const raw = readJson(LOG, {});
   const log = Array.isArray(raw) ? Object.fromEntries(raw.map((d) => [d, { slugs: [] }])) : raw;
-  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
-  log[today] = { slugs: [...new Set([...(log[today]?.slugs || []), ...slugs])] };
+  const day = today();
+  const prev = log[day] || {};
+  log[day] = { ...prev, slugs: [...new Set([...(prev.slugs || []), ...slugs])], posts: [...(prev.posts || []), new Date().toISOString()] };
   const keys = Object.keys(log).sort().slice(-30);
   fs.mkdirSync(path.dirname(LOG), { recursive: true });
   fs.writeFileSync(LOG, JSON.stringify(Object.fromEntries(keys.map((k) => [k, log[k]])), null, 2) + '\n');
-  console.log(`${slugs.length} haber X günlük kaydına işlendi (${today}).`);
+  console.log(`${slugs.length} haber X günlük kaydına işlendi (${day}).`);
 } else {
   console.error('Kullanım: hazirla | olustur | kaydet'); process.exit(2);
 }
