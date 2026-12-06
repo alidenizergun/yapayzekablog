@@ -33,6 +33,13 @@ photo:
   author: "Compagnons"
   authorUrl: "https://unsplash.com/@sigmund"
   link: "https://unsplash.com/photos/people-working-in-sunlit-office-workspace-AQTA5E6mCNU"
+photo2:
+  id: "RIk-i9rXPao"
+  url: "https://images.unsplash.com/photo-1632910121591-29e2484c0259?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTJ8fHNvZnR3YXJlJTIwZGV2ZWxvcGVycyUyMGNvZGluZyUyMG9mZmljZXxlbnwxfDB8fHwxNzk2NTU1MDk2fDA&ixlib=rb-4.1.0"
+  alt: "two men working on computers in an office"
+  author: "Shamin Haky"
+  authorUrl: "https://unsplash.com/@haky"
+  link: "https://unsplash.com/photos/two-men-working-on-computers-in-an-office-RIk-i9rXPao"
 sources:
   - title: "Cognition raises $3B+ in funding for its Devin vibe coding platform"
     url: "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/"
