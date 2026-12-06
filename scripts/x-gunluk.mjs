@@ -19,6 +19,7 @@ const FOOTER = 'Yapay zeka gelişmelerini kaçırmamak için şimdi takip edin';
 const LINKISH = /(https?:\/\/|www\.)\S+|\b[\w-]+\.(com|net|org|io|ai|co|app|dev|tr|me|ly|gg|tv|xyz)\b/i;
 const MIN_ITEMS = 3; // yeni haber bundan azsa o saat atlanır, haberler sonraki paylaşıma kalır
 const GUARD_MIN = 90;
+const MAX_ITEMS = 10; // bir gönderide en çok bu kadar madde; kalanlar (ilgi sırasında alttakiler) sonraki paylaşıma kalır
 const mode = process.argv[2];
 const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}<<EOF_${k}\n${v}\nEOF_${k}\n`);
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
@@ -95,7 +96,7 @@ if (mode === 'kapi') {
   for (const x of items) if (!ranked.includes(x.slug)) ranked.push(x.slug); // listede olmayanlar popülerlik sırasıyla sona
   // Başlığında alan adı geçen haber X'te bağlantıya dönüşüp gönderiyi linkli (pahalı) yapar; bu gönderiden çıkarılır.
   const all = ranked.map((s) => bySlug.get(s));
-  const list = all.filter((x) => !LINKISH.test(x.title));
+  const list = all.filter((x) => !LINKISH.test(x.title)).slice(0, MAX_ITEMS);
   for (const x of all) if (LINKISH.test(x.title)) console.log(`Başlıkta alan adı var, bu gönderiden çıkarıldı: ${x.title}`);
   const tags = hashtags(list);
   const text = `Yapay zekada son gelişmeler\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\n${FOOTER}\n\n${tags.join(' ')}`;
