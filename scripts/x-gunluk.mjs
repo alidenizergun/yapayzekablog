@@ -36,7 +36,30 @@ function parse(file) {
   const get = (k) => { const m = fm.match(new RegExp(`^${k}:\\s*"?(.*?)"?\\s*$`, 'm')); return m ? m[1].replace(/\\"/g, '"') : ''; };
   const photo = (fm.match(/^photo:\n([\s\S]*?)(?=^\S)/m) || [])[1] || '';
   const url = (photo.match(/^\s+url:\s*"(.*?)"/m) || [])[1] || '';
-  return { slug: file.replace(/\.md$/, ''), title: get('title'), spot: get('spot'), date: get('date'), popularity: Number(get('popularity')) || 0, photo: url };
+  const tags = ((fm.match(/^tags:\s*\[(.*?)\]/m) || [])[1] || '').split(',').map((t) => t.replace(/["']/g, '').trim()).filter(Boolean);
+  return { slug: file.replace(/\.md$/, ''), tags, title: get('title'), spot: get('spot'), date: get('date'), popularity: Number(get('popularity')) || 0, photo: url };
+}
+
+// Hashtag: Claude'un seçtiği (.cc/etiketler.json) geçerli olanlar, eksik kalırsa haberlerin kendi etiketlerinden (sık geçenden) tamamlanır.
+// Noktalı/boşluklu/bağlantıya benzeyen etiket kabul edilmez (X bağlantı sayarsa gönderi ~0,20 $ olur).
+const clean = (t) => {
+  const w = String(t).replace(/^#/, '').trim();
+  if (!/^[\p{L}\p{N}]{3,30}$/u.test(w) || /^\d+$/.test(w)) return '';
+  if (w.toLocaleLowerCase('tr') === 'yapayzeka') return '#YapayZeka';
+  return '#' + w[0].toLocaleUpperCase('tr') + w.slice(1);
+};
+function hashtags(list) {
+  const picked = [];
+  const add = (t) => { const c = clean(t); if (c && !picked.some((p) => p.toLocaleLowerCase('tr') === c.toLocaleLowerCase('tr'))) picked.push(c); };
+  const given = readJson(path.join(CC, 'etiketler.json'), []);
+  (Array.isArray(given) ? given : []).forEach(add);
+  if (picked.length < 5) {
+    const count = new Map();
+    for (const x of list) for (const t of x.tags || []) { const w = t.replace(/[^\p{L}\p{N}]/gu, ''); count.set(w, (count.get(w) || 0) + 1); }
+    add('YapayZeka');
+    [...count.entries()].sort((a, b) => b[1] - a[1]).forEach(([w]) => add(w));
+  }
+  return picked.slice(0, 5);
 }
 
 const today = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
@@ -74,11 +97,13 @@ if (mode === 'kapi') {
   const all = ranked.map((s) => bySlug.get(s));
   const list = all.filter((x) => !LINKISH.test(x.title));
   for (const x of all) if (LINKISH.test(x.title)) console.log(`Başlıkta alan adı var, bu gönderiden çıkarıldı: ${x.title}`);
-  const text = `Yapay zekada son gelişmeler\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\n${FOOTER}`;
+  const tags = hashtags(list);
+  const text = `Yapay zekada son gelişmeler\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\n${FOOTER}\n\n${tags.join(' ')}`;
   const errs = [];
   if (list.length < MIN_ITEMS) errs.push(`yalnızca ${list.length} haber var (en az ${MIN_ITEMS})`);
+  if (tags.length !== 5) errs.push(`hashtag sayısı ${tags.length} (5 olmalı)`);
   if (LINKISH.test(text)) errs.push('metinde bağlantı gibi görünen bir parça var');
-  if (/#|@/.test(text)) errs.push('başlıklarda hashtag/etiket var');
+  if (list.some((x) => /#|@/.test(x.title))) errs.push('başlıklarda hashtag/etiket var');
   if (errs.length) { console.error('Metin reddedildi: ' + errs.join('; ')); process.exit(1); }
   const top = list.find((x) => x.photo);
   const image = top ? top.photo + (top.photo.includes('?') ? '&' : '?') + 'w=1200&h=630&fit=crop&crop=entropy&auto=format&q=75' : '';
