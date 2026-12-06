@@ -1,52 +1,4 @@
 {
- "theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Sources: Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning sus"
- },
- "pandaily.com/scaleforce-matrix-os-1-physical-ai-data-platform": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI"
- },
- "unite.ai/outset-raises-80m-series-c-to-expand-its-simulations-lab-and-research": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Outset Raises $80M Series C to Expand Its Simulations Lab and Research"
- },
- "bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Rep. Gregory Meeks says Tim Teter testified Alice Huang asked Jensen Huang for a government relations job at Nvidia, which Huang didn't ment"
- },
- "scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research"
- },
- "unite.ai/momentic-uses-openai-models-to-maintain-tests-and-find-bugs": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Momentic Uses OpenAI Models to Maintain Tests and Find Bugs"
- },
- "axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Exclusive: Top Republican alleges larger Nvidia China scandal"
- },
- "unite.ai/godaddy-uses-openai-daybreak-to-automate-security-testing": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "GoDaddy Uses OpenAI Daybreak to Automate Security Testing"
- },
- "digg.com/ai/bs934nsf": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Amazon announces Discovery Labs: up to $100 million for an AI-powered materials hunt"
- },
- "jefftk.com/p/capturing-my-favorite-electric-piano": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "How Does the P-85 EPiano2 Bark?"
- },
- "unite.ai/automattic-buys-miles-to-add-an-ai-design-agent-for-wordpress": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "Automattic Buys Miles to Add an AI Design Agent for WordPress"
- },
- "theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video": {
-  "at": "2026-12-03T02:01:21.575Z",
-  "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video"
- },
  "computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html": {
   "at": "2026-12-03T03:01:22.394Z",
   "title": "AWS tackles AI agents’ permission problem with a new mathematical enforcement layer"
@@ -5082,5 +5034,17 @@
  "oleksgorpynich.com/blog/claude-drone": {
   "at": "2026-12-06T02:01:13.461Z",
   "title": "I gave Claude a $100 drone and some instructions"
+ },
+ "yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz": {
+  "at": "2026-12-06T03:01:20.887Z",
+  "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!"
+ },
+ "digg.com/ai/28whgbpl": {
+  "at": "2026-12-06T03:01:20.887Z",
+  "title": "Bill Gurley wants AI companies held accountable: “Hyperbole has consequences”"
+ },
+ "ghollbeck.github.io/claude-coke-blog": {
+  "at": "2026-12-06T03:01:20.887Z",
+  "title": "Claude Coke: Would Al agents buy cocaine from the dark web?"
  }
 }
