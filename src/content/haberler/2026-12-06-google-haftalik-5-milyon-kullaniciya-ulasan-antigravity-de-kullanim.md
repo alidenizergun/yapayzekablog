@@ -22,6 +22,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Pexels-2286921/"
   link: "https://pixabay.com/photos/code-coding-computer-data-1839406/"
   source: "pixabay"
+photo2:
+  id: "pixabay-820275"
+  url: "/foto/px-820275"
+  alt: "code, programming, hacking, html, web"
+  author: "fancycrave1"
+  authorUrl: "https://pixabay.com/users/fancycrave1-1115284/"
+  link: "https://pixabay.com/photos/code-programming-hacking-html-web-820275/"
+  source: "pixabay"
 sources:
   - title: "Google, 5 milyon haftalık kullanıcıya ulaşan Antigravity'de kotayı sıfırladı"
     url: "https://www.teknoblog.com/google-antigravity-kullanim-kotasini-sifirladi/"
