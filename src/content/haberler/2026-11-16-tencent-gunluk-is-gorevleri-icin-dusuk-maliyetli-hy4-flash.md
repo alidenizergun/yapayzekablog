@@ -20,6 +20,14 @@ byNumbers:
     label: "Her geçişte etkinleştirilen parametre"
   - value: "0,07 dolar"
     label: "Milyon token başına girdi fiyatı"
+photo:
+  id: "pixabay-2181916"
+  url: "/foto/px-2181916"
+  alt: "chairs, empty, office, room, table"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/"
+  source: "pixabay"
 sources:
   - title: "Tencent launches Hy4 flash, cutting AI task costs by 95% in internal tests"
     url: "https://technode.com/2026/11/16/tencent-launches-hy4-flash-cutting-ai-task-costs-by-95-in-internal-tests/"
