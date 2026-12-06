@@ -2470,5 +2470,29 @@
     "importance": 62,
     "featured": false,
     "date": "2026-12-06T18:02:39+03:00"
+  },
+  {
+    "slug": "danimarkali-girisim-float-eski-calisaninin-claude-code-ile-kodunu",
+    "title": "Danimarkalı girişim Float, eski çalışanının Claude Code ile kodunu çaldığını açıkladı",
+    "text": "Kopenhag'daki enerji girişimi Float, eski bir çalışanın Claude Code ile kaynak kodunu kişisel hesaplarına kopyalayıp izleri silmeye çalıştığını açıkladı. Anthropic isteklerin bir kısmının kullanım politikasını ihlal ettiğini söyledi. #Anthr",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-06T19:03:38+03:00"
+  },
+  {
+    "slug": "bill-gates-abd-kongresi-nden-ilk-100-gunde-yapay",
+    "title": "Bill Gates, ABD Kongresi'nden ilk 100 günde yapay zekayı öncelik yapmasını istedi",
+    "text": "Bill Gates, yeni ABD Kongresi'ne yazdığı açık mektupta yapay zekayı en yüksek öncelik yapmasını istedi. Mektup, ilk 100 gün için iş gücü, güvenlik testleri ve siber savunmayı kapsayan yedi adım sıralıyor.",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-06T19:02:38+03:00"
+  },
+  {
+    "slug": "anthropic-in-ilk-yatirimcilarindan-jaan-tallinn-yapay-zeka-egitiminin",
+    "title": "Anthropic'in ilk yatırımcılarından Jaan Tallinn, yapay zeka eğitiminin durdurulmasını istedi",
+    "text": "Skype'ın kurucu ortağı ve Anthropic'in erken yatırımcısı Jaan Tallinn, BBC'ye yapay zeka eğitiminin durdurulması gerektiğini söyledi. Mevcut modellerin kullanımının sürebileceğini belirtti. #Anthropic",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-06T19:01:38+03:00"
   }
 ]
