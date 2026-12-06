@@ -27,6 +27,13 @@ byNumbers:
     label: "En yüksek değerleme"
   - value: "2019"
     label: "Kuruluş yılı"
+photo:
+  id: "sggw4-qDD54"
+  url: "https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fHN0YXJ0dXAlMjBvZmZpY2UlMjB0ZWFtfGVufDF8MHx8fDE3OTY1MTkwNDZ8MA&ixlib=rb-4.1.0"
+  alt: "selective focus photography of people sits in front of table inside room"
+  author: "Annie Spratt"
+  authorUrl: "https://unsplash.com/@anniespratt"
+  link: "https://unsplash.com/photos/selective-focus-photography-of-people-sits-in-front-of-table-inside-room-sggw4-qDD54"
 sources:
   - title: "Baseten, 30 milyar dolar değerleme üzerinden 3 milyar dolar yatırım aldı"
     url: "https://webrazzi.com/2026/12/04/baseten-30-milyar-dolar-degerleme-uzerinden-3-milyar-dolar-yatirim-aldi/"
