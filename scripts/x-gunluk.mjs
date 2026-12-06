@@ -12,7 +12,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'src/content/haberler');
 const CC = path.join(ROOT, '.cc');
 const LOG = path.join(ROOT, 'data/x-gunluk.json');
-const LINK = 'www.yzgundemi.com';
+// X, alan adı biçimindeki metni bağlantıya çevirir ve linkli gönderi ~0,20 $ (linksiz ~0,015 $) olur.
+// Bu yüzden gönderide hiç bağlantı olmaz; site adı noktasız yazılır.
+const FOOTER = 'Daha fazlası için yzgundemi com';
+const LINKISH = /(https?:\/\/|www\.)\S+|\b[\w-]+\.(com|net|org|io|ai|co|app|dev|tr|me|ly|gg|tv|xyz)\b/i;
 const MIN_ITEMS = 3;
 const mode = process.argv[2];
 const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}<<EOF_${k}\n${v}\nEOF_${k}\n`);
@@ -53,12 +56,14 @@ if (mode === 'hazirla') {
   if (ranked.length) console.log(`Claude sıralaması kullanıldı (${ranked.length}/${items.length}).`);
   else console.log('Claude sıralaması yok; popülerlik sırası kullanılıyor.');
   for (const x of items) if (!ranked.includes(x.slug)) ranked.push(x.slug); // listede olmayanlar popülerlik sırasıyla sona
-  const list = ranked.map((s) => bySlug.get(s));
-  const text = `Yapay zekada son 24 saat\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\nDaha fazlası için ${LINK}`;
-  const urls = text.match(/(https?:\/\/|www\.)\S+/gi) || [];
+  // Başlığında alan adı geçen haber X'te bağlantıya dönüşüp gönderiyi linkli (pahalı) yapar; bu gönderiden çıkarılır.
+  const all = ranked.map((s) => bySlug.get(s));
+  const list = all.filter((x) => !LINKISH.test(x.title));
+  for (const x of all) if (LINKISH.test(x.title)) console.log(`Başlıkta alan adı var, bu gönderiden çıkarıldı: ${x.title}`);
+  const text = `Yapay zekada son 24 saat\n\n${list.map((x) => `• ${x.title}`).join('\n')}\n\n${FOOTER}`;
   const errs = [];
   if (list.length < MIN_ITEMS) errs.push(`yalnızca ${list.length} haber var (en az ${MIN_ITEMS})`);
-  if (urls.length !== 1 || urls[0] !== LINK) errs.push(`link kuralı bozuk: ${urls.join(', ')}`);
+  if (LINKISH.test(text)) errs.push('metinde bağlantı gibi görünen bir parça var');
   if (/#|@/.test(text)) errs.push('başlıklarda hashtag/etiket var');
   if (errs.length) { console.error('Metin reddedildi: ' + errs.join('; ')); process.exit(1); }
   const top = list.find((x) => x.photo);
