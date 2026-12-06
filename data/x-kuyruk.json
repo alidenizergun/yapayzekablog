@@ -2438,5 +2438,13 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-06T11:39:06+03:00"
+  },
+  {
+    "slug": "ai2-17-52-dolara-kurulan-sahte-internetle-egitilen-arastirma",
+    "title": "Ai2, 17,52 dolara kurulan sahte internetle eğitilen araştırma ajanı DR Tulu 2'yi yayımladı",
+    "text": "Ai2, 17,52 dolara kurduğu simüle arama ortamında eğittiği 4 milyar parametreli araştırma ajanı DR Tulu 2'yi Apache 2.0 lisansıyla yayımladı. Ajan 10 testin dokuzunda daha büyük açık rakiplerini geçti.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-06T13:06:53+03:00"
   }
 ]
