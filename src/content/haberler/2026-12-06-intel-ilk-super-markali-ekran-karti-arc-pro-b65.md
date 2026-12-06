@@ -29,6 +29,14 @@ byNumbers:
     label: "B70'e göre çıkarım performansı (Intel'in iddiası)"
   - value: "2,75 GHz"
     label: "Azami GPU saat hızı"
+photo2:
+  id: "pixabay-4393376"
+  url: "/foto/px-4393376"
+  alt: "cpu, processor, chip, motherboard, circuit board"
+  author: "Bru-nO"
+  authorUrl: "https://pixabay.com/users/Bru-nO-1161770/"
+  link: "https://pixabay.com/photos/cpu-processor-chip-motherboard-4393376/"
+  source: "pixabay"
 sources:
   - title: "Nvidia, look away. Intel just launched a Super GPU before you did"
     url: "https://www.digitaltrends.com/computing/nvidia-look-away-intel-just-launched-a-super-gpu-before-you-did/"
