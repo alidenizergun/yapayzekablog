@@ -2742,5 +2742,29 @@
     "importance": 38,
     "featured": false,
     "date": "2026-12-07T17:45:34+03:00"
+  },
+  {
+    "slug": "openai-tumbler-ridge-okul-saldirisi-davalarinin-reddedilmesini-istedi",
+    "title": "OpenAI, Tumbler Ridge okul saldırısı davalarının reddedilmesini istedi",
+    "text": "OpenAI, Tumbler Ridge okul saldırısı davalarının reddini istedi. Şirket, kolluğu uyarma yükümlülüğü olmadığını savunuyor; hâkim ChatGPT kayıtlarının açıklanmasına izin verdi. #OpenAI",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-07T19:04:02+03:00"
+  },
+  {
+    "slug": "israilli-kora-security-kurumlar-icin-savunma-amacli-yapay-zeka",
+    "title": "İsrailli Kora Security, kurumlar için savunma amaçlı yapay zeka kurmak üzere 20 milyon dolar aldı",
+    "text": "İsrailli Kora Security, Team8 ve Striker liderliğinde 20 milyon dolarlık tohum yatırım aldı. Girişim, şirketlerin güvenlik ekipleri için savunma amaçlı yapay zeka araçları kuruyor ve işletiyor.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-07T19:03:02+03:00"
+  },
+  {
+    "slug": "minimax-m4-modelinin-huawei-cipinde-nvidia-gb300-hizina-ulastigini",
+    "title": "MiniMax, M4 modelinin Huawei çipinde Nvidia GB300 hızına ulaştığını iddia etti",
+    "text": "MiniMax, M4 modelinin Huawei Ascend 950DT çipinde çip başına saniyede 1.589 token ürettiğini ve Nvidia GB300 rakipleriyle eşleştiğini iddia ediyor. Rakamlar henüz doğrulanmadı. #MiniMax",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-07T19:02:02+03:00"
   }
 ]
