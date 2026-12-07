@@ -2542,5 +2542,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-07T01:07:40+03:00"
+  },
+  {
+    "slug": "abd-adalet-bakanligi-megaspeed-in-eski-yoneticisi-alice-huang",
+    "title": "ABD Adalet Bakanlığı, Megaspeed'in eski yöneticisi Alice Huang hakkında yabancı ajanlık soruşturması yürütüyor",
+    "text": "CBS News'e göre ABD Adalet Bakanlığı, Megaspeed'in eski yöneticisi Alice Huang'ın yabancı hükümet ajanı olarak çalışıp çalışmadığını inceliyor. Huang hakkında dava açılmadı. #Nvidia",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-07T03:02:59+03:00"
+  },
+  {
+    "slug": "avustralyali-general-inference-yapay-zekayi-mevcut-bilgisayarlarda-calistirmak-i",
+    "title": "Avustralyalı General Inference, yapay zekayı mevcut bilgisayarlarda çalıştırmak için 7,6 milyon Avustralya doları aldı",
+    "text": "Sidney merkezli General Inference, mevcut bilgisayarlarda yapay zeka çalıştırma teknolojisi için Blackbird liderliğinde 7,6 milyon Avustralya doları tohum yatırımı aldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-07T03:01:59+03:00"
   }
 ]
