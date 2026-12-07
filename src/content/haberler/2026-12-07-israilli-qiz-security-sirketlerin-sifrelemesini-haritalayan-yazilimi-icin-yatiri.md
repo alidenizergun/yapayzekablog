@@ -35,6 +35,14 @@ photo:
   authorUrl: "https://pixabay.com/users/haalkab-3086546/"
   link: "https://pixabay.com/photos/door-lock-blue-door-rusted-1587863/"
   source: "pixabay"
+photo2:
+  id: "pixabay-621829"
+  url: "/foto/px-621829"
+  alt: "keyboard, key, success, plan, online"
+  author: "JeongGuHyeok"
+  authorUrl: "https://pixabay.com/users/JeongGuHyeok-645950/"
+  link: "https://pixabay.com/photos/keyboard-key-success-plan-online-621829/"
+  source: "pixabay"
 sources:
   - title: "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety"
     url: "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"

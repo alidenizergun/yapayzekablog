@@ -1,52 +1,4 @@
 {
- "thenextweb.com/news/multiverse-computing-ash-compact-robot-model-edge-pi05": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Multiverse shrinks a leading robot AI model to run on an 8GB board"
- },
- "unite.ai/rishabh-pande-senior-director-of-data-science-at-socure-interview-series": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Rishabh Pande, Senior Director of Data Science at Socure – Interview Series"
- },
- "shiftdelete.net/yapay-zeka-araba-arizasi-claude-ses-kaydi": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Yapay zeka araba arızasını sesinden buldu"
- },
- "digg.com/ai/9elf96t5": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Salesforce releases SOV-Omni-1-Mini, a voice AI that needs help talking back"
- },
- "digg.com/ai/xo1c6xna": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Rex’s video workflow put an agent on the night shift—and a human at the controls"
- },
- "9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug"
- },
- "teknoblog.com/teknoblog-podcast-4-aralik-2026-yapay-zeka-odeme-yetkisi": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Teknoblog Podcast: Yapay zekâya ödeme yetkisi, ChatGPT dot ve Amazon’un Office rakibi"
- },
- "research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Commitment tuning: Training reasoning models without annotated rationales"
- },
- "an.dywa.ng/ecc.html": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
- },
- "openai.com/index/expanding-ai-access-california-government": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "Expanding AI access for California’s public servants"
- },
- "digg.com/ai/5bu5oc9y": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "AI agents got better scores. Better at improving? Not so fast, study says"
- },
- "mashable.com/tech/united-airlines-bans-ai-agents-booking-flights": {
-  "at": "2026-12-04T16:40:53.151Z",
-  "title": "United Airlines bans AI agents from booking flights for customers"
- },
  "unite.ai/openai-announces-chatgpt-enterprise-discounts-for-california-agencies": {
   "at": "2026-12-04T17:01:24.351Z",
   "title": "OpenAI Announces ChatGPT Enterprise Discounts for California Agencies"
@@ -3286,5 +3238,149 @@
  "importai.substack.com/p/import-ai-484-semi-autonomous-ai": {
   "at": "2026-12-07T16:01:26.589Z",
   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI"
+ },
+ "engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta"
+ },
+ "aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Unify multi-service authentication for AI agents with AgentCore Gateway"
+ },
+ "unite.ai/chainalysis-acquires-gen-labs-to-strengthen-data-platform-and-security": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Chainalysis Acquires Gen Labs to Strengthen Data Platform and Security"
+ },
+ "thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "OpenAI’s Pachocki tells MIT Technology Review AI needs a ‘stopping point’"
+ },
+ "businessinsider.com/spacex-holiday-party-social-media-videos-2026-12": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Ain't no party like a SpaceX party"
+ },
+ "unite.ai/lexisnexis-risk-solutions-adds-ai-agent-detection-for-insurers": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers"
+ },
+ "computerworld.com/article/4257491/apple-may-already-have-an-app-store-for-ai.html": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Apple may already have an App Store for AI"
+ },
+ "bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Nvidia shares fall further as Huang's affair delays financial filing"
+ },
+ "aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "How Commonwealth Bank of Australia built agentic data lineage"
+ },
+ "unite.ai/humanoid-robot-shipments-q3-2026-service-deployments": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth"
+ },
+ "unite.ai/apify-ai-scheduled-web-data-collection": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Apify AI Turns Web Data Requests Into Scheduled Jobs"
+ },
+ "digg.com/ai/dy2t2wmj": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "@JacobRobinsonJD warns SAFE AI Act draft would kill open-weight models"
+ },
+ "cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with China's government to secure its Mellanox acquisition, including supplying Nvid"
+ },
+ "digg.com/ai/71d2vlbz": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Dharmesh touts HubSpot’s MCP bet: Claude and ChatGPT up front, HubSpot behind the scenes"
+ },
+ "digg.com/ai/4x04de81": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "@mollycantillon introduces Caspian, a personal assistant pitched to push past “no”"
+ },
+ "shiftdelete.net/openai-geliri-50-milyar-dolar-yavasladi": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "OpenAI'ın gelir artışı hız kesti"
+ },
+ "unite.ai/vlad-matsiiako-co-founder-and-ceo-of-infisical-interview-series": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Vlad Matsiiako, Co-Founder and CEO of Infisical – Interview Series"
+ },
+ "unite.ai/amodei-says-investor-made-mafia-style-threats-over-ai-safety-bill": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Amodei Says Investor Made ‘Mafia-Style Threats’ Over AI Safety Bill"
+ },
+ "digg.com/ai/6awqt5w2": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "ARGUS organizers seek AI misbehavior that slips past the watchdogs"
+ },
+ "thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "ChatGPT ads hit a $3bn run rate on Cyber Monday, OpenAI’s CFO says"
+ },
+ "techradar.com/ai-platforms-assistants/etsy-sellers-are-shutting-shops-ahead-of-christmas-to-protest-new-ai-training-rules": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Etsy sellers are leaving the marketplace over new AI training policy"
+ },
+ "digg.com/ai/2dozfinf": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Child Safety in AI workshop announced for December 12 at NeurIPS 2026"
+ },
+ "aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI"
+ },
+ "aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation"
+ },
+ "aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Migrate your Microsoft Copilot agents to AWS Quick"
+ },
+ "digg.com/ai/3a1ldetw": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "OpenAI’s chief scientist says AI research could hit fast-forward within months"
+ },
+ "zdnet.com/innovation/ai-remote-work-improvements-cais": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says"
+ },
+ "9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Meta’s Muse AI agent expands to the EU following US Charm hardware release"
+ },
+ "thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "DOJ is investigating Alice Huang as a possible foreign agent, CBS reports"
+ },
+ "digg.com/ai/8qzl7nlg": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Meta says Muse is live in the EU. Next stop: your inbox."
+ },
+ "the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules"
+ },
+ "unite.ai/color-12-5-million-seed-proactive-ai-assistant": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask"
+ },
+ "alignment.openai.com/beneficial-rl": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Beneficial Trait RL"
+ },
+ "digg.com/ai/gm92co6y": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "YC’s robotics reality check involves an air fryer and a soccer ball"
+ },
+ "yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III"
+ },
+ "fastcompany.com/91654035/notions-ai-pivot-is-alienating-the-users-who-made-it-popular?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-07T17:01:23.579Z",
+  "title": "Notion’s AI pivot is alienating the users who made it popular"
  }
 }

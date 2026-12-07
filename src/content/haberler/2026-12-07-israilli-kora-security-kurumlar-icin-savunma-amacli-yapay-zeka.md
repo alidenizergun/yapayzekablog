@@ -25,6 +25,14 @@ byNumbers:
     label: "Tohum yatırım tutarı"
   - value: "yüzde 74"
     label: "Analiste yükseltilmeden çözülen kimlik avı uyarıları"
+photo:
+  id: "pixabay-2427499"
+  url: "/foto/px-2427499"
+  alt: "jobsite security camera, jobsite security camera systems, job site video monitoring"
+  author: "edwardbrownca"
+  authorUrl: "https://pixabay.com/users/edwardbrownca-5695857/"
+  link: "https://pixabay.com/photos/jobsite-security-camera-2427499/"
+  source: "pixabay"
 sources:
   - title: "Kora Security Raises $20 Million to Deploy Defensive AI for Enterprises"
     url: "https://www.unite.ai/kora-security-20-million-seed-defensive-ai/"
