@@ -22,6 +22,14 @@ keyPoints:
   - "Araç yalnızca kullanıcı açtığında çalışıyor, veri paylaşımı kapatılabiliyor."
 format: kisa
 whatsNext: "Yol haritasında genel kullanım hedefi Ocak 2027 olarak görünüyor."
+photo2:
+  id: "pixabay-1483974"
+  url: "/foto/px-1483974"
+  alt: "laptop, workstation, browsing, tablet, computer"
+  author: "Monoar_CGI_Artist"
+  authorUrl: "https://pixabay.com/users/Monoar_CGI_Artist-2240009/"
+  link: "https://pixabay.com/photos/laptop-workstation-browsing-tablet-1483974/"
+  source: "pixabay"
 sources:
   - title: "Microsoft Edge's new AI help desk sounds great, until you read who actually gets it"
     url: "https://www.digitaltrends.com/computing/microsoft-edges-new-ai-help-desk-sounds-great-until-you-read-who-actually-gets-it/"
