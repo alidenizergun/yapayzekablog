@@ -2790,5 +2790,37 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-07T20:01:44+03:00"
+  },
+  {
+    "slug": "google-gemini-4-carbon-ve-argon-modellerinin-api-fiyatlarini",
+    "title": "Google, Gemini 4 Carbon ve Argon modellerinin API fiyatlarını ikiye katladı",
+    "text": "Google, Gemini 4 Carbon ve Argon'un API fiyatlarını ikiye katladı: milyon token başına girdi 4 dolar, çıktı 20 dolar. Şirket, yüzde 50'lik lansman indiriminin bittiğini söyledi. #Gemini",
+    "importance": 68,
+    "featured": false,
+    "date": "2026-12-07T21:04:30+03:00"
+  },
+  {
+    "slug": "nvidia-openai-microsoft-ve-notion-yapay-zeka-ajanlari-arasinda",
+    "title": "Nvidia, OpenAI, Microsoft ve Notion, yapay zeka ajanları arasında veri paylaşımı için birlik kuruyor",
+    "text": "Bloomberg'e göre Nvidia, OpenAI, Microsoft ve Notion, farklı şirketlerin yapay zeka ajanları arasında veri ve bağlam paylaşımını kolaylaştıran standartlar için birlik kuruyor.",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-07T21:03:30+03:00"
+  },
+  {
+    "slug": "yapay-zeka-calisani-viktor-un-gelistiricisi-viktor-com-2",
+    "title": "Yapay zeka çalışanı Viktor'un geliştiricisi viktor.com, 2 milyar dolar değerlemeyle 100 milyon dolar aldı",
+    "text": "Yapay zeka çalışanı Viktor'un geliştiricisi viktor.com, DST Global liderliğinde 2 milyar dolar değerlemeyle 100 milyon dolar Seri B yatırımı aldı. Şirket Viktor Jobs özelliğini de duyurdu.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-07T21:02:30+03:00"
+  },
+  {
+    "slug": "ibm-ve-mit-kucuk-bir-ekleme-dil-modellerinin-egitim",
+    "title": "IBM ve MIT: Küçük bir ekleme dil modellerinin eğitim hesaplamasını yüzde 37'ye kadar azaltabilir",
+    "text": "MIT ve IBM araştırmacıları, transformer modellerine eklenen küçük bir katmanın aynı kaliteye ulaşmak için eğitim hesaplamasını yüzde 25 ila 37 azalttığını öne sürdü. Sonuçlar küçük modellerden çıkarıldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-07T21:01:30+03:00"
   }
 ]

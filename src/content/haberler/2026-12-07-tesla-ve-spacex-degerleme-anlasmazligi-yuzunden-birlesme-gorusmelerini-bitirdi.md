@@ -25,6 +25,13 @@ photo:
   author: "Martin Geiger"
   authorUrl: "https://unsplash.com/@mertl02"
   link: "https://unsplash.com/photos/a-car-being-built-in-a-large-factory-UL7rV0xKV5E"
+photo2:
+  id: "mpN7xjKQ_Ns"
+  url: "https://images.unsplash.com/photo-1556761175-b413da4baf72?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8c3RhcnR1cCUyMG9mZmljZSUyMHRlYW18ZW58MXwwfHx8MTc5NjYxMzE2OHww&ixlib=rb-4.1.0"
+  alt: "three men sitting on chair beside tables"
+  author: "Austin Distel"
+  authorUrl: "https://unsplash.com/@austindistel"
+  link: "https://unsplash.com/photos/three-men-sitting-on-chair-beside-tables-mpN7xjKQ_Ns"
 sources:
   - title: "Tesla, SpaceX call off merger over disagreements on valuation"
     url: "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
