@@ -2878,5 +2878,29 @@
     "importance": 38,
     "featured": false,
     "date": "2026-12-08T00:01:29+03:00"
+  },
+  {
+    "slug": "reflection-ai-839-milyar-parametreli-yeni-modeli-beam-2",
+    "title": "Reflection AI, 839 milyar parametreli yeni modeli Beam 2'nin ön eğitimini tamamladı",
+    "text": "Reflection AI, 839 milyar parametreli Beam 2 modelinin ön eğitimini tamamladı. Şirket, modeli kendi değerlendirmesinde açık ağırlıklı temel modeller arasında birinci sıraya koyuyor.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-08T01:03:48+03:00"
+  },
+  {
+    "slug": "fal-alibaba-nin-wan-4-0-oldugunu-soyledigi-video",
+    "title": "Fal, Alibaba'nın Wan 4.0 olduğunu söylediği video modelini 45 saniyelik klipleriyle sundu",
+    "text": "Fal, Alibaba'nın Wan 4.0 olduğunu söylediği HappyWan'ı sundu: sesli videoyu tek seferde 45 saniyeye kadar üretiyor. Alibaba henüz kendi duyurusunu yapmadı. #Alibaba",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-08T01:02:48+03:00"
+  },
+  {
+    "slug": "nvidia-nin-cin-le-yaptigi-gizli-mellanox-anlasmasi-deepseek",
+    "title": "Nvidia'nın Çin'le yaptığı gizli Mellanox anlaşması DeepSeek'in eğitiminde işe yaradı",
+    "text": "Nvidia'nın Mellanox alımı için Çin'le yaptığı gizli anlaşma yeniden gündemde. DeepSeek, V3'ü bu anlaşmanın kapsadığı InfiniBand teknolojisiyle eğittiğini söylüyor. #Nvidia #DeepSeek",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-08T01:01:48+03:00"
   }
 ]

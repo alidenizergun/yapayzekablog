@@ -20,6 +20,13 @@ photo:
   authorUrl: "https://pixabay.com/users/axonite-5531574/"
   link: "https://pixabay.com/photos/cyber-security-network-internet-2377718/"
   source: "pixabay"
+photo2:
+  id: "mtI9VqY_xRY"
+  url: "https://images.unsplash.com/photo-1535966803675-03cf6d2c9f44?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTJ8fHBhZGxvY2slMjBjaXJjdWl0JTIwYm9hcmR8ZW58MXwwfHx8MTc5NjYwOTA4Nnww&ixlib=rb-4.1.0"
+  alt: "assorted-color padlock lot on fence"
+  author: "micheile henderson"
+  authorUrl: "https://unsplash.com/@micheile"
+  link: "https://unsplash.com/photos/assorted-color-padlock-lot-on-fence-mtI9VqY_xRY"
 sources:
   - title: "NSA Considers Security Clearances for Sensitive AI Cryptography Work"
     url: "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/"

@@ -28,6 +28,14 @@ photo:
   authorUrl: "https://pixabay.com/users/12019-12019/"
   link: "https://pixabay.com/photos/titan-3-super-computer-large-fast-79578/"
   source: "pixabay"
+photo2:
+  id: "pixabay-4941343"
+  url: "/foto/px-4941343"
+  alt: "engineer, engineering, electrical engineer, electrical engineering, anechoic chamber"
+  author: "This_is_Engineering"
+  authorUrl: "https://pixabay.com/users/This_is_Engineering-11384528/"
+  link: "https://pixabay.com/photos/engineer-engineering-4941343/"
+  source: "pixabay"
 sources:
   - title: "IBM and MIT say a small tweak could cut AI training compute by up to 37%"
     url: "https://thenextweb.com/news/ibm-mit-dynamic-short-convolutions-transformers-training-compute"
