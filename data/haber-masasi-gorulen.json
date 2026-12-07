@@ -1,152 +1,4 @@
 {
- "elevenlabs.io/blog/matrixcloud-ai-contact-center": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents"
- },
- "9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Gemini 4 Neon now available for AI Mode in Google Search"
- },
- "marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context"
- },
- "siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Google unveils MedGemma 2 to power AI agents in healthcare"
- },
- "axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Trump's Nvidia defense has his GOP allies privately fearing impeachment"
- },
- "digg.com/ai/p1gr92ij": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Bill Gates favors monitored platforms for powerful open-weight AI, @rohanpaul_ai reports"
- },
- "axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for A"
- },
- "teknoblog.com/yapay-zekayla-oyun-gelistirme-nasil-calisir": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Yapay zekâyla oyun üretmek ne kadar mümkün?"
- },
- "analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC"
- },
- "engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance"
- },
- "wired.com/story/ai-generated-math-problems-humans-fix-it": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran"
- },
- "thenextweb.com/news/romania-eu-post-quantum-cryptography-timeline": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Romania’s AI minister says the EU must speed up quantum-safe encryption"
- },
- "the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor"
- },
- "digg.com/ai/wbvl9bfn": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Norinco’s humanoid robot joins the ‘wolf’ pack—on a testing ground"
- },
- "unite.ai/ai-agent-disaster-recovery": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "The Missing Layer in the Agentic AI Stack: Resilience"
- },
- "nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Nvidia’s Future Is One of Unrelenting Scrutiny"
- },
- "theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns"
- },
- "axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "GOP \"hunger\" to remove Lutnick rises in the Senate"
- },
- "businessinsider.com/who-is-tim-teter-nvidia-lawyer-jensen-huang-capitol-hill-2026-12": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Nvidia's Tim Teter broke the golden rule of being general counsel: Don't be front-page news"
- },
- "technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Here’s how AI is hijacking the drug industry from the inside"
- },
- "washingtonpost.com/technology/2026/12/04/tech-companies-are-scrambling-upgrade-their-encryption-after-warnings-national-security-agencies-about-an-ai-breakthrough-that-hasnt-been-made-public": {
-  "at": "2026-12-04T11:01:29.699Z",
-  "title": "Why a mysterious math breakthrough has tech firms scrambling to protect your data"
- },
- "theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Reframing reality"
- },
- "webrazzi.com/2026/12/04/google-yapay-zeka-destekli-oyun-gelistirme-araci-pillowfortu-tanitti": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Google, yapay zeka destekli oyun geliştirme aracı Pillowfort'u tanıttı"
- },
- "the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform"
- },
- "businessinsider.com/elon-musk-calls-jensen-huangs-senate-hearing-fake-2026-12": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Elon Musk calls Jensen Huang's Senate hearing 'fake' and says his own would be 'highly entertaining'"
- },
- "businessinsider.com/elon-musk-cybertruck-future-tesla-discontinued-shareholders-2026-12": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Elon Musk says 'we’ll see' about the Cybertruck’s future as Tesla shareholders push to save it"
- },
- "the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography"
- },
- "unite.ai/ga-alliance-plans-gradual-rollout-of-harveys-legal-ai-in-80-countries": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries"
- },
- "the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says"
- },
- "reuters.com/world/china/under-fire-washington-nvidias-huang-finds-sympathy-china-2026-12-04": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Jensen Huang's grilling from US lawmakers drew sympathy from China, where it is seen as politically motivated punishment for doing business "
- },
- "nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Can A.I. Help You Get a Second Date?"
- },
- "webtekno.com/tesla-optimus-robotunun-seri-uretim-tarihi-belli-oldu-h229967.html": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Tesla, Optimus Robotunun Seri Üretim Tarihi Belli Oldu"
- },
- "nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "The Public Interrogation of Jensen Huang"
- },
- "wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "AI Kids Toys Are Close to Extinction This Christmas"
- },
- "fastcompany.com/91651705/marissa-mayer-dazzle?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "Why Marissa Mayer’s agent scans your photos—and nothing else"
- },
- "restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy": {
-  "at": "2026-12-04T12:01:26.198Z",
-  "title": "If Character.AI is sold, who protects the private chats of its global users?"
- },
  "businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12": {
   "at": "2026-12-04T13:01:18.868Z",
   "title": "DoorDash says hackers used AI to access customers’ delivery addresses"
@@ -3338,5 +3190,105 @@
  "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
   "at": "2026-12-07T11:01:21.912Z",
   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+ },
+ "analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget"
+ },
+ "thenextweb.com/news/taiwan-us-ai-servers-china-transshipment": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Taiwan says it is working with the US to stop AI servers reaching China"
+ },
+ "reuters.com": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Datology, which curates and generates AI training data inside customers' private clouds to cut compute needs, raised a $100M Series B at a $"
+ },
+ "tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187"
+ },
+ "unite.ai/china-telecom-opens-hong-kong-ai-data-center-with-over-100-mw-planned": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "China Telecom Opens Hong Kong AI Data Center With Over 100 MW Planned"
+ },
+ "digg.com/ai/oxl6lxbk": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "@kchonyc gives web agents a 10-year NeurIPS flashback"
+ },
+ "analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January 4"
+ },
+ "unite.ai/jd-com-launches-joyai-beta-to-handle-shopping-travel-and-daily-tasks": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks"
+ },
+ "cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low"
+ },
+ "unite.ai/bloomsbury-receives-first-payment-in-anthropic-copyright-settlement": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Bloomsbury Receives First Payment in Anthropic Copyright Settlement"
+ },
+ "unite.ai/koc-holding-signs-guntner-deal-to-expand-into-ai-data-center-cooling": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Koç Holding Signs Güntner Deal to Expand Into AI Data Center Cooling"
+ },
+ "businessinsider.com/haneen-azhar-claude-code-ai-agents-entry-level-jobs-2026-12": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Gen Z's AI dilemma: get on the train or get run over"
+ },
+ "the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out"
+ },
+ "webrazzi.com/2026/12/07/youtube-tamamen-yapay-zeka-ile-uretilen-muzikleri-abonelik-odemelerinin-disinda-birakacak": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "YouTube, tamamen yapay zeka ile üretilen müzikleri abonelik ödemelerinin dışında bırakacak"
+ },
+ "teknoblog.com/xiaomi-ai-glasses-pro-4k-video-goz-takibi": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Xiaomi’nin yeni akıllı gözlüğü bakışlarınızı takip edecek ve 4K video çekecek"
+ },
+ "analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Most Claude Models Did Not Need Supercomputer for Training"
+ },
+ "digitaltrends.com/computing/everyone-thinks-theyre-too-smart-to-be-fooled-by-ai-im-no-exception": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Everyone thinks they’re too smart to be fooled by AI. I’m no exception"
+ },
+ "thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Clover Security finds frontier AI models miss nearly 4 in 10 security flaws"
+ },
+ "unite.ai/tensor-starts-robocar-production-for-owners-and-robotaxi-fleets": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Tensor Starts Robocar Production for Owners and Robotaxi Fleets"
+ },
+ "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
+ },
+ "fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Want AI without the environmental cost? These chatbots offer an alternative"
+ },
+ "donanimhaber.com/pc-pazarinda-bellek-krizi-artiyor-ucuz-pc-donemi-sona-erebilir--213849": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "PC pazarında bellek krizi artıyor: Ucuz PC dönemi sona erebilir"
+ },
+ "businessinsider.com/andrej-karpathy-claude-civilization-us-map-2026-12": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "Andrej Karpathy used Claude to turn the US into a Civilization-style map"
+ },
+ "restofworld.org/2026/gulf-labs-arabic-ai-chatbots": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "The Gulf is putting AI models to the test on local customs and language"
+ },
+ "unite.ai/ai-app-monetization-with-advertising": {
+  "at": "2026-12-07T12:01:28.422Z",
+  "title": "How Developers Can Keep Consumer AI Free"
  }
 }
