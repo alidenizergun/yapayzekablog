@@ -21,6 +21,14 @@ photo:
   authorUrl: "https://pixabay.com/users/damianlopjus-13809472/"
   link: "https://pixabay.com/photos/cameras-filming-media-reporters-6839248/"
   source: "pixabay"
+photo2:
+  id: "pixabay-4132399"
+  url: "/foto/px-4132399"
+  alt: "media, reporters, journalist, information, reporter"
+  author: "harpenz"
+  authorUrl: "https://pixabay.com/users/harpenz-606632/"
+  link: "https://pixabay.com/photos/media-reporters-journalist-4132399/"
+  source: "pixabay"
 sources:
   - title: "Anthropic investor Jaan Tallinn tells the BBC AI training should pause"
     url: "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100"

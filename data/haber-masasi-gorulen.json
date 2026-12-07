@@ -1,100 +1,4 @@
 {
- "webrazzi.com/2026/12/04/baseten-30-milyar-dolar-degerleme-uzerinden-3-milyar-dolar-yatirim-aldi": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Baseten, 30 milyar dolar değerleme üzerinden 3 milyar dolar yatırım aldı"
- },
- "tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck"
- },
- "thenextweb.com/news/doordash-ai-attack-user-data-breach": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "DoorDash says AI tools were used in attack that exposed user data"
- },
- "digg.com/ai/3yusoab2": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Junie says a cache trick gives Inkling 2 Mini 500K context on 16 GB cards"
- },
- "digg.com/ai/t031ppxi": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Tesla’s ‘amazing abundance’ recipe calls for humanoid robots"
- },
- "cnbc.com/2026/12/04/openai-revenue-target-wsj.html": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness"
- },
- "digg.com/ai/wo15xboh": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Bill Gates gives Congress a seven-part AI to-do list"
- },
- "donanimhaber.com/nvidia-ceo-su-huang-e-zor-sorular-tarihi-ifadeden-one-cikanlar--213757": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Nvidia CEO’su Jensen Huang’e zor sorular: İşte tarihi ifadeden öne çıkanlar"
- },
- "engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "DoorDash confirms user data was lost in AI-enabled data breach"
- },
- "digg.com/ai/jnoiusx3": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "SemiAnalysis: TPUv7 gives Blackwell a run for its money on GLM-5.3-Flash"
- },
- "shiftdelete.net/xiaomi-yapay-zeka-gozlugu-rezervasyon": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Xiaomi yeni yapay zeka gözlüğü için kayıt açtı"
- },
- "digg.com/ai/e5ok3dvh": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "rms80 says Codex turned video into 3D in Blender, errors and all"
- },
- "theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off"
- },
- "aa.com.tr/tr/bilim-teknoloji/cnn-nvidia-ceosu-huanga-2019dan-2026-baslarina-kadar-ust-duzey-guvenlik-yetkisi-verildi-/4147389": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "CNN: Nvidia CEO'su Huang'a 2019'dan 2026 başlarına kadar üst düzey güvenlik yetkisi verildi"
- },
- "arxiv.org/abs/2612.04372": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Knowledge compression and reuse in AI and human contributions to mathematics"
- },
- "arxiv.org/abs/2612.04420": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?"
- },
- "arxiv.org/abs/2612.04441": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills"
- },
- "arxiv.org/abs/2612.04464": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments"
- },
- "arxiv.org/abs/2612.04470": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises"
- },
- "arxiv.org/abs/2612.04538": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents"
- },
- "arxiv.org/abs/2612.04545": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Intelligence as a Resource"
- },
- "arxiv.org/abs/2612.04571": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents"
- },
- "arxiv.org/abs/2612.04583": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models"
- },
- "arxiv.org/abs/2612.04590": {
-  "at": "2026-12-04T10:01:17.644Z",
-  "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work"
- },
  "elevenlabs.io/blog/matrixcloud-ai-contact-center": {
   "at": "2026-12-04T11:01:29.699Z",
   "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents"
@@ -3258,5 +3162,89 @@
  "lesswrong.com/posts/2c3ydcld2gtaexgfx/why-did-models-become-more-misaligned-in-mid-2026": {
   "at": "2026-12-07T09:01:23.537Z",
   "title": "Why did models become more misaligned in mid-2026?"
+ },
+ "digg.com/ai/osx3klvy": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Inkling 2 leads even without looping in small-model tests, wenhaocha1 reports"
+ },
+ "analyticsindiamag.com/ai-news/satya-nadella-says-ais-economic-value-matters-more-than-model-intelligence": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Satya Nadella Says AI’s Economic Value Matters More Than Model Intelligence"
+ },
+ "digg.com/ai/bx2l5zqc": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Two NeurIPS 2026 paper honors for Sara Beery’s group, says AzmineWasi"
+ },
+ "ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery"
+ },
+ "businessinsider.com/junior-hire-entry-level-jobs-ai-fears-obsolescence-2026-12": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Meet the 23-year-old automator trying to outrun the AI tsunami"
+ },
+ "the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption"
+ },
+ "unite.ai/arondite-raises-30m-series-a-to-expand-cobalt-ai-across-europe": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Arondite Raises $30M Series A to Expand Cobalt AI Across Europe"
+ },
+ "thenextweb.com/news/arondite-series-a-30m-hv-defence-ai": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "UK defence AI startup Arondite raises $30M Series A led by HV"
+ },
+ "ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasing"
+ },
+ "webrazzi.com/2026/12/07/vibe-coding-girisimi-anything-yapay-zeka-destekli-uygulama-gelistirme-platformunu-kapatiyor": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Vibe-coding girişimi Anything, yapay zeka destekli uygulama geliştirme platformunu kapatıyor"
+ },
+ "bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply"
+ },
+ "shiftdelete.net/micron-mobil-nand-cekildi-telefon-depolama-ufs": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Micron mobil NAND pazarından çekildi"
+ },
+ "donanimhaber.com/nsa-devreye-girdi-google-openai-ve-anthropic-frene-basti--213840": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "NSA devreye girdi: Google, OpenAI ve Anthropic şifre kırma araştırmalarını durdurdu"
+ },
+ "unite.ai/why-ai-is-illogically-drawn-to-human-hands": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Why AI Is Illogically Drawn to Human Hands"
+ },
+ "scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "AI’s cybersecurity concerns just keep on growing"
+ },
+ "wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?st=3tng9t&reflink=article_copyurl_share": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far a"
+ },
+ "testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Muse AI agent from Meta is now available in the EU"
+ },
+ "ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investme"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/g42-ust-yoneticisi-xiao-yapay-zekada-insan-denetimi-her-zamankinden-daha-hayati-onem-tasiyor/4150182": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "G42 Üst Yöneticisi Xiao: Yapay zekada insan denetimi her zamankinden daha hayati önem taşıyor"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/dubaideki-gitex-zirvesinde-yapay-zeka-enerji-kisitlari-ve-siber-guvenlik-ele-alindi/4150071": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Dubai'deki GITEX Zirvesi'nde yapay zeka, enerji kısıtları ve siber güvenlik ele alındı"
+ },
+ "shiftdelete.net/genclik-2053-hackathonu-basvurular": {
+  "at": "2026-12-07T10:01:24.111Z",
+  "title": "Gençlik 2053 Hackathonu için başvurular sürüyor"
  }
 }
