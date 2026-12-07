@@ -2710,5 +2710,21 @@
     "importance": 38,
     "featured": false,
     "date": "2026-12-07T16:01:29+03:00"
+  },
+  {
+    "slug": "apple-yapay-zeka-ajanlari-icin-ayri-bir-app-store",
+    "title": "Apple, yapay zeka ajanları için ayrı bir App Store kurmayı tartıştı",
+    "text": "Bloomberg'e göre Apple, yapay zeka ajanları için ayrı bir App Store kurmayı iç görüşmelerde tartıştı. Bir senaryoda iPhone uygulaması indirilince ajanı da kuruluyor. #Apple",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-07T17:02:53+03:00"
+  },
+  {
+    "slug": "israilli-qiz-security-sirketlerin-sifrelemesini-haritalayan-yazilimi-icin-yatiri",
+    "title": "İsrailli QIZ Security, şirketlerin şifrelemesini haritalayan yazılımı için yatırım aldı",
+    "text": "İsrailli QIZ Security, Team8 liderliğinde Series A turunu kapattı; toplam fonu 36 milyon dolara çıktı. Şirket kurumların şifreleme envanterini çıkarıyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-07T17:01:53+03:00"
   }
 ]
