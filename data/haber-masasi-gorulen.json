@@ -1,80 +1,4 @@
 {
- "businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "DoorDash says hackers used AI to access customers’ delivery addresses"
- },
- "analyticsindiamag.com/global-tech/huawei-could-make-nvidia-irrelevant-in-china": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Huawei Could Make NVIDIA Irrelevant in China"
- },
- "log.com.tr/gemini-4-neon-aramadaki-yapay-zeka-moduna-getirildi": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Gemini 4 Neon, Arama’daki yapay zeka moduna getirildi"
- },
- "digg.com/ai/dmrd1m9s": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Researchers propose neural-operator checks beyond the grid"
- },
- "teknoblog.com/android-17-tabanli-lineageos-pc-surumune-gpu-video-cozme-ve-masaustu-chromium-geldi": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Android 17 tabanlı LineageOS PC sürümüne GPU video çözme ve masaüstü Chromium geldi"
- },
- "teknoblog.com/qualcomm-mwc-2027-de-telefonlar-icin-yapay-zeka-yardimci-islemcisini-tanitacak": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Qualcomm, MWC 2027’de telefonlar için yapay zekâ yardımcı işlemcisini tanıtacak"
- },
- "bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Tech giants agree to 10 rules for AI development after meeting with the King"
- },
- "businessinsider.com/michael-dell-elon-musk-most-demanding-client-2026-12": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Michael Dell says Elon Musk is the most demanding client he's ever had"
- },
- "donanimhaber.com/openai-dots-ajanlarini-chatgpt-plus-abonelerine-aciyor--213728": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "OpenAI Dots ajanlarını ChatGPT Plus abonelerine açıyor"
- },
- "log.com.tr/qualcomm-mwc-2027de-akilli-telefonlar-icin-ozel-bir-yapay-zeka-cipi-tanitacak": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Qualcomm, MWC 2027’de akıllı telefonlar için özel bir yapay zeka çipi tanıtacak"
- },
- "unite.ai/douyin-launches-clis-for-ai-agents-to-manage-accounts-and-ai-avatars": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Douyin Launches CLIs for AI Agents to Manage Accounts and AI Avatars"
- },
- "the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
- },
- "thenextweb.com/news/cb-vujcic-ai-productivity-euro-area": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "ECB’s Boris Vujčić says fast AI adoption could lift euro area productivity growth"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer"
- },
- "unite.ai/invoice-native-payments-ai-finance-automation": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "The Finance Organization of the Future Needs AI Automation Through the Full Invoice-to-Pay Lifecycle"
- },
- "arxiv.org/abs/2607.18966": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Does RLVR make Olmo a reward seeker? No"
- },
- "thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "OpenAI’s revenue stalls 20% below its internal target, WSJ reports"
- },
- "digg.com/ai/kv95eovw": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Judicial AI needs outside scrutiny, Michel Liao argues"
- },
- "fastcompany.com/91651687/who-decides-what-ai-health-care-is-for-technology-ai-healthcare?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-04T13:01:18.868Z",
-  "title": "Who decides what AI healthcare is for?"
- },
  "siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters": {
   "at": "2026-12-04T14:01:23.918Z",
   "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking"
@@ -3290,5 +3214,81 @@
  "unite.ai/ai-app-monetization-with-advertising": {
   "at": "2026-12-07T12:01:28.422Z",
   "title": "How Developers Can Keep Consumer AI Free"
+ },
+ "siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips"
+ },
+ "scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Restricted, closed-source AI may be needed amid encryption concerns: MiniMax safety head"
+ },
+ "unite.ai/gptbots-ai-launches-gwork-to-govern-company-wide-employee-ai": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "GPTBots.ai Launches GWork to Govern Company-Wide Employee AI"
+ },
+ "computerworld.com/article/4251669/to-run-large-ai-models-locally-look-to-the-mini-desktop.html": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "To run large AI models locally, look to the mini-desktop"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/yapay-zeka-yaslanma-karsiti-ilacin-gelistirilmesini-hizlandirdi/4150514": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Yapay zeka yaşlanma karşıtı ilacın geliştirilmesini hızlandırdı"
+ },
+ "bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from"
+ },
+ "thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Anthropic’s Dario Amodei backs a global AI pause, but only if China joins"
+ },
+ "theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Welcome to the age of AI paranoia"
+ },
+ "webrazzi.com/2026/12/07/openai-in-gelir-artisi-yavasladi-yilliklandirilmis-gelir-50-milyar-dolarda-kaldi": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "OpenAI'ın gelir artışı yavaşladı: Yıllıklandırılmış gelir 50 milyar dolarda kaldı"
+ },
+ "donanimhaber.com/tsmc-ceo-sundan-musterilere-paylasacak-wafer-im-kalmadi--213855": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "TSMC CEO'sundan müşterilerine mesaj: \"Paylaşacak wafer'ım kalmadı\""
+ },
+ "thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Sam Altman says the singularity is near and AI labs need shared limits"
+ },
+ "thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "NSA weighs security clearances for AI cryptography work, Reuters reports"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture"
+ },
+ "testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Anthropic tests Auto router for Claude Enterprise in private beta"
+ },
+ "wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?st=hlt5qp&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 t"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anthropic-toplu-telif-davasi-kapsaminda-harry-potter-yayincisi-bloomsbury-ye-ilk-odemesini-yapti/4150461": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Anthropic, toplu telif davası kapsamında Harry Potter yayıncısı Bloomsbury’ye ilk ödemesini yaptı"
+ },
+ "the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident"
+ },
+ "unite.ai/uk-government-becomes-early-buyer-of-british-ai-inference-chips": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "UK Government Becomes Early Buyer of British AI Inference Chips"
+ },
+ "digg.com/ai/0ji9jqut": {
+  "at": "2026-12-07T13:01:20.421Z",
+  "title": "Different tokenizers, one AI ensemble—and a hefty compute bill"
  }
 }

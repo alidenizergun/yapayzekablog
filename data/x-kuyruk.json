@@ -2686,5 +2686,29 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-07T15:01:59+03:00"
+  },
+  {
+    "slug": "hoid-yapay-zeka-modellerini-nvidia-disi-ciplerde-hizlandirmak-icin",
+    "title": "Hoid, yapay zeka modellerini Nvidia dışı çiplerde hızlandırmak için 7,8 milyon dolar aldı",
+    "text": "Yapay zeka modellerini Nvidia dışı çiplerde hızlandıran ajan geliştiren Hoid, Inovo.vc liderliğinde 7,8 milyon dolar tohum yatırımı aldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-07T16:03:29+03:00"
+  },
+  {
+    "slug": "anthropic-claude-enterprise-da-sohbeti-uygun-modele-yonlendiren-auto",
+    "title": "Anthropic, Claude Enterprise'da sohbeti uygun modele yönlendiren Auto özelliğini deniyor",
+    "text": "Anthropic, Claude Enterprise'da yeni sohbetleri göreve göre Opus, Sonnet veya Haiku'ya yönlendiren Auto özelliğini özel betada test ediyor. #Claude",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-07T16:02:29+03:00"
+  },
+  {
+    "slug": "ingiltere-hukumeti-uc-ingiliz-girisimden-146-8-milyon-sterlinlik",
+    "title": "İngiltere hükümeti, üç İngiliz girişimden 146,8 milyon sterlinlik yapay zeka çipi alacak",
+    "text": "İngiltere hükümeti, Fractile, OLIX ve Lumai'den 146,8 milyon sterlinlik yapay zeka çıkarım donanımı alacak. Çipler ulusal AIRR süper bilgisayarında kullanılacak.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-07T16:01:29+03:00"
   }
 ]
