@@ -2822,5 +2822,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-07T21:01:30+03:00"
+  },
+  {
+    "slug": "abd-li-sirketler-kasimda-20-992-isten-cikarmayi-yapay",
+    "title": "ABD'li şirketler kasımda 20.992 işten çıkarmayı yapay zekaya bağladı, ekim ayında bu sayı 1.265'ti",
+    "text": "ABD'li işverenler kasımda 20.992 işten çıkarmayı yapay zekaya bağladı; ekimde bu sayı 1.265'ti. En sık gösterilen gerekçe yine ekonomik koşullar oldu.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-07T22:03:21+03:00"
+  },
+  {
+    "slug": "google-fotograflar-2026-ozeti-yayinda-fotograf-ve-muzik-degistirilebiliyor",
+    "title": "Google Fotoğraflar 2026 özeti yayında: fotoğraf ve müzik değiştirilebiliyor, Gemini hikâye ekliyor",
+    "text": "Google Fotoğraflar 2026 özeti yayında. Özetteki fotoğraflar ve müzik değiştirilebiliyor; Gemini kullanan hesaplarda yapay zeka destekli hikâyeler de çıkıyor. #Google",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-12-07T22:02:21+03:00"
   }
 ]

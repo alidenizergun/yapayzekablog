@@ -1,112 +1,4 @@
 {
- "engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling"
- },
- "dropbox.com/scl/fi/hpbnv9v1c90dpj43yttwg/staircase_public.pdf?rlkey=kq493uqv2ibepi6iu6630u24t&dl=0": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Understanding compositional representation learning with the staircase model"
- },
- "techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
- },
- "digg.com/ai/0nd9rokm": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Ideogram says its Illustrator plugin is live—no app-hopping required"
- },
- "digg.com/ai/z02b4ya6": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Coevcon raises ticket prices amid heavy demand, organizer says"
- },
- "simonwillison.net/2026/dec/4/november": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "November sponsors-only newsletter"
- },
- "digg.com/ai/ubo9gp6i": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "altryne says their wife suddenly lost access to Muse"
- },
- "theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Trump is flip-flopping on Jensen Huang — or is he?"
- },
- "thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Google finds a way to train reasoning AI without worked examples"
- },
- "cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\""
- },
- "digg.com/ai/uhp39i6a": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Frontier Model Forum announces committee to turn voluntary White House AI pledges into standards"
- },
- "digg.com/ai/gu1plm94": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Artificial Analysis puts Copilot Fusion first on its Coding Agent Index v2.1. The smaller benchmark bill is the kicker."
- },
- "digg.com/ai/7xl7xgaw": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Grok for Builders is taking applications, Eric Zakariasson says"
- },
- "digg.com/ai/t80i6s55": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "PreTrainBench hands AI agents 16 GPUs and a deadline. Gemini narrowly leads."
- },
- "latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt"
- },
- "bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting in"
- },
- "shiftdelete.net/bill-gates-yapay-zeka-kongre-acik-mektup": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Bill Gates yapay zeka için acil önlem istedi"
- },
- "techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Nvidia reportedly hit by another data breach — but its bosses apparently aren't that bothered"
- },
- "cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?"
- },
- "theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy"
- },
- "spectrum.ieee.org/anthropic-ipo-security": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits"
- },
- "digg.com/ai/t836hks0": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Dex-S0 team reports robot tool-use gains—with a five-trial asterisk"
- },
- "businessinsider.com/trump-jensen-huang-hearing-reaction-end-congress-investigation-2026-12": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Trump wants the Jensen Huang hearings to end. Senators want more answers."
- },
- "digg.com/ai/xqwmyniu": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "@skirano introduces Juice-1 as a “design taste” model"
- },
- "businessinsider.com/jensen-huang-alice-huang-job-at-nvidia-affair-senate-hearing-2026-12": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Alice Huang sought a job at Nvidia, CEO Jensen Huang says"
- },
- "unite.ai/ibm-open-sources-cofrnets-for-parameter-efficient-ai-models": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "IBM Open-Sources CoFrNets for Parameter-Efficient AI Models"
- },
- "theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace": {
-  "at": "2026-12-04T19:01:14.258Z",
-  "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan"
- },
  "digg.com/ai/mq0ir4jb": {
   "at": "2026-12-04T20:01:13.328Z",
   "title": "ARC Prize awards its 2026 ARC-AGI-2 Grand Prize to Yi-Chia Chen"
@@ -3390,5 +3282,97 @@
  "blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
   "at": "2026-12-07T18:01:17.508Z",
   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+ },
+ "9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak"
+ },
+ "pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing ou"
+ },
+ "nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "The Public Interrogation of Jensen Huang"
+ },
+ "unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "OpenAI Commits to Interoperable Context Standards for AI Agents"
+ },
+ "donanimhaber.com/en-cok-satan-ssd-markalari-aciklandi-iste-liste--213869": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "En çok satan SSD markaları açıklandı: İşte liste"
+ },
+ "thenextweb.com/news/nvidia-russell-reynolds-chief-compliance-officer-search": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Nvidia hires Russell Reynolds to find its first chief compliance officer"
+ },
+ "digg.com/ai/btj2lx6b": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Epic CEO Tim Sweeney says AI is staying in the game-development toolkit"
+ },
+ "the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver"
+ },
+ "the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks"
+ },
+ "technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away"
+ },
+ "digg.com/ai/57kox0et": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "EnactraAI says PiPER installs a robot teammate for towel duty"
+ },
+ "teknoblog.com/google-fotograflar-2026-ozetini-dagitiyor": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Google Fotoğraflar 2026 özeti fotoğraf ve müzik değişimiyle açıldı"
+ },
+ "9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Apple releases iOS 27.3 RC for iPhone"
+ },
+ "digg.com/ai/xabgjn3q": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "EmboAI offers a peek at Cortex’s ‘dream world,’ motor commands and all"
+ },
+ "engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Why your gaming monitor's refresh rate matters, and how fast does it need to be?"
+ },
+ "digg.com/ai/qpdd1jzo": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Diffusion Circle returns at NeurIPS 2026 in Atlanta, organizers say"
+ },
+ "digg.com/ai/o5ni75qv": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "@ndrewpignanelli unveils Cofounder 3, pitching companies run entirely by AI"
+ },
+ "wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4vk&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to h"
+ },
+ "cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears"
+ },
+ "digg.com/ai/4oz6cvfl": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Moses Glickman alleges NYT-reviewed ‘The Letters I Never Sent’ is largely AI-generated"
+ },
+ "theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers' Chase cards to make purchases "
+ },
+ "cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia"
+ },
+ "thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan": {
+  "at": "2026-12-07T19:01:17.602Z",
+  "title": "CoreWeave says it has funded its AI cloud contracts through 2027"
  }
 }
