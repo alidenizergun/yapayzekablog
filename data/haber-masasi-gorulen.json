@@ -1,140 +1,4 @@
 {
- "scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs"
- },
- "cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
- },
- "digg.com/ai/tlm6jo27": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Tesla says its Fremont Optimus production line is commissioned"
- },
- "digg.com/ai/ra9pnkqf": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Harvey says fine-tuned Nemotron helped an AI agent cite over 30% more relevant cases in tests"
- },
- "digg.com/ai/fw19h7jm": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "swyx says Latent Space is hiring as Josh Constine warns of a startup-coverage vacuum"
- },
- "semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't"
- },
- "semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engag"
- },
- "digg.com/ai/je7h8j6k": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Google’s Gemini 4 invite: demos, swag and a December 10 meetup in San Francisco"
- },
- "digg.com/ai/p4wzytn4": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Polymarket says Chinese AI experts rejected OpenAI and Anthropic’s calls for an AI slowdown"
- },
- "techradar.com/pro/kioxia-says-enterprise-ssds-can-serve-as-a-viable-alternative-to-hbm-and-its-signed-up-nvidia-for-an-intense-new-demo-showing-off-144-ssds-that-expand-gpu-memory-past-1-petabyte-in-a-gb200-nvl72-rack": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "Kioxia says enterprise SSDs can serve as a viable alternative to HBM — and it's signed up Nvidia for an intense new demo showing off 144 SSD"
- },
- "drawsolve.com/blog/building-with-ai": {
-  "at": "2026-12-04T02:01:11.697Z",
-  "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong"
- },
- "digg.com/ai/nzl4hf3x": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "@dfeinition introduces Claude’s changelog: one home for what’s new"
- },
- "digg.com/ai/w7ftd5v9": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Google Labs introduces Pillowfort, its sketch-to-game AI experiment"
- },
- "digg.com/ai/m0cgefpe": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Nous Research says OpenShell puts Hermes in a sandbox—and leaves your API keys out"
- },
- "digg.com/ai/vrg40g0o": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Don Knuth’s 30th Christmas lecture is “Claude and the Art of Computer Programming,” @ahall_research says"
- },
- "digg.com/ai/oznsvy5c": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Safety Nudges gives AI chats an AI chaperone, its creators say"
- },
- "digg.com/ai/vm3pnk54": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Together AI announces post-training for Kimi K3.1 Pro"
- },
- "cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American techn"
- },
- "techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Palantir signs another major government defense deal — Poland picks controversial AI firm for military decision-making"
- },
- "jefftk.com/p/not-getting-hacked": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Probably Set Up Security Keys"
- },
- "unite.ai/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines"
- },
- "digg.com/ai/8tyl5t97": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Kaggle unveils QualsBench: AI research without the training wheels"
- },
- "digg.com/ai/pwhhay1e": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Pictor-27B writes JavaScript to make images, its team says"
- },
- "bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion afte"
- },
- "unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules"
- },
- "lesswrong.com/posts/8tbacevia3czodkrg/you-know-sometimes-i-think-about-the-proof-to-the-riemann": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "You know sometimes I think about the proof to the Riemann Hypothesis"
- },
- "computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide"
- },
- "digg.com/ai/4polgrph": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Decagon says Arcus matches frontier reliability at 2–3× the speed"
- },
- "huggingface.co/qwen/qwen4-35b-a3b": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Qwen4-35B-A3B"
- },
- "axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Bill Gates warns major cyberattacks could become a weekly reality"
- },
- "digg.com/ai/b8i47tj8": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Anthropic reportedly set to join the Nasdaq 100 on December 21"
- },
- "digg.com/ai/hnb7a7vf": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "U.S. agencies say frontier AI findings affect some cryptography, urging post-quantum migration"
- },
- "news.ycombinator.com/item?id=50754860": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "I quit big tech to build with AI"
- },
- "huggingface.co/blog/qwen4": {
-  "at": "2026-12-04T03:01:16.065Z",
-  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
- },
  "shiftdelete.net/ekran-karti-sevkiyatlari-dustu-amd-nvidia-pazar-payi": {
   "at": "2026-12-04T04:01:12.234Z",
   "title": "Ekran kartı sevkiyatları düştü, AMD pay kaptı"
@@ -3466,5 +3330,45 @@
  "digg.com/ai/hgaf0qda": {
   "at": "2026-12-07T02:01:09.950Z",
   "title": "BkashJosi says Hermes can send a self-driving car on a taco run"
+ },
+ "digg.com/ai/3fovohi5": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "MiniMax open-sources MFlashKV, says SSD cache matched HBM latency in M4 replay"
+ },
+ "digg.com/ai/nu53ftgi": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "Posts share Altman and Musk interview quotes with singularity and AI-safety framing"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/articleshow/136512824.cms": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "Taiwan working with US to investigate transshipment of AI servers to China"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/articleshow/136512785.cms": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "US NSA weighing restrictions on AI-powered cryptography work"
+ },
+ "nature.com/articles/d41586-026-03994-0": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic's Levent Alpöge reportedly obtai"
+ },
+ "digg.com/ai/pef347ks": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "Many biotechs won’t sell Anthropic their data, The Information reports"
+ },
+ "digg.com/ai/rt4qpwsz": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "Gemini Neon helped snag third place at a bake-off, @keerthanpg says"
+ },
+ "economictimes.indiatimes.com/tech/technology/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing/articleshow/136512663.cms": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/openais-sam-altman-says-us-government-to-oversee-cryptography/articleshow/136512463.cms": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "OpenAI's Sam Altman says US government to oversee cryptography"
+ },
+ "digg.com/ai/7aj9643i": {
+  "at": "2026-12-07T03:01:18.432Z",
+  "title": "OpenAI’s Jalapeño chips could get a Texas home, The Information reports"
  }
 }

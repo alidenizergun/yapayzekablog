@@ -28,6 +28,20 @@ byNumbers:
     label: "Mesh LLM'nin GitHub yıldız sayısı"
   - value: "40'tan fazla"
     label: "Mesh LLM katkıcı sayısı"
+photo:
+  id: "uWaRsN-CqY0"
+  url: "https://images.unsplash.com/photo-1531668383211-64743e924c66?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fG9mZmljZSUyMGNvbXB1dGVycyUyMG5ldHdvcmslMjBjYWJsZXN8ZW58MXwwfHx8MTc5NjYxMjUwOXww&ixlib=rb-4.1.0"
+  alt: "blue LAN cable plugged in green and black router"
+  author: "Franck V."
+  authorUrl: "https://unsplash.com/@possessedphotography"
+  link: "https://unsplash.com/photos/blue-lan-cable-plugged-in-green-and-black-router-uWaRsN-CqY0"
+photo2:
+  id: "40XgDxBfYXM"
+  url: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8b2ZmaWNlJTIwY29tcHV0ZXJzJTIwbmV0d29yayUyMGNhYmxlc3xlbnwxfDB8fHwxNzk2NjEyNjQ2fDA&ixlib=rb-4.1.0"
+  alt: "blue UTP cord"
+  author: "Jordan Harrison"
+  authorUrl: "https://unsplash.com/@jouwdan"
+  link: "https://unsplash.com/photos/blue-utp-cord-40XgDxBfYXM"
 sources:
   - title: "General Inference Raises A$7.6M Seed to Run AI on Existing Computers"
     url: "https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/"
