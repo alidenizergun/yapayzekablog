@@ -1,76 +1,4 @@
 {
- "axios.com/2026/12/03/scott-wiener-rep-elect-ai": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress"
- },
- "siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform"
- },
- "digg.com/ai/32abhn8g": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Linux gets the boot: @superalesha says Qwen runs without an OS"
- },
- "digg.com/ai/nl9a83o0": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "SlackBench authors: Most tested agents score below 66% on workplace tasks"
- },
- "blogs.nvidia.com/blog/grid-data-centers": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
- },
- "digg.com/ai/6vws0q7y": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Variadic has raised $4 million for devtools, @colinhacks says"
- },
- "digg.com/ai/uloz3tfg": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "@snewmanpv announces AI Watersheds, a map of AI’s unknowns"
- },
- "digg.com/ai/eqvt39uj": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "DeepMind says Gemini 4 helped crack the Cohen–Lenstra 5-torsion prediction"
- },
- "digg.com/ai/nczw44sn": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "alphaXiv announces Mengye Ren talk on JEPA maps that keep the details"
- },
- "unite.ai/f5-plans-zenity-acquisition-to-add-ai-agent-intent-controls": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "F5 Plans Zenity Acquisition to Add AI Agent Intent Controls"
- },
- "businessinsider.com/former-big-tech-worker-now-limit-child-tech-use-2026-12": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "I moved to San Francisco to be part of the tech revolution. Now I'm trying to protect my daughter from it."
- },
- "techradar.com/pro/security/flood-cybercriminals-out-of-the-system-japanese-artist-baits-hackers-with-600-million-fake-personal-records-hosted-on-a-vulnerable-website-to-devalue-stolen-data": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Flood cybercriminals out of the system: Japanese web developer baits hackers with 600 million fake personal records hosted on a vulnerable w"
- },
- "digg.com/ai/jbhx1ewf": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Tesla says 1.7 million customers have paid for or subscribe to FSD Supervised"
- },
- "theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Silicon Valley, is this your king?"
- },
- "digg.com/ai/a12kds0q": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "BenchGate: Hugo Bowne-Anderson says Hamel Husain won the game—and designed the benchmark"
- },
- "siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games"
- },
- "theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Rumors of the encryption AI apocalypse keep coming"
- },
- "github.com/nebusec/artexpot": {
-  "at": "2026-12-04T00:01:25.545Z",
-  "title": "Honeypots that hack the hacking agent back"
- },
  "unite.ai/analysts-weigh-the-business-case-for-amazons-open-weight-ai-push": {
   "at": "2026-12-04T01:01:40.960Z",
   "title": "Analysts Weigh the Business Case for Amazon’s Open-Weight AI Push"
@@ -3558,5 +3486,33 @@
  "twitter.com/game00dev/status/2129709935953076495": {
   "at": "2026-12-07T00:01:16.910Z",
   "title": "Claude now burns your own tokens preparing bug reports for Anthropic"
+ },
+ "bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster": {
+  "at": "2026-12-07T01:01:15.381Z",
+  "title": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster i"
+ },
+ "digg.com/ai/hfxjq34z": {
+  "at": "2026-12-07T01:01:15.381Z",
+  "title": "Antigravity can now show context-window usage and quota, @_mohansolo says"
+ },
+ "digg.com/ai/39vruybq": {
+  "at": "2026-12-07T01:01:15.381Z",
+  "title": "@GurYoav says most tested chain-of-thought faithfulness checks perform near chance"
+ },
+ "testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra": {
+  "at": "2026-12-07T01:01:15.381Z",
+  "title": "OpenAI routes some Codex users to GPT 6.3 Astra"
+ },
+ "x.com/max_spero_/status/2127543031503179814?a=fxiylrabye_hzd5v7qw&s=20": {
+  "at": "2026-12-07T01:01:15.381Z",
+  "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
+ },
+ "digg.com/ai/j63rcw45": {
+  "at": "2026-12-07T01:01:15.381Z",
+  "title": "jxmnop’s GPT-OSS extraction claim is back. Mind the 2025 timestamp."
+ },
+ "engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute": {
+  "at": "2026-12-07T01:01:15.381Z",
+  "title": "This open-source alternative could give NVIDIA's DLSS a run for its money"
  }
 }
