@@ -2726,5 +2726,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-07T17:01:53+03:00"
+  },
+  {
+    "slug": "tesla-ve-spacex-degerleme-anlasmazligi-yuzunden-birlesme-gorusmelerini-bitirdi",
+    "title": "Tesla ve SpaceX, değerleme anlaşmazlığı yüzünden birleşme görüşmelerini bitirdi",
+    "text": "Tesla, değerleme dahil şartlarda anlaşamadığı gerekçesiyle SpaceX ile birleşme görüşmelerinin sona erdiğini açıkladı. Birleşme için kurulan özel komite de feshediliyor. #Tesla #SpaceX",
+    "importance": 72,
+    "featured": false,
+    "date": "2026-12-07T17:46:34+03:00"
+  },
+  {
+    "slug": "cohere-acik-agirlikli-konusma-tanima-modelinin-ikinci-surumunu-ve",
+    "title": "Cohere, açık ağırlıklı konuşma tanıma modelinin ikinci sürümünü ve küçük boyutlusunu çıkardı",
+    "text": "Cohere, konuşma tanıma modelinin ikinci sürümü Transcribe 2'yi ve tüketici cihazlarında çalışabilen 450 milyon parametreli Nano sürümünü yayımladı.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-07T17:45:34+03:00"
   }
 ]

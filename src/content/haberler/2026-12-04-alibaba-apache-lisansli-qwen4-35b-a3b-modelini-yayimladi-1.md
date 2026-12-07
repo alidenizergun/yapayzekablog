@@ -22,6 +22,13 @@ byNumbers:
     label: "Toplam parametre"
   - value: "yüzde 22"
     label: "Çoklu token tahminiyle hız artışı"
+photo:
+  id: "3JTi3cg1s0Y"
+  url: "https://images.unsplash.com/photo-1794851171501-9bac87f30d30?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fGxhcHRvcCUyMGNvbXB1dGVyJTIwbmV1cmFsJTIwbmV0d29yayUyMGNvZGV8ZW58MXwwfHx8MTc5NjYxMzIwNXww&ixlib=rb-4.1.0"
+  alt: "A laptop displaying code on a dark desk with a coffee mug and notebook"
+  author: "Nat"
+  authorUrl: "https://unsplash.com/@nattgw"
+  link: "https://unsplash.com/photos/laptop-with-code-on-dark-desk-3JTi3cg1s0Y"
 sources:
   - title: "Welcome Qwen 4: Cutting-edge intelligence on-device"
     url: "https://huggingface.co/blog/qwen4"
