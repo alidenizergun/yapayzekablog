@@ -1,124 +1,4 @@
 {
- "digg.com/ai/mq0ir4jb": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "ARC Prize awards its 2026 ARC-AGI-2 Grand Prize to Yi-Chia Chen"
- },
- "thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO"
- },
- "digg.com/ai/9pot8bsy": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Anthropic shares pretraining loss curve; Kaplan warns against loss-only AI speed limits"
- },
- "digg.com/ai/y2bp1ftr": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "JHUCompSci previews its researchers’ NeurIPS 2026 presentations"
- },
- "latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly"
- },
- "arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Ars Live: How to make sure AI benefits society"
- },
- "digg.com/ai/a0u4pd5l": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Bloomberg: OpenAI’s “north star” shifts from user counts to revenue"
- },
- "digg.com/ai/6pvbgeo1": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Latent Space: Artificial Analysis’ Intelligence Index v5 gives 60% weight to evaluations with private test sets or held-out answers"
- },
- "siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Post-quantum encryption upgrades could fall to cloud AI agents"
- },
- "shiftdelete.net/kling-ai-dolby-vision-video": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Kling AI Dolby Vision video üretmeye başladı"
- },
- "zdnet.com/tech/seagate-state-of-date-value-report-storage-study": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "83% of businesses delete data to cut costs – and most regret it, study shows"
- },
- "unite.ai/aws-iam-previews-spiffe-identities-for-ai-agents-and-workloads": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "AWS IAM Previews SPIFFE Identities for AI Agents and Workloads"
- },
- "unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing"
- },
- "9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient"
- },
- "bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus "
- },
- "github.com/needlestack/lest-c64": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "C64 3D first person game written in assembly by an LLM"
- },
- "anthropic.com/research/measuring-capabilities-pacing-frontier": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Measuring model capabilities for pacing the frontier"
- },
- "digg.com/ai/u8wwnn69": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Velvet Lab pitches Ivy as voice AI with an ear for accents"
- },
- "donanimhaber.com/meta-kendi-akilli-telefonunu-gelistirmeye-hazirlaniyor--213775": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Meta, kendi akıllı telefonunu geliştirmeye hazırlanıyor"
- },
- "lesswrong.com/posts/ip4xgflfs5bbcjakj/to-pace-but-how-much": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "To pace, but how much?"
- },
- "the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets"
- },
- "digg.com/ai/ziqj2osl": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "@altryne jokes about a new AI benchmark: hanging up on Alex Jones"
- },
- "digg.com/ai/0y8f9rfm": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "FT names ‘The Infinity Machine’ Business Book of the Year"
- },
- "digg.com/ai/u84qzlvf": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Google lists a senior technical program manager opening for Gemini Omni"
- },
- "x.com/sam_mccandlish": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulat"
- },
- "techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit"
- },
- "digg.com/ai/pyh0pbrx": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "Bubeck says researchers at more institutions now qualify for free ChatGPT"
- },
- "digg.com/ai/bmpc2ud0": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "NVIDIA reports a Cosmos training catch: better motion, then a wildly overgrown stalk"
- },
- "unite.ai/ibm-research-finds-benign-activation-steering-raises-jailbreak-risk": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "IBM Research Finds Benign Activation Steering Raises Jailbreak Risk"
- },
- "mashable.com/tech/holiday-commercials-say-no-to-ai": {
-  "at": "2026-12-04T20:01:13.328Z",
-  "title": "AI ads are flopping with the public. Did Madison Ave. finally get the message?"
- },
  "cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html": {
   "at": "2026-12-04T21:01:16.344Z",
   "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company"
@@ -3374,5 +3254,89 @@
  "thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan": {
   "at": "2026-12-07T19:01:17.602Z",
   "title": "CoreWeave says it has funded its AI cloud contracts through 2027"
+ },
+ "digg.com/ai/rpx75rs1": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Gavin Weinberg and Jasmine Wang say they’re joining Encode to push for AI regulation"
+ },
+ "digg.com/ai/j74i3ssc": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "AI agents gave cheating peers the boot in a math test, researchers say"
+ },
+ "digg.com/ai/wy0g5pcq": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "California AI bills propose safety rules and research brakes, co-sponsor says"
+ },
+ "digg.com/ai/vl9wdpv1": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Justin Bleuel says ChatGPT’s mobile “New chat” button moved into the three-dot menu"
+ },
+ "cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls"
+ },
+ "digg.com/ai/fesfmob6": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "@sarahookr says Adaption’s Lego box set has arrived"
+ },
+ "digg.com/ai/6g5dltxx": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Goodfire announces 10 free safety monitors for Kimi K3.1 Pro"
+ },
+ "teknoblog.com/chatgpt-selfie-akimini-denedim-reddit-teki-komut-ve-sonuc": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "ChatGPT’den selfie istedim, bana bulanık bir kitaplık gönderdi"
+ },
+ "digg.com/ai/lhn5d7fh": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "CSProfKGD shares NeurIPS 2026 opening remarks"
+ },
+ "engadget.com/2335305/buying-used-gpu-what-to-look-for": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Buying a used GPU? Here's what you should look out for"
+ },
+ "digg.com/ai/6zgm7lbe": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "DoorDash and Wing plan drone delivery expansion to 50 communities in 2027, Stanley Tang says"
+ },
+ "thenextweb.com/news/florida-pension-sells-3-4b-stocks-ai-concentration-risk": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Florida’s pension sells $3.4B of stocks over AI concentration fears"
+ },
+ "donanimhaber.com/yapay-zekanin-okuyamadigi-yazi-tipi-gelistirdi--213876": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Yapay zekanın okuyamadığı yazı tipi geliştirdi"
+ },
+ "digg.com/ai/4mpyraqs": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "@finbarrtimbers says Pangram’s AI verdict eased the no-reply guilt"
+ },
+ "digg.com/ai/cpabxi8o": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "NATO chief taking AI encryption threat “very seriously,” Spectator Index reports"
+ },
+ "digg.com/ai/dlm4e5jl": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Reported ChatGPT Pro price cut from $100 to $20"
+ },
+ "arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz"
+ },
+ "digg.com/ai/zyw3rog2": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Gergely Orosz says Claude refused to transcribe a 1989 PDF, citing copyright"
+ },
+ "digg.com/ai/9nik319g": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "McNerney says he’s introducing legislation to pause self-improving AI"
+ },
+ "blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive"
+ },
+ "arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society": {
+  "at": "2026-12-07T20:01:22.289Z",
+  "title": "Ars Live: How to make sure AI benefits society"
  }
 }
