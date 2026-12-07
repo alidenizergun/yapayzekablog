@@ -20,6 +20,14 @@ byNumbers:
     label: "Model boyutuna eklenen artış"
   - value: "150 milyon ile 2 milyar"
     label: "Denenen model parametre aralığı"
+photo:
+  id: "pixabay-79578"
+  url: "/foto/px-79578"
+  alt: "titan 3, super computer, large, fast, computations"
+  author: "12019"
+  authorUrl: "https://pixabay.com/users/12019-12019/"
+  link: "https://pixabay.com/photos/titan-3-super-computer-large-fast-79578/"
+  source: "pixabay"
 sources:
   - title: "IBM and MIT say a small tweak could cut AI training compute by up to 37%"
     url: "https://thenextweb.com/news/ibm-mit-dynamic-short-convolutions-transformers-training-compute"

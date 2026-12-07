@@ -2854,5 +2854,29 @@
     "importance": 60,
     "featured": false,
     "date": "2026-12-07T23:02:04+03:00"
+  },
+  {
+    "slug": "suno-birden-fazla-komutla-uretilen-sarkilar-icin-insan-emegi",
+    "title": "Suno, birden fazla komutla üretilen şarkılar için insan emeği etiketi getiriyor",
+    "text": "Suno, birden fazla komutla üretilen şarkılar için insan katkısını gösteren yeni bir etiket duyurdu. CEO Shulman, tek komutla üretilen şarkıların etiketlenmesi gerektiğini söyledi. #Suno",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-08T00:03:29+03:00"
+  },
+  {
+    "slug": "avustralyali-universite-yapay-zeka-botlarinin-okuyamadigi-sans-ai-yazi",
+    "title": "Avustralyalı üniversite, yapay zeka botlarının okuyamadığı Sans AI yazı tipini geliştirdi",
+    "text": "Avustralya'daki RMIT Üniversitesi, web metnini yapay zeka botlarına anlamsız gösteren Sans AI yazı tipini geliştirdi. Yöntem, ekran görüntülerini okuyan yazılımlara karşı koruma sağlamıyor.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-08T00:02:29+03:00"
+  },
+  {
+    "slug": "anthropic-calismasi-claude-code-erisimi-arastirmacilara-yuzde-14-daha",
+    "title": "Anthropic çalışması: Claude Code erişimi araştırmacılara yüzde 14 daha fazla proje başlattırdı",
+    "text": "Anthropic çalışması: İki ay ücretsiz Claude Max alan sosyal bilimciler altı ayda yüzde 14 daha fazla proje başlattı; makale sayısındaki artış istatistiksel olarak seçilemedi. #Anthropic",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-08T00:01:29+03:00"
   }
 ]
