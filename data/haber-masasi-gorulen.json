@@ -1,8 +1,4 @@
 {
- "digg.com/ai/zgf7r0ge": {
-  "at": "2026-12-05T05:01:12.102Z",
-  "title": "NYT: Officials suspect China-linked hackers in AI-assisted U.S. agency breaches"
- },
  "scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning": {
   "at": "2026-12-05T06:01:20.968Z",
   "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning"
@@ -3442,5 +3438,33 @@
  "news.ycombinator.com/item?id=50802246": {
   "at": "2026-12-08T04:10:54.688Z",
   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
+ },
+ "proceedings.mlr.press/v306/orgad26a.html": {
+  "at": "2026-12-08T05:01:18.162Z",
+  "title": "The Missing Feedback Loop in AI Safety Research"
+ },
+ "digg.com/ai/x7yh1fbc": {
+  "at": "2026-12-08T05:01:18.162Z",
+  "title": "AISI says research points to AI’s growing ability to influence people"
+ },
+ "youtube.com/watch?v=6agofizowiy": {
+  "at": "2026-12-08T05:01:18.162Z",
+  "title": "The Need for Cheating Model Organisms Beyond Coding"
+ },
+ "digg.com/ai/2nweh383": {
+  "at": "2026-12-08T05:01:18.162Z",
+  "title": "Greg Kamradt says OpenAI’s top-paying opening offers $850K–$1.1M a year"
+ },
+ "sofiayab.substack.com": {
+  "at": "2026-12-08T05:01:18.162Z",
+  "title": "China AI Safety Regulation Monthly Monitor, Issue 2 (October 2026)"
+ },
+ "latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": {
+  "at": "2026-12-08T05:01:18.162Z",
+  "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report"
+ },
+ "unite.ai/tahaluf-to-deploy-context-labs-ai-distillery-for-uae-customers": {
+  "at": "2026-12-08T05:01:18.162Z",
+  "title": "Tahaluf to Deploy Context Labs AI Distillery for UAE Customers"
  }
 }
