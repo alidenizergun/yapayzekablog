@@ -26,6 +26,14 @@ photo:
   authorUrl: "https://pixabay.com/users/erwinbosman-50462252/"
   link: "https://pixabay.com/photos/collaboration-teamwork-office-10580349/"
   source: "pixabay"
+photo2:
+  id: "pixabay-10371030"
+  url: "/foto/px-10371030"
+  alt: "office, collaboration, meeting, presentation, laptop"
+  author: "FernandoZ"
+  authorUrl: "https://pixabay.com/users/FernandoZ-50101426/"
+  link: "https://pixabay.com/photos/office-collaboration-meeting-10371030/"
+  source: "pixabay"
 sources:
   - title: "Anthropic Takes Claude Tag Out of Beta With New Slack Controls"
     url: "https://www.unite.ai/anthropic-takes-claude-tag-out-of-beta-with-new-slack-controls/"

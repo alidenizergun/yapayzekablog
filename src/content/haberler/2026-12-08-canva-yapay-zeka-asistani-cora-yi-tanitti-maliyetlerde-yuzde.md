@@ -17,6 +17,14 @@ byNumbers:
     label: "Canva'nın öne sürdüğü maliyet düşüşü"
   - value: "80 milyondan fazla"
     label: "Canva yapay zeka özelliklerini kullanan kişi"
+photo:
+  id: "pixabay-4570797"
+  url: "/foto/px-4570797"
+  alt: "graphics tablet, designer, computer, laptop, office"
+  author: "yatsusimnetcojp"
+  authorUrl: "https://pixabay.com/users/yatsusimnetcojp-14033705/"
+  link: "https://pixabay.com/photos/graphics-tablet-designer-computer-4570797/"
+  source: "pixabay"
 sources:
   - title: "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
     url: "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"

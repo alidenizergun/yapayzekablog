@@ -3318,5 +3318,37 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-08T23:02:05+03:00"
+  },
+  {
+    "slug": "idc-yapay-zeka-bellegi-yuttu-2027-de-telefon-satislari",
+    "title": "IDC: Yapay zeka belleği yuttu, 2027'de telefon satışları 1 milyar adedin altına inecek",
+    "text": "IDC: Yapay zeka bellek arzını yuttu. 2027'de telefon sevkiyatı yüzde 12,6 düşüşle 953 milyona inecek, bellek fiyatları en erken 2028'in ikinci yarısında dengelenecek.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-09T00:04:18+03:00"
+  },
+  {
+    "slug": "nothing-toplantilari-kaydedip-yaziya-doken-199-dolarlik-kulakligi-ear",
+    "title": "Nothing, toplantıları kaydedip yazıya döken 199 dolarlık kulaklığı Ear (note)'u tanıttı",
+    "text": "Nothing, toplantıları kaydedip yazıya döken ve özetleyen ilk yapay zeka cihazı Ear (note) kulaklığını 199 dolara tanıttı.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-09T00:03:18+03:00"
+  },
+  {
+    "slug": "restoran-siparislerini-chatgpt-ye-tasiyan-bites-gv-liderliginde-6",
+    "title": "Restoran siparişlerini ChatGPT'ye taşıyan Bites, GV liderliğinde 6 milyon dolar yatırım aldı",
+    "text": "ChatGPT üzerinden restoran siparişi aldıran Bites, GV liderliğindeki tohum turunda 6 milyon dolar yatırım aldı.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-09T00:02:18+03:00"
+  },
+  {
+    "slug": "uydu-verisi-spacexai-in-colossus-2-santrali-izin-verilenin",
+    "title": "Uydu verisi: SpaceXAI'ın Colossus 2 santrali izin verilenin yaklaşık 19 katı azot oksit salıyor",
+    "text": "PNAS çalışması: SpaceXAI'ın Colossus 2 veri merkezini besleyen gaz santrali, uydu ölçümlerine göre beklenenin yaklaşık 19 katı azot oksit salıyor.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-09T00:01:18+03:00"
   }
 ]
