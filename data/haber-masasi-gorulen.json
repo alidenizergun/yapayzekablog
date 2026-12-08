@@ -1,44 +1,4 @@
 {
- "the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption"
- },
- "digg.com/ai/zuqngr4e": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "MI6 chief calls for West–China AI crisis hotlines, Alex Wickham reports"
- },
- "digg.com/ai/jm9x4cuy": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "AI agents went from company management to cocaine sales, @gaborhollbeck claims"
- },
- "unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "Liam Byrne Seeks Confidential METR Report After Anthropic Refusal"
- },
- "the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help"
- },
- "scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing"
- },
- "digg.com/ai/98344dq8": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "Deeply nested sentences tie language models in knots, too, researchers report"
- },
- "the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report"
- },
- "businessinsider.com/ai-math-millennium-prize-money-riemann-hypothesis-claude-2026-12": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "When AI helps solve a $1 million math problem, who gets the prize?"
- },
- "businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12": {
-  "at": "2026-12-05T11:01:17.007Z",
-  "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know."
- },
  "analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good": {
   "at": "2026-12-05T12:01:16.024Z",
   "title": "AI Can Build Almost Anything. But Can It Make It Good?"
@@ -3598,5 +3558,61 @@
  "aa.com.tr/tr/bilim-teknoloji/anthropic-arastirmacisi-yapay-zekayla-matematigin-onemli-problemlerini-cozdugunu-one-surdu/4151519": {
   "at": "2026-12-08T10:01:18.589Z",
   "title": "Anthropic araştırmacısı, yapay zekayla matematiğin önemli problemlerini çözdüğünü öne sürdü"
+ },
+ "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
+ },
+ "unite.ai/ai-agent-security-identity-and-access-governance": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Digital Twins vs. Digital Employees: Who Really Has Access to Your Systems?"
+ },
+ "unite.ai/titan-group-taps-infosys-for-companywide-ai-and-digital-capability-hub": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "TITAN Group Taps Infosys for Companywide AI and Digital Capability Hub"
+ },
+ "analyticsindiamag.com/ai-highlights/dell-technologies-opens-registrations-for-agentic-ai-buildathon": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Dell Technologies Opens Registrations for Agentic AI Buildathon"
+ },
+ "webrazzi.com/2026/12/08/meta-kisisel-yapay-zeka-agenti-museu-avrupa-birliginde-kullanima-sundu": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Meta, kişisel yapay zeka agent'ı Muse'u Avrupa Birliği'nde kullanıma sundu"
+ },
+ "digitaltrends.com/computing/the-bbc-got-chatbots-to-explain-how-to-build-a-bomb-experts-built-it-and-it-worked": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "AI guardrails failed again. This time the result was a real explosion."
+ },
+ "tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude"
+ },
+ "thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "White Circle raises $60M to supervise AI agents in real time"
+ },
+ "fastcompany.com/91653587/how-control-planes-could-reshape-the-balance-of-power-in-ai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "How control planes could reshape the balance of power in AI"
+ },
+ "businessinsider.com/how-emma-hernan-juggles-selling-sunset-food-empire-2026-12": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "I'm a 'Selling Sunset' star and entrepreneur. I drink colostrum water and protein coffee for energy — here's my daily work and wellness rout"
+ },
+ "nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue"
+ },
+ "thenextweb.com/news/suno-human-involvement-label-ai-music": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Suno plans a label for AI songs made with human involvement"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/teknoloji-yatirimcisi-ganzi-yapay-zeka-altyapi-yatirimlari-icin-15-yillik-bir-surec-ongoruyor/4151475": {
+  "at": "2026-12-08T11:01:24.231Z",
+  "title": "Teknoloji yatırımcısı Ganzi, yapay zeka altyapı yatırımları için 15 yıllık bir süreç öngörüyor"
  }
 }
