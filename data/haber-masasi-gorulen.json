@@ -1,28 +1,4 @@
 {
- "nytimes.com/2026/12/04/technology/nvidia-lays-out-internal-failures-in-communications-and-controls.html": {
-  "at": "2026-12-05T00:01:18.176Z",
-  "title": "Nvidia Lays Out Internal Failures in Communications and Controls"
- },
- "ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3": {
-  "at": "2026-12-05T00:01:18.176Z",
-  "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks t"
- },
- "simonwillison.net/2026/dec/4/talk-python": {
-  "at": "2026-12-05T00:01:18.176Z",
-  "title": "Talk Python: Hello Python 3.15, now we can use 3.11"
- },
- "digg.com/ai/yq1wk873": {
-  "at": "2026-12-05T00:01:18.176Z",
-  "title": "Rand Paul asks if targeting Nvidia could help China win the AI race"
- },
- "washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments": {
-  "at": "2026-12-05T00:01:18.176Z",
-  "title": "Nvidia reveals internal management failures as it probes CEO and chip shipments"
- },
- "wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": {
-  "at": "2026-12-05T00:01:18.176Z",
-  "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
- },
  "9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says": {
   "at": "2026-12-05T01:01:22.176Z",
   "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says"
@@ -3430,5 +3406,61 @@
  "zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z": {
   "at": "2026-12-08T00:01:18.141Z",
   "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says"
+ },
+ "bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chip"
+ },
+ "nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions"
+ },
+ "digg.com/ai/s7josx1t": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Organizers set “Who Verifies the Agents?” workshop for December 12 at NeurIPS 2026"
+ },
+ "digg.com/ai/g2a08phb": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "@jefftangx highlights Ted Chiang’s vision of scientists decoding superintelligence"
+ },
+ "digg.com/ai/s0tyaksb": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "@PatrickPyn35903 introduces SDDC, a mix-and-match codebase for diffusion language models"
+ },
+ "techradar.com/pro/kickstarters-dual-os-piston-v-mini-pc-now-features-a-ryzen-ai-9-hx-370-with-up-to-128gb-of-ram-and-4tb-of-ssd-space-just-as-its-december-ship-date-arrives": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Kickstarter's dual-OS Piston V mini PC now features a Ryzen AI 9 HX 370 with up to 128GB of RAM and 4TB of SSD space, just as its December s"
+ },
+ "digg.com/ai/mh0owny8": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "@togelius urges AI lab figures to sign anti-personhood letter, singling out Anthropic"
+ },
+ "digg.com/ai/cpaqd7yi": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Richard Socher: A top-down AI pause would be “self-serving” for race leaders"
+ },
+ "unite.ai/saviynt-launches-ai-agent-identity-provider-with-delegation-controls": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Saviynt Launches AI Agent Identity Provider with Delegation Controls"
+ },
+ "metr.org/time-horizons": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "The LLM Scaffolding Fallacy"
+ },
+ "digg.com/ai/9vr4bqsq": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Amplify Partners spotlights Engram Lab’s work, jxmnop says"
+ },
+ "engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?"
+ },
+ "engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "California bill would place third-party safety auditors in major AI companies"
+ },
+ "latent.space/p/multiply": {
+  "at": "2026-12-08T01:01:17.720Z",
+  "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs"
  }
 }

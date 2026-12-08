@@ -2926,5 +2926,21 @@
     "importance": 42,
     "featured": false,
     "date": "2026-12-08T03:02:37+03:00"
+  },
+  {
+    "slug": "kaliforniya-da-yapay-zeka-sirketlerine-bagimsiz-guvenlik-denetcisi-getirecek",
+    "title": "Kaliforniya'da yapay zeka şirketlerine bağımsız güvenlik denetçisi getirecek tasarı hazırlandı",
+    "text": "Kaliforniya'da Assure Act tasarısı, büyük yapay zeka şirketlerine bağımsız güvenlik denetçisi getirmeyi ve eyalete model geliştirmeyi durdurma seçeneği vermeyi öngörüyor.",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-08T04:02:56+03:00"
+  },
+  {
+    "slug": "saviynt-yapay-zeka-ajanlarina-kimlik-ve-yetki-zinciri-taniyan",
+    "title": "Saviynt, yapay zeka ajanlarına kimlik ve yetki zinciri tanıyan Agent Identity Authority'yi duyurdu",
+    "text": "Saviynt, yapay zeka ajanlarının hangi kişi adına çalıştığını izleyen Agent Identity Authority hizmetini genel kullanıma açtı.",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-08T04:01:56+03:00"
   }
 ]
