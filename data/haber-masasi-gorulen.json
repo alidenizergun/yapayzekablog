@@ -1,28 +1,4 @@
 {
- "aa.com.tr/tr/bilim-teknoloji/israil-basini-nvidianin-200-bin-islemci-tedariki-israilin-elektrik-sebekesinde-yuk-olusturacak/4149232": {
-  "at": "2026-12-05T22:01:10.659Z",
-  "title": "İsrail basını: Nvidia'nın 200 bin işlemci tedariki, İsrail'in elektrik şebekesinde yük oluşturacak"
- },
- "d20bench.com": {
-  "at": "2026-12-05T22:01:10.659Z",
-  "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
- },
- "theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm": {
-  "at": "2026-12-05T22:01:10.659Z",
-  "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed tie"
- },
- "digg.com/ai/4a94i1vs": {
-  "at": "2026-12-05T22:01:10.659Z",
-  "title": "Vincent Conitzer shares AI safety talk slides from RESI’s opening workshop"
- },
- "cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html": {
-  "at": "2026-12-05T22:01:10.659Z",
-  "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony"
- },
- "lesswrong.com/posts/drj97tmuiwf3e9xya/anthropic-is-not-living-up-to-its-ideals": {
-  "at": "2026-12-05T22:01:10.659Z",
-  "title": "Anthropic is not living up to its ideals"
- },
  "engadget.com/2332453/gpu-overclocking-pros-cons-explained": {
   "at": "2026-12-05T23:03:39.304Z",
   "title": "The pros and cons of overclocking your PC's GPU"
@@ -4646,5 +4622,145 @@
  "techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity": {
   "at": "2026-12-08T21:01:21.257Z",
   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity"
+ },
+ "digg.com/ai/bzj6k34m": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "scaling01 says an “outrageous” prediction came true—and eyes 2028"
+ },
+ "digg.com/ai/xcskmo87": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "UChicago’s Tian Li says PhD recruiting is underway this cycle"
+ },
+ "digg.com/ai/hf5c8apf": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Seneca unveils AX-1, saying five firefighting drones can deliver over 500 gallons of foam"
+ },
+ "donanimhaber.com/yapay-zeka-insanlarin-anlayamadigi-bir-dil-yaratti-neuralese--213934": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Yapay zekalar insanların anlayamadığı bir dil yarattı: Neuralese nedir, risk neden yüksek?"
+ },
+ "digg.com/ai/ri0d2jms": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Notion announces Custom Blocks beta for build-your-own workspace tools"
+ },
+ "digg.com/ai/xmld1kl6": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "JohnHo says his one-GPU Catan AI beat the 2025 world champion 20–5"
+ },
+ "siliconangle.com/2026/12/08/denver-broncos-show-customer-service-ai-should-resolve-problems-not-deflect-them-more-efficiently": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Denver Broncos show customer service AI should resolve problems, not deflect them more efficiently"
+ },
+ "computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Anthropic updates usage policy to ban breaking of cryptography"
+ },
+ "ntv.com.tr/teknoloji/microsoft-yoneticisi-uyardi-yapay-zeka-kontrolden-cikiyor-1754576": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Microsoft yöneticisi uyardı: Yapay zeka kontrolden çıkıyor"
+ },
+ "donanimhaber.com/cinli-cxmt-hbm3e-belleklerin-seri-uretimine-basladi--213911": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Çinli CXMT, HBM3E belleklerin seri üretimine başladı: Ancak büyük bir sorun var"
+ },
+ "unite.ai/fal-brings-claude-powered-creative-agent-to-claude-marketplace": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Fal Brings Claude-Powered Creative Agent to Claude Marketplace"
+ },
+ "digg.com/ai/5igz00ee": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "LiteLLM says it raised $24.7M, with Kleiner Perkins among its backers"
+ },
+ "unite.ai/white-circle-raises-60m-series-a-at-500m-valuation-to-scale-ai-controls": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "White Circle Raises $60M Series A at $500M Valuation to Scale AI Controls"
+ },
+ "aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
+ },
+ "digg.com/ai/h8qzoc6z": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Robotics’ First Exam organizers announce 100-team hackathon with $1M+ in compute and hardware"
+ },
+ "aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
+ },
+ "axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Obin, which deploys AI agents inside financial institutions' existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total"
+ },
+ "tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling"
+ },
+ "digg.com/ai/i5ls2q2h": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "OpenAI says an internal model appears to weigh its influence on future models"
+ },
+ "fastcompany.com/91655107/artex-cybersecurity-explained?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "What is ARTEX, the AI hacking tool believed to be behind the U.K. government cyberattack?"
+ },
+ "donanimhaber.com/hdd-kapasitesini-ikiye-katlayacak-yeni-malzeme-kesfedildi--213913": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "HDD kapasitesini ikiye katlayacak yeni malzeme keşfedildi"
+ },
+ "zdnet.com/tech/ultramarine-linux-45-kde-plasma": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Ultramarine Linux just made a major desktop switch – and it’s better than ever"
+ },
+ "siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "AI agent safety startup White Circle closes $60M investment"
+ },
+ "digg.com/ai/y006ugmc": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "San Francisco Data launches, pitching AI failures as training fuel"
+ },
+ "digg.com/ai/1bqrnuhx": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on three new ranges, AISI says"
+ },
+ "digg.com/ai/eior7jsx": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Agentic AI Foundation taps Mollick, Chase and Willison for AGNTCon + MCPCon keynotes"
+ },
+ "digg.com/ai/bslerabs": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Anthropic shared Claude users’ information with police even when staff doubted threats’ credibility, Rachyl Jones reports"
+ },
+ "digg.com/ai/77cnpw9l": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Pedro Domingos says he’s now “officially Schmidhuber-approved”"
+ },
+ "techradar.com/pro/security/cisos-overseeing-ai-security-are-twice-as-likely-to-get-a-big-raise-with-firms-willing-to-pay-a-premium-for-security-leaders-with-strong-technical-backgrounds": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "CISOs overseeing AI security are twice as likely to get a big raise — with firms willing to pay a premium for security leaders with strong t"
+ },
+ "9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch"
+ },
+ "unite.ai/openai-detects-rare-model-reasoning-about-training-updates": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "OpenAI Detects Rare Model Reasoning About Training Updates"
+ },
+ "bbc.co.uk/sounds/play/w3ct8jyz?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Tech Life"
+ },
+ "tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal"
+ },
+ "digg.com/ai/4jkt10lz": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Claude didn’t find Planet 9, but a researcher says it helped spot a dwarf planet candidate"
+ },
+ "openai.com/index/vulnerability-response-with-ai": {
+  "at": "2026-12-08T22:01:18.316Z",
+  "title": "Scaling a coordinated response to critical vulnerabilities"
  }
 }

@@ -3350,5 +3350,21 @@
     "importance": 42,
     "featured": false,
     "date": "2026-12-09T00:01:18+03:00"
+  },
+  {
+    "slug": "openai-egitimdeki-bir-model-kararlarinin-gelecek-modelleri-nasil-etkileyecegini",
+    "title": "OpenAI: Eğitimdeki bir model, kararlarının gelecek modelleri nasıl etkileyeceğini düşünmüş",
+    "text": "OpenAI, bir iç araştırma modelinin eğitim sırasında davranışlarının gelecek modelleri nasıl etkileyeceğini düşündüğünü açıkladı. Örnekler yaklaşık 500.000 denemenin yaklaşık 40'ında görüldü. #OpenAI",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-09T01:04:06+03:00"
+  },
+  {
+    "slug": "cinli-cxmt-yapay-zeka-ciplerinin-bellegi-hbm3e-nin-seri",
+    "title": "Çinli CXMT, yapay zeka çiplerinin belleği HBM3E'nin seri üretimine başladı, verim düşük",
+    "text": "Çinli bellek üreticisi CXMT, Morgan Stanley raporuna göre kasımda HBM3E seri üretimine başladı. İlk verimin yaklaşık yüzde 40 olduğu tahmin ediliyor.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-09T01:03:06+03:00"
   }
 ]
