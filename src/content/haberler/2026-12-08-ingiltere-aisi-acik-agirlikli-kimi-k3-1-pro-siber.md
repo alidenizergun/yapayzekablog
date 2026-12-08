@@ -18,6 +18,13 @@ byNumbers:
     label: "Kimi'nin Doing Life'ı tamamladığı deneme"
   - value: "2/10"
     label: "Mythos 5'in Doing Life'ı tamamladığı deneme"
+photo:
+  id: "Kqg_6JPhxRk"
+  url: "https://images.unsplash.com/photo-1680992045563-2ab442f3feee?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OXx8c2VydmVyJTIwcm9vbSUyMG5ldHdvcmslMjBjYWJsZXN8ZW58MXwwfHx8MTc5Njc1NjY1M3ww&ixlib=rb-4.1.0"
+  alt: "a close up of a computer in a dark room"
+  author: "Tyler"
+  authorUrl: "https://unsplash.com/@tylergm"
+  link: "https://unsplash.com/photos/a-close-up-of-a-computer-in-a-dark-room-Kqg_6JPhxRk"
 sources:
   - title: "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
     url: "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"

@@ -3262,5 +3262,29 @@
     "importance": 60,
     "featured": false,
     "date": "2026-12-08T21:02:24+03:00"
+  },
+  {
+    "slug": "anthropic-claude-un-yaygin-sifrelemeyi-kirma-yontemleri-gelistirmek-icin",
+    "title": "Anthropic, Claude'un yaygın şifrelemeyi kırma yöntemleri geliştirmek için kullanılmasını yasakladı",
+    "text": "Anthropic, kullanım politikasını güncelledi: Claude ile yaygın şifrelemeyi kırmanın yeni veya geliştirilmiş yöntemlerini geliştirmek artık yasak. #Anthropic",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-08T22:03:45+03:00"
+  },
+  {
+    "slug": "perplexity-kurumsal-musterilerine-guvenlik-ekibi-islerini-yapan-yapay-zeka",
+    "title": "Perplexity, kurumsal müşterilerine güvenlik ekibi işlerini yapan yapay zeka çalışanlar sundu",
+    "text": "Perplexity, Enterprise müşterileri için uyarı inceleme, bulut güvenliği ve uyum gibi altı rolde çalışan güvenlik Teammate'lerini çıkardı. #Perplexity",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-08T22:02:45+03:00"
+  },
+  {
+    "slug": "whatsapp-supheli-mesajlari-telefonda-yapay-zekayla-tarayan-scam-alert",
+    "title": "WhatsApp, şüpheli mesajları telefonda yapay zekayla tarayan Scam Alert'i kullanıma açtı",
+    "text": "WhatsApp, rehberde olmayan numaralardan gelen şüpheli mesajları telefonda yapay zekayla tarayan Scam Alert'i Android ve iOS'ta dağıtmaya başladı. #WhatsApp",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-08T22:01:45+03:00"
   }
 ]

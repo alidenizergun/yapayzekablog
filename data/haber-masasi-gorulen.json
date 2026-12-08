@@ -1,36 +1,4 @@
 {
- "shiftdelete.net/amazon-trainium4-samsung-sk-hynix-hbm4": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "Amazon, Trainium4 için Samsung'a yöneldi"
- },
- "techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
- },
- "digg.com/ai/if1b2rta": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "Deedy Das roasted Google’s AI pricing page. Now he says it’s fixed."
- },
- "shiftdelete.net/pebble-index-01-akilli-yuzuk-yapay-zeka-ajani": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "Pebble Index 01 yapay zekayı parmağa taşıyor"
- },
- "digg.com/ai/ak4vjxsq": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "Hermes user reports unwanted skill-file edits; Nous Research points to the off switch"
- },
- "digg.com/ai/gd1g4kkq": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "LuminaBench says DeepMind’s AI is finding holes in published math"
- },
- "simonwillison.net/2026/dec/5/joint-statement-from-openai-and-anthropic": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "Quoting Joint statement from OpenAI and Anthropic"
- },
- "digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch": {
-  "at": "2026-12-05T19:01:15.558Z",
-  "title": "Copilot can now build that app idea you’ve been sitting on, but there’s a catch"
- },
  "the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents": {
   "at": "2026-12-05T20:01:16.794Z",
   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
@@ -4294,5 +4262,181 @@
  "axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen": {
   "at": "2026-12-08T18:01:21.110Z",
   "title": "Nvidia's secret deal with China"
+ },
+ "digg.com/ai/4t6key9e": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Brian Roemmele unveils Family Tree Detective, a Grok bot promising a paper trail"
+ },
+ "digg.com/ai/h34fmyy2": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "NSA says it is helping AI companies defend against foreign spies"
+ },
+ "9to5google.com/2026/12/08/gemini-notebook-redesign": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation"
+ },
+ "digg.com/ai/sp2bjj67": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Muse Spark Open’s speed race ends with a 3× H200 boost, Daniel Gross says"
+ },
+ "digg.com/ai/0psxon6k": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Chai Discovery announces AI design partnership with Gilead"
+ },
+ "digg.com/ai/ovtvq5br": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Mecka AI announces $126M Series C at a $1.4B valuation"
+ },
+ "unite.ai/tenstorrent-commits-to-buying-1-000-airev-ondemand-licenses": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Tenstorrent Commits to Buying 1,000 AIREV OnDemand Licenses"
+ },
+ "cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Anthropic restricts Claude AI models from being used to break cryptography"
+ },
+ "businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know."
+ },
+ "unite.ai/anthropic-bans-claude-use-for-developing-cryptographic-attacks": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Anthropic Bans Claude Use for Developing Cryptographic Attacks"
+ },
+ "unite.ai/perplexity-brings-security-teammates-to-enterprise-customers": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Perplexity Brings Security Teammates to Enterprise Customers"
+ },
+ "geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Se"
+ },
+ "digg.com/ai/mivfih07": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "World Labs says Atlas weights will go open-source in early 2027"
+ },
+ "teknoblog.com/whatsapp-scam-alert-ozelligi-android-ve-ios-icin-duyuruldu": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "WhatsApp, şüpheli mesajları cihaz içinde tarayan Scam Alert’ü açtı"
+ },
+ "donanimhaber.com/spacex-in-1-milyon-uydu-plani-rafa-kalkabilir-iste-nedeni--213902": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "SpaceX'in 1 milyon uydu planı rafa kalkabilir!"
+ },
+ "teknoblog.com/datologyai-100-milyon-yatirim": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "DatologyAI, eğitim verilerini hazırlayan araçları için 100 milyon dolar aldı"
+ },
+ "unite.ai/brex-to-acquire-logic-to-build-auditable-ai-agents-for-finance": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Brex to Acquire Logic to Build Auditable AI Agents for Finance"
+ },
+ "unite.ai/nsa-denies-slowing-ai-research-as-foreign-spies-target-labs": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "NSA Denies Slowing AI Research as Foreign Spies Target Labs"
+ },
+ "digg.com/ai/qznc5idg": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "RespanAI claims real-time vision and “unlimited memory” for Span-03"
+ },
+ "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it"
+ },
+ "digg.com/ai/kuh87qd9": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Gradio says NeurIPS 2026 × ML Intern hackathon has reproduced 200+ papers"
+ },
+ "digg.com/ai/6twlwv5z": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "BLIP-3D unifies three paths to 3D generation, @weikaih04 says"
+ },
+ "digg.com/ai/7v8imcim": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "BlancheMinerva calls BERT a Test of Time “slam dunk”"
+ },
+ "digg.com/ai/rklkbune": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Demis Hassabis calls for human oversight of AI, including RSI"
+ },
+ "claude.com/changelog/cyber-safeguards-cryptanalysis": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems "
+ },
+ "digg.com/ai/9luijz9u": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "West announces new paper on executive-branch AI and the separation of powers"
+ },
+ "digg.com/ai/t5bcob3m": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Anthropic tightens Claude’s codebreaking rules. Legitimate math may get caught, too."
+ },
+ "digg.com/ai/28ga7lhx": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Formal announces $35M Series A led by a16z"
+ },
+ "unite.ai/anthropic-adds-individual-agent-credentials-to-claude-in-beta": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Anthropic Adds Individual Agent Credentials to Claude in Beta"
+ },
+ "mashable.com/tech/google-doubles-gemini-api-rates-as-ai-assisted-coding-costs-surge": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Google doubles Gemini API rates as AI-assisted coding costs surge"
+ },
+ "thenextweb.com/news/filip-kaliszan-verkada-physical-ai-security-tnw-podcast": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Filip Kaliszan says Verkada’s AI yells at intruders before they break in"
+ },
+ "teknoblog.com/roblox-build-oyun-uretme-abd": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Roblox, telefonda yapay zekâyla oyun kuran Build’ü ABD’de açtı"
+ },
+ "inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"
+ },
+ "computerworld.com/article/4258037/fleet-5-offers-up-ai-powered-mdm-configuration-tools.html": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Fleet 5 offers up AI-powered MDM configuration tools"
+ },
+ "techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic"
+ },
+ "zdnet.com/tech/google-ends-support-pixel-6-pixel-6-pro": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Google just cut off support for Pixel 6 and Pixel 6 Pro – what to know if you own one"
+ },
+ "thenextweb.com/news/megaspeed-nvidia-indictment-shuwei-shao-super-micro-china": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "US charges Chinese executive with diverting Nvidia servers for Megaspeed"
+ },
+ "teknoblog.com/nothing-ear-note-ozellikleri-ve-fiyati-yapay-zekali": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Nothing Ear (note), ses kaydeden şarj kutusuyla 199 dolara çıktı"
+ },
+ "theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Canva’s new AI agent can design across its entire platform"
+ },
+ "unite.ai/canva-cora-editable-designs-across-formats": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Canva’s Cora Turns One Brief Into Editable Designs Across Formats"
+ },
+ "zdnet.com/business/agent-security-business-risks-rsa-survey": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "Some businesses simply can’t stop a compromised agent, report finds"
+ },
+ "engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "NYT sues SpaceX over copyright infringement"
+ },
+ "docs.google.com/spreadsheets/d/15yku_qczz75zwmedp3xoyw5usr4c2rgoj6jch5f5sye/edit?usp=sharing": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "There Is No Consensus Intro to AI Safety Reading List"
+ },
+ "openrouter.ai/state-of-ai/2026": {
+  "at": "2026-12-08T19:01:24.408Z",
+  "title": "State of AI 2026 by OpenRouter"
  }
 }
