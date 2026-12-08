@@ -2950,5 +2950,13 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-08T05:02:15+03:00"
+  },
+  {
+    "slug": "alibaba-tek-seferde-45-saniyelik-video-ureten-yapay-zeka",
+    "title": "Alibaba, tek seferde 45 saniyelik video üreten yapay zeka modeli HappyWan'ı duyurdu",
+    "text": "Alibaba, tek seferde 45 saniyeye kadar video üretebilen yeni modeli HappyWan'ı duyurdu. API fiyatı 480P'de saniye başına 0,3 yuandan başlıyor. #Alibaba",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-08T06:02:53+03:00"
   }
 ]
