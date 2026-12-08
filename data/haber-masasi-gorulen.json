@@ -1,64 +1,4 @@
 {
- "digg.com/ai/bf409bli": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "ginamilan_ defends Nvidia over satellite report, citing legal A800 sales"
- },
- "thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Nvidia misses 10-Q deadline after finding ‘material weaknesses’ in controls"
- },
- "digg.com/ai/vlhabcgs": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "CMU group seeks AI PhD applicants to hunt for training’s blind spots"
- },
- "techcrunch.com/2026/12/05/jensen-huang-does-not-recall": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Jensen Huang does not recall"
- },
- "thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Jensen Huang said ‘I do not recall’ 138 times, House transcript shows"
- },
- "digg.com/ai/osba2q35": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Pangram isn’t an oracle, @max_spero_ warns after disputed rejection"
- },
- "digg.com/ai/vcrrj0s4": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Musk “desperately” wants rental compute for Grok. Got any spare?"
- },
- "the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
- },
- "digg.com/ai/qf254x0s": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Reports say OpenAI's revenue run rate tops $40 billion ahead of IPO"
- },
- "digg.com/ai/ecpqaj7c": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Cursor says its acquisition by SpaceX has closed"
- },
- "bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, compl"
- },
- "mistral.ai/products/vibe": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Mistral Vibe: The coding agent for chonky codebases"
- },
- "ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "AI Cyberattack on the Government of Canada has left defence vulnerable"
- },
- "marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework"
- },
- "kidger.site/thoughts/just-know-stuff": {
-  "at": "2026-12-05T17:01:18.614Z",
-  "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)"
- },
  "shiftdelete.net/nvdriver-windows-acik-kaynak-nvidia-surucusu": {
   "at": "2026-12-05T18:01:15.857Z",
   "title": "Açık kaynak Nvidia Windows sürücüsü geliyor"
@@ -4042,5 +3982,209 @@
  "elevenlabs.io/blog/memory-and-routines": {
   "at": "2026-12-08T16:01:19.187Z",
   "title": "Introducing Memory and Routines in ElevenAgents"
+ },
+ "nytimes.com/video/technology/100000011230977/ai-cameras-farming.html": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Are A.I. Cameras the Future of Farming?"
+ },
+ "techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed"
+ },
+ "nytimes.com/2026/12/08/technology/ai-farming.html": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Could A.I. Help Struggling American Farmers?"
+ },
+ "techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers"
+ },
+ "theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style"
+ },
+ "9to5google.com/2026/12/08/nano-banana-3-launch": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor"
+ },
+ "cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Amazon testing four-legged delivery robots in Austin"
+ },
+ "digg.com/ai/vaxhk00h": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "NeoCognition says symbolic world models let AI agents learn the office ropes"
+ },
+ "siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inferen"
+ },
+ "thenextweb.com/news/tide-assist-ai-agent-small-business-finance-admin": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Tide Assist lets small business owners and staff share one AI agent"
+ },
+ "log.com.tr/yapay-zeka-odakli-kablosuz-kulaklik-nothing-ear-note-resmi-olarak-tanitildi": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Yapay zeka odaklı kablosuz kulaklık Nothing Ear (note) resmi olarak tanıtıldı"
+ },
+ "bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "World on borrowed time with AI safety, Microsoft warns"
+ },
+ "9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15"
+ },
+ "nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Nvidia Lays Out Internal Failures in Communications and Controls"
+ },
+ "zdnet.com/tech/fitbit-edge-update-smarter-workout-bedtime-mode": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Your Fitbit Edge just got 4 new features – how to grab the update"
+ },
+ "digg.com/ai/ji29f393": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Grok Bot can now edit Pages from comments, @bot says"
+ },
+ "unite.ai/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores"
+ },
+ "digg.com/ai/ddufr062": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Post claims Grok Imagine ranks #1 on Vercel AI Gateway video leaderboard"
+ },
+ "apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Unsealed indictment: the DOJ adds Chinese CEO Shuwei Shao to a prosecution alleging $2.5B in Nvidia-powered servers were diverted to China o"
+ },
+ "unite.ai/ai-travel-assistants-traveler-preferences": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "What Travel AI Should Learn From a Bad Night Out"
+ },
+ "unite.ai/netwrix-1secure-ai-agent-access-inventory": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Netwrix 1Secure Beta Maps What Enterprise AI Agents Can Access"
+ },
+ "unite.ai/nvidia-rolls-out-perplexity-computer-to-employees-worldwide": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "NVIDIA Rolls Out Perplexity Computer to Employees Worldwide"
+ },
+ "techradar.com/pro/expensive-ai-workstations-may-be-in-trouble-this-github-project-turns-ssd-storage-into-a-secret-weapon-for-running-massive-models-on-cheap-devices": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Expensive AI workstations may be in trouble — this GitHub project turns SSD storage into a secret weapon for running massive LLMs on cheap d"
+ },
+ "digg.com/ai/vhijbs7p": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "One model, one chip: developer says custom Qwen4 engine runs on a Galaxy Z Fold 8"
+ },
+ "digg.com/ai/l90jomhv": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "AI buildout equipment now makes up 30% of US imports, TheStalwart says"
+ },
+ "digg.com/ai/58x35520": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "ArtificialAnlys says top AI models hit the ceiling on its Office browser benchmark"
+ },
+ "unite.ai/neural-concept-tokyo-office-engineering-ai-japan": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Neural Concept Opens Tokyo Office to Bring Engineering AI Closer to Japanese Automakers"
+ },
+ "thenextweb.com/news/meta-muse-ember-1-1-price-cut-business-tasks": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Meta says Muse Ember 1.1 is cheaper and better at business tasks"
+ },
+ "unite.ai/truven-launches-insight-edge-to-prioritize-healthcare-savings": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Truven Launches Insight Edge to Prioritize Healthcare Savings"
+ },
+ "axios.com/2026/12/08/nsa-ai-companies-foreign-threats": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "NSA says it's collaborating with AI labs against foreign threats"
+ },
+ "businessinsider.com/jon-stewart-jensen-huangs-i-dont-know-testimony-2026-12": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Jon Stewart roasts Jensen Huang’s 'I don’t know' testimony"
+ },
+ "unite.ai/jean-marc-chanoine-chief-sales-officer-and-gm-of-americas-at-templafy-interview-series": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Jean-Marc Chanoine, Chief Sales Officer and GM of Americas at Templafy – Interview Series"
+ },
+ "thenextweb.com/news/trump-nvidia-stocks-104m-losses-jensen-huang-return-cnbc": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Trump’s Nvidia stocks lost up to $104M before Huang’s return, CNBC finds"
+ },
+ "digg.com/ai/0adas1qy": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "GeneralistAI says GEN-1.6 beats its predecessor after one day of pretraining"
+ },
+ "digg.com/ai/xzeovsjr": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Meta’s Muse Ember 1.1 gives AI busywork a price cut"
+ },
+ "research.meta.ai/blog/muse-ember-1-1": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens,"
+ },
+ "unite.ai/furl-windows-patching-staged-rollouts-verification": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Furl Adds Staged Windows Patching With Install Verification"
+ },
+ "unite.ai/formal-raises-35m-series-a-to-expand-ai-agent-access-controls": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Formal Raises $35M Series A to Expand AI Agent Access Controls"
+ },
+ "unite.ai/leapxpert-announces-governed-ai-agents-for-client-messaging": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "LeapXpert Announces Governed AI Agents for Client Messaging"
+ },
+ "blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+ },
+ "digg.com/ai/5u1gmhoo": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Müller announces a two-city NeurIPS outing for value-driven transport"
+ },
+ "tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak"
+ },
+ "calcalistech.com/ctechnews/article/r1x50drgql": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Israel-based Lynxight, which uses AI to help pool operators improve swimmer safety and manage their facilities, raised $15M, bringing its to"
+ },
+ "techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity"
+ },
+ "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Nori launches an AI agent to help families manage their everyday lives"
+ },
+ "latent.space/p/apify": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify"
+ },
+ "digg.com/ai/bjkdpwyf": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "FormalGen brings a proof checker to AI’s scientific LEGO set"
+ },
+ "theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang"
+ },
+ "independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Anthropic makes first payment in record £1.1B settlement"
+ },
+ "news.ycombinator.com/item?id=50808749": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Ask HN: I'm Burned Out"
+ },
+ "deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+  "at": "2026-12-08T17:01:23.222Z",
+  "title": "Nano Banana 3 brings precise creative control to your images"
  }
 }
