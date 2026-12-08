@@ -1,48 +1,4 @@
 {
- "latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve."
- },
- "connorsscratchpad.substack.com/i/216078583/the-handoff-question": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "Dario Amodei disavowed AI handoverism. I don't believe him."
- },
- "businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "Read Jensen Huang's full 11-hour closed-door testimony, where he said he didn't 'recall' over 130 times"
- },
- "digg.com/ai/j75l1dyy": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "OpenGigaflow’s team says its driving AI nears top benchmark scores without human training data"
- },
- "bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the"
- },
- "lesswrong.com/posts/hcs3lvhjsyukwpcka/7-possible-labels-to-replace-doomer": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "7 possible labels to replace \"Doomer\""
- },
- "digg.com/ai/u44vblcj": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "Sunday nearly canceled Memo’s beta in September, @tonyzzhao says"
- },
- "unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture"
- },
- "scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent"
- },
- "digg.com/ai/w3cpy8dk": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "Creator of heyyyy says AI-agent startup hit $80M run rate in seven months"
- },
- "unite.ai/house-panels-release-jensen-huang-transcript-on-chip-diversion": {
-  "at": "2026-12-05T03:01:21.492Z",
-  "title": "House Panels Release Jensen Huang Transcript on Chip Diversion"
- },
  "digg.com/ai/vbk0o41j": {
   "at": "2026-12-05T04:01:12.264Z",
   "title": "GPT-6.2 Astra beats RoboCup champions’ software after five losses, ManlingLi_ reports"
@@ -3454,5 +3410,49 @@
  "unite.ai/tuya-smart-links-home-energy-assets-to-french-flexibility-platform": {
   "at": "2026-12-08T03:01:19.384Z",
   "title": "Tuya Smart Links Home Energy Assets to French Flexibility Platform"
+ },
+ "technode.com/2026/12/08/chinas-ai-wellness-tech-is-looking-overseas-can-it-meet-overseas-standards": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "China’s AI wellness tech is looking overseas. Can it meet overseas standards?"
+ },
+ "gradual-disempowerment.ai": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "We're already there; we will be automated; it's just diffusion"
+ },
+ "digg.com/ai/krqo2lxw": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "Together says eight preemptible H100s cost about $5.33 for a 20-minute run"
+ },
+ "digg.com/ai/t2u26cmq": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "Epoch AI says Gemini 4 Carbon’s board-game practice is paying off"
+ },
+ "shiftdelete.net/ios-27-3-rc-yayinlandi-siri-ai-turkce": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "iOS 27.3 RC yayınlandı: Siri AI Türkçe geliyor"
+ },
+ "analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day"
+ },
+ "digg.com/ai/psnehc6x": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "RunAnywhereAI reports up to 2.4× H100’s tokens per dollar on Trainium2 in AgentX"
+ },
+ "semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete "
+ },
+ "digg.com/ai/juvdhoig": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "Soleio announces Dec. 9 design chat with Grok Bot designer John Bai"
+ },
+ "unite.ai/nvidia-closes-sharply-lower-in-broad-ai-linked-stock-retreat": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/articleshow/136546337.cms": {
+  "at": "2026-12-08T04:00:13.450Z",
+  "title": "Nvidia agreed to 'non public' conditions with China to get key technology, testimony shows"
  }
 }
