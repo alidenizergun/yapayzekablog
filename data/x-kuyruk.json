@@ -3094,5 +3094,45 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-08T16:02:42+03:00"
+  },
+  {
+    "slug": "anthropic-claude-a-quickbooks-baglantisi-getirdi-muhasebe-isleri-sohbetle",
+    "title": "Anthropic, Claude'a QuickBooks bağlantısı getirdi: muhasebe işleri sohbetle yapılacak",
+    "text": "Anthropic, Intuit ile ortaklıkta QuickBooks'u Claude içine taşıdı. Claude artık muhasebe defterini okuyup yazabiliyor; değişiklikler kullanıcı onayına bağlı. Şimdilik yalnızca ABD'de. #Claude",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-08T17:04:42+03:00"
+  },
+  {
+    "slug": "anthropic-ten-sirketlere-yapay-zeka-ajani-kurmadan-once-basit",
+    "title": "Anthropic'ten şirketlere: Yapay zeka ajanı kurmadan önce basit kodun yetip yetmediğine bakın",
+    "text": "Anthropic'in yeni rehberi: Ajan kurmadan önce basit kodun yetip yetmediğine bakın. Prototip birkaç günde çıkıyor, asıl zaman erişim, güvenlik incelemesi ve uzman onayına gidiyor. #Anthropic",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-08T17:03:42+03:00"
+  },
+  {
+    "slug": "instagram-ebeveynlere-genc-hesaplarinin-oneri-akisini-ve-yapay-zeka",
+    "title": "Instagram, ebeveynlere genç hesaplarının öneri akışını ve yapay zeka sohbetlerini yönetme yetkisi verdi",
+    "text": "Instagram, ebeveynlere genç hesaplarında önerilen içerikleri kaldırma ve yapay zeka karakterlerine erişimi yönetme yetkisi verdi. İlk sunum ABD'de. #Instagram",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-08T17:02:42+03:00"
+  },
+  {
+    "slug": "red-hat-yapay-zeka-platformuna-ajanlari-sinirlayan-ve-denetleyen",
+    "title": "Red Hat, yapay zeka platformuna ajanları sınırlayan ve denetleyen yeni araçlar ekledi",
+    "text": "Red Hat, Red Hat AI 3.6 ile yapay zeka ajanlarını yalıtılmış ortamlarda çalıştıran OpenShell'i ve araç erişimini denetleyen MCP Gateway'i duyurdu. #RedHat",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-08T17:01:42+03:00"
+  },
+  {
+    "slug": "ios-27-3-un-son-test-surumu-cikti-siri",
+    "title": "iOS 27.3'ün son test sürümü çıktı: Siri uygulamalarda daha fazla işlem yapacak, Türkçe destek var",
+    "text": "Apple, iOS 27.3'ün sürüm adayını yayımladı. Siri uygulamalarda daha fazla işlem yapacak ve yapay zeka özellikleri için Türkçe destek geliyor. Güncelleme 14 Aralık'ta bekleniyor. #iOS27",
+    "importance": 72,
+    "featured": false,
+    "date": "2026-12-08T17:00:42+03:00"
   }
 ]
