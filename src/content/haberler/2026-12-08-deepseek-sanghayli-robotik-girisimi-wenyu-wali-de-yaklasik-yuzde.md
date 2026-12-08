@@ -34,6 +34,14 @@ byNumbers:
     label: "DeepSeek'in girişimdeki payı"
   - value: "3 Aralık"
     label: "Melek yatırım turunun tamamlandığı tarih"
+photo2:
+  id: "pixabay-2697683"
+  url: "/foto/px-2697683"
+  alt: "robot, isolated, artificial intelligence"
+  author: "Janson_G"
+  authorUrl: "https://pixabay.com/users/Janson_G-5907103/"
+  link: "https://pixabay.com/photos/robot-isolated-2697683/"
+  source: "pixabay"
 sources:
   - title: "DeepSeek takes stake in Shanghai robotics startup"
     url: "https://technode.com/2026/12/08/deepseek-takes-stake-in-shanghai-robotics-startup/"

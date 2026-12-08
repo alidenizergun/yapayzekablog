@@ -30,6 +30,14 @@ byNumbers:
     label: "Test edilen işlemcideki kübit sayısı"
   - value: "27 milyar"
     label: "Tek kübit sonuçlarında kullanılan modelin parametresi"
+photo2:
+  id: "pixabay-3864564"
+  url: "/foto/px-3864564"
+  alt: "physics, quantum mechanics, quantum physics, theory, eye"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/physics-quantum-mechanics-3864564/"
+  source: "pixabay"
 sources:
   - title: "Quantum Machines Launches Quanta for Autonomous Qubit Calibration"
     url: "https://www.unite.ai/quantum-machines-launches-quanta-for-autonomous-qubit-calibration/"

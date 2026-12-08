@@ -3174,5 +3174,29 @@
     "importance": 22,
     "featured": false,
     "date": "2026-12-08T18:23:58+03:00"
+  },
+  {
+    "slug": "san-franciscolu-epana-otoimmun-hastalik-ilaclari-icin-yapay-zekayla",
+    "title": "San Franciscolu Epana, otoimmün hastalık ilaçları için yapay zekayla 118 milyon dolar aldı",
+    "text": "San Franciscolu Epana, otoimmün hastalık ilaçları geliştirmek için 118 milyon dolar yatırımla kamuoyuna tanıtıldı. Turda Eli Lilly da var.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-08T19:04:28+03:00"
+  },
+  {
+    "slug": "finans-kuruluslari-icin-denetimli-yapay-zeka-ajani-gelistiren-obin",
+    "title": "Finans kuruluşları için denetimli yapay zeka ajanı geliştiren Obin 28 milyon dolar aldı",
+    "text": "Finans kurumları için denetlenebilir yapay zeka ajanları kuran Obin, Peak XV Partners liderliğinde 28 milyon dolar yatırım aldı.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-08T19:03:28+03:00"
+  },
+  {
+    "slug": "elevenlabs-sesli-ajanlarina-konusmalar-arasi-hafiza-ve-otomatik-rutinler",
+    "title": "ElevenLabs, sesli ajanlarına konuşmalar arası hafıza ve otomatik rutinler ekledi",
+    "text": "ElevenLabs, ElevenAgents'a müşteri bilgisini görüşmeler arasında taşıyan Memory ve görüşme öncesi-sonrası işleri yürüten Routines özelliklerini ekledi.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-08T19:02:28+03:00"
   }
 ]
