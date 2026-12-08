@@ -18,6 +18,14 @@ byNumbers:
     label: "EDB'nin testte doğru verdiği yönetişim kararı"
   - value: "yüzde 48,3"
     label: "MongoDB Atlas'ın testteki puanı"
+photo:
+  id: "pixabay-1641937"
+  url: "/foto/px-1641937"
+  alt: "information, data, disk, server, database"
+  author: "FreePhotosART"
+  authorUrl: "https://pixabay.com/users/FreePhotosART-3184606/"
+  link: "https://pixabay.com/photos/information-data-disk-server-1641937/"
+  source: "pixabay"
 sources:
   - title: "EDB Makes Agent Governance Generally Available in Postgres AI"
     url: "https://www.unite.ai/edb-makes-agent-governance-generally-available-in-postgres-ai/"

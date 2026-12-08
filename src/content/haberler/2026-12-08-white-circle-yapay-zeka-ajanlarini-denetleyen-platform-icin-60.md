@@ -26,6 +26,14 @@ byNumbers:
     label: "Başlık değerlemesi"
   - value: "11 milyon dolar"
     label: "Önceki tohum turu"
+photo:
+  id: "pixabay-1853330"
+  url: "/foto/px-1853330"
+  alt: "controls, indoors, room, computer, control center"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/controls-indoors-room-computer-1853330/"
+  source: "pixabay"
 sources:
   - title: "White Circle raises $60M to supervise AI agents in real time"
     url: "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision"

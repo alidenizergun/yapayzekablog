@@ -21,6 +21,14 @@ photo:
   authorUrl: "https://pixabay.com/users/markusspiske-670330/"
   link: "https://pixabay.com/photos/code-html-internet-computer-web-1689066/"
   source: "pixabay"
+photo2:
+  id: "pixabay-4333398"
+  url: "/foto/px-4333398"
+  alt: "code, coder, programming, coding, start-up"
+  author: "9sdworld"
+  authorUrl: "https://pixabay.com/users/9sdworld-9495675/"
+  link: "https://pixabay.com/photos/code-coder-programming-coding-4333398/"
+  source: "pixabay"
 sources:
   - title: "Perplexity Brings Security Teammates to Enterprise Customers"
     url: "https://www.unite.ai/perplexity-brings-security-teammates-to-enterprise-customers/"

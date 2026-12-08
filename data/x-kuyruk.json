@@ -3286,5 +3286,37 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-08T22:01:45+03:00"
+  },
+  {
+    "slug": "anthropic-slack-teki-ortak-yapay-zeka-asistani-claude-tag",
+    "title": "Anthropic, Slack'teki ortak yapay zeka asistanı Claude Tag'i beta sürecinden çıkardı",
+    "text": "Anthropic, Slack'te çalışan ortak asistan Claude Tag'i beta sürecinden çıkardı. Claude etiketlenmeden de sohbetlere katılabiliyor, yöneticiler erişimi kanal bazında sınırlıyor. #Anthropic",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-08T23:05:05+03:00"
+  },
+  {
+    "slug": "openrouter-raporu-platformdaki-yapay-zeka-kullanimi-bir-yilda-25",
+    "title": "OpenRouter raporu: Platformdaki yapay zeka kullanımı bir yılda 25 kat arttı, ajanlar payın çoğunu aldı",
+    "text": "OpenRouter'ın State of AI 2026 raporuna göre platformdaki token kullanımı bir yılda 25 kat arttı; Kasım tokenlarının yüzde 79'unu ajan anahtarları üretti.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-08T23:04:05+03:00"
+  },
+  {
+    "slug": "berkeley-merkezli-ceres-yapay-zeka-cikarimi-icin-isikla-calisan",
+    "title": "Berkeley merkezli Ceres, yapay zeka çıkarımı için ışıkla çalışan çip geliştirmek üzere 65 milyon dolar aldı",
+    "text": "Berkeley merkezli Ceres, yapay zeka çıkarımı için silikon fotonik çip geliştirmek üzere 65 milyon dolar yatırım aldı. Turu Maverick Silicon yönetti. #YapayZeka",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-08T23:03:05+03:00"
+  },
+  {
+    "slug": "concept-sirkette-kalici-rol-ustlenen-yapay-zeka-ajani-operator",
+    "title": "Concept, şirkette kalıcı rol üstlenen yapay zeka ajanı Operator'ı tanıttı ve 18 milyon dolar aldı",
+    "text": "Concept, şirkette kalıcı bir rol üstlenen yapay zeka ajanı Operator'ı tanıttı ve Andreessen Horowitz liderliğinde 18 milyon dolar yatırım aldı.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-08T23:02:05+03:00"
   }
 ]
