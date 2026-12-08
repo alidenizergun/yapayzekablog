@@ -1,64 +1,4 @@
 {
- "bair.berkeley.edu/blog/2026/12/05/fantasticml": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "Fantastic ML Discoveries and Where to Find Them"
- },
- "scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing"
- },
- "digg.com/ai/w9wpk14v": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "YouTube excludes fully AI-generated music from subscription royalty pool, Activewurld_ says"
- },
- "bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "Meet the face behind a viral AI chatbot"
- },
- "pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model"
- },
- "teknoblog.com/kling-ai-videoya-dolby-vision-ekledi": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "Kling AI, bitmiş videolara Dolby Vision seçeneği ekledi"
- },
- "techradar.com/pro/what-are-my-people-typing-into-ai-and-where-does-it-go-study-warns-estate-agents-are-pumping-ai-platforms-full-of-private-client-info": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "'What are my people typing into AI, and where does it go?': Study warns estate agents are pumping AI platforms full of private client info"
- },
- "shiftdelete.net/vibe-hacking-nedir-yapay-zeka-siber-saldiri": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "Vibe hacking, siber saldırı eşiğini düşürüyor"
- },
- "log.com.tr/bitcoin-son-iki-yilin-en-dusuk-seviyesine-geriledi": {
-  "at": "2026-12-05T08:01:18.085Z",
-  "title": "Bitcoin son iki yılın en düşük seviyesine geriledi"
- },
- "log.com.tr/alibabadan-yeni-acik-agirlikli-yapay-zeka-modeli-qwen4-35b-a3b": {
-  "at": "2026-12-05T09:01:19.097Z",
-  "title": "Alibaba’dan yeni açık ağırlıklı yapay zeka modeli: “Qwen4-35B-A3B”"
- },
- "shiftdelete.net/gta-6-pc-portu-nvidia-rtx-5080-40-fps": {
-  "at": "2026-12-05T09:01:19.097Z",
-  "title": "GTA 6 PC portu Nvidia RTX 5080'de hızlandı"
- },
- "businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12": {
-  "at": "2026-12-05T09:01:19.097Z",
-  "title": "Dating apps don't want your AI wingman sliding into a stranger's DMs"
- },
- "donanimhaber.com/qualcomm-dan-telefonlar-icin-ozel-yapay-zek-cipi-geliyor--213788": {
-  "at": "2026-12-05T09:01:19.097Z",
-  "title": "Qualcomm'dan telefonlar için özel yapay zekâ çipi geliyor: Tarih belli oldu"
- },
- "digg.com/ai/oj84psc1": {
-  "at": "2026-12-05T09:01:19.097Z",
-  "title": "Gemini API quota-tier upgrades skip the wait, @OfficialLoganK says"
- },
- "bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review": {
-  "at": "2026-12-05T09:01:19.097Z",
-  "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chi"
- },
  "techradar.com/ai-platforms-assistants/this-use-of-the-first-person-in-chatbots-has-got-to-go-mit-professor-wants-ai-toys-to-stop-saying-i-love-you-because-it-could-have-disastrous-effects-on-children": {
   "at": "2026-12-05T10:01:13.655Z",
   "title": "Why an MIT professor wants AI toys to stop saying 'I love you'"
@@ -3586,5 +3526,61 @@
  "digg.com/ai/l0mjdr0w": {
   "at": "2026-12-08T08:01:13.686Z",
   "title": "Theo says Antigravity’s desktop app feels better to use than ChatGPT/Codex"
+ },
+ "analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI"
+ },
+ "log.com.tr/openai-chatgpt-ve-codexe-faydali-bir-mesaj-oneri-sistemi-getirdi": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "OpenAI, ChatGPT ve Codex’e faydalı bir mesaj öneri sistemi getirdi"
+ },
+ "wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing"
+ },
+ "the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity"
+ },
+ "unite.ai/seetrue-wins-dutch-approval-for-ai-screening-on-smiths-detection-scanner": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner"
+ },
+ "yourstory.com/2026/12/ai-applications-opening-new-doors-is-security-ready-whats-inside": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "AI applications are opening new doors. Is security ready for what's inside?"
+ },
+ "x.com/r0ck3t23/status/2129723269657854301": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "\"Anti-AI\" refers to two non-overlapping groups"
+ },
+ "thenextweb.com/news/giorgetti-tech-debt-2008-crisis": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "Italy’s economy minister compares big tech debt to the 2008 crisis"
+ },
+ "digg.com/ai/gn3ofeje": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "Stanford team says a robot learned to pour wine in 22 minutes—human teacher included"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-matematigin-en-zorlu-problemlerine-cozum-araniyor/4151462": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "Yapay zekayla matematiğin en zorlu problemlerine çözüm aranıyor"
+ },
+ "analyticsindiamag.com/ai-features/from-radar-eyes-to-orbital-ai-indian-space-startups-that-reached-orbit-in-2026": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "From Radar Eyes to Orbital AI, Indian Space Startups That Reached Orbit in 2026"
+ },
+ "thenextweb.com/news/megaport-trading-halt-latitude-security-incident": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "Megaport pauses trading as a security incident hits its cloud unit"
+ },
+ "thenextweb.com/news/qt-sense-deepcyte-ai-toxicity-predictions-live-cells": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "QT Sense and DeepCyte to test AI toxicity predictions in live cells"
+ },
+ "jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593": {
+  "at": "2026-12-08T09:01:20.446Z",
+  "title": "Zeit AI (YC S24) is hiring a product engineer (London)"
  }
 }
