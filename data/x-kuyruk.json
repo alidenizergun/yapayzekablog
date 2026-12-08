@@ -2982,5 +2982,21 @@
     "importance": 62,
     "featured": false,
     "date": "2026-12-08T09:07:19+03:00"
+  },
+  {
+    "slug": "minimax-yapay-zeka-modelinin-uzun-oturum-bellegini-ssd-ye",
+    "title": "MiniMax, yapay zeka modelinin uzun oturum belleğini SSD'ye taşıyan MFlashKV'yi açık kaynak yaptı",
+    "text": "MiniMax, M4 modelinde kullandığı MFlashKV'yi açık kaynak yaptı: uzun oturum önbelleği HBM yerine SSD'de tutuluyor, test hızı yüzde 99,3 seviyesinde kaldı. #MiniMax",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-08T10:02:55+03:00"
+  },
+  {
+    "slug": "deepseek-sanghayli-robotik-girisimi-wenyu-wali-de-yaklasik-yuzde",
+    "title": "DeepSeek, Şanghaylı robotik girişimi Wenyu Wali'de yaklaşık yüzde 1,25 hisse aldı",
+    "text": "DeepSeek, Şanghaylı robotik girişimi Wenyu Wali'nin yaklaşık yüzde 1,25'ini aldı. Şirket kayıtlarına göre yatırım 3 Aralık'ta tamamlanan melek turunda kaydedildi. #DeepSeek",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-08T10:01:55+03:00"
   }
 ]

@@ -1,36 +1,4 @@
 {
- "scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning"
- },
- "teknoblog.com/jensen-huang-in-kongre-ifadesi-nvidia-ya-yeni-sorusturma": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "Nvidia CEO’su Jensen Huang’ın kongre ifadesi yeni soruşturmaların önünü açtı"
- },
- "siepr.stanford.edu/publications/policy-brief/what-really-happening-jobs-separating-ai-hype-reality": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "A very basic take on AI safety comms"
- },
- "digg.com/ai/9aw1q97z": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "OpenAI Dot user says agent nudged a math bound from 630 codewords to 633"
- },
- "digg.com/ai/ol0zkg7w": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "Stephen Casper calls SAFE AI Act the strongest frontier AI draft yet—but flags holes"
- },
- "digg.com/ai/kuduudc0": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "Researchers say robot planning got up to 4.8× faster by adding variables, not removing them"
- },
- "digg.com/ai/ri7yui5a": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "nathanrs reports 33% average speedup in tests of Lean-verified LLM assembly rewrites"
- },
- "washingtonpost.com/technology/2026/12/04/lawmakers-pressed-huang-his-memory-private-interview-transcript-shows": {
-  "at": "2026-12-05T06:01:20.968Z",
-  "title": "Lawmakers pressed Huang on his memory in private interview, transcript shows"
- },
  "bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=rss&at_campaign=rss": {
   "at": "2026-12-05T07:01:17.715Z",
   "title": "Keep AI under human control or risk extinction, Anthropic investor warns"
@@ -3514,5 +3482,65 @@
  "explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026": {
   "at": "2026-12-08T06:01:14.903Z",
   "title": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified"
+ },
+ "webrazzi.com/2026/12/08/nvidia-microsoft-ve-openai-yapay-zeka-ajanlarinin-birlikte-calisabilmesi-icin-guclerini-birlestirdi": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Nvidia, Microsoft ve OpenAI, yapay zeka ajanlarının birlikte çalışabilmesi için güçlerini birleştirdi"
+ },
+ "nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI "
+ },
+ "yourstory.com/2026/12/prettyjobs-uses-video-and-ai-to-rank-candidates-leaving-hiring-decisions-to-recruiters": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "PrettyJobs uses video and AI to rank candidates, leaving hiring decisions to recruiters"
+ },
+ "businessinsider.com/linkedin-cofounder-reid-hoffman-cyber-hurricane-encryption-ai-security-2026-12": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Reid Hoffman says a ‘cyber hurricane’ is coming next year"
+ },
+ "digg.com/ai/mzwpbz3h": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Doris Tsao says object recognition isn’t the key to consciousness"
+ },
+ "digg.com/ai/al0dw4fe": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "World-model memory and a physics scorecard: @liu_mingyu highlights Cosmos research"
+ },
+ "digg.com/ai/0c6rdqf0": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Tal Linzen seeks NYU postdoc to study LLM introspection for AI safety"
+ },
+ "digg.com/ai/8eq28tw4": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Robert Gower derives a full-matrix Adam-like optimizer—with a hefty memory bill"
+ },
+ "technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "AI materials startup Kairos Materials raises nearly $100 million in Pre-A funding"
+ },
+ "technode.com/2026/12/08/deepseek-takes-stake-in-shanghai-robotics-startup": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "DeepSeek takes stake in Shanghai robotics startup"
+ },
+ "technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs"
+ },
+ "ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?segmentid=7d4bcc2e-e664-92ba-62e3-5590579f1902": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal t"
+ },
+ "log.com.tr/googlein-turkiyede-de-kullanilabilen-yapay-zeka-destekli-ucretsiz-pazarlama-araci-pomelli-yeni-video-formatlariyla-guncellendi": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Google’ın Türkiye’de de kullanılabilen, yapay zeka destekli ücretsiz pazarlama aracı Pomelli yeni video formatlarıyla güncellendi"
+ },
+ "wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7trmh&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "An analysis of 28K messages between the Tumbler Ridge shooting suspect and ChatGPT: the suspect pushed past ChatGPT's refusals hundreds of t"
+ },
+ "unite.ai/pretrained-ai-image-models-any-order-editing": {
+  "at": "2026-12-08T07:01:16.747Z",
+  "title": "Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training"
  }
 }

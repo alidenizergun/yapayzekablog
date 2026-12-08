@@ -27,6 +27,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Bru-nO-1161770/"
   link: "https://pixabay.com/photos/fiber-optic-light-waveguide-4393369/"
   source: "pixabay"
+photo2:
+  id: "pixabay-7483084"
+  url: "/foto/px-7483084"
+  alt: "network cabling installation, structured cabling, network cabling"
+  author: "RodDIYguy"
+  authorUrl: "https://pixabay.com/users/RodDIYguy-23497168/"
+  link: "https://pixabay.com/photos/network-cabling-installation-7483084/"
+  source: "pixabay"
 sources:
   - title: "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up"
     url: "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
