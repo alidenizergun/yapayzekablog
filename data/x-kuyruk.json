@@ -3158,5 +3158,21 @@
     "importance": 28,
     "featured": false,
     "date": "2026-12-08T18:02:24+03:00"
+  },
+  {
+    "slug": "quantum-machines-kuantum-islemcileri-insansiz-ayarlayan-yapay-zeka-ajani",
+    "title": "Quantum Machines, kuantum işlemcileri insansız ayarlayan yapay zeka ajanı Quanta'yı tanıttı",
+    "text": "Quantum Machines, tanımlanmamış kuantum işlemcileri insan müdahalesi olmadan kalibre ettiğini söylediği ajan tabanlı yapay zeka sistemi Quanta'yı duyurdu. #Kuantum",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-08T18:24:58+03:00"
+  },
+  {
+    "slug": "edb-yapay-zeka-ajanlarinin-veritabanindaki-yetkilerini-sinirlayan-agent-governan",
+    "title": "EDB, yapay zeka ajanlarının veritabanındaki yetkilerini sınırlayan Agent Governance'ı kullanıma açtı",
+    "text": "EDB, yapay zeka ajanlarının kimliğini ve görevini veritabanındaki izinlere bağlayan Agent Governance özelliğini EDB Postgres AI'da genel kullanıma açtı.",
+    "importance": 22,
+    "featured": false,
+    "date": "2026-12-08T18:23:58+03:00"
   }
 ]
