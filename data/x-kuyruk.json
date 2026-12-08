@@ -3230,5 +3230,37 @@
     "importance": 52,
     "featured": false,
     "date": "2026-12-08T20:01:49+03:00"
+  },
+  {
+    "slug": "canva-yapay-zeka-asistani-cora-yi-tanitti-maliyetlerde-yuzde",
+    "title": "Canva, yapay zeka asistanı Cora'yı tanıttı: maliyetlerde yüzde 90 düşüş vaat ediyor",
+    "text": "Canva, afiş, sunum ve web sitesi hazırlayabilen yapay zeka asistanı Cora'yı tanıttı. Şirket, kendi modelleriyle yapay zeka maliyetini yüzde 90 düşürdüğünü söylüyor.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-08T21:05:24+03:00"
+  },
+  {
+    "slug": "ingiltere-aisi-acik-agirlikli-kimi-k3-1-pro-siber",
+    "title": "İngiltere AISI: Açık ağırlıklı Kimi K3.1 Pro, siber saldırı testlerinde Claude Mythos 5 ile başa baş",
+    "text": "İngiltere AISI: Açık ağırlıklı Kimi K3.1 Pro, yeni siber test ağlarında Claude Mythos 5 ile benzer performans gösterdi. Kimi hiçbir görevi reddetmedi.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-08T21:04:24+03:00"
+  },
+  {
+    "slug": "yapay-zeka-ajanlarinin-erisimini-sinirlayan-formal-a16z-liderliginde-35",
+    "title": "Yapay zeka ajanlarının erişimini sınırlayan Formal, a16z liderliğinde 35 milyon dolar aldı",
+    "text": "Yapay zeka ajanlarının şirket sistemlerine erişimini sınırlayan Formal, a16z liderliğinde 35 milyon dolar yatırım aldı. Müşterileri arasında Cursor ve Notion var.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-08T21:03:24+03:00"
+  },
+  {
+    "slug": "abd-nvidia-gpu-lu-sunucularin-cin-e-kacirilmasi-davasina",
+    "title": "ABD, Nvidia GPU'lu sunucuların Çin'e kaçırılması davasına Çinli yönetici Shuwei Shao'yu ekledi",
+    "text": "ABD Adalet Bakanlığı, Nvidia GPU'lu sunucuların Çin'e kaçırılması davasına Çinli yönetici Shuwei Shao'yu ekledi. Shao, Megaspeed adına hareket etmekle suçlanıyor. #Nvidia",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-12-08T21:02:24+03:00"
   }
 ]
