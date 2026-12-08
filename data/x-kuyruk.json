@@ -3054,5 +3054,21 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-08T14:01:41+03:00"
+  },
+  {
+    "slug": "abd-li-bes-eyalet-yetkilisi-anthropic-in-borsa-endekslerine",
+    "title": "ABD'li beş eyalet yetkilisi, Anthropic'in borsa endekslerine girişinin ertelenmesini istedi",
+    "text": "Beş ABD eyaletinin emeklilik fonu yetkilileri, Nasdaq ve FTSE Russell'dan Anthropic'in endekslere girişini bu ay ertelemesini istedi. #Anthropic",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-08T15:03:02+03:00"
+  },
+  {
+    "slug": "eclipse-vakfi-yapay-zeka-ajani-bilesenlerinin-onaylandigi-ai-registry",
+    "title": "Eclipse Vakfı, yapay zeka ajanı bileşenlerinin onaylandığı AI Registry kataloğunu beta olarak açtı",
+    "text": "Eclipse Vakfı, 1.500'den fazla yapay zeka ajanı bileşenini listeleyen ve kimin onayladığını gösteren AI Registry'yi beta olarak açtı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-08T15:02:02+03:00"
   }
 ]

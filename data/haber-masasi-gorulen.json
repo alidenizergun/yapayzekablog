@@ -1,28 +1,4 @@
 {
- "analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good": {
-  "at": "2026-12-05T12:01:16.024Z",
-  "title": "AI Can Build Almost Anything. But Can It Make It Good?"
- },
- "theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning": {
-  "at": "2026-12-05T12:01:16.024Z",
-  "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
- },
- "digg.com/ai/9y5crqet": {
-  "at": "2026-12-05T12:01:16.024Z",
-  "title": "Tinsel Alpha's free Vercel preview comes with a data-retention catch"
- },
- "digg.com/ai/3h0uerfa": {
-  "at": "2026-12-05T12:01:16.024Z",
-  "title": "Sarah Guo says Ari Emanuel called to ask: ‘who the fuck are you to be called the me of tech?’"
- },
- "businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12": {
-  "at": "2026-12-05T12:01:16.024Z",
-  "title": "Hikers are getting bad advice from AI. A search and rescue team recommends this prompt for planning a safer trip."
- },
- "washingtonpost.com/technology/2026/12/05/jensen-huang-return-may-accelerate-race-compete-with-nvidia": {
-  "at": "2026-12-05T12:01:16.024Z",
-  "title": "Is Nvidia too big to fail? The tech industry isn’t waiting to find out."
- },
  "openai.com/safety-alignment/cot-monitorability-model-lifecycle": {
   "at": "2026-12-05T13:01:17.087Z",
   "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability"
@@ -3614,5 +3590,77 @@
  "aa.com.tr/tr/bilim-teknoloji/teknoloji-yatirimcisi-ganzi-yapay-zeka-altyapi-yatirimlari-icin-15-yillik-bir-surec-ongoruyor/4151475": {
   "at": "2026-12-08T11:01:24.231Z",
   "title": "Teknoloji yatırımcısı Ganzi, yapay zeka altyapı yatırımları için 15 yıllık bir süreç öngörüyor"
+ },
+ "the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat"
+ },
+ "unite.ai/eclipse-foundation-launches-beta-ai-registry-for-agent-approvals": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Eclipse Foundation Launches Beta AI Registry for Agent Approvals"
+ },
+ "teknoblog.com/chatgpt-mesaj-kutusu-tahminleri-codex-ve-work-moduna-geldi": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "OpenAI, ChatGPT ve Codex’te sıradaki mesajınızı tahmin ediyor"
+ },
+ "digitaltrends.com/computing/alibabas-new-ai-video-model-fixes-choppy-scene-transitions-with-45-second-single-take-clips": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Alibaba’s new AI video model fixes choppy scene transitions with 45-second single-take clips"
+ },
+ "testingcatalog.com/google-develops-deepagent-and-review-agent-for-antigravity": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Google develops deepagent and review-agent for Antigravity"
+ },
+ "digg.com/ai/oac10hru": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "EPFL says faculty applications are still welcome, even with selection underway"
+ },
+ "thenextweb.com/news/anthropic-index-entry-delay-state-treasurers": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "US state officials ask Nasdaq to delay Anthropic’s index entry"
+ },
+ "tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame"
+ },
+ "wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?st=feztv7&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fun"
+ },
+ "webrazzi.com/2026/12/08/cohere-ses-tanima-modeli-transcribe-2yi-ve-450-milyon-parametreli-nano-surumunu-tanitti": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Cohere, ses tanıma modeli Transcribe 2'yi ve 450 milyon parametreli Nano sürümünü tanıttı"
+ },
+ "unite.ai/caris-life-sciences-plans-10-year-ai-study-of-1-million-adults": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Caris Life Sciences Plans 10-Year AI Study of 1 Million Adults"
+ },
+ "digg.com/ai/10870s6d": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "ELLIS names its 2026 PhD Award winners, and AI has homework"
+ },
+ "pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Survey: 15% of Americans report getting news from AI chatbots at least sometimes, up from 9% in 2025; only 1% identify chatbots as their pre"
+ },
+ "digg.com/ai/5r86b9wn": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "The New York Times sues SpaceXSI over Grok training. The ask: billions."
+ },
+ "theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "New York Times sues Elon Musk’s AI company for copyright infringement"
+ },
+ "9to5mac.com/2026/12/08/apple-work-podcast-hexnodes-apu-pavithran-on-trusting-ai-agents-to-run-it": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Apple @ Work Podcast: Hexnode’s Apu Pavithran on trusting AI agents to run IT"
+ },
+ "mashable.com/tech/amazon-delivery-robots-austin": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Amazon is rolling out delivery robots that can navigate stairs"
+ },
+ "deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development": {
+  "at": "2026-12-08T12:01:19.871Z",
+  "title": "Asked coding agents to record the problems while working, they recorded nothing"
  }
 }
