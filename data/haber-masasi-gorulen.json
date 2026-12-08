@@ -1,112 +1,4 @@
 {
- "9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says"
- },
- "en.wikipedia.org/wiki/gpt-4.1": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "LLMs don’t know who they are"
- },
- "apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "Transcript summary: Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during his closed-door testimony on December "
- },
- "digg.com/ai/unhcm63q": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "Gemini 4 Neon crossed 100 trillion API tokens in two weeks, Pichai says"
- },
- "digg.com/ai/0rkn18in": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say"
- },
- "digg.com/ai/32tovr49": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "@viemccoy says they’ve resigned from OpenAI, warning of a future ruled by machines"
- },
- "digg.com/ai/ho9z0xtp": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "SkildAI says Steel 0.3.0 brings native Apple Silicon support"
- },
- "digg.com/ai/eoq7ko9j": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "Tuo Liu to present online conformal prediction paper at NeurIPS, @bremen79 says"
- },
- "reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony (Reuters)"
- },
- "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "OpenAI’s annualized revenue reportedly hovers at $50B"
- },
- "unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses"
- },
- "digg.com/ai/81x26d3a": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "TRIP makes limited pretraining data go further, its co-lead says"
- },
- "mashable.com/tech/ebay-removes-ai-toys-safety-issues": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "eBay prohibits sale of AI chatbot toys"
- },
- "nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "Nvidia Lays Out Internal Failures in Communications and Controls"
- },
- "archive.ph/vnsw4": {
-  "at": "2026-12-05T01:01:22.176Z",
-  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science"
- },
- "digg.com/ai/043ok1vh": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "Grok Build says its agents can turn post-quantum audits into pull requests"
- },
- "digg.com/ai/id18r7kn": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "Garden pitches Improv as a group project with AI agents on the team"
- },
- "nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials o"
- },
- "digg.com/ai/95cqucve": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "“I’m not refounding,” says @karrisaarinen"
- },
- "digg.com/ai/vyp6tyk6": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "Neon racks up 100 trillion Gemini API tokens, @OfficialLoganK says"
- },
- "digg.com/ai/y7ku2m6a": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "Preprint: Expert-solution metrics beat loss at predicting LLM performance"
- },
- "digg.com/ai/4zqeipbv": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "mickeyxfriedman says Claude takes Disney’s multiplane camera trick skateboarding"
- },
- "bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when"
- },
- "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
- },
- "9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals"
- },
- "github.com/openai/math/tree/main/preprints/exotic-four-spheres-detected-by-khovanov-homology-december-4-2026": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false"
- },
- "echo.ls/dots-cwc": {
-  "at": "2026-12-05T02:01:09.905Z",
-  "title": "My OpenAI Dot made a discovery without me asking"
- },
  "latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
   "at": "2026-12-05T03:01:21.492Z",
   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve."
@@ -3462,5 +3354,65 @@
  "latent.space/p/multiply": {
   "at": "2026-12-08T01:01:17.720Z",
   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs"
+ },
+ "scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Why China plays down immediate threat from AI’s ability to crack encryption"
+ },
+ "digg.com/ai/ulos4u9a": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Thompson: Kai-Fu Lee is open to an “AI god,” but chooses to believe otherwise"
+ },
+ "siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium"
+ },
+ "digg.com/ai/en30nf0p": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "StepFun’s chief scientist says Step 5’s 92 layers have a redundancy problem"
+ },
+ "digg.com/ai/fqsdtjfz": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Neuralink shares video on what it calls “telepathic robot arm control”"
+ },
+ "digg.com/ai/3qvogemi": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "LIFE announces Wednesday debut for Neuralink documentary ‘The Merge’"
+ },
+ "digg.com/ai/4xfy5huh": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Arav Srinivas marks Perplexity’s fourth birthday with a GPT-3.5 throwback"
+ },
+ "digg.com/ai/kzcyh9ns": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "@skcd42 says 300+ agents helped build and deploy Corebox"
+ },
+ "digg.com/ai/eqipyas6": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Feynman-0 Flash trained on physics but got better at coding too, RadixArk says"
+ },
+ "unite.ai/xcity-plans-20gw-argentine-ai-buildout-using-solar-and-gas": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "XCITY Plans 20GW Argentine AI Buildout Using Solar and Gas"
+ },
+ "digg.com/ai/dcm20ave": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Anthropic’s Claude Code trial: More research starts, no clear paper-output boost after six months"
+ },
+ "digg.com/ai/z0r2r5xq": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "Viktor announces Series B at $2B valuation, pitches AI goals over task lists"
+ },
+ "techradar.com/pro/reword-this-without-sound-ing-like-we-broke-the-law-georgia-city-manager-reportedly-drafted-a-data-center-ordinance-with-a-zoning-district-that-doesnt-exist-using-chatgpt": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "'Reword this without sound[ing] like we broke the law': Georgia city manager reportedly drafted a data center ordinance with a zoning distri"
+ },
+ "digg.com/ai/jubj5vyk": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "AI science can’t brainstorm its way past lab bottlenecks, researchers argue"
+ },
+ "simonwillison.net/2026/dec/7/llm": {
+  "at": "2026-12-08T02:01:11.618Z",
+  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
  }
 }
