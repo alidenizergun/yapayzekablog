@@ -20,6 +20,14 @@ byNumbers:
     label: "Simülasyonda eğitilen ajanların ortalaması"
   - value: "35,4 puan"
     label: "Gerçek web'de eğitilen ajanların ortalaması"
+photo:
+  id: "pixabay-197300"
+  url: "/foto/px-197300"
+  alt: "network, connection, pc, web address, internet"
+  author: "LoboStudioHamburg"
+  authorUrl: "https://pixabay.com/users/LoboStudioHamburg-13838/"
+  link: "https://pixabay.com/photos/network-connection-pc-web-address-197300/"
+  source: "pixabay"
 sources:
   - title: "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
     url: "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
