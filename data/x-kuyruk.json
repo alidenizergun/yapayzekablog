@@ -3366,5 +3366,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-09T01:03:06+03:00"
+  },
+  {
+    "slug": "openai-modellerinin-yardimiyla-bulunan-kritik-net-framework-acigi-microsoft",
+    "title": "OpenAI modellerinin yardımıyla bulunan kritik .NET Framework açığı Microsoft yamalarına girdi",
+    "text": "Microsoft'un Aralık güncellemesi 1.329 açığı kapattı. Searchlight Cyber'ın OpenAI modellerinin yardımıyla bulduğu .NET Framework açığı 9,8 puan aldı. #Microsoft #OpenAI",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-09T02:03:47+03:00"
+  },
+  {
+    "slug": "pubg-nin-yapimcisi-krafton-yapay-zeka-altyapisina-yaklasik-400",
+    "title": "PUBG'nin yapımcısı Krafton, yapay zeka altyapısına yaklaşık 400 milyon dolar harcayacak",
+    "text": "PUBG'nin yapımcısı Krafton, yapay zeka altyapısına yaklaşık 399 milyon dolar harcayacak. Altyapıyı yeni kurulacak Krafton Grid yönetecek.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-09T02:02:47+03:00"
   }
 ]

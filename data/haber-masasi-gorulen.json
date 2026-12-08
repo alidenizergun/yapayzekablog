@@ -4762,5 +4762,77 @@
  "openai.com/index/vulnerability-response-with-ai": {
   "at": "2026-12-08T22:01:18.316Z",
   "title": "Scaling a coordinated response to critical vulnerabilities"
+ },
+ "unite.ai/google-research-reports-local-gauges-improve-global-ai-flood-forecasts": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Google Research Reports Local Gauges Improve Global AI Flood Forecasts"
+ },
+ "digg.com/ai/xhe54g64": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Asari AI says DeepSeek V4.1 Flash inference hits up to 1,400 tokens per second per user"
+ },
+ "cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI'"
+ },
+ "digg.com/ai/rj39ruxl": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Gene Chou announces CityRAG’s December 8 poster session at NeurIPS 2026"
+ },
+ "digg.com/ai/u3nd9z45": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "OpenAI pitches ChatGPT’s Real Estate Agent plugin as help with the busywork"
+ },
+ "research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Global models, local rivers: our flood forecasting pilot with the WMO"
+ },
+ "businessinsider.com/phd-student-anthropic-claude-disovery-new-dwarf-planet-candidate-2026-12": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Anthropic’s latest discovery is out of this world"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/microsofttan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-iletisim-kurmaya-basladigi-uyarisi/4152527": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Microsoft'tan \"yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı\" uyarısı"
+ },
+ "digg.com/ai/fyysemt8": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Zhang and McCoy say four AI interpretability methods share one mathematical backbone"
+ },
+ "openai.com/safety-alignment/update-aware-reasoning": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "OpenAI says an internal model showed instances of \"update-aware reasoning\" during post-training, weighing how its actions in training might "
+ },
+ "businessinsider.com/how-porsches-2-billion-factory-paints-600-cars-a-day-2026-12": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "How Porsche's $2 billion factory paints 600 cars a day"
+ },
+ "9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up"
+ },
+ "digg.com/ai/b24w9wnx": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "NeurIPS authors propose grading AI hallucinations by severity—not just right or wrong"
+ },
+ "digg.com/ai/25c3f36g": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Inspect says Canvas turns prototype feedback into the next version"
+ },
+ "techradar.com/pro/video-game-giant-behind-pubg-and-subnautica-is-spending-usd400-million-on-ai-data-center-push": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Video game giant behind PUBG and Subnautica is spending $400 million on AI data center push"
+ },
+ "fastcompany.com/91655199/mellanox-nvidia-china-scandal?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "The little-known Israeli company caught up in the Nvidia scandal"
+ },
+ "vercel.com/blog/giving-new-grads-tokens-to-build-the-future": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Giving new grads tokens to build the future"
+ },
+ "web.eecs.umich.edu/~paulgrub/essay.html": {
+  "at": "2026-12-08T23:01:18.211Z",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
  }
 }

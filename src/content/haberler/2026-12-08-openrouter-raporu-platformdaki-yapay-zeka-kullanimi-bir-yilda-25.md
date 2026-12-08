@@ -29,6 +29,14 @@ byNumbers:
     label: "Karma token fiyatındaki düşüş"
   - value: "yüzde 78"
     label: "Açık ağırlıklı modellerin token payı"
+photo2:
+  id: "pixabay-6267791"
+  url: "/foto/px-6267791"
+  alt: "patch panel, internet, cable, connection, glass fiber"
+  author: "timwesterhoff"
+  authorUrl: "https://pixabay.com/users/timwesterhoff-7399852/"
+  link: "https://pixabay.com/photos/patch-panel-internet-cable-6267791/"
+  source: "pixabay"
 sources:
   - title: "OpenRouter Reports 25-Fold Token Growth as Agent Use Surges"
     url: "https://www.unite.ai/openrouter-reports-25-fold-token-growth-as-agent-use-surges/"
