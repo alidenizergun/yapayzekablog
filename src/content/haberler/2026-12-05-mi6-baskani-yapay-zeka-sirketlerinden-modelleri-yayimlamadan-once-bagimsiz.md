@@ -27,6 +27,13 @@ byNumbers:
     label: "AISI'nin finansmanı"
   - value: "yüzde 0,004"
     label: "AISI'nin küresel yatırımdaki payı"
+photo2:
+  id: "d1BD1aY050A"
+  url: "https://images.unsplash.com/photo-1560088613-1bc2c78b26c7?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OXx8Z292ZXJubWVudCUyMGJ1aWxkaW5nJTIwc2VjdXJpdHklMjBjb25mZXJlbmNlfGVufDF8MHx8fDE3OTY2ODgzNDV8MA&ixlib=rb-4.1.0"
+  alt: "people inside conference"
+  author: "Lucas Law"
+  authorUrl: "https://unsplash.com/@lucaslaw__"
+  link: "https://unsplash.com/photos/people-inside-conference-d1BD1aY050A"
 sources:
   - title: "MI6 chief wants crisis hotlines with China and AI testing before release"
     url: "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release"

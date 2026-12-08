@@ -19,6 +19,14 @@ byNumbers:
     label: "Mellanox satın alma bedeli"
   - value: "6 milyon dolardan az"
     label: "DeepSeek V3'ün bildirilen eğitim maliyeti"
+photo:
+  id: "pixabay-4393369"
+  url: "/foto/px-4393369"
+  alt: "fiber optic, light waveguide, glass fiber, network, edp"
+  author: "Bru-nO"
+  authorUrl: "https://pixabay.com/users/Bru-nO-1161770/"
+  link: "https://pixabay.com/photos/fiber-optic-light-waveguide-4393369/"
+  source: "pixabay"
 sources:
   - title: "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up"
     url: "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"

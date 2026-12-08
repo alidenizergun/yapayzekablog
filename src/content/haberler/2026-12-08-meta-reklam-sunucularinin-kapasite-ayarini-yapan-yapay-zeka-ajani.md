@@ -13,6 +13,22 @@ keyPoints:
   - "ASEA, Meta'nın reklam çıkarım filosunda kapasite optimizasyonunu koordine ediyor."
   - "İlk dört ayda verimlilik hedefinin yaklaşık üçte ikisine katkı yaptı."
   - "Alt ajanlar yalnızca öneri hazırlıyor, her değişikliği mühendis onaylıyor."
+photo:
+  id: "pixabay-2676366"
+  url: "/foto/px-2676366"
+  alt: "time, businessman, tablet, gears, organization"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/time-businessman-tablet-gears-2676366/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-2676368"
+  url: "/foto/px-2676368"
+  alt: "time, businessman, tablet, gears, organization"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/time-businessman-tablet-gears-2676368/"
+  source: "pixabay"
 sources:
   - title: "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta"
     url: "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
