@@ -3070,5 +3070,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-08T15:02:02+03:00"
+  },
+  {
+    "slug": "microsoft-kongre-den-en-tehlikeli-yapay-zekayi-sinirlayan-ve",
+    "title": "Microsoft, Kongre'den en tehlikeli yapay zekayı sınırlayan ve model çıkışını durdurabilen yasa istedi",
+    "text": "Microsoft Başkanı Brad Smith, Kongre'den 2027'nin ilk yarısında yapay zeka güvenlik yasası çıkarmasını istedi. Öneriler arasında tehlikeli bulunan bir modelin yayımlanmasını durdurma yetkisi var. #Microsoft",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-08T16:04:42+03:00"
+  },
+  {
+    "slug": "nvidia-cip-saticilari-ihracat-kurallari-nedeniyle-siparisleri-abd-deki",
+    "title": "Nvidia çip satıcıları ihracat kuralları nedeniyle siparişleri ABD'deki veri merkezlerine yönlendiriyor",
+    "text": "CNBC'ye göre bazı Nvidia çip satıcıları, ABD dışı sevkiyatı kısıtlayan yeni kurallar sonrası siparişleri öncelikle ABD'deki veri merkezlerine yönlendiriyor. #Nvidia",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-08T16:03:42+03:00"
+  },
+  {
+    "slug": "samsung-ddr5-bellek-paket-alt-tabanlarina-yuzde-15-daha",
+    "title": "Samsung, DDR5 bellek paket alt tabanlarına yüzde 15 daha fazla ödeyecek",
+    "text": "ETNews'e dayanan habere göre Samsung, DDR5 bellek paket alt tabanları için yaklaşık yüzde 15 daha fazla ödeyecek. Bu, yıl içindeki ikinci artış. #Samsung",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-08T16:02:42+03:00"
   }
 ]

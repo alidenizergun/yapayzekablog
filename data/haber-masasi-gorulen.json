@@ -1,44 +1,4 @@
 {
- "openai.com/safety-alignment/cot-monitorability-model-lifecycle": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Car owner uses Claude to diagnose car problem from 2-minute audio recording"
- },
- "tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories"
- },
- "digitaltrends.com/computing/chrome-firefox-ai-security-threats": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Chrome and Firefox are scrambling to stay ahead of AI’s growing code-breaking capabilities"
- },
- "digg.com/ai/dn5hvoml": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Reuters: Nvidia falls 7.8% after report of likely 10-Q delay"
- },
- "bloomberg.com/features/2026-ai-companionship-robot-girlfriends": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation inc"
- },
- "theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need"
- },
- "cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
- },
- "businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding."
- },
- "tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": {
-  "at": "2026-12-05T13:01:17.087Z",
-  "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes"
- },
  "digg.com/ai/3sagv6fb": {
   "at": "2026-12-05T14:01:23.815Z",
   "title": "@emollick asks Fable 5.2 for a cosmic epic—image generators need not apply"
@@ -3662,5 +3622,117 @@
  "deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development": {
   "at": "2026-12-08T12:01:19.871Z",
   "title": "Asked coding agents to record the problems while working, they recorded nothing"
+ },
+ "the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive"
+ },
+ "digitaltrends.com/computing/moving-between-ai-assistants-is-a-chore-openai-microsoft-and-nvidia-have-teamed-up-to-fix-it": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Moving between AI assistants is a chore. OpenAI, Microsoft, and Nvidia have teamed up to fix it."
+ },
+ "unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Microsoft Asks Congress to Pass Comprehensive AI Safety Legislation"
+ },
+ "unite.ai/corilus-deploys-multilingual-voice-agents-for-primary-care-calls": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Corilus Deploys Multilingual Voice Agents for Primary Care Calls"
+ },
+ "blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt frontier AI releases, limits on \"dangerous\" capabilities like "
+ },
+ "analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Infosys Partners With Belgium's TITAN Group on AI Transformation"
+ },
+ "scmp.com/tech/article/3377299/nvidia-shareholder-lawsuit-casts-pall-over-stock-scrutiny-huang-rehiring-intensifies": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Nvidia shareholder lawsuit casts pall over stock as scrutiny of Huang rehiring intensifies"
+ },
+ "webrazzi.com/2026/12/08/viktor-2-milyar-dolar-degerleme-uzerinden-100-milyon-dolar-yatirim-aldi": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Viktor, 2 milyar dolar değerleme üzerinden 100 milyon dolar yatırım aldı"
+ },
+ "analyticsindiamag.com/ai-features/enterprises-got-serious-about-putting-ai-to-work-in-2026-14-deployments-that-prove-it": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Enterprises Got Serious About Putting AI to Work in 2026: 14 Deployments That Prove It"
+ },
+ "digg.com/ai/izetb8tm": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "In an AI-agent simulation, privacy has a chatty-neighbor problem"
+ },
+ "unite.ai/ntt-docomo-ventures-invests-in-emerald-ais-grid-flexible-software": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "NTT DOCOMO Ventures Invests in Emerald AI’s Grid-Flexible Software"
+ },
+ "unite.ai/enterprise-quantum-adoption-pilots-zapata-survey": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Zapata Survey: Quantum Adoption Is Rising, but Only 17% Have Reached the Pilot Stage or Beyond"
+ },
+ "digg.com/ai/9k0lo3s2": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "AI-assisted job applications have a catch, new paper’s authors argue"
+ },
+ "donanimhaber.com/samsung-bellek-cipi-uretirken-daha-fazla-odeyecek--213900": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Samsung RAM üretirken daha fazla ödeyecek: DDR5 maliyetleri artıyor"
+ },
+ "the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "AI systems raise more money and collect more signatures than seasoned pros"
+ },
+ "digg.com/ai/ltsmvr7e": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Amazon Science gives NeurIPS booth praise a second job"
+ },
+ "yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "slice raises $100M led by Goodwater Capital and Neo Group"
+ },
+ "digg.com/ai/to930hxi": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Claims that 19 of 23 senators who questioned Jensen Huang received Anthropic-linked donations"
+ },
+ "theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’"
+ },
+ "cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation"
+ },
+ "washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Government should consider blocking private firms from getting the most dangerous AI, Microsoft says"
+ },
+ "fastcompany.com/91654349/visa-data-points-to-a-wave-of-ai-powered-entrepreneurship?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Visa data points to a wave of AI-powered entrepreneurship"
+ },
+ "cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC"
+ },
+ "extranous.com/blog/top-deep-research-ai-tools-2027": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Deep Research Agents to Try in 2027"
+ },
+ "unite.ai/state-officials-ask-index-providers-to-delay-anthropics-inclusion": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "State Officials Ask Index Providers to Delay Anthropic’s Inclusion"
+ },
+ "cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'"
+ },
+ "blog.klabbet.com/2026/12/07/local-llm-development-is-here": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "Local LLM Development is here?"
+ },
+ "theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
+  "at": "2026-12-08T13:01:24.391Z",
+  "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement"
  }
 }
