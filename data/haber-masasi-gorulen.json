@@ -1,44 +1,4 @@
 {
- "bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Keep AI under human control or risk extinction, Anthropic investor warns"
- },
- "asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~"
- },
- "digg.com/ai/ci3fqbkv": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Aidan Clark shares PPLs for more models"
- },
- "bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access "
- },
- "theinformation.com": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both s"
- },
- "digg.com/ai/kpfun8sv": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Bill Gates calls AI a “replacement for human cognition”"
- },
- "shiftdelete.net/nvidia-cipleri-iran-uydu-abd-usleri-a800": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "İran uydusu Nvidia çipleriyle eğitilmiş olabilir"
- },
- "digg.com/ai/es96konp": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Hadi Alzayer says Masked Visual Actions heads to NeurIPS—orangutan demo and all"
- },
- "digg.com/ai/4qhxud3g": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "TuXinming’s AI yardstick: a parliamentary next-word test"
- },
- "status.perplexity.com/incidents/01m915pacnw98p5015nz4ntqhe": {
-  "at": "2026-12-05T07:01:17.715Z",
-  "title": "Pipedream Cybersecurity Incident"
- },
  "bair.berkeley.edu/blog/2026/12/05/fantasticml": {
   "at": "2026-12-05T08:01:18.085Z",
   "title": "Fantastic ML Discoveries and Where to Find Them"
@@ -3542,5 +3502,89 @@
  "unite.ai/pretrained-ai-image-models-any-order-editing": {
   "at": "2026-12-08T07:01:16.747Z",
   "title": "Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training"
+ },
+ "scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals"
+ },
+ "webrazzi.com/2026/12/08/amd-robotik-simulasyon-sirketi-robotec-ai-i-satin-aldi": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "AMD, robotik simülasyon şirketi Robotec.ai'ı satın aldı"
+ },
+ "digg.com/ai/s1mevuhn": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "@math_rachel says NeurIPS 2026 Education Track tutorials are open source"
+ },
+ "unite.ai/innok-robotics-confirms-listing-completion-and-plans-xetra-move": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Innok Robotics Confirms Listing Completion and Plans Xetra Move"
+ },
+ "unite.ai/hugging-face-schedules-ssh-host-key-rotation-with-post-quantum-keys": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys"
+ },
+ "thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "The New York Times sues Musk’s SpaceXSI over Grok’s AI training"
+ },
+ "digg.com/ai/savs7uun": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "builderleader frames the debate over agent reliability on long-horizon tasks versus open models on modest hardware"
+ },
+ "bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance"
+ },
+ "analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media"
+ },
+ "donanimhaber.com/yapay-zekada-yeni-asamaya-gecildi-ajanlar-birbirine-baglanacak--213883": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Yapay zekada bir sonraki adım atıldı: Ajanlar birbirine bağlanacak"
+ },
+ "log.com.tr/openai-nvidia-microsoft-ve-notion-yapay-zeka-ajanlari-arasinda-gecisi-kolaylastirmak-icin-bir-araya-geldi": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "OpenAI, Nvidia, Microsoft ve Notion, yapay zeka ajanları arasında geçişi kolaylaştırmak için bir araya geldi"
+ },
+ "teknoblog.com/aws-greenlight-yapay-zeka-ajan-kurallari": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "AWS Greenlight yapay zeka ajanlarının kurallarını uyguluyor"
+ },
+ "unite.ai/amazon-tests-rivr-delivery-robots-alongside-drivers-in-austin": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Amazon Tests RIVR Delivery Robots Alongside Drivers in Austin"
+ },
+ "unite.ai/spacexsi-sued-over-alleged-use-of-millions-of-times-works-for-grok": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok"
+ },
+ "donanimhaber.com/nvidia-uzerinde-kara-bulutlar--213882": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Nvidia yatırımcıları dava açıyor, hisse yine dibe vurdu"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/nvidianin-2020de-yapilan-anlasma-kapsaminda-cine-gpu-tedarikini-taahhut-ettigi-iddiasi/4151348": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Nvidia'nın 2020'de yapılan anlaşma kapsamında Çin'e GPU tedarikini taahhüt ettiği iddiası"
+ },
+ "digg.com/ai/1k7d0r18": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "EvalEval announces NeurIPS 2026 stops: lunch in Sydney, Evaluation Cards in Atlanta"
+ },
+ "geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Amazon confirms it is testing stair-climbing, four-wheeled delivery robots from Rivr, a Zurich-based autonomous robotics startup it acquired"
+ },
+ "theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn"
+ },
+ "digg.com/ai/zhgprya2": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Hamel Husain predicts Quail will become critical infrastructure for AI evals"
+ },
+ "digg.com/ai/l0mjdr0w": {
+  "at": "2026-12-08T08:01:13.686Z",
+  "title": "Theo says Antigravity’s desktop app feels better to use than ChatGPT/Codex"
  }
 }

@@ -2998,5 +2998,21 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-08T10:01:55+03:00"
+  },
+  {
+    "slug": "new-york-times-grok-u-egittigi-iddiasiyla-musk-in",
+    "title": "New York Times, Grok'u eğittiği iddiasıyla Musk'ın SpaceXSI şirketine telif davası açtı",
+    "text": "New York Times, Grok'u milyonlarca makalesiyle izinsiz eğittiği iddiasıyla Musk'ın SpaceXSI şirketine telif davası açtı. Gazete tazminat ve Grok modellerinin yok edilmesini istiyor.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-08T11:03:00+03:00"
+  },
+  {
+    "slug": "hugging-face-ssh-sunucu-anahtarlarini-kuantum-sonrasi-sifrelemeli-yeni",
+    "title": "Hugging Face, SSH sunucu anahtarlarını kuantum sonrası şifrelemeli yeni anahtarlarla değiştiriyor",
+    "text": "Hugging Face, hf.co, ssh.hf.space ve ssh.hf.jobs için SSH anahtarlarını 9 Aralık'ta kuantum sonrası anahtarlarla değiştirecek. Geliştiricilerin known_hosts dosyasını güncellemesi gerekiyor. #HuggingFace",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-08T11:02:00+03:00"
   }
 ]
