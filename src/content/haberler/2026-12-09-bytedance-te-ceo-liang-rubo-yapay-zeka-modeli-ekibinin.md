@@ -22,6 +22,14 @@ photo:
   authorUrl: "https://pixabay.com/users/wuwow-41097/"
   link: "https://pixabay.com/photos/night-view-building-line-city-1130547/"
   source: "pixabay"
+photo2:
+  id: "pixabay-888678"
+  url: "/foto/px-888678"
+  alt: "night view, city night view, beijing, wangjing, building"
+  author: "wuwow"
+  authorUrl: "https://pixabay.com/users/wuwow-41097/"
+  link: "https://pixabay.com/photos/night-view-city-night-view-beijing-888678/"
+  source: "pixabay"
 sources:
   - title: "ByteDance CEO Liang Rubo takes charge of AI models in major restructuring"
     url: "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring/"
