@@ -30,6 +30,13 @@ byNumbers:
     label: "Dört yöneticiye verilen toplam hisse"
   - value: "20 milyon dolar"
     label: "Kress'e geçici CEO görevi için verilen hisse"
+photo2:
+  id: "3tCLyPBSQ5k"
+  url: "https://images.unsplash.com/photo-1769740333462-9a63bfa914bc?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8M3x8Y29ycG9yYXRlJTIwYm9hcmRyb29tJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk2ODU3NjIzfDA&ixlib=rb-4.1.0"
+  alt: "Business meeting with people around a conference table"
+  author: "Beatriz Cattel"
+  authorUrl: "https://unsplash.com/@bicattel"
+  link: "https://unsplash.com/photos/business-meeting-with-people-around-a-conference-table-3tCLyPBSQ5k"
 sources:
   - title: "Nvidia has reduced CEO Jensen Huang's salary to $1"
     url: "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"

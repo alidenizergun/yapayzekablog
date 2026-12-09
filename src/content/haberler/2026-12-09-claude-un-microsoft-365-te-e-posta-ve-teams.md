@@ -22,6 +22,14 @@ keyPoints:
   - "Araçlar \"Always ask\" ayarına geçiyor, yöneticinin engellediği araçlar engelli kalıyor."
   - "Claude'un gönderdiği e-postalar yapay zeka ajanı başlığı taşıyor, ek gönderilemiyor."
 format: kisa
+photo2:
+  id: "pixabay-620817"
+  url: "/foto/px-620817"
+  alt: "office, notes, notepad, entrepreneur, hand"
+  author: "Firmbee"
+  authorUrl: "https://pixabay.com/users/Firmbee-663163/"
+  link: "https://pixabay.com/photos/office-notes-notepad-entrepreneur-620817/"
+  source: "pixabay"
 sources:
   - title: "Claude can now send work email and Teams messages by default"
     url: "https://thenextweb.com/news/claude-microsoft-365-write-tools-on-by-default-email-teams"
