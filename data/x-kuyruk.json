@@ -3726,5 +3726,37 @@
     "importance": 58,
     "featured": false,
     "date": "2026-12-09T21:02:39+03:00"
+  },
+  {
+    "slug": "perplexity-ekip-calismasina-uygun-cok-kullanicili-teammates-i-max",
+    "title": "Perplexity, ekip çalışmasına uygun çok kullanıcılı Teammates'i Max abonelerine açtı",
+    "text": "Perplexity, meslektaşların ve birden fazla yapay zeka ajanının aynı dosyalar üzerinde çalışabildiği çok kullanıcılı Teammates özelliğini Max abonelerine açtı. #Perplexity",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-09T22:04:47+03:00"
+  },
+  {
+    "slug": "langchain-arka-planda-hedef-pesinde-kosan-ajanlar-icin-langsmith",
+    "title": "LangChain, arka planda hedef peşinde koşan ajanlar için LangSmith Managed Agents'ı çıkardı",
+    "text": "LangChain, arka planda hedef peşinde koşan ve Slack ile Gmail üzerinden kullanıcılarla etkileşen ajanlar kurmaya yarayan LangSmith Managed Agents'ı duyurdu.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-09T22:03:47+03:00"
+  },
+  {
+    "slug": "world-mechanics-fiziksel-yapay-zekanin-ic-isleyisini-inceleyen-calisma",
+    "title": "World Mechanics, fiziksel yapay zekanın iç işleyişini inceleyen çalışma için 30 milyon dolar aldı",
+    "text": "World Mechanics, fiziksel yapay zeka modellerinin iç işleyişini incelemek için Andreessen Horowitz liderliğinde 30 milyon dolar ön tohum yatırımı aldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-09T22:02:47+03:00"
+  },
+  {
+    "slug": "yapay-zekayla-yazilim-ureten-hercules-general-catalyst-liderliginde-41",
+    "title": "Yapay zekayla yazılım üreten Hercules, General Catalyst liderliğinde 41 milyon dolar aldı",
+    "text": "Sohbetle şirket yazılımı üreten yapay zeka girişimi Hercules, General Catalyst liderliğinde 41 milyon dolarlık A serisi yatırım aldı.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-09T22:01:47+03:00"
   }
 ]

@@ -30,6 +30,14 @@ byNumbers:
     label: "Yıllık yinelenen gelir (şirket verisi)"
   - value: "yaklaşık 75"
     label: "Çalışan sayısı"
+photo:
+  id: "pixabay-2760136"
+  url: "/foto/px-2760136"
+  alt: "computer, storage, storage medium, data, technology"
+  author: "LoboStudioHamburg"
+  authorUrl: "https://pixabay.com/users/LoboStudioHamburg-13838/"
+  link: "https://pixabay.com/photos/computer-storage-storage-medium-2760136/"
+  source: "pixabay"
 sources:
   - title: "DatologyAI Raises $100M Series B at $1B Valuation to Fund AI Expansion"
     url: "https://www.unite.ai/datologyai-raises-100m-series-b-at-1b-valuation-to-fund-ai-expansion/"

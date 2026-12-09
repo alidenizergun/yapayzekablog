@@ -28,6 +28,14 @@ byNumbers:
     label: "Toplam fon"
   - value: "yüzde 300'ün üzerinde"
     label: "2026'da yinelenen gelir artışı"
+photo:
+  id: "pixabay-3481377"
+  url: "/foto/px-3481377"
+  alt: "chain, security, metal, iron, metal chain"
+  author: "analogicus"
+  authorUrl: "https://pixabay.com/users/analogicus-8164369/"
+  link: "https://pixabay.com/photos/chain-security-metal-iron-3481377/"
+  source: "pixabay"
 sources:
   - title: "Xage Security raises $65M to control what AI agents and machines can access"
     url: "https://thenextweb.com/news/xage-security-65m-gi-partners-ai-agent-identity"
