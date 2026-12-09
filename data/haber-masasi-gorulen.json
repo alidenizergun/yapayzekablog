@@ -1,72 +1,4 @@
 {
- "thezvi.wordpress.com/2026/12/06/congress-roasts-jensen-huang": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Congress Roasts Jensen Huang"
- },
- "mashable.com/tech/attorney-general-todd-blance-hasnt-seen-evidence-jensen-huang-nvidia-crime": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Attorney general says he doesnt believe Huang, Nvidia committed crimes"
- },
- "thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang"
- },
- "digg.com/ai/e1igv6b5": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "DynamicWebPaige shares Reddit claim that Gemini 4 Neon swarm exposed a scam syndicate"
- },
- "digg.com/ai/ns193gut": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Sequoia’s Alfred Lin wants $100 billion gains. No pressure."
- },
- "thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "YouTube stops paying subscription royalties for fully AI-made music"
- },
- "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
- },
- "thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Satya Nadella says AI is already capable enough for much office work"
- },
- "theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "YouTube is demonetizing AI music"
- },
- "bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is"
- },
- "thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "AI labs agree to hire external safety auditors by 31 December"
- },
- "tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions"
- },
- "hy.tencent.ai/research/hymath?langversion=en": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "Tencent solves 65 unsolved math problems with open-weight models and traces"
- },
- "businessinsider.com/snl-jensen-huang-saturday-night-live-bowen-yang-kate-mckinnon-2026-12": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "'Saturday Night Live' roasts Nvidia's Jensen Huang: 'I have no idea how the company works'"
- },
- "thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "DeepSeek may stop releasing its most powerful AI models as open weights"
- },
- "twitter.com/ns123abc/status/2128911006709457268": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
- },
- "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
-  "at": "2026-12-06T17:01:16.034Z",
-  "title": "LLM UI Smells and How to Avoid Them"
- },
  "shiftdelete.net/japon-sanatci-600-milyon-sahte-veri-leakrash": {
   "at": "2026-12-06T18:01:12.620Z",
   "title": "Japon sanatçı 600 milyon sahte veri sızdırıyor"
@@ -5802,5 +5734,145 @@
  "elevenlabs.io/blog/elevenai": {
   "at": "2026-12-09T16:01:26.478Z",
   "title": "Introducing ElevenAI: Building for the hybrid workforce"
+ },
+ "blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "We’re co-designing an AI research assistant for policymakers."
+ },
+ "unite.ai/openai-to-provide-launch-funding-for-14-new-axios-local-markets": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "OpenAI to Provide Launch Funding for 14 New Axios Local Markets"
+ },
+ "digg.com/ai/gl1irfpx": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Giga introduces Envoy, pitching an AI shopping agent retailers can call their own"
+ },
+ "unite.ai/optimizelys-no-code-variation-agent-runs-on-a-tuned-microsoft-model": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Optimizely’s No-Code Variation Agent Runs On A Tuned Microsoft Model"
+ },
+ "digg.com/ai/uwankbqw": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Amca says it raised $960 million to re-engineer scarce aerospace and defense parts"
+ },
+ "9to5google.com/2026/12/09/deals-google-pixel-11-pro-echo-dot-max-omnibook-pc": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Deals: Google Pixel 11 Pro XL up to $520 off, Echo Dot Max smart speaker 57% off, OmniBook Copilot+ PC $450 off, more"
+ },
+ "forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Valkai, which uses AI agents to speed up clinical trials and regulatory approval, raised $250M from Sequoia, a16z, and Index at a $1.5B valu"
+ },
+ "nature.com/articles/d41586-026-04017-8": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "AI's water use is colossal – scientists are now revealing just how big"
+ },
+ "digg.com/ai/y9qwjluj": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Pika adds HappyWan, promising 45-second videos without stitching clips together"
+ },
+ "zdnet.com/tech/youtube-android-auto-compatibility": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "YouTube is finally coming to Android Auto – with a catch"
+ },
+ "thenextweb.com/news/xage-security-65m-gi-partners-ai-agent-identity": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Xage Security raises $65M to control what AI agents and machines can access"
+ },
+ "unite.ai/openai-reports-simulated-gains-and-limits-in-mazda-vehicle-design": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "OpenAI Reports Simulated Gains and Limits in Mazda Vehicle Design"
+ },
+ "unite.ai/nist-seeks-feedback-on-draft-super-intelligence-risk-framework": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "NIST Seeks Feedback on Draft Super Intelligence Risk Framework"
+ },
+ "digg.com/ai/b4bmcrff": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Dr_Atoosa questions safety of Reza Pahlavi’s Telegram bot"
+ },
+ "techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot"
+ },
+ "donanimhaber.com/openai-yapay-zeka-ajanlarina-e-posta-adresi-veriyor--213957": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Artık OpenAI'ın yapay zeka ajanlarının da birer e-posta adresi var"
+ },
+ "digg.com/ai/1pife0dv": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Joseph Suarez says he’s live with PufferLib performance improvements"
+ },
+ "unite.ai/david-gildea-vp-of-product-for-ai-at-druva-interview-series": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "David Gildea, VP of Product for AI at Druva – Interview Series"
+ },
+ "leginfo.legislature.ca.gov/faces/billnavclient.xhtml?bill_id=202720280sb27": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Exploring Perplexity and How to Pace the Frontier"
+ },
+ "fastcompany.com/91655493/shooter-behind-school-massacre-canada-exchanged-29000-messages-chatgpt-what-reveal?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "The shooter behind a school massacre in Canada exchanged 29,000 messages with ChatGPT. Here’s what they reveal"
+ },
+ "zdnet.com/tech/iphone-firefox-free-built-in-vpn-ios": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "How to use Firefox’s new free VPN on your iPhone – and when to upgrade"
+ },
+ "digg.com/ai/unys2qrt": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Core Memory announces invite-only Meta AI demos at CES"
+ },
+ "teknoblog.com/google-2026-arama-trendlerini-yayimladi": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Google’ın 2026 Türkiye arama trendlerinde Dünya Kupası öne çıktı"
+ },
+ "thezvi.wordpress.com/2026/12/09/exploring-perplexity-and-how-to-pace-the-frontier": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Exploring Perplexity and How to Pace the Frontier"
+ },
+ "unite.ai/c1-ai-earns-fedramp-class-c-certification-for-ai-agent-governance": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "C1.ai Earns FedRAMP Class C Certification for AI Agent Governance"
+ },
+ "digg.com/ai/95q2sxg8": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Dragos identifies simple, likely AI-assisted malware used in US water utility attacks"
+ },
+ "digg.com/ai/2wde9htt": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Tim Sweeney shares claim Dario Amodei approved torrenting millions of LibGen books"
+ },
+ "donanimhaber.com/abd-nin-yapay-zeka-sirketlerine-istihbarat-aktardigi-ortaya-cikti--213959": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "ABD’nin yapay zeka şirketlerine çok gizli istihbarat aktardığı ortaya çıktı"
+ },
+ "unite.ai/xage-security-raises-65m-equity-financing-to-expand-ai-identity-security": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Xage Security Raises $65M Equity Financing to Expand AI Identity Security"
+ },
+ "openai.com/index/mazda-openai-automotive-design-astra": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+ },
+ "unite.ai/agentphone-raises-4-5-million-ai-agent-phone-numbers": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "AgentPhone Raises $4.5 Million to Give AI Agents Their Own Phone Numbers"
+ },
+ "unite.ai/noble-machines-opens-early-access-preorders-for-next-generation-moby": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Noble Machines Opens Early-Access Preorders for Next-Generation Moby"
+ },
+ "weightspacelabs.ai/theta": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Theta. The first foundation model of neural networks"
+ },
+ "news.ycombinator.com/item?id=50822944": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "Why are we taking AI executives seriously?"
+ },
+ "nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks": {
+  "at": "2026-12-09T17:01:26.220Z",
+  "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment"
  }
 }

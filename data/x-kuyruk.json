@@ -3686,5 +3686,29 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-09T19:02:32+03:00"
+  },
+  {
+    "slug": "nist-super-zeka-risk-yonetimi-cercevesi-nin-2-0",
+    "title": "NIST, Süper Zeka Risk Yönetimi Çerçevesi'nin 2.0 taslağını yayımladı, görüş topluyor",
+    "text": "NIST, 2023 tarihli yapay zeka risk çerçevesinin halefi SI RMF 2.0'ın taslağını yayımladı. Ajan tabanlı sistemlere daha fazla yer veriyor; görüşler 8 Şubat 2027'ye kadar alınacak.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-09T20:04:31+03:00"
+  },
+  {
+    "slug": "xage-security-yapay-zeka-ajanlarinin-erisimini-denetleyen-platformu-icin",
+    "title": "Xage Security, yapay zeka ajanlarının erişimini denetleyen platformu için 65 milyon dolar aldı",
+    "text": "Xage Security, yapay zeka ajanlarının ve makinelerin erişimini denetleyen platformu için GI Partners liderliğinde 65 milyon dolar aldı. Toplam fon 155 milyon dolara çıktı.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-09T20:03:31+03:00"
+  },
+  {
+    "slug": "chamath-palihapitiya-arizona-da-yapay-zeka-veri-merkezi-arazilerine",
+    "title": "Chamath Palihapitiya, Arizona'da yapay zeka veri merkezi arazilerine yüz milyonlarca dolar yatırıyor",
+    "text": "Chamath Palihapitiya ve Anita Verma-Lallian, Arizona'da yapay zeka veri merkezi arazilerine yaklaşık 100 milyon dolar harcadı, 500 milyon dolar daha planlıyor. Hedef: 2031'e kadar 6 gigavat.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-09T20:02:31+03:00"
   }
 ]
