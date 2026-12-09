@@ -1,20 +1,4 @@
 {
- "digg.com/ai/seoxdrdu": {
-  "at": "2026-12-06T01:01:20.553Z",
-  "title": "Reflection announces a harbour-side ‘Mixer of Experts’ for NeurIPS"
- },
- "techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex": {
-  "at": "2026-12-06T01:01:20.553Z",
-  "title": "Nvidia reveals an all-new Kyber Galaxy space data center AI system, set to launch with SpaceX in 2027"
- },
- "simonwillison.net/2026/dec/5/datasette-agent": {
-  "at": "2026-12-06T01:01:20.553Z",
-  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)"
- },
- "simonwillison.net/2026/dec/5/datasette-llm": {
-  "at": "2026-12-06T01:01:20.553Z",
-  "title": "datasette-llm 0.2a0"
- },
  "digg.com/ai/v66q6txv": {
   "at": "2026-12-06T02:01:13.461Z",
   "title": "Gavin Baker says Huawei may catch Nvidia—and blames Washington’s China hawks"
@@ -4950,5 +4934,33 @@
  "digg.com/ai/jqbqrqwo": {
   "at": "2026-12-09T01:01:18.376Z",
   "title": "Noor Siddiqui says Orchid now offers embryo risk scores built for East Asian ancestry"
+ },
+ "digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you": {
+  "at": "2026-12-09T01:41:52.692Z",
+  "title": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you"
+ },
+ "bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-09T01:41:52.692Z",
+  "title": "Anthropic restricts new Claude AI models over hacking fears"
+ },
+ "bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing": {
+  "at": "2026-12-09T01:41:52.692Z",
+  "title": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security "
+ },
+ "techradar.com/pro/huawei-is-now-renting-out-its-most-advanced-gpu-clusters-across-the-world-and-nvidia-ceo-jensen-huang-has-compared-its-ascend-950-accelerator-to-the-h200": {
+  "at": "2026-12-09T01:41:52.692Z",
+  "title": "Huawei is now renting out its most advanced GPU clusters across the world — and Nvidia CEO Jensen Huang has compared its Ascend 950 accelera"
+ },
+ "digg.com/ai/d3gk7gpp": {
+  "at": "2026-12-09T01:41:52.692Z",
+  "title": "RoboCommons team pitches robot tests you can write in plain language"
+ },
+ "digg.com/ai/s5kx7c2r": {
+  "at": "2026-12-09T01:41:52.692Z",
+  "title": "taoyds: Astra beats Fable 5.2 on RoboWild, but still misses the 20% mark"
+ },
+ "cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html": {
+  "at": "2026-12-09T01:41:52.692Z",
+  "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
  }
 }
