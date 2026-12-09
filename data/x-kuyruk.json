@@ -3782,5 +3782,29 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-09T23:02:01+03:00"
+  },
+  {
+    "slug": "openai-chatgpt-de-siddete-takintili-kullanicilara-uyari-verecek-sohbeti",
+    "title": "OpenAI, ChatGPT'de şiddete takıntılı kullanıcılara uyarı verecek, sohbeti kapatacak",
+    "text": "OpenAI, ChatGPT'de şiddete takıntılı kullanıcılar için uyarı, sohbeti kapatma ve 24 saatlik hesap duraklatma önlemlerini kademeli olarak açıyor. #OpenAI",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-10T00:03:46+03:00"
+  },
+  {
+    "slug": "senator-hawley-veri-merkezi-insaatini-bir-yil-durduran-yasa",
+    "title": "Senatör Hawley, veri merkezi inşaatını bir yıl durduran yasa tasarısı sundu",
+    "text": "Senatör Josh Hawley, veri merkezi inşaatını bir yıl durduracak bir tasarı sundu. Hawley'nin ofisine göre bu, bir Cumhuriyetçi senatörden gelen ilk veri merkezi moratoryumu çağrısı.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-10T00:02:46+03:00"
+  },
+  {
+    "slug": "anthropic-claude-da-ortak-yapilan-araclari-bulup-kopyalamayi-saglayan",
+    "title": "Anthropic, Claude'da ortak yapılan araçları bulup kopyalamayı sağlayan Explore'u açtı",
+    "text": "Anthropic, Claude Explore'u beta olarak açtı: Team ve Enterprise kuruluşları, çalışma arkadaşlarının yaptığı artifact'ları bulup kendi kopyasını oluşturabiliyor. #Claude",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-10T00:01:46+03:00"
   }
 ]
