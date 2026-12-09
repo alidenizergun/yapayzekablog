@@ -3590,5 +3590,37 @@
     "importance": 42,
     "featured": false,
     "date": "2026-12-09T15:01:42+03:00"
+  },
+  {
+    "slug": "yapay-zeka-ajanlari-icin-arama-motoru-exa-7-milyar",
+    "title": "Yapay zeka ajanları için arama motoru Exa, 7 milyar dolar değerlemeyle 500 milyon dolar aldı",
+    "text": "Yapay zeka ajanları için arama motoru geliştiren Exa, Menlo Ventures liderliğinde 500 milyon dolar yatırım aldı. Değerleme 7 milyar dolara çıktı.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-09T16:03:54+03:00"
+  },
+  {
+    "slug": "google-quantum-ai-mit-kampusunde-ilk-ticari-yerinde-kuantum",
+    "title": "Google Quantum AI, MIT kampüsünde ilk ticari yerinde kuantum bilgisayarını kuracak",
+    "text": "Google Quantum AI, ilk ticari yerinde kuantum bilgisayar anlaşmasını MIT ile imzaladı. Sistem MIT'nin Cambridge'deki laboratuvarında kurulacak.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-09T16:02:54+03:00"
+  },
+  {
+    "slug": "robot-egitimi-icin-gercek-dunya-verisi-toplayan-mecka-1",
+    "title": "Robot eğitimi için gerçek dünya verisi toplayan Mecka, 1,4 milyar dolar değerlemeyle 126 milyon dolar aldı",
+    "text": "Robot eğitimi için gerçek dünya verisi toplayan Mecka, Lightspeed liderliğinde 126 milyon dolar yatırım aldı. Değerleme 1,4 milyar dolar.",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-09T16:01:54+03:00"
+  },
+  {
+    "slug": "reflection-robotics-elektronik-montaji-icin-ilk-robot-temel-modeli",
+    "title": "Reflection Robotics, elektronik montajı için ilk robot temel modeli RM-1'i tanıttı",
+    "text": "Reflection Robotics, mevcut fabrika robot kollarında elektronik montajı yapmayı hedefleyen ilk robot temel modeli RM-1'i tanıttı.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-09T16:00:54+03:00"
   }
 ]
