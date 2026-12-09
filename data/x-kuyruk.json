@@ -3406,5 +3406,21 @@
     "importance": 62,
     "featured": false,
     "date": "2026-12-09T04:43:34+03:00"
+  },
+  {
+    "slug": "samsung-guney-kore-de-tersane-ve-petrokimya-tesisindeki-robotlara",
+    "title": "Samsung, Güney Kore'de tersane ve petrokimya tesisindeki robotlara yapay zekalı 5G ağı kurdu",
+    "text": "Samsung, Güney Kore'de bir tersane ve bir petrokimya tesisinde yapay zeka destekli radyo erişim ağı kurdu; ağ dört bacaklı kaynak ve devriye robotlarını yönetiyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-09T06:03:04+03:00"
+  },
+  {
+    "slug": "tier-iv-japonya-da-liman-lojistigi-icin-yari-otonom",
+    "title": "TIER IV, Japonya'da liman lojistiği için yarı otonom kamyon denemesi yapacak",
+    "text": "Japon TIER IV, Suzuyo ile liman lojistiği için Seviye 2 otonom kamyon denemesi yapacak. Otoyol denemeleri Ocak ve Şubat 2027'de Tomei Otoyolu'nda.",
+    "importance": 25,
+    "featured": false,
+    "date": "2026-12-09T06:02:04+03:00"
   }
 ]

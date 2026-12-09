@@ -1,28 +1,4 @@
 {
- "digg.com/ai/v66q6txv": {
-  "at": "2026-12-06T02:01:13.461Z",
-  "title": "Gavin Baker says Huawei may catch Nvidia—and blames Washington’s China hawks"
- },
- "9to5google.com/2026/12/05/google-antigravity-5-million-users": {
-  "at": "2026-12-06T02:01:13.461Z",
-  "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users"
- },
- "digg.com/ai/d5n1jf6s": {
-  "at": "2026-12-06T02:01:13.461Z",
-  "title": "@deepaksinghml says a Qwen3.8-27B tripwire makes an uncensoring attempt backfire"
- },
- "digg.com/ai/xaom757u": {
-  "at": "2026-12-06T02:01:13.461Z",
-  "title": "Airstream tells Tesla: “Our door is always open”"
- },
- "hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
-  "at": "2026-12-06T02:01:13.461Z",
-  "title": "The bitter lesson for agent memory"
- },
- "oleksgorpynich.com/blog/claude-drone": {
-  "at": "2026-12-06T02:01:13.461Z",
-  "title": "I gave Claude a $100 drone and some instructions"
- },
  "yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz": {
   "at": "2026-12-06T03:01:20.887Z",
   "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!"
@@ -4962,5 +4938,57 @@
  "cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html": {
   "at": "2026-12-09T01:41:52.692Z",
   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
+ },
+ "unite.ai/tier-iv-plans-level-2-autonomous-truck-trials-for-port-logistics": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics"
+ },
+ "pandaily.com/minimax-code-technical-report-harness-efficiency": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "MiniMax Releases MiniMax Code Technical Report Comparing Eight Agent Harnesses on 230 Tasks"
+ },
+ "unite.ai/samsung-deploys-ai-ran-systems-for-industrial-robots-in-korea": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "Samsung Deploys AI RAN Systems for Industrial Robots in Korea"
+ },
+ "bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the "
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development/articleshow/136577833.cms": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "Nobel laureates urge AI lab employees to define limits of AI development"
+ },
+ "businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "Trump's AI task force summons CEOs for cybersecurity roundtable"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-prohibits-use-of-claude-to-break-encryption/articleshow/136577790.cms": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "Anthropic prohibits use of Claude to break encryption"
+ },
+ "digg.com/ai/7hq6fj9c": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "Macrogrants says typical $500–$25,000 grants start with a text, not an application form"
+ },
+ "scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products"
+ },
+ "siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme"
+ },
+ "digg.com/ai/7zijrmlg": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "WE-Dream team reports 72.5% success on previously unseen robot tasks"
+ },
+ "digg.com/ai/z4kus2lz": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "HarnessTax study: Claude Code cost 2.1× Pi in one test, with no statistically detectable success-rate edge"
+ },
+ "mashable.com/tech/school-shooter-conversations-chatgpt-released": {
+  "at": "2026-12-09T03:01:17.538Z",
+  "title": "Excerpts of school shooters conversations with ChatGPT released"
  }
 }
