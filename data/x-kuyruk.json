@@ -3534,5 +3534,29 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-09T12:07:16+03:00"
+  },
+  {
+    "slug": "fbi-yapay-zeka-destekli-saldirilarda-veri-sizdirma-uc-saatin",
+    "title": "FBI: Yapay zeka destekli saldırılarda veri sızdırma üç saatin altına indi",
+    "text": "FBI Siber Bölümü, yapay zeka destekli bazı saldırılarda veri sızdırmanın üç saatten kısa sürede yapıldığını söyledi. Şirketlerden makine hızında savunma istedi. #SiberGüvenlik",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-09T13:03:34+03:00"
+  },
+  {
+    "slug": "nsa-yabanci-istihbarat-servisleri-abd-li-yapay-zeka-laboratuvarlarini",
+    "title": "NSA: Yabancı istihbarat servisleri ABD'li yapay zeka laboratuvarlarını hedef alıyor",
+    "text": "NSA, yabancı istihbarat servislerinin ABD'li yapay zeka laboratuvarlarının modellerini, araştırmalarını ve çalışanlarını aktif olarak hedef aldığını söyledi. Ajans teknolojiyi yavaşlattığı iddiasını reddetti.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-09T13:02:34+03:00"
+  },
+  {
+    "slug": "yapay-zekanin-bellek-talebi-otomobil-ureticilerini-de-vurdu-2027",
+    "title": "Yapay zekanın bellek talebi otomobil üreticilerini de vurdu: 2027'de araç başına 300 dolar ek maliyet",
+    "text": "Yapay zeka veri merkezlerinin bellek talebi otomobil sektörünü de etkiliyor: bir tahmine göre 2027'de yeni araç başına ortalama 300 dolar ek maliyet gelebilir.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-09T13:01:34+03:00"
   }
 ]

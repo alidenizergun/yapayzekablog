@@ -1,32 +1,4 @@
 {
- "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
-  "at": "2026-12-06T10:01:11.295Z",
-  "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up"
- },
- "testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date": {
-  "at": "2026-12-06T10:01:11.295Z",
-  "title": "Grok 4.8 teaser hints at December 9 release date"
- },
- "the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web": {
-  "at": "2026-12-06T10:01:11.295Z",
-  "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
- },
- "log.com.tr/youtube-artik-tamamen-yapay-zekayla-uretilen-sarkilara-abonelik-gelirlerinden-pay-vermeyecek": {
-  "at": "2026-12-06T10:01:11.295Z",
-  "title": "YouTube artık tamamen yapay zekayla üretilen şarkılara abonelik gelirlerinden pay vermeyecek"
- },
- "digg.com/ai/oukfflls": {
-  "at": "2026-12-06T10:01:11.295Z",
-  "title": "Anthropic investor wants an AI training timeout, not a shutdown"
- },
- "teknoblog.com/openai-ve-anthropic-internet-sifrelemesinde-acik-tespit-etti": {
-  "at": "2026-12-06T10:01:11.295Z",
-  "title": "OpenAI ve Anthropic internet şifrelemesinde matematiksel zayıflık buldu"
- },
- "teknoblog.com/jensen-huang-kongre-ifadesinde-138-kez-hatirlamiyorum-dedi": {
-  "at": "2026-12-06T10:01:11.295Z",
-  "title": "Jensen Huang kongre ifadesinde 138 kez “hatırlamıyorum” dedi"
- },
  "shiftdelete.net/nvidia-sunucu-sevkiyati-durdurma-nikkei": {
   "at": "2026-12-06T11:01:13.972Z",
   "title": "Nvidia sunucu sevkiyatlarını durdurmuş olabilir"
@@ -5286,5 +5258,53 @@
  "digg.com/ai/a6akok52": {
   "at": "2026-12-09T09:01:19.726Z",
   "title": "thdxr says a GitHub reply carried a computer-hijacking command"
+ },
+ "shiftdelete.net/google-meet-gemini-turkce-not-alma": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Google Meet'te Gemini artık Türkçe not alıyor"
+ },
+ "thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "NSA says foreign spies are targeting AI labs, denies slowing their work"
+ },
+ "donanimhaber.com/yapay-zeka-krizi-otomobil-pazarina-sicradi-fiyatlar-artabilir--213939": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Yapay zeka krizi, otomobil pazarına sıçradı: Fiyatlar artabilir"
+ },
+ "the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds"
+ },
+ "sifted.eu/articles/ai-is-about-power-brnd": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Everything is about AI. Except AI. AI is about power"
+ },
+ "unite.ai/fbi-says-artex-attacks-can-exfiltrate-data-in-under-three-hours": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "FBI Says ARTEX Attacks Can Exfiltrate Data in Under Three Hours"
+ },
+ "unite.ai/zscaler-launches-tools-to-investigate-and-control-enterprise-ai-agents": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Zscaler Launches Tools to Investigate and Control Enterprise AI Agents"
+ },
+ "teknoblog.com/roblox-build-yapay-zeka-oyun-gelistirme-abd": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Roblox’un yapay zekâ aracıyla 300 binden fazla oyun geliştirildi"
+ },
+ "digitaltrends.com/computing/chatgpt-dots-finally-get-their-own-inbox-so-yours-can-stay-private": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "ChatGPT Dots finally get their own inbox, so yours can stay private"
+ },
+ "bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Sources: Malaysia is preparing to establish two separate sovereign AI systems, one involving US tech and the other using Chinese tech, follo"
+ },
+ "donanimhaber.com/2026-nin-arama-trendleri-aciklandi-iste-turkiye-de-arananlar--213949": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Google 2026'nın arama trendlerini açıkladı: İşte Türkiye’de en çok arananlar"
+ },
+ "cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html": {
+  "at": "2026-12-09T10:01:19.279Z",
+  "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns"
  }
 }
