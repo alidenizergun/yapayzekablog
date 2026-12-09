@@ -20,6 +20,20 @@ keyPoints:
   - "Kurulum gelecek yıl MIT'nin Cambridge'deki laboratuvarında başlayacak."
 format: kisa
 whatsNext: "Kurulumun gelecek yıl MIT'nin Cambridge'deki Kuantum Sistemleri Laboratuvarı'nda başlaması planlanıyor."
+photo:
+  id: "c4AVTGjLP2s"
+  url: "https://images.unsplash.com/photo-1562411053-1d8bdfe771c1?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OHx8dW5pdmVyc2l0eSUyMHJlc2VhcmNoJTIwbGFib3JhdG9yeXxlbnwxfDB8fHwxNzk2ODIxMzk1fDA&ixlib=rb-4.1.0"
+  alt: "white and yellow machine"
+  author: "Stephan HK"
+  authorUrl: "https://unsplash.com/@chromatograph"
+  link: "https://unsplash.com/photos/white-and-yellow-machine-c4AVTGjLP2s"
+photo2:
+  id: "S_p4ahdIFUc"
+  url: "https://images.unsplash.com/photo-1759092912891-9f52486bb059?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTV8fHVuaXZlcnNpdHklMjByZXNlYXJjaCUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NjgyNTE3MHww&ixlib=rb-4.1.0"
+  alt: "Modern building with glass greenhouse under blue sky"
+  author: "Harman Tatla"
+  authorUrl: "https://unsplash.com/@harmant"
+  link: "https://unsplash.com/photos/modern-building-with-glass-greenhouse-under-blue-sky-S_p4ahdIFUc"
 sources:
   - title: "Google Quantum AI and MIT on-premises quantum computer"
     url: "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
