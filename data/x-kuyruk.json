@@ -3422,5 +3422,29 @@
     "importance": 25,
     "featured": false,
     "date": "2026-12-09T06:02:04+03:00"
+  },
+  {
+    "slug": "openai-cihaz-yazilimlarindaki-aciklari-bulup-kapatan-ikili-kod-tarama",
+    "title": "OpenAI, cihaz yazılımlarındaki açıkları bulup kapatan ikili kod tarama hizmeti kuracak",
+    "text": "OpenAI, bağlantılı cihazların yazılımındaki açıkları yapay zekayla bulup onaran bir ikili kod tarama hizmeti planlıyor. Greg Brockman ortaklarla çalışmaların başladığını söyledi. #OpenAI",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-09T07:05:44+03:00"
+  },
+  {
+    "slug": "chatgpt-deki-dots-ajanlari-artik-kendi-e-posta-adreslerini",
+    "title": "ChatGPT'deki Dots ajanları artık kendi e-posta adreslerini alabiliyor",
+    "text": "OpenAI, ChatGPT'deki Dots ajanlarına dotmail.com uzantılı özel e-posta adresi verdi. Kullanıcılar görevleri e-postayla iletebilecek; özellik önce Pro ve Business'ta. #ChatGPT",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-09T07:04:44+03:00"
+  },
+  {
+    "slug": "apple-in-robotik-kollu-9-inc-ekranli-homeview-cihazini",
+    "title": "Apple'ın robotik kollu 9 inç ekranlı HomeView cihazını 2027 sonuna kadar çıkarmayı hedeflediği bildirildi",
+    "text": "Bloomberg'den Mark Gurman'a göre Apple, robotik kola yerleştirilmiş yaklaşık 9 inç ekranlı HomeView'u 2027 sonuna kadar çıkarmayı hedefliyor. #Apple",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-09T07:03:44+03:00"
   }
 ]

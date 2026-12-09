@@ -1,24 +1,4 @@
 {
- "yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz": {
-  "at": "2026-12-06T03:01:20.887Z",
-  "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!"
- },
- "digg.com/ai/28whgbpl": {
-  "at": "2026-12-06T03:01:20.887Z",
-  "title": "Bill Gurley wants AI companies held accountable: “Hyperbole has consequences”"
- },
- "ghollbeck.github.io/claude-coke-blog": {
-  "at": "2026-12-06T03:01:20.887Z",
-  "title": "Claude Coke: Would Al agents buy cocaine from the dark web?"
- },
- "digg.com/ai/6di4foai": {
-  "at": "2026-12-06T03:42:27.412Z",
-  "title": "UC Berkeley’s Simons Institute announces two AI safety and alignment postdoctoral fellowships"
- },
- "hazyresearch.stanford.edu/blog/2026-11-25-platos-key": {
-  "at": "2026-12-06T03:42:27.412Z",
-  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
- },
  "digg.com/ai/e3vg5mmx": {
   "at": "2026-12-06T05:01:17.272Z",
   "title": "Freehand researchers say less hand-holding pays off for frontier AI agents"
@@ -4990,5 +4970,57 @@
  "mashable.com/tech/school-shooter-conversations-chatgpt-released": {
   "at": "2026-12-09T03:01:17.538Z",
   "title": "Excerpts of school shooters conversations with ChatGPT released"
+ },
+ "technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "ByteDance CEO Liang Rubo takes charge of AI models in major restructuring"
+ },
+ "shiftdelete.net/tesla-yilbasi-guncellemesi-2026-fsd-v15-grok": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Tesla yılbaşı güncellemesi belli oldu"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks/articleshow/136579374.cms": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Australia latest victim in global surge of AI-fuelled hacks"
+ },
+ "digg.com/ai/i16vwrsp": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Nunchux AI says Galileo2-PM is live to catch AI videos missing the brief"
+ },
+ "teknoblog.com/apple-homeview-robotik-kollu-9-inc-ekranla-2027-de-geliyor": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Apple, robotik kollu ve 9 inç ekranlı HomeView için 2027’yi hedefliyor"
+ },
+ "jefftk.com/p/capturing-my-favorite-electric-piano": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Can I Share My Extracted Soundfont?"
+ },
+ "digg.com/ai/edsvphao": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Fireworks says Inkling 2 Small and GLM-5.3-Flash training is free through January 7"
+ },
+ "teknoblog.com/chatgpt-dots-ajanlarina-ozel-e-posta-adresi-ozelligi-geldi": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "ChatGPT Dots ajanları artık kendi e-posta adreslerini alabiliyor"
+ },
+ "digg.com/ai/wt5rtg4w": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "CIA shares top-secret intelligence with leading U.S. AI firms, Washington Post reports"
+ },
+ "computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats"
+ },
+ "unite.ai/openai-plans-binary-scanning-service-to-find-and-fix-device-flaws": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "OpenAI Plans Binary Scanning Service to Find and Fix Device Flaws"
+ },
+ "unite.ai/openai-details-ai-assisted-response-to-critical-nemesiis-flaw": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/articleshow/136578338.cms": {
+  "at": "2026-12-09T04:01:21.166Z",
+  "title": "Microsoft to renew call for US cloud providers to vet AI customers, flag misuse"
  }
 }
