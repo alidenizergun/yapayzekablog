@@ -1,24 +1,4 @@
 {
- "digg.com/ai/e3vg5mmx": {
-  "at": "2026-12-06T05:01:17.272Z",
-  "title": "Freehand researchers say less hand-holding pays off for frontier AI agents"
- },
- "digg.com/ai/eozdwelp": {
-  "at": "2026-12-06T05:01:17.272Z",
-  "title": "OpenAI’s repo claims a disproof of the smooth 4D Poincaré conjecture, Prathkum reports"
- },
- "marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model": {
-  "at": "2026-12-06T05:01:17.272Z",
-  "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text"
- },
- "shiftdelete.net/openai-anthropic-sifreleme-zayifligi-ortak-aciklama": {
-  "at": "2026-12-06T05:01:17.272Z",
-  "title": "OpenAI ve Anthropic şifrelemede zayıflık buldu"
- },
- "microsoft.ai/news/mai-transcribe-2-5": {
-  "at": "2026-12-06T05:01:17.272Z",
-  "title": "MAI Transcribe 2.5: The new frontier of speech recognition"
- },
  "latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": {
   "at": "2026-12-06T06:01:15.365Z",
   "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv"
@@ -5022,5 +5002,53 @@
  "economictimes.indiatimes.com/tech/artificial-intelligence/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/articleshow/136578338.cms": {
   "at": "2026-12-09T04:01:21.166Z",
   "title": "Microsoft to renew call for US cloud providers to vet AI customers, flag misuse"
+ },
+ "scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "US AI cracks: why foreign investors are warming to China’s tech sector again"
+ },
+ "digg.com/ai/xqqiiekc": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Ed Davey urged a global pause on superintelligent AI, ONagel33303 says"
+ },
+ "digitaltrends.com/computing/amazon-tests-four-legged-robots-that-climb-your-porch-steps-but-theyre-not-going-solo-yet": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Amazon tests four-legged robots that climb your porch steps, but they’re not going solo yet"
+ },
+ "digg.com/ai/9lcf6ucp": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "β-DATA researchers add a troublemaker to robot training—and report better results"
+ },
+ "digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Gemini’s Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "AI agents overtake humans, account for 79% of OpenRouter token usage in November"
+ },
+ "shiftdelete.net/anthropic-claude-sifre-kirma-yasagi": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Anthropic, Claude ile şifre kırmayı yasakladı"
+ },
+ "analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Canva Launches AI Agent Cora to Create Editable Designs Across Visual Suite"
+ },
+ "technode.com/2026/12/09/li-auto-reportedly-considers-spinning-off-ai-glasses-business-for-independent-fundraising": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Li Auto reportedly considers spinning off AI glasses business for independent fundraising"
+ },
+ "technode.com/2026/12/09/colossal-ai-developer-hpc-ai-tech-reaches-roughly-1-billion-valuation-in-new-funding": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Colossal-AI developer HPC-AI Tech reaches roughly $1 billion valuation in new funding"
+ },
+ "technode.com/2026/12/09/tencent-workbuddy-can-now-edit-apple-keynote-pages-and-numbers-files": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Tencent WorkBuddy can now edit Apple Keynote, Pages and Numbers files"
+ },
+ "technode.com/2026/12/09/ant-merges-lingguang-and-abao-development-teams-to-focus-on-personal-ai-agents": {
+  "at": "2026-12-09T05:01:17.623Z",
+  "title": "Ant merges Lingguang and Abao development teams to focus on personal AI agents"
  }
 }

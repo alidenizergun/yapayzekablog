@@ -20,6 +20,22 @@ byNumbers:
     label: "Planlanan ekran boyutu"
   - value: "2027 sonu"
     label: "Hedeflenen çıkış zamanı"
+photo:
+  id: "pixabay-2174593"
+  url: "/foto/px-2174593"
+  alt: "kitchen, counter, room, chairs, home"
+  author: "ErikaWittlieb"
+  authorUrl: "https://pixabay.com/users/ErikaWittlieb-427626/"
+  link: "https://pixabay.com/photos/kitchen-counter-room-chairs-home-2174593/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-2400367"
+  url: "/foto/px-2400367"
+  alt: "kitchen, dining, interior, home, room"
+  author: "jessebridgewater"
+  authorUrl: "https://pixabay.com/users/jessebridgewater-4820770/"
+  link: "https://pixabay.com/photos/kitchen-dining-interior-home-room-2400367/"
+  source: "pixabay"
 sources:
   - title: "Apple, robotik kollu ve 9 inç ekranlı HomeView için 2027'yi hedefliyor"
     url: "https://www.teknoblog.com/apple-homeview-robotik-kollu-9-inc-ekranla-2027-de-geliyor/"
