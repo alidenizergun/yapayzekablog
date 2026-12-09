@@ -3462,5 +3462,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-09T08:02:19+03:00"
+  },
+  {
+    "slug": "gemini-notebook-notlarinizi-cizgi-romana-ceviren-ozellik-getirdi",
+    "title": "Gemini Notebook, notlarınızı çizgi romana çeviren özellik getirdi",
+    "text": "Google, Gemini Notebook'a notları çok panelli çizgi romana çeviren bir seçenek ekledi. Görseller Nano Banana 3 ile üretiliyor; özellik önce Pro ve Ultra abonelerinde.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-09T09:04:13+03:00"
+  },
+  {
+    "slug": "levent-alpoge-claude-ile-calistigi-abc-sanisi-sonuclarinin-lean",
+    "title": "Levent Alpöge, Claude ile çalıştığı abc sanısı sonuçlarının Lean dosyalarını paylaştı",
+    "text": "Levent Alpöge, Claude ile çalıştığını söylediği abc sanısı sonuçlarının Lean dosyalarını paylaştı. İspatlar yayımlanmadı, dosyalarda ispat adımları yok.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-09T09:03:13+03:00"
+  },
+  {
+    "slug": "geekplus-depolarda-deneyecegi-insansi-robotu-gino-1-in-sevkiyatina",
+    "title": "Geekplus, depolarda deneyeceği insansı robotu Gino 1'in sevkiyatına başladı",
+    "text": "Geekplus, depo işleri için geliştirdiği insansı robot Gino 1'i birkaç müşterinin canlı deposuna göndermeye başladı. Robotlar gerçek koşullarda doğrulanacak.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-09T09:02:13+03:00"
   }
 ]
