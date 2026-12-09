@@ -3662,5 +3662,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-09T18:02:00+03:00"
+  },
+  {
+    "slug": "agentphone-yapay-zeka-ajanlarina-kendi-telefon-numarasini-veren-girisim",
+    "title": "AgentPhone, yapay zeka ajanlarına kendi telefon numarasını veren girişim için 4,5 milyon dolar aldı",
+    "text": "Y Combinator destekli AgentPhone, yapay zeka ajanlarına kendi telefon numarasını veren altyapı için 4,5 milyon dolarlık tohum yatırımı aldı. Ajanlar günde bir milyondan fazla arama ve mesaj gönderiyor.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-09T19:04:32+03:00"
+  },
+  {
+    "slug": "yapay-zeka-aramalarinda-marka-gorunurlugu-sunan-curium-general-catalyst",
+    "title": "Yapay zeka aramalarında marka görünürlüğü sunan Curium, General Catalyst ve Nexus'tan 9 milyon dolar aldı",
+    "text": "Yapay zeka yanıtlarında markaların görünürlüğünü artıran Curium, General Catalyst ve Nexus Venture Partners liderliğinde 9 milyon dolarlık tohum yatırımı aldı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-09T19:03:32+03:00"
+  },
+  {
+    "slug": "elevenlabs-toplanti-notu-ve-dikteyi-birlestiren-masaustu-uygulamasi-elevenai",
+    "title": "ElevenLabs, toplantı notu ve dikteyi birleştiren masaüstü uygulaması ElevenAI'ı erken erişime açtı",
+    "text": "ElevenLabs, dikte ve toplantı notunu birleştiren masaüstü uygulaması ElevenAI'ı erken erişime açtı. Notlar Claude, ChatGPT, Gemini ve Codex'e bağlanabiliyor.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-09T19:02:32+03:00"
   }
 ]

@@ -21,6 +21,14 @@ keyPoints:
   - "Minis'in kendi e-posta adresi ve Drive hesabı var."
   - "Ajan Microsoft 365 ve Slack'te çalışıyor; OpenAI modelleri ertesi hafta önizlemeye girecek."
 whatsNext: "OpenAI modelleri, Gemini ajanında ertesi hafta önizlemeye girecek."
+photo2:
+  id: "pixabay-593327"
+  url: "/foto/px-593327"
+  alt: "desk, laptop, notebook, pen, workspace"
+  author: "StartupStockPhotos"
+  authorUrl: "https://pixabay.com/users/StartupStockPhotos-690514/"
+  link: "https://pixabay.com/photos/desk-laptop-notebook-pen-workspace-593327/"
+  source: "pixabay"
 sources:
   - title: "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
     url: "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"

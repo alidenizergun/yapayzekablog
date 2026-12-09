@@ -21,6 +21,14 @@ keyPoints:
   - "Engelli çalışanlara destek ve yüksek riskli ortamlarda yorgunluk takibi için ulusal istisnalar mümkün."
   - "Tasarının 15 Aralık'ta açıklanması bekleniyor; taslak metin o zamana kadar değişebilir."
 whatsNext: "Tasarının 15 Aralık'ta açıklanması bekleniyor."
+photo2:
+  id: "pixabay-2154557"
+  url: "/foto/px-2154557"
+  alt: "burnout, programmer, computer, stress, trojan"
+  author: "andreas160578"
+  authorUrl: "https://pixabay.com/users/andreas160578-2383079/"
+  link: "https://pixabay.com/photos/burnout-programmer-computer-stress-2154557/"
+  source: "pixabay"
 sources:
   - title: "Draft EU law would ban AI brain monitoring at work, with safety carve-outs"
     url: "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers"
