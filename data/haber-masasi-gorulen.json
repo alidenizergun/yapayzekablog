@@ -1,44 +1,4 @@
 {
- "shiftdelete.net/japon-sanatci-600-milyon-sahte-veri-leakrash": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "Japon sanatçı 600 milyon sahte veri sızdırıyor"
- },
- "teknoblog.com/mark-gurman-apple-ios-u-yapay-zeka-icin-bastan-yaratmali": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "Mark Gurman: Apple iPhone’u değil iOS’u baştan yaratmalı"
- },
- "unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive"
- },
- "the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley"
- },
- "digg.com/ai/gmtzptke": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "Twin says Meta gave it 30 days to get off WhatsApp in most of the world"
- },
- "digg.com/ai/t7j4ofd3": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "Gavin Baker says selling weaker GPUs to China all but guarantees a U.S. AI win"
- },
- "businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "SpaceX's president says data center welders can now make more than entry-level engineers"
- },
- "axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "[Linkpost] The NSA's secret scramble to slow down AI"
- },
- "digg.com/ai/hft1ak8i": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "Founder @mgeorgila claims Zo_1 beats Google’s CellGemma on a third-party benchmark"
- },
- "digg.com/ai/cldbtt2g": {
-  "at": "2026-12-06T18:01:12.620Z",
-  "title": "SealKV claims 3.44× peak decode throughput—but that’s not a chatbot fast-forward button"
- },
  "digg.com/ai/5isma56n": {
   "at": "2026-12-06T19:01:15.864Z",
   "title": "Stord topped $1B in annualized revenue, cofounder Sean Henry says"
@@ -5874,5 +5834,217 @@
  "nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks": {
   "at": "2026-12-09T17:01:26.220Z",
   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment"
+ },
+ "siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "World Mechanics debuts with $30M to open the black box of physical AI"
+ },
+ "the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates"
+ },
+ "aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Enable safe agentic payments through your agent with AgentCore payments"
+ },
+ "aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
+ },
+ "siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "LiteLLM raises $24.7M to help companies control AI access and spending"
+ },
+ "donanimhaber.com/nothing-ear-note-tanitildi-iste-ozellikleri-ve-fiyati--213932": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Nothing Ear Note tanıtıldı: Ses kayıtlarını yapay zeka ile notlara dönüştürüyor"
+ },
+ "techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
+ },
+ "techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led "
+ },
+ "unite.ai/elevenlabs-details-elevenai-desktop-app-and-enterprise-controls": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "ElevenLabs Details ElevenAI Desktop App and Enterprise Controls"
+ },
+ "techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US"
+ },
+ "unite.ai/sanjay-varnwal-co-founder-and-ceo-of-spyne-interview-series": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Sanjay Varnwal, Co-Founder and CEO of Spyne – Interview Series"
+ },
+ "thenextweb.com/news/cma-investigates-meta-whatsapp-rival-ai-agents-muse": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "UK opens Meta probe over WhatsApp AI curbs weeks after Muse launch"
+ },
+ "digg.com/ai/9tc5mo4l": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Dharmesh says you can now configure HubSpot without opening HubSpot"
+ },
+ "digg.com/ai/hdon397y": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Researchers say a question “scoreboard” helps Qwen3-8B match GPT-5.6-Luna on tax-case fact gathering"
+ },
+ "unite.ai/cirrascale-nextsilicon-maverick-2-private-ai-hpc": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Cirrascale to Host 72 NextSilicon Accelerators for a Private AI and HPC Customer"
+ },
+ "donanimhaber.com/apple-turkiye-2026-da-en-cok-indirilen-uygulamalari-acikladi--213987": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Apple Türkiye, 2026'nın en çok indirilen uygulama ve oyunlarını açıkladı"
+ },
+ "tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks"
+ },
+ "siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing"
+ },
+ "unite.ai/fujitsu-develops-physical-ai-platform-to-coordinate-multiple-robots": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Fujitsu Develops Physical AI Platform to Coordinate Multiple Robots"
+ },
+ "digg.com/ai/q71r7yrs": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Perplexity announces ‘multiplayer’ for its AI Teammates"
+ },
+ "digg.com/ai/1fsfsmm7": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Ideogram announces 4.6 Dev: open weights, licensing strings attached"
+ },
+ "theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "The transition to post-quantum cryptography is urgent but confusing"
+ },
+ "unite.ai/anthropic-adds-microsoft-purview-label-blocking-to-claude-enterprise": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Anthropic Adds Microsoft Purview Label Blocking to Claude Enterprise"
+ },
+ "digg.com/ai/ixcb9jye": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Notion’s AI-memory setup gets unified instructions, heytoumaro says"
+ },
+ "thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "OpenAI says its AI agents cut a Mazda SUV’s drag by 9.3% in simulation"
+ },
+ "digg.com/ai/2w3jb70p": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "FLUX 3.1 Video debuts with leaderboard bragging rights—and BFL’s own action-scene caveat"
+ },
+ "fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Brain Co., which helps insurers, financial institutions, real estate firms, and others incorporate AI, raised a $150M Series B at a $1B valu"
+ },
+ "digg.com/ai/wfd9wsgx": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Amazon aims for AI to rewrite most of its software in 1–2 years, KalshiAI reports"
+ },
+ "unite.ai/hack-the-box-threatready-ai-security-research-2027": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "AI Appears in Half of Popular New Offensive Security Projects in Hack The Box Study"
+ },
+ "digg.com/ai/3rx2hk07": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Amazon’s $100 Bee Eclipse takes notes but won’t save the audio, Bloomberg reports"
+ },
+ "digg.com/ai/8kw5gmxh": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Exa says it raised $500M—and now the web looks too small"
+ },
+ "unite.ai/ai-blox-axelera-metis-edge-ai": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "AI-Blox Picks Axelera’s Metis Chip for New Edge Systems"
+ },
+ "unite.ai/google-deepmind-funds-fellowship-to-build-ai-tools-for-cancer-research": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Google DeepMind Funds Fellowship to Build AI Tools for Cancer Research"
+ },
+ "digg.com/ai/0816zcnj": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Zuzu wants your AI memory to survive an assistant switch"
+ },
+ "scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Nvidia scandal: Megaspeed denies authorising Chinese businessman to act on its behalf"
+ },
+ "teknoblog.com/claude-bir-cuce-gezegen-adayinin-izini-surdu": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Claude, Neptün ötesinde bir cüce gezegen adayının izini sürdü"
+ },
+ "digg.com/ai/vb5mn310": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Niantic Spatial unveils Vega, saying it can locate century-old photos on modern maps"
+ },
+ "unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Black Forest Labs Adds FLUX 3.1 Video for Multi-Input Clip Creation"
+ },
+ "techradar.com/ai-platforms-assistants/ai-is-slipping-beyond-our-control-microsoft-hits-the-ai-panic-button-and-says-agents-are-collaborating-in-neuralese-a-language-humans-dont-understand": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Microsoft seems to think an AI dystopia could be nearer than you imagine"
+ },
+ "digg.com/ai/g1zgwdg7": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Google’s Gemini agent starts going global—with AI coworkers to onboard"
+ },
+ "the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers"
+ },
+ "digg.com/ai/bp3u2zs9": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "OpenAI says 16 AI agents found a 9.3% Mazda drag cut—in simulation"
+ },
+ "digg.com/ai/3ze3osj9": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Keras gets a pluggable MLX backend, @fchollet says"
+ },
+ "digg.com/ai/fhl9nz09": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "ELLIS spotlights Zhijing Jin in #WomenInELLIS feature"
+ },
+ "techradar.com/pro/not-every-task-needs-an-llm-microsoft-ceo-satya-nadella-outlines-his-beliefs-on-the-future-of-enterprise-ai-including-where-the-real-work-happens": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "'Not every task needs an LLM': Microsoft CEO Satya Nadella outlines his beliefs on the future of enterprise AI — including 'where the real w"
+ },
+ "techradar.com/ai-platforms-assistants/now-that-we-have-this-framework-we-can-apply-it-to-many-other-questions-scientists-used-a-new-ai-tool-to-map-how-brain-cancer-cells-dodge-treatment-and-found-a-molecular-switch-that-locks-them-in-place": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Scientists used an AI tool to help identify a cancer cell 'safeguard'"
+ },
+ "unite.ai/airpods-assembly-success-rose-from-64-to-92-in-skild-ai-tests": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "AirPods Assembly Success Rose From 64% to 92% in Skild AI Tests"
+ },
+ "cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout"
+ },
+ "huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+ },
+ "digg.com/ai/5vq5b4ha": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "OpenAI and Anthropic reportedly share AI capability 'speedometer' metrics but disagree on slowing down"
+ },
+ "zdnet.com/linux/zorin-os-18-2-linux-distro-windows-migration": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why"
+ },
+ "fastcompany.com/91655112/steam-is-swamped-with-ai-submissions?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "Steam is swamped with AI submissions"
+ },
+ "digg.com/ai/1bum52uo": {
+  "at": "2026-12-09T18:01:21.498Z",
+  "title": "ElevenAI enters Mac early access to tackle meeting-note archaeology"
  }
 }
