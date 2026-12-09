@@ -3510,5 +3510,29 @@
     "importance": 58,
     "featured": false,
     "date": "2026-12-09T11:03:27+03:00"
+  },
+  {
+    "slug": "claude-herkese-acik-teleskop-verilerinde-yeni-bir-cuce-gezegen",
+    "title": "Claude, herkese açık teleskop verilerinde yeni bir cüce gezegen adayı buldu",
+    "text": "Anthropic: Claude Fable 5.2, herkese açık teleskop verilerinde yaklaşık beş saatte yeni bir cüce gezegen adayı buldu. Tahmini çap 700-900 kilometre. #Claude",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-12-09T12:09:16+03:00"
+  },
+  {
+    "slug": "bytedance-te-ceo-liang-rubo-yapay-zeka-modeli-ekibinin",
+    "title": "ByteDance'te CEO Liang Rubo, yapay zeka modeli ekibinin başına geçiyor",
+    "text": "ByteDance'te CEO Liang Rubo, Seed model biriminin başına geçiyor; ürün stratejisi, mühendislik ve öneri algoritmaları birleştiriliyor. #ByteDance",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-09T12:08:16+03:00"
+  },
+  {
+    "slug": "colossal-ai-in-gelistiricisi-hpc-ai-tech-yaklasik-1",
+    "title": "Colossal-AI'ın geliştiricisi HPC-AI Tech yaklaşık 1 milyar dolar değerlemeye ulaştı",
+    "text": "Colossal-AI ve Open-Sora'nın geliştiricisi HPC-AI Tech, 7,1 milyar yuan (yaklaşık 1 milyar dolar) değerlemeyle yeni yatırım aldı. Tutar açıklanmadı.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-09T12:07:16+03:00"
   }
 ]
