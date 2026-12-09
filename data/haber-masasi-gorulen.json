@@ -1,44 +1,4 @@
 {
- "tomshardware.com/tech-industry/cyber-security/hackers-breach-openai-using-claude-tools-gaining-access-to-employee-accounts-and-the-companys-internal-codebase-initiating-a-harmless-pull-request-as-proof-of-the-hack": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "The frontier labs are about to hand superintelligence to China"
- },
- "blog.computationalcomplexity.org/2026/12/matching-upper-and-lower-bounds-on.html": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Matching Upper and Lower Bounds on Discrete Envy-Free Cake Cutting"
- },
- "sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to r"
- },
- "digg.com/ai/qt4gr680": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Gary Marcus’s ‘stochastic parrot’ denial gets a correction—from Gary Marcus"
- },
- "bankerandtradesman.com/budget-chief-mum-on-holdup-behind-key-bill-with-housing-reforms": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Massachusetts might become the first US state to require independent AI evals"
- },
- "theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Apple could build an App Store for AI agents"
- },
- "aa.com.tr/tr/bilim-teknoloji/hugging-face-ceosundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-riskli-uyarisi/4149814": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Hugging Face CEO'sundan kriptografik sistemlerdeki zafiyetlere \"oldukça riskli\" uyarısı"
- },
- "japannews.yomiuri.co.jp/science-nature/technology/20261018-354306": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
- },
- "opsh.dev": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
- },
- "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
-  "at": "2026-12-06T20:01:12.482Z",
-  "title": "Mid-conversation system instructions in the Gemini API"
- },
  "techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": {
   "at": "2026-12-06T21:13:04.446Z",
   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
@@ -6182,5 +6142,125 @@
  "theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy": {
   "at": "2026-12-09T19:01:39.510Z",
   "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push"
+ },
+ "thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi"
+ },
+ "digg.com/ai/dxuo6hyo": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Substack highlights Taylor Lorenz and Katherine Dee’s AI-rights debate"
+ },
+ "thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "ByteDance CEO Liang Rubo takes direct control of its Seed AI lab"
+ },
+ "unite.ai/nscale-replaces-anyscale-takeover-with-inference-partnership": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Nscale Replaces Anyscale Takeover with Inference Partnership"
+ },
+ "digg.com/ai/ni80ljqr": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Subtle launches Voicebuds, promising AI chats without an audience"
+ },
+ "digg.com/ai/jim66xzs": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "UC Irvine lab seeks fall 2027 MS and PhD students, says @unnatjain2010"
+ },
+ "computerworld.com/article/4258698/hp-rolls-out-new-tools-and-services-to-manage-ai.html": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "HP rolls out new tools and services to manage AI"
+ },
+ "wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy"
+ },
+ "unite.ai/uk-cma-probes-metas-whatsapp-restrictions-on-rival-ai-agents": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "UK CMA Probes Meta’s WhatsApp Restrictions on Rival AI Agents"
+ },
+ "unite.ai/perimeter-compute-raises-41m-seed-to-deploy-ai-inference-hubs": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Perimeter Compute Raises $41M Seed to Deploy AI Inference Hubs"
+ },
+ "unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Exa Raises $500M Series D at $7B Valuation to Move Beyond Web Search"
+ },
+ "digg.com/ai/78i8mnwz": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "@evanrsparks says shmem is going open source to tackle coding-session amnesia"
+ },
+ "thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Chinese open-weight AI Kimi K3.1 Pro matches Claude Mythos 5 at hacking"
+ },
+ "unite.ai/rivian-plans-claude-integration-and-previews-new-vehicle-ai-features": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Rivian Plans Claude Integration and Previews New Vehicle AI Features"
+ },
+ "digg.com/ai/sphrl6s9": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "YC says Ollama’s 16-person team serves 10 million developers"
+ },
+ "9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Anthropic launches Explore for sharing Claude creations, claim your username"
+ },
+ "bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order res"
+ },
+ "the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time"
+ },
+ "huggingface.co/blog/dharma-ai/lenovo-nvidia-hackathon-thinkstation-pgx": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+ },
+ "thenextweb.com/news/claude-microsoft-365-write-tools-on-by-default-email-teams": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Claude can now send work email and Teams messages by default"
+ },
+ "unite.ai/taxgpt-ai-adoption-study-tax-firm-workflows": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "TaxGPT Survey: 18% Say AI Changed Their Firm’s Services, Pricing or Staffing"
+ },
+ "unite.ai/hyperhands-unveils-f1-dexterous-hand-with-pin-free-bionic-joints": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Hyperhands Unveils F1 Dexterous Hand With Pin-Free Bionic Joints"
+ },
+ "unite.ai/boldtrail-brings-crm-and-back-office-workflows-to-chatgpt": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "BoldTrail Brings CRM and Back-Office Workflows to ChatGPT"
+ },
+ "engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Americans have majorly soured on AI this year, Pew poll finds"
+ },
+ "digg.com/ai/j3eg8rdy": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "BlancheMinerva says Common Pile team checked the fine print on 1,000 domains"
+ },
+ "techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Claude’s new explore page will let you find artifacts created by your colleagues"
+ },
+ "zdnet.com/business/claude-artifacts-hub-share-coworkers": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools"
+ },
+ "unite.ai/llamaindex-launches-evaluate-to-test-document-ai-quality-and-cost": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "LlamaIndex Launches Evaluate to Test Document AI Quality and Cost"
+ },
+ "digg.com/ai/82sks2dt": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Anyscale says it’s ditching the Nscale deal, not its compute ambitions"
+ },
+ "bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-09T20:01:17.579Z",
+  "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China"
  }
 }

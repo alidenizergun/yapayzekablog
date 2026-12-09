@@ -3758,5 +3758,29 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-09T22:01:47+03:00"
+  },
+  {
+    "slug": "rivian-sesli-asistanina-claude-u-ekleyecek-ve-uber-icin",
+    "title": "Rivian, sesli asistanına Claude'u ekleyecek ve Uber için sürücüsüz D2'yi tanıttı",
+    "text": "Rivian, Anthropic'in Claude'unu araç içi sesli asistanına ekleyeceğini duyurdu. Şirket ayrıca Uber ağında 2028'de hizmete girecek sürücüsüz D2'yi tanıttı. #Claude",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-09T23:04:01+03:00"
+  },
+  {
+    "slug": "claude-un-microsoft-365-te-e-posta-ve-teams",
+    "title": "Claude'un Microsoft 365'te e-posta ve Teams mesajı gönderme araçları kademeli olarak açılıyor",
+    "text": "Anthropic, Claude'un Microsoft 365'te e-posta, takvim ve Teams işlemleri yapan araçlarını kurumsal müşterilerde kademeli açıyor. Her işlem onay isteyecek. #Claude",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-09T23:03:01+03:00"
+  },
+  {
+    "slug": "cia-nin-cin-in-yapay-zeka-arastirmalarina-dair-gizli",
+    "title": "CIA'nın Çin'in yapay zeka araştırmalarına dair gizli istihbaratı ABD'li şirketlerle paylaştığı bildirildi",
+    "text": "Washington Post'a göre CIA, Çin'in yapay zeka araştırmalarına dair çok gizli istihbaratı ilk kez ABD'li önde gelen yapay zeka şirketleriyle paylaşıyor.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-09T23:02:01+03:00"
   }
 ]
