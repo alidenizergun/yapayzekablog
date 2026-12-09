@@ -25,6 +25,14 @@ photo:
   authorUrl: "https://pixabay.com/users/yatsusimnetcojp-14033705/"
   link: "https://pixabay.com/photos/graphics-tablet-designer-computer-4570797/"
   source: "pixabay"
+photo2:
+  id: "pixabay-581131"
+  url: "/foto/px-581131"
+  alt: "office, home office, creative, apple, mac"
+  author: "markusspiske"
+  authorUrl: "https://pixabay.com/users/markusspiske-670330/"
+  link: "https://pixabay.com/photos/office-home-office-creative-apple-581131/"
+  source: "pixabay"
 sources:
   - title: "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
     url: "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
