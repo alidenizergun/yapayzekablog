@@ -1,64 +1,4 @@
 {
- "donanimhaber.com/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti--213826": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "OpenAI ve Anthropic, şifreleme sistemlerinde zayıflık keşfetti"
- },
- "digg.com/ai/wxmafxpq": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "Gavin Baker backs argument that chip curbs are pushing China away from Nvidia"
- },
- "nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children"
- },
- "thenextweb.com/news/nsa-ai-labs-encryption-pause-axios": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "AI labs told the NSA they could plausibly break encryption, Axios reports"
- },
- "thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "China-linked hackers used AI tool Artex to breach US agencies, NYT reports"
- },
- "digg.com/ai/lsose2kq": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "Weekend AI roundups cite math proof claims and frontier lab security ratings"
- },
- "digg.com/ai/cix39f0k": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "Tidal reportedly plans to evict an estimated 29 million tracks flagged as fully AI-generated"
- },
- "thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports"
- },
- "digg.com/ai/10wgm08t": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "AIFRENSJ says Facebook deprioritizes unlabeled realistic AI posts in recommendations"
- },
- "digg.com/ai/xin1oq75": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "Minervini gives the lab directory a chat box, says its model is “100% local”"
- },
- "tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "Steam game lets you build your own GPU from scratch"
- },
- "axios.com/2026/12/06/ai-encryption-nsa-slow-down-models": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "Exclusive: The NSA's secret scramble to slow down AI"
- },
- "thenextweb.com/news/europe-encryption-germany-estonia-post-quantum-politico": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "Germany and Estonia move to speed up encryption upgrade, Politico reports"
- },
- "axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout"
- },
- "unite.ai/ai-and-energy-in-2027-forecasting-and-battery-control-will-converge": {
-  "at": "2026-12-06T15:01:16.246Z",
-  "title": "AI and Energy in 2027: Forecasting and Battery Control Will Converge"
- },
  "donanimhaber.com/samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor--213830": {
   "at": "2026-12-06T16:01:13.639Z",
   "title": "Samsung 4 nm optik motoruyla yapay zeka altyapısını yeniliyor"
@@ -5698,5 +5638,73 @@
  "theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute": {
   "at": "2026-12-09T14:21:23.799Z",
   "title": "Open-source Chinese AI matches most advanced US models for cyber-attacks, says AI Security Institute"
+ },
+ "unite.ai/google-begins-phased-global-rollout-of-gemini-agent-for-work": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Google Begins Phased Global Rollout of Gemini Agent for Work"
+ },
+ "unite.ai/google-expands-gemini-agent-globally-ahead-of-openai-model-preview": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Google Expands Gemini Agent Globally Ahead of OpenAI Model Preview"
+ },
+ "cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers"
+ },
+ "axios.com/2026/12/09/google-gemini-agent-openai-anthropic": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to hand"
+ },
+ "digg.com/ai/6io9w24v": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Tognoni’s AI evals guide wants receipts, not just a great demo"
+ },
+ "unite.ai/latentworlds-secures-31m-seed-to-expand-physical-ai-data-tools": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "LatentWorlds Secures $31M Seed to Expand Physical AI Data Tools"
+ },
+ "thenextweb.com/news/amazon-delivery-robots-rivr-austin-test": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Amazon confirms it is testing stair-climbing delivery robots in Austin"
+ },
+ "thenextweb.com/news/canva-cora-ai-agent-jumped-the-gun": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Canva launches Cora, a single AI agent, after pausing its last AI rollout"
+ },
+ "thenextweb.com/news/baibys-sperm-selection-robot-first-baby": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "First baby born from sperm picked by an autonomous robot, BAIBYS says"
+ },
+ "unite.ai/stibo-systems-upload-anything-and-content-optimizer-agents-go-live": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Stibo Systems’ Upload Anything and Content Optimizer Agents Go Live"
+ },
+ "techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
+ },
+ "theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Google is rolling out its Gemini AI agent for work"
+ },
+ "9to5google.com/2026/12/09/gemini-agent-google-workspace": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace"
+ },
+ "salesforce.com/news/stories/geminiforce-announcement": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps"
+ },
+ "theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco an"
+ },
+ "unite.ai/io-net-reports-network-earnings-milestone-as-inference-demand-grows": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "Io.net Reports Network Earnings Milestone as Inference Demand Grows"
+ },
+ "unite.ai/measuring-ai-advertising-effectiveness": {
+  "at": "2026-12-09T15:01:19.929Z",
+  "title": "AI Is Everywhere in Advertising. Proof That It Works Is Much Rarer."
  }
 }
