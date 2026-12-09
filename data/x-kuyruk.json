@@ -3806,5 +3806,37 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-10T00:01:46+03:00"
+  },
+  {
+    "slug": "nvidia-ceo-jensen-huang-in-yillik-maasini-1-dolara",
+    "title": "Nvidia, CEO Jensen Huang'ın yıllık maaşını 1 dolara düşürdü",
+    "text": "Nvidia, CEO Jensen Huang'ın yıllık baz maaşını 1 dolara düşürdü. Huang nakit teşvik almayacak ve 2028 mali yılında yeni hisse ödülü almayacak. #Nvidia",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-10T01:03:49+03:00"
+  },
+  {
+    "slug": "anthropic-claude-un-uzun-suren-arac-islerini-beklemeden-calismasini",
+    "title": "Anthropic, Claude'un uzun süren araç işlerini beklemeden çalışmasını sağlayan async araçları genel kullanıma açtı",
+    "text": "Anthropic, Messages API'de async araçları genel kullanıma açtı. Claude, uzun süren araç çağrıları sürerken başka işler yapabiliyor. #Anthropic",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-10T01:02:49+03:00"
+  },
+  {
+    "slug": "ibm-ve-aws-sirketlerin-yapay-zeka-ajanlarini-kuantum-sonrasi",
+    "title": "IBM ve AWS, şirketlerin yapay zeka ajanlarını kuantum sonrası şifrelemeyle birlikte kurmasına yardım edecek ortak grup kurdu",
+    "text": "IBM ve AWS, şirketlerin yapay zeka ajanlarını çekirdek sistemlere bağlamasına ve kuantum sonrası şifrelemeye geçmesine yardım edecek ortak bir grup kurdu. #IBM #AWS",
+    "importance": 34,
+    "featured": false,
+    "date": "2026-12-10T01:01:49+03:00"
+  },
+  {
+    "slug": "labcorp-laboratuvar-sonuclarini-chatgpt-deki-health-ozelligine-bagliyor",
+    "title": "Labcorp laboratuvar sonuçlarını ChatGPT'deki Health özelliğine bağlıyor",
+    "text": "Labcorp, MyLabcorp hesabı olanların laboratuvar sonuçlarını ChatGPT Health'e ek ücret olmadan bağlamasını sağlıyor. #OpenAI #ChatGPT",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-10T01:00:49+03:00"
   }
 ]
