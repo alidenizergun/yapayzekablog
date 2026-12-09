@@ -3486,5 +3486,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-09T09:02:13+03:00"
+  },
+  {
+    "slug": "beyaz-saray-da-yapay-zeka-ve-kritik-altyapi-guvenligi",
+    "title": "Beyaz Saray'da yapay zeka ve kritik altyapı güvenliği toplantısı: Dimon ve Solomon katılıyor",
+    "text": "Beyaz Saray bugün yapay zeka ve kritik altyapı güvenliği üzerine toplantı yapıyor. JPMorgan'dan Jamie Dimon, Goldman Sachs'tan David Solomon ve IBM'den Arvind Krishna katılacak.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-09T10:03:37+03:00"
+  },
+  {
+    "slug": "tesla-nin-yil-sonu-guncellemesi-fsd-v15-i-genisletiyor",
+    "title": "Tesla'nın yıl sonu güncellemesi FSD v15'i genişletiyor, Grok'u eski Model 3 ve Model Y'lere getiriyor",
+    "text": "Tesla, yılın son büyük yazılım güncellemesini duyurdu: FSD v15 daha fazla HW4 donanımlı araca açılıyor, Grok eski Intel Atom işlemcili Model 3 ve Model Y'lere geliyor. #Tesla",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-09T10:02:37+03:00"
   }
 ]

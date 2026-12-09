@@ -34,6 +34,14 @@ byNumbers:
     label: "GPU kümelerine ayrılan tutar"
   - value: "250 milyar won"
     label: "Uzun vadeli altyapıya ayrılan tutar"
+photo2:
+  id: "pixabay-4393370"
+  url: "/foto/px-4393370"
+  alt: "server, drive bay, hard drives, storage, network"
+  author: "Bru-nO"
+  authorUrl: "https://pixabay.com/users/Bru-nO-1161770/"
+  link: "https://pixabay.com/photos/server-drive-bay-hard-drives-4393370/"
+  source: "pixabay"
 sources:
   - title: "Video game giant behind PUBG and Subnautica is spending $400 million on AI data center push"
     url: "https://www.techradar.com/pro/video-game-giant-behind-pubg-and-subnautica-is-spending-usd400-million-on-ai-data-center-push"
