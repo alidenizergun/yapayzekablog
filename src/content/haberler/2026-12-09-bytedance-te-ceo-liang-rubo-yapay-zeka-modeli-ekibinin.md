@@ -14,6 +14,14 @@ keyPoints:
   - "Ürün stratejisi, mühendislik ve algoritmalar birleştiriliyor."
   - "Haber STAR Market Daily'ye dayanıyor."
 format: kisa
+photo:
+  id: "pixabay-1130547"
+  url: "/foto/px-1130547"
+  alt: "night view, building, line, city, beijing"
+  author: "wuwow"
+  authorUrl: "https://pixabay.com/users/wuwow-41097/"
+  link: "https://pixabay.com/photos/night-view-building-line-city-1130547/"
+  source: "pixabay"
 sources:
   - title: "ByteDance CEO Liang Rubo takes charge of AI models in major restructuring"
     url: "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring/"
