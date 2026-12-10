@@ -4182,5 +4182,37 @@
     "importance": 60,
     "featured": false,
     "date": "2026-12-10T23:02:14+03:00"
+  },
+  {
+    "slug": "anthropic-is-ajani-claude-duet-in-bekleme-listesini-kaldirip",
+    "title": "Anthropic, iş ajanı Claude Duet'in bekleme listesini kaldırıp 150'den fazla ülkede açtı",
+    "text": "Anthropic, iş ajanı Claude Duet'in bekleme listesini kaldırdı. Pro, Max, Ultra ve Team aboneleri 150'den fazla ülkede kullanabiliyor; AEA, Birleşik Krallık ve İsviçre kapsam dışı. #Anthropic",
+    "importance": 72,
+    "featured": false,
+    "date": "2026-12-11T00:04:46+03:00"
+  },
+  {
+    "slug": "muzik-yayincilari-korsan-kitap-arsivi-davasinda-amodei-yi-kisisel",
+    "title": "Müzik yayıncıları, korsan kitap arşivi davasında Amodei'yi kişisel olarak sorumlu tutmaya çalışıyor",
+    "text": "Müzik yayıncıları, Anthropic davasında Dario Amodei'yi kişisel olarak sorumlu tutmak için yeniden şikâyet verdi. İddiaya göre Amodei LibGen'in torrent ile indirilmesini onayladı.",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-11T00:03:46+03:00"
+  },
+  {
+    "slug": "tollbit-yapay-zeka-ajanlarinin-10-000-den-fazla-sitede",
+    "title": "TollBit, yapay zeka ajanlarının 10.000'den fazla sitede iş yapmasını sağlayan Agent Sites'ı genişletti",
+    "text": "TollBit, yapay zeka ajanlarının 10.000'den fazla sitenin ajanlara ayrılmış sürümünde görev tamamlamasını sağlıyor. Site sahibi işlevleri ve ücreti kendisi belirliyor.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-11T00:02:46+03:00"
+  },
+  {
+    "slug": "amazon-2027-de-mobil-yapay-zeka-cihazlarina-acilmayi-ve",
+    "title": "Amazon, 2027'de mobil yapay zeka cihazlarına açılmayı ve Alexa'yı evin dışına taşımayı planlıyor",
+    "text": "Bloomberg'e göre Amazon, 2027'de mobil yapay zeka cihazlarına açılmayı planlıyor. Cihaz başkanı Panos Panay belirli bir ürün ya da telefon doğrulamadı. #Amazon",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-11T00:01:46+03:00"
   }
 ]
