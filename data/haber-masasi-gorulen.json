@@ -1,48 +1,4 @@
 {
- "digg.com/ai/ov76lozo": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "Musk replies “I hope so” to post quoting Amodei on powerful AI being “probably inevitable”"
- },
- "digitaltrends.com/computing/americas-top-spy-agency-wants-to-keep-ais-code-breaking-discoveries-to-itself-first": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "America’s top spy agency wants to keep AI’s code-breaking discoveries to itself first"
- },
- "digg.com/ai/rqtjk863": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "Timcast says Musk predicts “Universal Epic Income” in 5–10 years. Don’t budget for it yet"
- },
- "pandaily.com/infix-v1-open-weight-moe-pace-training-paradigm": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "InfiX Releases Open-Weight MoE Model InfiX-V1 With PACE Training Paradigm"
- },
- "pandaily.com/d-robotics-sunrise-7-series-plan-ddc-2026": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "D-Robotics Outlines Sunrise 7 Chip Trio for First Half of 2027 at DDC 2026"
- },
- "wsj.com/lifestyle/careers/veteran-workers-are-the-winners-in-americas-ai-economy-5c961698?st=4j37ch&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "Indeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can"
- },
- "digg.com/ai/1ivjzunr": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "LeanPDE team reports formalizing a Navier–Stokes nonuniqueness proof in Lean"
- },
- "jstor.org/stable/2265034": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "Contra David Lewis on counterfactuals in a prisoner's dilemma"
- },
- "digg.com/ai/ipupbwrn": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "voooooogel’s NeurIPS “alignment eval” joke: don’t press the green button"
- },
- "unite.ai/kairos-materials-raises-nearly-100m-pre-series-a-for-ai-materials-r-and-d": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "Kairos Materials Raises Nearly $100M Pre-Series A for AI Materials R&D"
- },
- "digg.com/ai/lhjizgwo": {
-  "at": "2026-12-07T08:01:13.415Z",
-  "title": "Apple eyes AI agents in its App Store, The Information reports"
- },
  "digitaltrends.com/computing/ai-toys-keep-dodging-ebay-and-amazon-bans-and-google-shopping-may-still-stock-them": {
   "at": "2026-12-07T09:01:23.537Z",
   "title": "AI toys keep dodging eBay and Amazon bans, and Google Shopping may still stock them"
@@ -6886,5 +6842,85 @@
  "cnbc.com/2026/12/10/tsmcs-trade-surge-november.html": {
   "at": "2026-12-10T07:01:20.753Z",
   "title": "TSMC’s November sales jump as AI chip demand stays strong"
+ },
+ "webrazzi.com/2026/12/10/webrazzi-2027-konferans-takvimi-belli-oldu": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Webrazzi 2027 konferans takvimi belli oldu!"
+ },
+ "businessinsider.com/mclaren-racing-ceo-zak-brown-ai-f1-split-second-decision-2026-12": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "McLaren’s CEO says AI helps his team make split-second decisions during races"
+ },
+ "emaadmanzoor.com/salestraining.pdf": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Training Humans with AI Can Change Workforce Personality"
+ },
+ "analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Chariot Open-Sources Indic Shift to Reduce Token Use Across 22 Indian Languages"
+ },
+ "yourstory.com/2026/12/india-can-offer-the-world-people-centric-alternative-in-ai-must-build-own-models-sarvams-kumar-": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "India can offer the world people-centric alternative in AI, must build own models: Sarvam founder Pratyush Kumar"
+ },
+ "digg.com/ai/jnnikdz0": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "vLLM says it powers NVIDIA NIM across 30+ validated open models"
+ },
+ "analyticsindiamag.com/ai-news/coforge-may-see-headcount-decline-in-q3-despite-revenue-growth": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Coforge May See Headcount Decline in Q3 Despite Revenue Growth"
+ },
+ "simonwillison.net/2026/dec/10/claude-model-4": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Quoting Claude Model 4"
+ },
+ "analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Tech Mahindra Partners With Robotics Startup CynLr for Manufacturing"
+ },
+ "teknoblog.com/meta-whatsapp-yapay-zeka-rekabet-sorusturmasi-ingiltere": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Meta, İngiltere’de WhatsApp’ta rakip yapay zekâlara yeniden kapı açmak zorunda kalabilir"
+ },
+ "cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips"
+ },
+ "log.com.tr/meta-museu-messenger-ve-facebooka-da-entegre-etti": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Meta, Muse’u Messenger ve Facebook’a da entegre etti"
+ },
+ "technode.com/2026/12/10/weride-launches-genesis-2-0-to-train-autonomous-vehicles-in-controllable-parallel-worlds": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds"
+ },
+ "technode.com/2026/12/10/horizon-robotics-unveils-hwm-0-world-model-trained-largely-on-human-video": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Horizon Robotics unveils HWM-0 world model trained largely on human video"
+ },
+ "technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets"
+ },
+ "shiftdelete.net/samsung-akilli-gozluk-intelligent-eyewear-satisa-cikti": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Samsung'un Gemini'li akıllı gözlüğü satışa çıktı"
+ },
+ "technode.com/2026/12/10/xiaomis-mimimo-study-improves-ai-agent-scores-with-0-74-more-parameters": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Xiaomi’s MiMiMo study improves AI agent scores with 0.74% more parameters"
+ },
+ "ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during cong"
+ },
+ "digg.com/ai/0pkyr7rj": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Unconfirmed rumors that Anthropic, Google, and OpenAI pulled stealth test routes together"
+ },
+ "teknoblog.com/chatgpt-kanada-tumbler-ridge-saldirisi-openai-davasi": {
+  "at": "2026-12-10T08:01:19.465Z",
+  "title": "Tumbler Ridge davasında ChatGPT konuşmalarından alıntılar kamuya açıldı"
  }
 }
