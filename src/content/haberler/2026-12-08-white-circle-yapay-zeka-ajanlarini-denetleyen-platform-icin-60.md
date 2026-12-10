@@ -34,6 +34,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Pexels-2286921/"
   link: "https://pixabay.com/photos/controls-indoors-room-computer-1853330/"
   source: "pixabay"
+photo2:
+  id: "pixabay-69118"
+  url: "/foto/px-69118"
+  alt: "control room, belgium, le mans"
+  author: "willem"
+  authorUrl: "https://pixabay.com/users/willem-15822/"
+  link: "https://pixabay.com/photos/control-room-belgium-le-mans-69118/"
+  source: "pixabay"
 sources:
   - title: "White Circle raises $60M to supervise AI agents in real time"
     url: "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision"
