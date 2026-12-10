@@ -22,6 +22,14 @@ photo:
   authorUrl: "https://pixabay.com/users/USA-Reiseblogger-328188/"
   link: "https://pixabay.com/photos/smartphone-notebook-social-media-1735044/"
   source: "pixabay"
+photo2:
+  id: "pixabay-490485"
+  url: "/foto/px-490485"
+  alt: "apple, iphone, iphone 6, mockup, hand"
+  author: "JESHOOTS-com"
+  authorUrl: "https://pixabay.com/users/JESHOOTS-com-264599/"
+  link: "https://pixabay.com/photos/apple-iphone-iphone-6-mockup-hand-490485/"
+  source: "pixabay"
 sources:
   - title: "Google Expands Gemini's Connected App Catalog with Seven Integrations"
     url: "https://www.unite.ai/google-expands-geminis-connected-app-catalog-with-seven-integrations/"

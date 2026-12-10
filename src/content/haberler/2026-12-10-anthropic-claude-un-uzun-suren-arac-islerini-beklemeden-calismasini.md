@@ -22,6 +22,14 @@ photo:
   authorUrl: "https://pixabay.com/users/StockSnap-894430/"
   link: "https://pixabay.com/photos/laptop-macbook-computer-technology-926775/"
   source: "pixabay"
+photo2:
+  id: "pixabay-2558224"
+  url: "/foto/px-2558224"
+  alt: "code, coding, programming, html, typing"
+  author: "StockSnap"
+  authorUrl: "https://pixabay.com/users/StockSnap-894430/"
+  link: "https://pixabay.com/photos/code-coding-programming-html-2558224/"
+  source: "pixabay"
 sources:
   - title: "Anthropic Makes Async Tools Generally Available in the Messages API"
     url: "https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/"

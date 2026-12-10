@@ -4158,5 +4158,29 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-10T22:02:43+03:00"
+  },
+  {
+    "slug": "deepseek-in-sanghay-daki-halka-arzinda-yaklasik-250-milyar",
+    "title": "DeepSeek'in Şanghay'daki halka arzında yaklaşık 250 milyar dolar değerleme hedeflediği bildirildi",
+    "text": "Reuters'a göre DeepSeek, Şanghay'daki halka arzında yaklaşık 250 milyar dolar değerleme hedefliyor. Başvuru belgelerinin 6 Şubat'a kadar verilmesi planlanıyor. #DeepSeek",
+    "importance": 70,
+    "featured": false,
+    "date": "2026-12-10T23:04:14+03:00"
+  },
+  {
+    "slug": "black-forest-labs-gorsel-uretim-yontemiyle-calisan-ilk-dil",
+    "title": "Black Forest Labs, görsel üretim yöntemiyle çalışan ilk dil modeli Flung 8B'yi yayımladı",
+    "text": "Black Forest Labs ilk dil modeli Flung 8B'yi yayımladı: Flux görsel modellerindeki gürültüden üretim yöntemini metne uyguluyor. Ağırlıklar ticari olmayan lisansla açık.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-10T23:03:14+03:00"
+  },
+  {
+    "slug": "nvidia-bolgesel-bulut-saglayicilarina-verdigi-yapay-zeka-sistemlerini-satmayip",
+    "title": "Nvidia, bölgesel bulut sağlayıcılarına verdiği yapay zeka sistemlerini satmayıp sahibi olarak kalmayı planlıyor",
+    "text": "CNBC: Nvidia, bölgesel bulut sağlayıcılarına verdiği yapay zeka sistemlerini satmayıp mülkiyetini elinde tutmayı planlıyor; böylece yer ve kullanıcıları izleyebilecek. #Nvidia",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-12-10T23:02:14+03:00"
   }
 ]
