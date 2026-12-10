@@ -1,96 +1,4 @@
 {
- "elevenlabs.io/blog/whats-new-in-flows": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas"
- },
- "elevenlabs.io/blog/introducing-audio-effects": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Introducing Audio Effects in ElevenCreative"
- },
- "webrazzi.com/2026/12/07/openaiin-gelistirdigi-yeni-cihaz-yapay-zeka-ajani-dotsu-merkeze-alabilir": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "OpenAI'ın geliştirdiği yeni cihaz, yapay zeka ajanı Dots'u merkeze alabilir"
- },
- "digg.com/ai/i2h7o6e4": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Sahar Abdelnabi says she’s hiring a postdoc in AI safety, security and interpretability"
- },
- "axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it"
- },
- "bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "OpenAI boss says US government wants closer ties with AI firms over security risks"
- },
- "yourstory.com/2026/12/small-business-ai": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "How can small businesses use AI without hiring large teams"
- },
- "thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Ferrari’s Lorenzo Giorgetti says F1 rules still stop teams using GPUs"
- },
- "unite.ai/datologyai-raises-100m-series-b-at-1b-valuation-to-fund-ai-expansion": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "DatologyAI Raises $100M Series B at $1B Valuation to Fund AI Expansion"
- },
- "ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff "
- },
- "digitaltrends.com/computing/ai-was-supposed-to-make-home-shopping-easier-so-why-does-it-feel-so-messy": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "AI was supposed to make home shopping easier, so why does it feel so messy?"
- },
- "digg.com/ai/iw2oz8m2": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "tarat_211 claims a 1.9× Inkling-2-Mini speedup with no accuracy loss"
- },
- "tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments"
- },
- "thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Alibaba Cloud will build a full-stack AI system for Emaar Properties"
- },
- "aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodei-cin-de-dahil-olursa-yapay-zekada-duraklamayi-destekleyebilecegini-belirtti/4150326": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Anthropic CEO'su Amodei, \"Çin de dahil olursa\" yapay zekada duraklamayı destekleyebileceğini belirtti"
- },
- "thenextweb.com/news/mohamed-alabbar-emaar-ai-agents-gitex-2026": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Mohamed Alabbar says an AI agent stopped Emaar wasting €6M on new chillers"
- },
- "aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-insanligin-teknolojik-tekillik-doneminin-esiginde-oldugunu-soyledi/4150310": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "OpenAI CEO'su Altman, insanlığın teknolojik tekillik döneminin eşiğinde olduğunu söyledi"
- },
- "nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China"
- },
- "shiftdelete.net/xiaomi-ai-glasses-pro-ozellikleri-4k-kamera": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Xiaomi AI Glasses Pro, 4K kamerayla geliyor"
- },
- "fastcompany.com/91632403/figma-dylan-field-design-ai-wall-street?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Figma’s Dylan Field refuses to be an ‘AI loser’"
- },
- "tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5"
- },
- "doubleai.com/research/gb300-speed-on-b200-hardware": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s"
- },
- "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
-  "at": "2026-12-07T11:01:21.912Z",
-  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
- },
  "analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget": {
   "at": "2026-12-07T12:01:28.422Z",
   "title": "Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget"
@@ -6926,5 +6834,137 @@
  "economictimes.indiatimes.com/tech/technology/nusummit-launches-cloud-offerings-for-regulated-industries-combining-aws-expertise-with-ai-driven-orchestration/articleshow/136614447.cms": {
   "at": "2026-12-10T10:01:30.692Z",
   "title": "NuSummit launches cloud offerings for regulated industries, combining AWS expertise with AI-driven orchestration"
+ },
+ "elevenlabs.io/blog/san-francisco-giants": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups"
+ },
+ "elevenlabs.io/blog/pocket-fm": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs"
+ },
+ "elevenlabs.io/blog/urbancompany": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Urban Company scales partner support by 6x with voice agents"
+ },
+ "webrazzi.com/2026/12/10/chatgpt-2026-da-da-abd-de-en-cok-indirilen-ucretsiz-iphone-uygulamasi-oldu": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "ChatGPT, 2026'da da ABD'de en çok indirilen ücretsiz iPhone uygulaması oldu"
+ },
+ "tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume"
+ },
+ "techradar.com/pro/ai-agents-grew-nearly-twice-as-fast-as-human-shoppers-on-black-friday-surging-77-on-checkout-pages-with-metas-muse-driving-nearly-half-of-agent-cart-activity": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "AI agent traffic surged 77% on checkout pages during Black Friday"
+ },
+ "unite.ai/enterprise-ai-localization-workflows": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Language AI After Translation: What Enterprises Will Ask of It Next"
+ },
+ "ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "10-Q: Nvidia says federal prosecutors in California \"served Nvidia with a grand jury subpoena\" related to \"Megaspeed and related entities\" i"
+ },
+ "axios.com/2026/12/10/ai-nsa-safety-offices": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Behind the Curtain: Unsafe AI houses"
+ },
+ "unite.ai/huawei-cloud-launches-apac-agent-platforms-and-partner-programs": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Huawei Cloud Launches APAC Agent Platforms and Partner Programs"
+ },
+ "scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO"
+ },
+ "tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals"
+ },
+ "analyticsindiamag.com/ai-features/godfather-of-process-mining-tells-india-to-stop-chasing-the-llm-race": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Godfather of Process Mining Tells India to Stop Chasing the LLM Race"
+ },
+ "unite.ai/keeper-security-puts-ai-agent-controls-in-new-developer-center": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Keeper Security Puts AI Agent Controls in New Developer Center"
+ },
+ "businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Anthropic president is ‘extremely confident’ none of her direct reports are having an affair with a Chinese spy"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/son-donemde-aciklanandan-cok-daha-fazla-kisinin-yapay-zeka-destekli-siber-saldiri-kurbani-oldugu-iddiasi-/4154316": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Son dönemde açıklanandan çok daha fazla kişinin yapay zeka destekli siber saldırı kurbanı olduğu iddiası"
+ },
+ "shiftdelete.net/chatgpt-coktu-mu-openai-kesinti": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "ChatGPT çöktü mü? OpenAI sorunu doğruladı"
+ },
+ "sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Nscale pauses Anthropic data centre build, drops $1.65bn acquisition"
+ },
+ "unite.ai/accelerated-review-could-enable-deepseeks-mid-2027-star-market-debut": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Accelerated Review Could Enable DeepSeek’s Mid-2027 STAR Market Debut"
+ },
+ "teknoblog.com/google-ai-ultra-ile-ucuncu-taraf-araclarda-gemini-4-donemi": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Google AI Ultra aboneleri Gemini 4’ü harici kodlama araçlarında kullanabilecek"
+ },
+ "axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures"
+ },
+ "thenextweb.com/news/nvidia-huang-salary-1-dollar-fiscal-2028": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Nvidia cuts Jensen Huang’s salary to $1 with no bonuses until 2028"
+ },
+ "nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing"
+ },
+ "nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China"
+ },
+ "businessinsider.com/anthropic-claude-found-dwarf-planet-positive-language-in-ai-prompt-2026-12": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Look at the pep talk Claude was given to find a new dwarf planet candidate"
+ },
+ "theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Jensen Huang to testify before the House intelligence committee"
+ },
+ "businessinsider.com/emerging-managers-say-difficult-to-compete-in-bay-area-2026-12": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Has the AI boom crowded out the next generation of Silicon Valley VCs?"
+ },
+ "businessinsider.com/alixpartners-headless-software-ai-agents-salesforce-2026-12": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "The firm that predicted the SaaSpocalypse warns of a new AI trap for software companies"
+ },
+ "tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Nvidia creates in-house intelligence team to try to beat investigative reporters to the punch"
+ },
+ "thenextweb.com/news/trump-media-truth-api-brokerages-ai-agents": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Trump Media courts brokers and AI firms for Truth API, Reuters reports"
+ },
+ "mashable.com/tech/chatgpt-down-openai-confirms-issues": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Is ChatGPT down? What OpenAI has confirmed"
+ },
+ "news.ycombinator.com/item?id=50835699": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Ask HN: Where Is the AI Productivity?"
+ },
+ "ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks": {
+  "at": "2026-12-10T11:01:23.389Z",
+  "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
  }
 }
