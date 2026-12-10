@@ -4070,5 +4070,37 @@
     "importance": 62,
     "featured": false,
     "date": "2026-12-10T18:02:38+03:00"
+  },
+  {
+    "slug": "time-2026-yilinin-kisisi-olarak-anthropic-ceo-su-dario",
+    "title": "TIME, 2026 yılının kişisi olarak Anthropic CEO'su Dario Amodei'yi seçti",
+    "text": "TIME dergisi, Anthropic CEO'su Dario Amodei'yi 2026 yılının kişisi seçti. Dergi, yapay zekanın fırsatlarına ve risklerine dikkat çekmesini gerekçe gösterdi. #Anthropic",
+    "importance": 78,
+    "featured": false,
+    "date": "2026-12-10T19:05:08+03:00"
+  },
+  {
+    "slug": "openai-dan-brockman-halka-arz-icin-en-olasi-yil",
+    "title": "OpenAI'dan Brockman: Halka arz için en olası yıl 2027",
+    "text": "OpenAI'ın başkanı Greg Brockman, halka arz için en olası yılın 2027 olduğunu söyledi. ChatGPT'nin haftalık kullanıcısı 1,2 milyar, reklam geliri yıllık 2-3 milyar dolar hızında. #OpenAI",
+    "importance": 80,
+    "featured": false,
+    "date": "2026-12-10T19:04:08+03:00"
+  },
+  {
+    "slug": "ai2-bir-sonraki-olmo-modelinin-72-6-milyar-parametreli",
+    "title": "Ai2, bir sonraki Olmo modelinin 72,6 milyar parametreli önizlemesini paylaştı",
+    "text": "Ai2, Google Cloud TPU'larında eğittiği yeni Olmo modelinin 72,6 milyar parametreli önizlemesini paylaştı. Olmo 3 32B'ye yakın ya da üstü sonuç, yaklaşık yüzde 70 daha az hesaplamayla.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-10T19:03:08+03:00"
+  },
+  {
+    "slug": "intel-bellek-maliyetleri-yuzunden-bilgisayar-talebi-2027-de-yaklasik",
+    "title": "Intel: Bellek maliyetleri yüzünden bilgisayar talebi 2027'de yaklaşık yüzde 10 düşecek",
+    "text": "Intel, bellek maliyetleri yüzünden bilgisayar alımlarının 2027'de yaklaşık yüzde 10 düşmesini, sunucu işlemcisi pazarının ise yaklaşık yüzde 30 büyümesini bekliyor. #Intel",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-10T19:02:08+03:00"
   }
 ]
