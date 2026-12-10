@@ -3934,5 +3934,21 @@
     "importance": 42,
     "featured": false,
     "date": "2026-12-10T09:09:40+03:00"
+  },
+  {
+    "slug": "tsmc-nin-kasim-geliri-yuzde-63-5-artti-yapay",
+    "title": "TSMC'nin kasım geliri yüzde 63,5 arttı: yapay zeka çiplerine talep sürüyor",
+    "text": "TSMC'nin kasım geliri yıllık yüzde 63,5 artışla 561,91 milyar Tayvan dolarına (yaklaşık 17 milyar dolar) çıktı. Ocak-kasım geliri yüzde 45,3 büyüdü. #TSMC",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-10T10:03:14+03:00"
+  },
+  {
+    "slug": "hp-yerel-yapay-zeka-icin-192-gb-a-kadar",
+    "title": "HP, yerel yapay zeka için 192 GB'a kadar bellekli iki iş istasyonu tanıttı",
+    "text": "HP, 192 GB'a kadar birleşik belleği olan ZBook Ultra G3a dizüstü ve Z2 Mini G3a masaüstü iş istasyonlarını tanıttı. Satışların Şubat 2027'de başlaması bekleniyor.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-10T10:02:14+03:00"
   }
 ]
