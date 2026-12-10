@@ -4216,19 +4216,35 @@
     "date": "2026-12-11T00:01:46+03:00"
   },
   {
-    "slug": "adobe-photoshop-ve-acrobat-araclarini-meta-nin-yapay-zeka",
-    "title": "Adobe, Photoshop ve Acrobat araçlarını Meta'nın yapay zeka ajanı Muse'a getirdi",
-    "text": "Adobe, Photoshop, Lightroom, Express ve Acrobat araçlarını Meta'nın yapay zeka ajanı Muse'a getirdi. Hizmet şimdilik yalnızca ABD'deki kullanıcılara açık. #Adobe",
-    "importance": 42,
+    "slug": "yatirim-bankalarina-yapay-zeka-araclari-sunan-rogo-3-75",
+    "title": "Yatırım bankalarına yapay zeka araçları sunan Rogo, 3,75 milyar dolar değerlemeyle 400 milyon dolar aldı",
+    "text": "Yatırım bankalarına yapay zeka analiz araçları satan Rogo, 3,75 milyar dolar değerlemeyle 400 milyon dolar yatırım aldı. Yıllık yinelenen gelir ocaktan beri yaklaşık 6 kat artarak 100 milyon doları aştı.",
+    "importance": 52,
     "featured": false,
-    "date": "2026-12-11T01:02:45+03:00"
+    "date": "2026-12-11T01:18:48+03:00"
   },
   {
-    "slug": "openai-gpt-6-2-astra-nin-kriyo-elektron-mikroskobu",
-    "title": "OpenAI, GPT-6.2 Astra'nın kriyo-elektron mikroskobu verilerini analiz etme becerisini ölçtü",
-    "text": "OpenAI, kriyo-elektron mikroskobu verilerini analiz eden ajanları ölçen 100 görevlik CryoAnalysisBench'i tanıttı. GPT-6.2 Astra bazı örneklerde uzman çözünürlüğüne yaklaştı. #OpenAI",
-    "importance": 38,
+    "slug": "14-yillik-google-muhendisi-jeff-klinger-yapay-zekanin-hizini",
+    "title": "14 yıllık Google mühendisi Jeff Klinger, yapay zekanın hızını ve silah politikasını gerekçe göstererek istifa etti",
+    "text": "Google'da 14 yıl çalışan mühendis Jeff Klinger, şirketin otonom silah sözünden döndüğünü ve yapay zeka geliştirmenin hızının tehlikeli olduğunu söyleyerek açık mektupla istifa etti. #Google",
+    "importance": 58,
     "featured": false,
-    "date": "2026-12-11T01:01:45+03:00"
+    "date": "2026-12-11T01:17:48+03:00"
+  },
+  {
+    "slug": "adobe-nin-photoshop-express-ve-acrobat-araclari-meta-nin",
+    "title": "Adobe'nin Photoshop, Express ve Acrobat araçları Meta'nın Muse yapay zeka ajanına geldi",
+    "text": "Adobe, Photoshop, Express, Lightroom ve Acrobat araçlarını Meta'nın Muse ajanına getirdi. ABD'deki kullanıcılar ürün fotoğrafı düzenleme ve PDF işlerini ajandan isteyebilecek. #Adobe",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-11T01:16:48+03:00"
+  },
+  {
+    "slug": "openai-gpt-6-2-astra-yi-kriyo-elektron-mikroskobu",
+    "title": "OpenAI, GPT-6.2 Astra'yı kriyo-elektron mikroskobu verisiyle yaptığı 100 görevlik testle ölçtü",
+    "text": "OpenAI, GPT-6.2 Astra'yı kriyo-elektron mikroskobu verisiyle 100 görevlik CryoAnalysisBench testinde ölçtü. Model üç standart örnekte yayımlanmış yapılara 0,1 angstrom içinde yaklaştı. #OpenAI",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-11T01:15:48+03:00"
   }
 ]

@@ -1,96 +1,4 @@
 {
- "businessinsider.com/read-testimony-tim-teter-full-transcript-nvidia-top-lawyer-2026-12": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Read the closed-door testimony of Nvidia’s top lawyer"
- },
- "digg.com/ai/ucit3ve6": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Zapier says AutomationBench 1.5 makes AI agents go five for five"
- },
- "digg.com/ai/6dq4k7mg": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Google AI Ultra comes with roughly 200 GPU hours, @DynamicWebPaige says"
- },
- "simonwillison.net/2026/dec/7/transcribe-2": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "A web app for running live transcription through Cohere Transcribe 2"
- },
- "unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware"
- },
- "digg.com/ai/mdjoyqpo": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "AGI House tees up Ramin Hasani’s AI chat with a 302-neuron worm"
- },
- "unite.ai/nvidias-confidential-mellanox-terms-draw-export-control-scrutiny": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Nvidia’s Confidential Mellanox Terms Draw Export-Control Scrutiny"
- },
- "digg.com/ai/dr9sxvv6": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Epochal announces Live Search Arena for head-to-head AI search tests"
- },
- "digg.com/ai/kucoff6e": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "DoorDash says attackers used AI tools to obtain customer contact data"
- },
- "unite.ai/aws-brings-hyperpod-eks-training-and-deployment-into-sagemaker-studio": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "AWS Brings HyperPod EKS Training and Deployment Into SageMaker Studio"
- },
- "cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview las"
- },
- "nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "How One Man Uses Claude as His Secret Dating Coach"
- },
- "fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Anthropic reveals a closely guarded metric in the push to slow down AI"
- },
- "9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "CarPlay’s growing AI app lineup now includes Muse"
- },
- "techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
- },
- "aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio"
- },
- "siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "SpaceX, Tesla end merger talks after price disagreements"
- },
- "digg.com/ai/qz3lld63": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Freebuff reaches 1 million users on advertisers’ dime, its founder says"
- },
- "digg.com/ai/bazhmj9a": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "MiniMax limits M4 codebreaking access and delays open weights, safety chief tells SCMP"
- },
- "unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Reflection AI Completes Pretraining for 839B-Parameter Beam 2"
- },
- "thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds"
- },
- "digg.com/ai/5vi5r5qg": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "OpenAI’s Pachocki reportedly sees a chance of AI research breakthroughs within months"
- },
- "lesswrong.com/posts/gnfqhxcwgh5sjymej/non-ai-content-still-does-fine-on-lesswrong": {
-  "at": "2026-12-07T22:01:17.932Z",
-  "title": "Non-AI content still does fine on LessWrong!"
- },
  "latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs": {
   "at": "2026-12-07T23:01:37.696Z",
   "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs"
@@ -7383,120 +7291,136 @@
   "at": "2026-12-10T21:01:17.705Z",
   "title": "AWS lets AI agents search SageMaker models alongside company data"
  },
+ "businessinsider.com/elon-musk-x-comeback-ai-industry-embraces-it-2026-12": {
+  "at": "2026-12-10T22:15:55.367Z",
+  "title": "Twitter is looking remarkably alive for a dead website"
+ },
+ "techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise": {
+  "at": "2026-12-10T22:15:55.367Z",
+  "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since"
+ },
+ "fortune.com/2026/05/27/ai-productivity-internet-boom-solow-paradox": {
+  "at": "2026-12-10T22:15:55.367Z",
+  "title": "Could we just stop using AI?"
+ },
  "theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude"
  },
+ "engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china": {
+  "at": "2026-12-10T22:15:55.367Z",
+  "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China"
+ },
  "latent.space/p/lovable": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special"
  },
  "unite.ai/rematiq-raises-23m-series-a-to-expand-ai-product-compliance-in-the-us": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US"
  },
  "digg.com/ai/3xo9n7jq": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Peter Singer would hand society to a theoretically perfect AI, @herbiebradley reports"
  },
  "digitaltrends.com/computing/google-makes-it-easier-automate-browser-tasks-with-ai-skills-in-chrome": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Google makes it easier to automate browser tasks with AI skills in Chrome"
  },
  "unite.ai/adobe-brings-creative-and-document-tools-to-metas-muse-ai-agent": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent"
  },
  "9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Bitrig gives you another reason to team up with a Mac mini"
  },
  "cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Chip export control bills in peril as House fails to advance defense authorization measure"
  },
  "tminusbootcamp.org": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives"
  },
  "9to5mac.com/2026/12/10/happy-hour-620": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories"
  },
  "digg.com/ai/a9khlz3v": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Synthesia wins the live-avatar face-off, New Measure says"
  },
  "digg.com/ai/egehsgwn": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Google says Search Live adds real-time visuals to voice chats"
  },
  "digg.com/ai/fymlo511": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "OpenAI says GPT-6.2 Astra wrote its own protein-mapping software and finished some analyses in hours"
  },
  "digg.com/ai/p5c4nr1r": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Thoughtful says its AI agents achieved Node.js code execution in lab tests"
  },
  "aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Build conversational voice agents on WebRTC with Amazon IVS"
  },
  "theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
  },
  "digg.com/ai/cmohha9l": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Post quotes Andrew Ng: AI safety has been ‘used as a weapon’ against open-weight models"
  },
  "siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades"
  },
  "testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1"
  },
  "techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
  },
  "ycombinator.com/companies/multifactor/jobs/jr7ypjd-senior-software-engineer-agent-infrastructure": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco"
  },
  "digg.com/ai/pnrvgwyy": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Waymo takes robot sports for a ride with Peter Stone"
  },
  "techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Google engineer resigns over ‘reckless pace of AI development’"
  },
  "digg.com/ai/vryf5qln": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Josh Elman says SF’s consumer AI meetup had Facebook Platform-era energy"
  },
  "digg.com/ai/q94hgplm": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "opensauceAI urges Congress to keep open models out of regulatory crossfire"
  },
  "9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Apple Watch keeps getting smarter as Grok Bot arrives"
  },
  "unite.ai/openai-benchmarks-gpt-6-2-astra-on-molecular-reconstruction": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "OpenAI Benchmarks GPT-6.2 Astra on Molecular Reconstruction"
  },
  "unite.ai/supported-voice-assistant-apps-can-now-appear-on-homeview-27-3": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "Supported Voice Assistant Apps Can Now Appear on HomeView 27.3"
  },
  "zyphra.com/our-work/zaya1.5-8b-diffusion": {
-  "at": "2026-12-10T22:01:02.025Z",
+  "at": "2026-12-10T22:15:55.367Z",
   "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding"
  }
 }
