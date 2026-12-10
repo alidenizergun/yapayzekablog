@@ -1,20 +1,4 @@
 {
- "digg.com/ai/p2c9sxrx": {
-  "at": "2026-12-07T02:01:09.950Z",
-  "title": "Google, OpenAI and Anthropic froze cryptography research at NSA’s request, Andrew Curran says, citing Reuters"
- },
- "unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch": {
-  "at": "2026-12-07T02:01:09.950Z",
-  "title": "Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch"
- },
- "unite.ai/south-koreas-procurement-service-funds-ai-projects-in-26-budget-rise": {
-  "at": "2026-12-07T02:01:09.950Z",
-  "title": "South Korea’s Procurement Service Funds AI Projects in 26% Budget Rise"
- },
- "digg.com/ai/hgaf0qda": {
-  "at": "2026-12-07T02:01:09.950Z",
-  "title": "BkashJosi says Hermes can send a self-driving car on a taco run"
- },
  "digg.com/ai/3fovohi5": {
   "at": "2026-12-07T03:12:03.609Z",
   "title": "MiniMax open-sources MFlashKV, says SSD cache matched HBM latency in M4 replay"
@@ -6662,5 +6646,77 @@
  "simonwillison.net/2026/dec/9/running-local-llms": {
   "at": "2026-12-10T01:01:20.984Z",
   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
+ },
+ "techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
+ },
+ "businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "AI startup Magic says it laid off about a third of its staff and turned down a $10B valuation to pivot to alignment research; it was valued "
+ },
+ "unite.ai/nscale-ramps-down-monarch-ai-campus-construction-as-financing-lags": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Nscale Ramps Down Monarch AI Campus Construction as Financing Lags"
+ },
+ "digg.com/ai/ueb63ctj": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Tavus introduces PAL Portal, giving its AI teammate a kiosk of its own"
+ },
+ "digg.com/ai/4v053dfx": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Swarat Chaudhuri announces ‘Verifying Everything with AI’ keynote at POPL 2027"
+ },
+ "digg.com/ai/hps55t89": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Mila previews NeurIPS workshop on AI agents and the company knowledge nobody writes down"
+ },
+ "pandaily.com/horizon-robotics-hwm-0-embodied-world-model": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Horizon Robotics Releases HWM-0 Embodied World Model Trained on Over 107,000 Hours"
+ },
+ "digg.com/ai/r9ssj6f3": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "infoxiao gives Magnus Carlsen’s reported NeurIPS appearance the Lady Gaga treatment"
+ },
+ "siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Vibe coding startup Hercules raises $41M in funding"
+ },
+ "digg.com/ai/kjf1pcag": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "LOrE researchers say bigger AI models don’t automatically make better bosses"
+ },
+ "digg.com/ai/ytq2nrsp": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "@hardmaru says NeurIPS panel with @chrmanning tackled AI self-improvement"
+ },
+ "unite.ai/inside-production-ai-agents-state-control-loops-and-runtime-architecture": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Inside Production AI Agents: State, Control Loops, and Runtime Architecture"
+ },
+ "digg.com/ai/k62jdsed": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Lutnick touts H20 restrictions; @ohlennart suggests making them a formal rule"
+ },
+ "digg.com/ai/g9bfedc0": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Déjà View’s announcement claims one block on repeat rivals 3D models 8–10× its size"
+ },
+ "unite.ai/broadcoms-ai-chip-revenue-jumps-245-as-semiconductors-lead-growth": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Broadcom’s AI Chip Revenue Jumps 245% as Semiconductors Lead Growth"
+ },
+ "mashable.com/tech/mormon-apostle-ai-cannot-create-god": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "Mormon apostle tells followers, AI cannot create God’"
+ },
+ "simonwillison.net/2026/dec/9/datasette-llama-server-mac": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "datasette-llama-server-mac 1.1.1a0"
+ },
+ "simonwillison.net/2026/dec/9/datasette-llama-server": {
+  "at": "2026-12-10T02:01:18.236Z",
+  "title": "datasette-llama-server 0.1a0"
  }
 }
