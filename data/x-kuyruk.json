@@ -4126,5 +4126,21 @@
     "importance": 38,
     "featured": false,
     "date": "2026-12-10T20:02:06+03:00"
+  },
+  {
+    "slug": "google-yapay-zeka-yapimi-icerik-denetleyicisine-kaynak-bilgisi-kontrolunu",
+    "title": "Google, yapay zeka yapımı içerik denetleyicisine kaynak bilgisi kontrolünü ekledi",
+    "text": "Google, SynthID Detector'a C2PA Content Credentials kontrolünü ekledi. Araç görsel, video ve seste hem filigranı hem kaynak kaydını arıyor. Verify AI API'si görseller için genel kullanımda. #Google",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-10T21:03:35+03:00"
+  },
+  {
+    "slug": "google-canli-ve-kayitli-sesi-yaziya-ceviren-iki-gemini",
+    "title": "Google, canlı ve kayıtlı sesi yazıya çeviren iki Gemini Transcribe modelini çıkardı",
+    "text": "Google, Gemini Transcribe Live 1 ve Gemini Transcribe 1 modellerini çıkardı. Canlı aramalar ve sekiz saate kadar kayıtlar yazıya dökülebiliyor; kelime hata oranı yüzde 2,2-2,6. #Gemini",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-10T21:02:35+03:00"
   }
 ]

@@ -24,6 +24,22 @@ byNumbers:
     label: "Katılan Mimic çalışanı"
   - value: "7 milyar"
     label: "FLUX 3 Action parametre sayısı"
+photo:
+  id: "pixabay-3629624"
+  url: "/foto/px-3629624"
+  alt: "industry, industry 4, cybernetics, robot, robotic arm"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/industry-industry-4-cybernetics-3629624/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-5126128"
+  url: "/foto/px-5126128"
+  alt: "machine, robot, abandoned places, pforphoto, hall"
+  author: "Tama66"
+  authorUrl: "https://pixabay.com/users/Tama66-1032521/"
+  link: "https://pixabay.com/photos/machine-robot-abandoned-places-5126128/"
+  source: "pixabay"
 sources:
   - title: "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems"
     url: "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/"

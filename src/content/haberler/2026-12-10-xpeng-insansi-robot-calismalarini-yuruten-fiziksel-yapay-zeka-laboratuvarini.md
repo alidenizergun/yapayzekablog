@@ -18,6 +18,22 @@ byNumbers:
     label: "Robotik kolunun ağustos yatırımı"
   - value: "870 milyon yuan"
     label: "Üçüncü çeyrek net zararı"
+photo:
+  id: "pixabay-2030265"
+  url: "/foto/px-2030265"
+  alt: "analysis, biochemistry, biologist, biology, biotechnology"
+  author: "Kost9n4"
+  authorUrl: "https://pixabay.com/users/Kost9n4-2105326/"
+  link: "https://pixabay.com/photos/analysis-biochemistry-biologist-2030265/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-2815641"
+  url: "/foto/px-2815641"
+  alt: "laboratory, analysis, chemistry, research, chemist"
+  author: "jarmoluk"
+  authorUrl: "https://pixabay.com/users/jarmoluk-143740/"
+  link: "https://pixabay.com/photos/laboratory-analysis-chemistry-2815641/"
+  source: "pixabay"
 sources:
   - title: "Xpeng moves its physical AI lab to Hong Kong to work on humanoid robots"
     url: "https://thenextweb.com/news/xpeng-hong-kong-rd-centre-physical-ai-humanoid-robots"

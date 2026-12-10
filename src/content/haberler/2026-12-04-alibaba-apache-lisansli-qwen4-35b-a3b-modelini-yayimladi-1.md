@@ -29,6 +29,14 @@ photo:
   author: "Nat"
   authorUrl: "https://unsplash.com/@nattgw"
   link: "https://unsplash.com/photos/laptop-with-code-on-dark-desk-3JTi3cg1s0Y"
+photo2:
+  id: "pixabay-924920"
+  url: "/foto/px-924920"
+  alt: "coding, programming, working, macbook, laptop"
+  author: "StockSnap"
+  authorUrl: "https://pixabay.com/users/StockSnap-894430/"
+  link: "https://pixabay.com/photos/coding-programming-working-macbook-924920/"
+  source: "pixabay"
 sources:
   - title: "Welcome Qwen 4: Cutting-edge intelligence on-device"
     url: "https://huggingface.co/blog/qwen4"
