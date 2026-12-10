@@ -30,6 +30,22 @@ byNumbers:
     label: "Çalışan sayısı"
   - value: "35 milyon sterlin"
     label: "Oslo için beş yıllık planlanan yatırım"
+photo:
+  id: "pixabay-1282330"
+  url: "/foto/px-1282330"
+  alt: "police, helicopter, military, war, attack"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/police-helicopter-military-war-1282330/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-168884"
+  url: "/foto/px-168884"
+  alt: "submarine, sea, silhouette, sub, watercraft"
+  author: "12019"
+  authorUrl: "https://pixabay.com/users/12019-12019/"
+  link: "https://pixabay.com/photos/submarine-sea-silhouette-sub-168884/"
+  source: "pixabay"
 sources:
   - title: "UK defence AI startup Arondite raises $30M Series A led by HV"
     url: "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai"

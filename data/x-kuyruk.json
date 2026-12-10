@@ -4142,5 +4142,21 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-10T21:02:35+03:00"
+  },
+  {
+    "slug": "chrome-daki-gemini-kayitli-becerileri-sayfaya-uygunsa-kendiliginden-devreye",
+    "title": "Chrome'daki Gemini, kayıtlı becerileri sayfaya uygunsa kendiliğinden devreye alıyor",
+    "text": "Chrome'daki Gemini, kayıtlı becerileri sayfaya ve işe uyuyorsa kendiliğinden uyguluyor. Beceriler sohbetle oluşturulabiliyor, referans dosya eklenebiliyor. #Gemini",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-10T22:03:43+03:00"
+  },
+  {
+    "slug": "google-gemini-ye-any-do-calm-ve-realtor-com",
+    "title": "Google, Gemini'ye Any.do, Calm ve Realtor.com dahil yedi yeni bağlı uygulama ekledi",
+    "text": "Google, Gemini'nin Bağlı Uygulamalar kataloğuna Any.do, Calm, Realtor.com dahil yedi entegrasyon ekledi. Katalog 70'ten fazla entegrasyona ulaştı. #Gemini",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-10T22:02:43+03:00"
   }
 ]
