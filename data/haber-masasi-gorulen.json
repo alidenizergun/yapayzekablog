@@ -1,48 +1,4 @@
 {
- "fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a"
- },
- "freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total"
- },
- "analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026"
- },
- "biz.chosun.com": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT's Dots agent "
- },
- "digg.com/ai/x5gtpf2r": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "SemiAnalysis: TPUv7 delivers over 2.3x GB200 NVL72’s performance per dollar on Kimi"
- },
- "digg.com/ai/erpeskd5": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Notion defends block limits for new free workspaces. Hiten Shah isn’t buying the logic."
- },
- "scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Moore Threads jumps as record 20,000-GPU cluster goes live, defying lock-up expiry"
- },
- "alpo.ge/remark.pdf": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Cyborg Takeover"
- },
- "digg.com/ai/04vtvrmi": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Gemini turns three, and kimmonismus says it’s on top"
- },
- "inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired"
- },
- "cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html": {
-  "at": "2026-12-07T05:01:25.337Z",
-  "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says"
- },
  "shiftdelete.net/fbi-yapay-zeka-siber-saldiri-uyarisi-otomatik-savunma": {
   "at": "2026-12-07T06:01:23.040Z",
   "title": "FBI yapay zeka saldırılarına karşı uyardı"
@@ -6842,5 +6798,37 @@
  "siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff": {
   "at": "2026-12-10T05:01:22.460Z",
   "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff"
+ },
+ "teknoblog.com/google-turkiye-arama-ana-sayfa-ai-modu": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Google Türkiye’nin ana sayfasında AI Modu öne çıktı"
+ },
+ "digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps"
+ },
+ "digg.com/ai/jry0n3kp": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Literati claims 100× faster LaTeX compilation than Overleaf"
+ },
+ "scmp.com/tech/big-tech/article/3377532/nvidia-cuts-jensen-huangs-salary-us1-warns-penalties-linked-taiwan-shipments": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Nvidia cuts Jensen Huang’s salary to US$1, warns of penalties linked to Taiwan shipments"
+ },
+ "digg.com/ai/o7p8nfba": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Seth Burkart says a new Transformer borrows from an open-source weight pool"
+ },
+ "digg.com/ai/ot93xtjs": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Daniela Amodei's comments on AI extinction risk draw pushback from former Anthropic staff"
+ },
+ "digg.com/ai/j30dvhne": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Unconfirmed rumors of an imminent OpenAI model, GPT-6.3 Astra, with a Persistent reasoning tier"
+ },
+ "unite.ai/q4-ai-traces-analyst-estimates-source-models": {
+  "at": "2026-12-10T05:31:07.669Z",
+  "title": "Q4 Adds AI That Traces Analyst Estimates Back to Their Sources"
  }
 }
