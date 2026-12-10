@@ -14,6 +14,14 @@ keyPoints:
   - "Özellik Claude Opus 4.8 ve sonraki modellerde çalışıyor."
   - "İşleri izleme ve sonuç gönderme geliştiricinin sorumluluğunda."
 format: kisa
+photo:
+  id: "pixabay-926775"
+  url: "/foto/px-926775"
+  alt: "laptop, macbook, computer, technology, business"
+  author: "StockSnap"
+  authorUrl: "https://pixabay.com/users/StockSnap-894430/"
+  link: "https://pixabay.com/photos/laptop-macbook-computer-technology-926775/"
+  source: "pixabay"
 sources:
   - title: "Anthropic Makes Async Tools Generally Available in the Messages API"
     url: "https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/"
