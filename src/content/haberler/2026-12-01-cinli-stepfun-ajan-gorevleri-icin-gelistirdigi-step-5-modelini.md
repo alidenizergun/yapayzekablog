@@ -27,6 +27,14 @@ photo:
   author: "Ilya Pavlov"
   authorUrl: "https://unsplash.com/@ilyapavlov"
   link: "https://unsplash.com/photos/monitor-showing-java-programming-OqtafYT5kTw"
+photo2:
+  id: "pixabay-3637299"
+  url: "/foto/px-3637299"
+  alt: "code, html, technology, programming, computer"
+  author: "markusspiske"
+  authorUrl: "https://pixabay.com/users/markusspiske-670330/"
+  link: "https://pixabay.com/photos/code-html-technology-programming-3637299/"
+  source: "pixabay"
 sources:
   - title: "StepFun Releases Step 5 and Reports Higher Scores With Fewer Tokens"
     url: "https://www.unite.ai/stepfun-releases-step-5-and-reports-higher-scores-with-fewer-tokens/"

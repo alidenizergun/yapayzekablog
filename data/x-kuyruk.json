@@ -3966,5 +3966,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-10T11:02:18+03:00"
+  },
+  {
+    "slug": "meta-bes-farkli-beyin-kaydi-yontemini-tek-modelde-birlestiren",
+    "title": "Meta, beş farklı beyin kaydı yöntemini tek modelde birleştiren Universal Brain Model'i tanıttı",
+    "text": "Meta FAIR, EEG, MEG, fMRI dahil beş beyin kaydı yöntemini tek modelde birleştiren Universal Brain Model'i tanıttı. Model 60 rakibi geride bıraktı, kod açık kaynak. #Meta",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-10T12:04:06+03:00"
+  },
+  {
+    "slug": "sanayi-bakanligi-elektronik-makine-ve-yapay-zeka-yatirimlari-icin",
+    "title": "Sanayi Bakanlığı, elektronik, makine ve yapay zeka yatırımları için yeni destek çağrısı açtı",
+    "text": "Sanayi ve Teknoloji Bakanı Kacır, Teknoloji Hamlesi kapsamında Elektronik, Makine ve Yapay Zeka Teknolojileri Çağrısı'nı açtı. Çağrı 192 teknoloji alanı ve 781 ürünü kapsıyor.",
+    "importance": 44,
+    "featured": false,
+    "date": "2026-12-10T12:03:06+03:00"
   }
 ]
