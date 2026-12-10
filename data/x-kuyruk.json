@@ -4038,5 +4038,13 @@
     "importance": 52,
     "featured": false,
     "date": "2026-12-10T16:02:47+03:00"
+  },
+  {
+    "slug": "guney-kore-nin-ulusal-yapay-zeka-veri-merkezi-nvidia",
+    "title": "Güney Kore'nin ulusal yapay zeka veri merkezi, Nvidia sürücü açığıyla hacklendi",
+    "text": "Güney Kore'nin ulusal yapay zeka veri merkezini işleten NHN Cloud, saldırganların bir Nvidia GPU sürücü açığıyla içeri girdiğini açıkladı. Kişisel veri sızıntısı şimdilik bulunmadı.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-10T17:03:44+03:00"
   }
 ]
