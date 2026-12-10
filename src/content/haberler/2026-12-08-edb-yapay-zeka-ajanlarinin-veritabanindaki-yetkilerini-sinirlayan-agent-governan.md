@@ -26,6 +26,14 @@ photo:
   authorUrl: "https://pixabay.com/users/FreePhotosART-3184606/"
   link: "https://pixabay.com/photos/information-data-disk-server-1641937/"
   source: "pixabay"
+photo2:
+  id: "pixabay-4266403"
+  url: "/foto/px-4266403"
+  alt: "datacenter, computer, data, firewall, network"
+  author: "rosh8111"
+  authorUrl: "https://pixabay.com/users/rosh8111-6433792/"
+  link: "https://pixabay.com/photos/datacenter-computer-data-firewall-4266403/"
+  source: "pixabay"
 sources:
   - title: "EDB Makes Agent Governance Generally Available in Postgres AI"
     url: "https://www.unite.ai/edb-makes-agent-governance-generally-available-in-postgres-ai/"
