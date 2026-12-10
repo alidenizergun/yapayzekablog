@@ -21,6 +21,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Studio-Lannach-2169430/"
   link: "https://pixabay.com/photos/training-seminar-teaching-team-6135430/"
   source: "pixabay"
+photo2:
+  id: "pixabay-2558220"
+  url: "/foto/px-2558220"
+  alt: "code, coding, programming, html, typing"
+  author: "StockSnap"
+  authorUrl: "https://pixabay.com/users/StockSnap-894430/"
+  link: "https://pixabay.com/photos/code-coding-programming-html-2558220/"
+  source: "pixabay"
 sources:
   - title: "Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts"
     url: "https://www.unite.ai/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts/"

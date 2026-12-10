@@ -1,32 +1,4 @@
 {
- "bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster": {
-  "at": "2026-12-07T01:01:15.381Z",
-  "title": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster i"
- },
- "digg.com/ai/hfxjq34z": {
-  "at": "2026-12-07T01:01:15.381Z",
-  "title": "Antigravity can now show context-window usage and quota, @_mohansolo says"
- },
- "digg.com/ai/39vruybq": {
-  "at": "2026-12-07T01:01:15.381Z",
-  "title": "@GurYoav says most tested chain-of-thought faithfulness checks perform near chance"
- },
- "testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra": {
-  "at": "2026-12-07T01:01:15.381Z",
-  "title": "OpenAI routes some Codex users to GPT 6.3 Astra"
- },
- "x.com/max_spero_/status/2127543031503179814?a=fxiylrabye_hzd5v7qw&s=20": {
-  "at": "2026-12-07T01:01:15.381Z",
-  "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
- },
- "digg.com/ai/j63rcw45": {
-  "at": "2026-12-07T01:01:15.381Z",
-  "title": "jxmnop’s GPT-OSS extraction claim is back. Mind the 2025 timestamp."
- },
- "engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute": {
-  "at": "2026-12-07T01:01:15.381Z",
-  "title": "This open-source alternative could give NVIDIA's DLSS a run for its money"
- },
  "digg.com/ai/p2c9sxrx": {
   "at": "2026-12-07T02:01:09.950Z",
   "title": "Google, OpenAI and Anthropic froze cryptography research at NSA’s request, Andrew Curran says, citing Reuters"
@@ -6630,5 +6602,65 @@
  "theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas": {
   "at": "2026-12-10T00:01:18.387Z",
   "title": "Amazon trials step-climbing robot delivery dog in Texas"
+ },
+ "digg.com/ai/sm6nxdix": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "@zixianma02 pitches Action Decision Models: better decisions, not longer thinking"
+ },
+ "siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut"
+ },
+ "digg.com/ai/jgj7anqu": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Factory says it’s free for individual developers with an existing AI partner plan"
+ },
+ "bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project"
+ },
+ "digg.com/ai/ohu2fffh": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "AI safety study says models at least match rivals’ catastrophe risk in tests; critic disputes the metric"
+ },
+ "digg.com/ai/uc74ht09": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "ReflectionBots unveils RM-1, promising precision manufacturing in hours"
+ },
+ "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Nvidia just issued a slew of new warnings about problems with its business"
+ },
+ "9to5google.com/2026/12/09/gemini-lab-best-buy": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more"
+ },
+ "yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners"
+ },
+ "digg.com/ai/t4ecakrx": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Sebastian Thrun joins AIX Ventures as AI Partner, Richard Socher announces"
+ },
+ "businessinsider.com/nvidia-analysts-warn-export-probes-jensen-huang-turmoil-2026-12": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Nvidia dodged an accounting crisis. Its ability to do business globally is under threat."
+ },
+ "businessinsider.com/nvidia-colette-kress-interim-ceo-pay-package-jensen-huang-salary-2026-12": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Colette Kress earned the equivalent of $77,000 per hour for her 11 days as interim Nvidia CEO"
+ },
+ "techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run"
+ },
+ "techradar.com/pro/we-had-our-biggest-launch-ever-and-we-thought-we-totally-crushed-it-this-is-why-canva-rolled-back-ai-2-0-and-why-cora-is-better-than-ever": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "'We had our biggest launch ever and we thought we totally crushed it': This is why Canva rolled back AI 2.0, and why Cora is better than eve"
+ },
+ "simonwillison.net/2026/dec/9/running-local-llms": {
+  "at": "2026-12-10T01:01:20.984Z",
+  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
  }
 }
