@@ -4214,5 +4214,21 @@
     "importance": 52,
     "featured": false,
     "date": "2026-12-11T00:01:46+03:00"
+  },
+  {
+    "slug": "adobe-photoshop-ve-acrobat-araclarini-meta-nin-yapay-zeka",
+    "title": "Adobe, Photoshop ve Acrobat araçlarını Meta'nın yapay zeka ajanı Muse'a getirdi",
+    "text": "Adobe, Photoshop, Lightroom, Express ve Acrobat araçlarını Meta'nın yapay zeka ajanı Muse'a getirdi. Hizmet şimdilik yalnızca ABD'deki kullanıcılara açık. #Adobe",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-11T01:02:45+03:00"
+  },
+  {
+    "slug": "openai-gpt-6-2-astra-nin-kriyo-elektron-mikroskobu",
+    "title": "OpenAI, GPT-6.2 Astra'nın kriyo-elektron mikroskobu verilerini analiz etme becerisini ölçtü",
+    "text": "OpenAI, kriyo-elektron mikroskobu verilerini analiz eden ajanları ölçen 100 görevlik CryoAnalysisBench'i tanıttı. GPT-6.2 Astra bazı örneklerde uzman çözünürlüğüne yaklaştı. #OpenAI",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-11T01:01:45+03:00"
   }
 ]

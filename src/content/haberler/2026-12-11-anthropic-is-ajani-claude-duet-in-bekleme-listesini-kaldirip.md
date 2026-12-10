@@ -28,6 +28,13 @@ photo:
   author: "Vagaro"
   authorUrl: "https://unsplash.com/@vagaro"
   link: "https://unsplash.com/photos/red-digital-interface-on-smartphone-and-laptop-with-beauty-products-Ml2Tfl6qmKc"
+photo2:
+  id: "Uywp-JHgVP4"
+  url: "https://images.unsplash.com/photo-1759884247173-3db27f7fafef?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTV8fHBlcnNvbiUyMHdvcmtpbmclMjBvbiUyMGxhcHRvcCUyMGFuZCUyMHBob25lJTIwYXQlMjBkZXNrfGVufDF8MHx8fDE3OTY5NDA0MDF8MA&ixlib=rb-4.1.0"
+  alt: "People working on laptops at a table"
+  author: "Compagnons"
+  authorUrl: "https://unsplash.com/@sigmund"
+  link: "https://unsplash.com/photos/people-working-on-laptops-at-a-table-Uywp-JHgVP4"
 sources:
   - title: "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
     url: "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
