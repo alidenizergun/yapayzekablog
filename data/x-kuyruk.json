@@ -4046,5 +4046,29 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-10T17:03:44+03:00"
+  },
+  {
+    "slug": "getty-images-stable-diffusion-davasinin-istinafini-ingiltere-de-kaybetti",
+    "title": "Getty Images, Stable Diffusion davasının istinafını İngiltere'de kaybetti",
+    "text": "Londra'daki İstinaf Mahkemesi, Stable Diffusion'ın Getty Images'ın telif hakkını ihlal etmediğine hükmetti. Getty'nin Stability AI'a karşı ABD'deki ayrı davası sürüyor. #Telif",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-10T18:04:38+03:00"
+  },
+  {
+    "slug": "ingiltere-aisi-oncu-yapay-zeka-laboratuvarlari-icin-ilk-uc",
+    "title": "İngiltere AISI, öncü yapay zeka laboratuvarları için ilk üç güvenlik uygulaması taslağını yayımladı",
+    "text": "İngiltere'nin Yapay Zeka Güvenlik Enstitüsü, öncü model geliştiricileri için iç kullanımı izleme, araştırma otomasyonunu açıklama ve riskleri belgeleme konusunda üç uygulama taslağı yayımladı. #AISI",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-10T18:03:38+03:00"
+  },
+  {
+    "slug": "google-in-gemini-li-akilli-gozlugu-intelligent-eyewear-incelendi",
+    "title": "Google'ın Gemini'li akıllı gözlüğü Intelligent Eyewear incelendi: fiyatı 395 dolardan başlıyor",
+    "text": "Engadget, Google'ın Gemini'li Intelligent Eyewear gözlüğüne 10 üzerinden 8,4 verdi: 395 dolardan başlıyor, 9 saate kadar pil sunuyor ama uygulama desteği sınırlı. #Google #Gemini",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-10T18:02:38+03:00"
   }
 ]
