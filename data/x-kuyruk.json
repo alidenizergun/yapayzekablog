@@ -4494,5 +4494,29 @@
     "importance": 52,
     "featured": false,
     "date": "2026-12-11T20:01:32+03:00"
+  },
+  {
+    "slug": "alibaba-nin-qwen-ekibi-gorsel-animasyon-ve-sesi-kod",
+    "title": "Alibaba'nın Qwen ekibi, görsel, animasyon ve sesi kod olarak üreten Qwen-SVG'yi tanıttı",
+    "text": "Alibaba'nın Qwen ekibi, görüntü, animasyon, yazı ve sesi kod olarak üreten Qwen-SVG modelini tanıttı. Model ağırlıkları ve kıyaslama sonuçları paylaşılmadı. #Alibaba",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-11T21:03:58+03:00"
+  },
+  {
+    "slug": "cerebras-thinking-machines-lab-in-inkling-2-small-modelini",
+    "title": "Cerebras, Thinking Machines Lab'ın Inkling 2 Small modelini sınırlı bulut önizlemesiyle sundu",
+    "text": "Cerebras, Thinking Machines Lab'ın Inkling 2 Small modelini OpenAI uyumlu API ile sınırlı önizlemede sundu. Şirket saniyede 2.000 token'a kadar hız iddia ediyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-11T21:02:58+03:00"
+  },
+  {
+    "slug": "delightful-ai-yayimlanmamis-bilimsel-kayitlari-yapay-zeka-egitimine-cevirmek",
+    "title": "Delightful AI, yayımlanmamış bilimsel kayıtları yapay zeka eğitimine çevirmek için 12,5 milyon dolar aldı",
+    "text": "Delightful AI, yayımlanmamış bilimsel ve klinik kayıtları yapay zeka eğitimi için simüle ortamlara çeviriyor. Nava Ventures liderliğinde 12,5 milyon dolar tohum yatırımı aldı.",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-11T21:01:58+03:00"
   }
 ]

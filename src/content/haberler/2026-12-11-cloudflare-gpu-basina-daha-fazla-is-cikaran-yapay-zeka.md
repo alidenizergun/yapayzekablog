@@ -19,6 +19,22 @@ byNumbers:
     label: "SGLang'a göre daha hızlı istem işleme"
   - value: "yüzde 14'e kadar"
     label: "SGLang'a göre daha hızlı yanıt üretimi"
+photo:
+  id: "pixabay-2583383"
+  url: "/foto/px-2583383"
+  alt: "computer, keyboard, electronics, modern, technology"
+  author: "StockSnap"
+  authorUrl: "https://pixabay.com/users/StockSnap-894430/"
+  link: "https://pixabay.com/photos/computer-keyboard-electronics-2583383/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-2788918"
+  url: "/foto/px-2788918"
+  alt: "computer, notebook, office, code, programming"
+  author: "AlfredMuller"
+  authorUrl: "https://pixabay.com/users/AlfredMuller-1793373/"
+  link: "https://pixabay.com/photos/computer-notebook-office-code-2788918/"
+  source: "pixabay"
 sources:
   - title: "Cloudflare open-sources Infire, its AI engine, as new models outpace it"
     url: "https://thenextweb.com/news/cloudflare-open-sources-infire-rust-inference-engine"
