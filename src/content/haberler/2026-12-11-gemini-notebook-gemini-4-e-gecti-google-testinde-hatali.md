@@ -23,6 +23,20 @@ byNumbers:
     label: "Yanıt hızındaki artış"
   - value: "300"
     label: "Eşleştirilebilen açık ders kitabı"
+photo:
+  id: "n9AaeihA9HI"
+  url: "https://images.unsplash.com/photo-1761322572550-967ea8c0bfd9?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MXx8b3BlbiUyMG5vdGVib29rJTIwYW5kJTIwbGFwdG9wJTIwb24lMjBkZXNrfGVufDF8MHx8fDE3OTY5ODcwNjN8MA&ixlib=rb-4.1.0"
+  alt: "Open notebook with pen and pencils on desk"
+  author: "Clay Banks"
+  authorUrl: "https://unsplash.com/@claybanks"
+  link: "https://unsplash.com/photos/open-notebook-with-pen-and-pencils-on-desk-n9AaeihA9HI"
+photo2:
+  id: "6e7F96dBlAA"
+  url: "https://images.unsplash.com/photo-1772396867158-e26d9e6256b2?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8M3x8b3BlbiUyMG5vdGVib29rJTIwYW5kJTIwbGFwdG9wJTIwb24lMjBkZXNrfGVufDF8MHx8fDE3OTY5ODcyOTR8MA&ixlib=rb-4.1.0"
+  alt: "An open notebook with a pen on a wooden desk"
+  author: "Gabriel Cox"
+  authorUrl: "https://unsplash.com/@pendulumphotographs"
+  link: "https://unsplash.com/photos/an-open-notebook-with-a-pen-on-a-wooden-desk-6e7F96dBlAA"
 sources:
   - title: "Gemini Notebook, Gemini 4'e geçti: Google testinde hatalı yanıtlar azaldı"
     url: "https://www.teknoblog.com/gemini-notebook-gemini-4-modelleriyle-guncellendi/"
