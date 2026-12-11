@@ -1,180 +1,4 @@
 {
- "digg.com/ai/4t6key9e": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Brian Roemmele unveils Family Tree Detective, a Grok bot promising a paper trail"
- },
- "digg.com/ai/h34fmyy2": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "NSA says it is helping AI companies defend against foreign spies"
- },
- "9to5google.com/2026/12/08/gemini-notebook-redesign": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation"
- },
- "digg.com/ai/sp2bjj67": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Muse Spark Open’s speed race ends with a 3× H200 boost, Daniel Gross says"
- },
- "digg.com/ai/0psxon6k": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Chai Discovery announces AI design partnership with Gilead"
- },
- "digg.com/ai/ovtvq5br": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Mecka AI announces $126M Series C at a $1.4B valuation"
- },
- "unite.ai/tenstorrent-commits-to-buying-1-000-airev-ondemand-licenses": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Tenstorrent Commits to Buying 1,000 AIREV OnDemand Licenses"
- },
- "cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Anthropic restricts Claude AI models from being used to break cryptography"
- },
- "businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know."
- },
- "unite.ai/anthropic-bans-claude-use-for-developing-cryptographic-attacks": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Anthropic Bans Claude Use for Developing Cryptographic Attacks"
- },
- "unite.ai/perplexity-brings-security-teammates-to-enterprise-customers": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Perplexity Brings Security Teammates to Enterprise Customers"
- },
- "geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Se"
- },
- "digg.com/ai/mivfih07": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "World Labs says Atlas weights will go open-source in early 2027"
- },
- "teknoblog.com/whatsapp-scam-alert-ozelligi-android-ve-ios-icin-duyuruldu": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "WhatsApp, şüpheli mesajları cihaz içinde tarayan Scam Alert’ü açtı"
- },
- "donanimhaber.com/spacex-in-1-milyon-uydu-plani-rafa-kalkabilir-iste-nedeni--213902": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "SpaceX'in 1 milyon uydu planı rafa kalkabilir!"
- },
- "teknoblog.com/datologyai-100-milyon-yatirim": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "DatologyAI, eğitim verilerini hazırlayan araçları için 100 milyon dolar aldı"
- },
- "unite.ai/brex-to-acquire-logic-to-build-auditable-ai-agents-for-finance": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Brex to Acquire Logic to Build Auditable AI Agents for Finance"
- },
- "unite.ai/nsa-denies-slowing-ai-research-as-foreign-spies-target-labs": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "NSA Denies Slowing AI Research as Foreign Spies Target Labs"
- },
- "digg.com/ai/qznc5idg": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "RespanAI claims real-time vision and “unlimited memory” for Span-03"
- },
- "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it"
- },
- "digg.com/ai/kuh87qd9": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Gradio says NeurIPS 2026 × ML Intern hackathon has reproduced 200+ papers"
- },
- "digg.com/ai/6twlwv5z": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "BLIP-3D unifies three paths to 3D generation, @weikaih04 says"
- },
- "digg.com/ai/7v8imcim": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "BlancheMinerva calls BERT a Test of Time “slam dunk”"
- },
- "digg.com/ai/rklkbune": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Demis Hassabis calls for human oversight of AI, including RSI"
- },
- "claude.com/changelog/cyber-safeguards-cryptanalysis": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems "
- },
- "digg.com/ai/9luijz9u": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "West announces new paper on executive-branch AI and the separation of powers"
- },
- "digg.com/ai/t5bcob3m": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Anthropic tightens Claude’s codebreaking rules. Legitimate math may get caught, too."
- },
- "digg.com/ai/28ga7lhx": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Formal announces $35M Series A led by a16z"
- },
- "unite.ai/anthropic-adds-individual-agent-credentials-to-claude-in-beta": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Anthropic Adds Individual Agent Credentials to Claude in Beta"
- },
- "mashable.com/tech/google-doubles-gemini-api-rates-as-ai-assisted-coding-costs-surge": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Google doubles Gemini API rates as AI-assisted coding costs surge"
- },
- "thenextweb.com/news/filip-kaliszan-verkada-physical-ai-security-tnw-podcast": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Filip Kaliszan says Verkada’s AI yells at intruders before they break in"
- },
- "teknoblog.com/roblox-build-oyun-uretme-abd": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Roblox, telefonda yapay zekâyla oyun kuran Build’ü ABD’de açtı"
- },
- "inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"
- },
- "computerworld.com/article/4258037/fleet-5-offers-up-ai-powered-mdm-configuration-tools.html": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Fleet 5 offers up AI-powered MDM configuration tools"
- },
- "techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic"
- },
- "zdnet.com/tech/google-ends-support-pixel-6-pixel-6-pro": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Google just cut off support for Pixel 6 and Pixel 6 Pro – what to know if you own one"
- },
- "thenextweb.com/news/megaspeed-nvidia-indictment-shuwei-shao-super-micro-china": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "US charges Chinese executive with diverting Nvidia servers for Megaspeed"
- },
- "teknoblog.com/nothing-ear-note-ozellikleri-ve-fiyati-yapay-zekali": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Nothing Ear (note), ses kaydeden şarj kutusuyla 199 dolara çıktı"
- },
- "theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Canva’s new AI agent can design across its entire platform"
- },
- "unite.ai/canva-cora-editable-designs-across-formats": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Canva’s Cora Turns One Brief Into Editable Designs Across Formats"
- },
- "zdnet.com/business/agent-security-business-risks-rsa-survey": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "Some businesses simply can’t stop a compromised agent, report finds"
- },
- "engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "NYT sues SpaceX over copyright infringement"
- },
- "docs.google.com/spreadsheets/d/15yku_qczz75zwmedp3xoyw5usr4c2rgoj6jch5f5sye/edit?usp=sharing": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "There Is No Consensus Intro to AI Safety Reading List"
- },
- "openrouter.ai/state-of-ai/2026": {
-  "at": "2026-12-08T19:01:24.408Z",
-  "title": "State of AI 2026 by OpenRouter"
- },
  "washingtonpost.com/national-security/2026/12/08/nuclear-arms-control-advocates-have-warning-ai-researchers": {
   "at": "2026-12-08T20:01:37.762Z",
   "title": "Nuclear arms control advocates have a warning for AI researchers"
@@ -7246,5 +7070,125 @@
  "washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data": {
   "at": "2026-12-11T19:01:21.243Z",
   "title": "U.K. investigates alleged breach of public figures’ passport data"
+ },
+ "digg.com/ai/ezugaewm": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Rhine Group publishes three AI papers—and flags Europe’s 5% share of global AI compute"
+ },
+ "donanimhaber.com/yerli-yapay-zeka-tubitak-bilge-nasil-kullanilir-ucretsiz-kullan--214063": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Yerli yapay zeka TÜBİTAK Bilge kullanıma açıldı: DH farkıyla hemen ücretsiz deneyin!"
+ },
+ "digg.com/ai/g5uvdq1y": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Meta’s Muse goes 27 for 27 on EU free iPhone app charts, 9to5Mac reports"
+ },
+ "digg.com/ai/x49j3gkb": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "METR’s @rowanwhuang says AI agents beat a cybersecurity pro in a toy service-control contest"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodeiye-gore-yapay-zekanin-tehditlerine-dair-endiseler-gercege-donusuyor/4156260": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Anthropic CEO'su Amodei'ye göre yapay zekanın tehditlerine dair endişeler gerçeğe dönüşüyor"
+ },
+ "the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Midjourney is back with a major V9 update to its AI image generator"
+ },
+ "digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "ChatGPT gets a huge GPT 6.3 Astra upgrade that lets it understand audio, video, and work autonomously for a day"
+ },
+ "unite.ai/openai-launches-gpt-6-3-astra-with-native-audio-and-video-perception": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception"
+ },
+ "digg.com/ai/v6a08un3": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Newsom says he signed order to get California ready for new AI safety laws"
+ },
+ "ntv.com.tr/teknoloji/openai-yeni-yapay-zeka-modeli-gpt-63-astrayi-tanitti-1755073": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı"
+ },
+ "digg.com/ai/rxcp0hog": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Anthropic has “moderate confidence” it can align Claude enough to forgo internal sabotage monitoring"
+ },
+ "thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "OpenAI’s GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses"
+ },
+ "anthropic.com/research/acceleration-in-ai-capabilities": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Anthropic study that includes \"Model 7\" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the "
+ },
+ "digg.com/ai/wwvjvegg": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "GPT-6.3 Astra is here, but Every’s Dan Shipper isn’t sold on switching back"
+ },
+ "venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, "
+ },
+ "digg.com/ai/s8hz0vg1": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "LangChain course creator @divyasan0 announces Advanced Evals module and capstone"
+ },
+ "the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
+ },
+ "digg.com/ai/p7k2smu1": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Protests could challenge India’s AI data center ambitions, Bloomberg reports"
+ },
+ "9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes"
+ },
+ "theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and "
+ },
+ "digg.com/ai/9xzqx2sq": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "LiveFlow’s Lasse Kalkar pitches Nara as restaurants’ AI finance chief"
+ },
+ "deploymentsafety.openai.com/gpt-6-3-astra": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-"
+ },
+ "digg.com/ai/byfh8j9d": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "@bot says Grok Bot lets you ask about your screen without the app shuffle"
+ },
+ "thenextweb.com/news/tesla-cybercab-robotaxi-miami-launch": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Tesla’s steering-wheel-free Cybercab starts giving rides in Miami"
+ },
+ "digg.com/ai/guhxyp5c": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Atoosa Kasirzadeh says her NeurIPS talk will tackle agentic AI and science’s future"
+ },
+ "zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics"
+ },
+ "cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
+ },
+ "openai.com/index/introducing-gpt-6-3-astra": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Introducing GPT‑6.3 Astra"
+ },
+ "techradar.com/pro/the-future-of-printing-might-not-actually-be-printing-and-hp-knows-it": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "The future of printing might not actually be printing – and HP knows it"
+ },
+ "unite.ai/oura-closes-counsel-health-deal-to-connect-ai-guidance-with-physicians": {
+  "at": "2026-12-11T20:01:19.281Z",
+  "title": "Oura Closes Counsel Health Deal to Connect AI Guidance with Physicians"
  }
 }
