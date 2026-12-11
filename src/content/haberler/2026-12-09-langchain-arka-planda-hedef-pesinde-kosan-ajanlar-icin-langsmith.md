@@ -12,6 +12,14 @@ keyPoints:
   - "LangSmith Managed Agents, arka planda çalışan ve hafızası olan ajanlar için yönetilen bir hizmet."
   - "Hassas işlemler insan onayı için durdurulabiliyor, ajan kodu yalıtılmış ortamda çalışıyor."
   - "Hizmet beta olarak Plus ve Enterprise planlarında sunuluyor."
+photo:
+  id: "pixabay-3699316"
+  url: "/foto/px-3699316"
+  alt: "gears, skyline, work, mechanics, work processes"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/gears-skyline-work-mechanics-3699316/"
+  source: "pixabay"
 sources:
   - title: "LangChain Launches LangSmith Managed Agents for Persistent AI Agents"
     url: "https://www.unite.ai/langchain-launches-langsmith-managed-agents-for-persistent-ai-agents/"
