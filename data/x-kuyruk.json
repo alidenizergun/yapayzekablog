@@ -4326,5 +4326,13 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-11T10:02:45+03:00"
+  },
+  {
+    "slug": "gemini-notebook-gemini-4-e-gecti-google-testinde-hatali",
+    "title": "Gemini Notebook Gemini 4'e geçti: Google testinde hatalı yanıtlar yüzde 93 azaldı",
+    "text": "Gemini Notebook, Gemini 4'e geçti. Google'ın NotebookBench testinde hatalı yanıtlar Gemini 3'e göre yüzde 93 azaldı. #Gemini",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-11T11:02:54+03:00"
   }
 ]

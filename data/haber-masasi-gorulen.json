@@ -1,88 +1,4 @@
 {
- "scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals"
- },
- "webrazzi.com/2026/12/08/amd-robotik-simulasyon-sirketi-robotec-ai-i-satin-aldi": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "AMD, robotik simülasyon şirketi Robotec.ai'ı satın aldı"
- },
- "digg.com/ai/s1mevuhn": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "@math_rachel says NeurIPS 2026 Education Track tutorials are open source"
- },
- "unite.ai/innok-robotics-confirms-listing-completion-and-plans-xetra-move": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Innok Robotics Confirms Listing Completion and Plans Xetra Move"
- },
- "unite.ai/hugging-face-schedules-ssh-host-key-rotation-with-post-quantum-keys": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys"
- },
- "thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "The New York Times sues Musk’s SpaceXSI over Grok’s AI training"
- },
- "digg.com/ai/savs7uun": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "builderleader frames the debate over agent reliability on long-horizon tasks versus open models on modest hardware"
- },
- "bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance"
- },
- "analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media"
- },
- "donanimhaber.com/yapay-zekada-yeni-asamaya-gecildi-ajanlar-birbirine-baglanacak--213883": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Yapay zekada bir sonraki adım atıldı: Ajanlar birbirine bağlanacak"
- },
- "log.com.tr/openai-nvidia-microsoft-ve-notion-yapay-zeka-ajanlari-arasinda-gecisi-kolaylastirmak-icin-bir-araya-geldi": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "OpenAI, Nvidia, Microsoft ve Notion, yapay zeka ajanları arasında geçişi kolaylaştırmak için bir araya geldi"
- },
- "teknoblog.com/aws-greenlight-yapay-zeka-ajan-kurallari": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "AWS Greenlight yapay zeka ajanlarının kurallarını uyguluyor"
- },
- "unite.ai/amazon-tests-rivr-delivery-robots-alongside-drivers-in-austin": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Amazon Tests RIVR Delivery Robots Alongside Drivers in Austin"
- },
- "unite.ai/spacexsi-sued-over-alleged-use-of-millions-of-times-works-for-grok": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok"
- },
- "donanimhaber.com/nvidia-uzerinde-kara-bulutlar--213882": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Nvidia yatırımcıları dava açıyor, hisse yine dibe vurdu"
- },
- "aa.com.tr/tr/bilim-teknoloji/nvidianin-2020de-yapilan-anlasma-kapsaminda-cine-gpu-tedarikini-taahhut-ettigi-iddiasi/4151348": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Nvidia'nın 2020'de yapılan anlaşma kapsamında Çin'e GPU tedarikini taahhüt ettiği iddiası"
- },
- "digg.com/ai/1k7d0r18": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "EvalEval announces NeurIPS 2026 stops: lunch in Sydney, Evaluation Cards in Atlanta"
- },
- "geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Amazon confirms it is testing stair-climbing, four-wheeled delivery robots from Rivr, a Zurich-based autonomous robotics startup it acquired"
- },
- "theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn"
- },
- "digg.com/ai/zhgprya2": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Hamel Husain predicts Quail will become critical infrastructure for AI evals"
- },
- "digg.com/ai/l0mjdr0w": {
-  "at": "2026-12-08T08:01:13.686Z",
-  "title": "Theo says Antigravity’s desktop app feels better to use than ChatGPT/Codex"
- },
  "analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai": {
   "at": "2026-12-08T09:01:20.446Z",
   "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI"
@@ -7426,5 +7342,65 @@
  "arxiv.org/abs/2612.15898": {
   "at": "2026-12-11T07:01:21.880Z",
   "title": "Agentic Skill Attribution via Causal Graph Discovery"
+ },
+ "technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Kimi reportedly prepares first Flash model with support for Chinese chips"
+ },
+ "scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in ‘edge’ AI"
+ },
+ "webrazzi.com/2026/12/11/conduct-1-35-milyar-dolar-degerleme-uzerinden-100-milyon-dolar-yatirim-aldi": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Conduct, 1,35 milyar dolar değerleme üzerinden 100 milyon dolar yatırım aldı"
+ },
+ "teknoblog.com/adobe-meta-muse-yapay-zeka-entegrasyonu": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Adobe, Photoshop ve Acrobat özelliklerini Meta’nın yapay zekâsına taşıdı"
+ },
+ "analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants"
+ },
+ "digg.com/ai/m1vk0cut": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "@zhujiajun reports a “smooth” 40-minute driverless ride from Nuro HQ"
+ },
+ "digg.com/ai/gopfluuc": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Replit’s @amasad says AI trained on public data should be a public good"
+ },
+ "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+ },
+ "teknoblog.com/meta-whatsapp-muse-rakibi-instinct-yapay-zeka-engeli": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Meta, WhatsApp’ta rakip yapay zekâ asistanını engelliyor ama Türkiye kapsam dışında"
+ },
+ "digg.com/ai/j6z0uiyv": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Perplexity’s Lequn Chen says its Lotus LLM trainer was built entirely with coding agents"
+ },
+ "teknoblog.com/gemini-notebook-gemini-4-modelleriyle-guncellendi": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Gemini Notebook, Gemini 4’e geçti: Google testinde hatalı yanıtlar azaldı"
+ },
+ "businessinsider.com/cognition-ceo-scott-wu-job-safe-from-ai-devin-2026-12": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Cognition CEO Scott Wu says he believes the AI coding agent his company built will someday replace him"
+ },
+ "bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "A look at growing data center protests in India, threatening $200B+ in planned investments by the Ambani and Adani families, Google, Amazon,"
+ },
+ "digg.com/ai/a3rdxvxt": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Sakana AI announces Hitachi alliance on cybersecurity and sovereign AI"
+ },
+ "teknoblog.com/xiaomi-watch-6-ai-glasses-ozellikleri-fiyati": {
+  "at": "2026-12-11T08:01:25.454Z",
+  "title": "Xiaomi Watch 6 ve AI Glasses iddialı donanım özellikleriyle tanıtıldı"
  }
 }
