@@ -1,44 +1,4 @@
 {
- "pandaily.com/alibaba-launches-happywan-ai-video-model": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s"
- },
- "digg.com/ai/7josvgwv": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Slotkin tells TIME: Pause advanced AI development, data center construction and top AI chip exports to China"
- },
- "technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Alibaba unveils HappyWan AI video model with up to 45 seconds of video generation in a single run"
- },
- "x.com/__alpoge__": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conje"
- },
- "x.com/ch402/status/1295063684545314818?a=glbdiwmfjewpg-5ti7c&s=20": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Sky Above Sky"
- },
- "wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ b"
- },
- "cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro"
- },
- "digg.com/ai/ufojgh0h": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "EMS researchers say one training objective can tackle reasoning and planning"
- },
- "zhoujingyu.com/nedo": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
- },
- "unite.ai/tuya-smart-links-home-energy-assets-to-french-flexibility-platform": {
-  "at": "2026-12-08T03:01:19.384Z",
-  "title": "Tuya Smart Links Home Energy Assets to French Flexibility Platform"
- },
  "digg.com/ai/ht2anlxy": {
   "at": "2026-12-08T04:10:54.688Z",
   "title": "prime-rl v0.12.0 is out, with up to 1.55× trainer speedup, says @samsja19"
@@ -7446,5 +7406,25 @@
  "digg.com/ai/thu0uuph": {
   "at": "2026-12-11T03:01:14.855Z",
   "title": "Anthropic shifts risk designation from “very low” to “low,” according to scaling01"
+ },
+ "digg.com/ai/56v9eu4j": {
+  "at": "2026-12-11T04:01:23.313Z",
+  "title": "OpenFace pitches BitTorrent as a lifeboat for AI models and datasets"
+ },
+ "marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data": {
+  "at": "2026-12-11T04:01:23.313Z",
+  "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code"
+ },
+ "digg.com/ai/0iimo6e8": {
+  "at": "2026-12-11T04:01:23.313Z",
+  "title": "Shane Gu’s NeurIPS AGI framework: amortization, hierarchy and causality"
+ },
+ "unite.ai/openai-names-georgie-jeffreys-cmo-to-lead-global-marketing": {
+  "at": "2026-12-11T04:01:23.313Z",
+  "title": "OpenAI Names Georgie Jeffreys CMO to Lead Global Marketing"
+ },
+ "technode.com/2026/12/11/xiaomi-launches-ai-glasses-pro-with-50mp-camera-4k-video-and-eye-tracking": {
+  "at": "2026-12-11T04:01:23.313Z",
+  "title": "Xiaomi launches AI Glasses Pro with 50MP camera, 4K video and eye tracking"
  }
 }
