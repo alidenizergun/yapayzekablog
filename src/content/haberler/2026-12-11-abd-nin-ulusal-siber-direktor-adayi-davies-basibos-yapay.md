@@ -13,6 +13,14 @@ keyPoints:
   - "Gönüllü yapay zeka anlaşmalarının yasalaşması konusunda net bir tutum belirtmedi."
   - "Bilgi Paylaşımı Yasası cuma günü sona erecek; Davies yeniden yetkilendirme istedi."
 whatsNext: "2015 tarihli Siber Güvenlik Bilgi Paylaşımı Yasası cuma günü sona eriyor."
+photo:
+  id: "pixabay-1022791"
+  url: "/foto/px-1022791"
+  alt: "committee room, meeting, capitol, building, california"
+  author: "sarangib"
+  authorUrl: "https://pixabay.com/users/sarangib-37542/"
+  link: "https://pixabay.com/photos/committee-room-meeting-capitol-1022791/"
+  source: "pixabay"
 sources:
   - title: "National cyber director nominee Kirsten Davies confirmation hearing"
     url: "https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/"
