@@ -1,64 +1,4 @@
 {
- "digg.com/ai/ht2anlxy": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "prime-rl v0.12.0 is out, with up to 1.55× trainer speedup, says @samsja19"
- },
- "teknoblog.com/playstation-6-icin-adaptive-super-resolution-patenti-cikti": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "PlayStation 6 patentinde 16 kat yapay zekâ ölçekleme detayı çıktı"
- },
- "unite.ai/cognichip-macnica-ai-chip-design-japan": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "Cognichip Brings AI Chip Design to Japan Through Macnica"
- },
- "technode.com/2026/12/08/chinas-ai-wellness-tech-is-looking-overseas-can-it-meet-overseas-standards": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "China’s AI wellness tech is looking overseas. Can it meet overseas standards?"
- },
- "gradual-disempowerment.ai": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "We're already there; we will be automated; it's just diffusion"
- },
- "digg.com/ai/krqo2lxw": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "Together says eight preemptible H100s cost about $5.33 for a 20-minute run"
- },
- "digg.com/ai/t2u26cmq": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "Epoch AI says Gemini 4 Carbon’s board-game practice is paying off"
- },
- "shiftdelete.net/ios-27-3-rc-yayinlandi-siri-ai-turkce": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "iOS 27.3 RC yayınlandı: Siri AI Türkçe geliyor"
- },
- "analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day"
- },
- "digg.com/ai/psnehc6x": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "RunAnywhereAI reports up to 2.4× H100’s tokens per dollar on Trainium2 in AgentX"
- },
- "semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete "
- },
- "digg.com/ai/juvdhoig": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "Soleio announces Dec. 9 design chat with Grok Bot designer John Bai"
- },
- "unite.ai/nvidia-closes-sharply-lower-in-broad-ai-linked-stock-retreat": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/articleshow/136546337.cms": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "Nvidia agreed to 'non public' conditions with China to get key technology, testimony shows"
- },
- "news.ycombinator.com/item?id=50802246": {
-  "at": "2026-12-08T04:10:54.688Z",
-  "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
- },
  "proceedings.mlr.press/v306/orgad26a.html": {
   "at": "2026-12-08T05:01:18.162Z",
   "title": "The Missing Feedback Loop in AI Safety Research"
@@ -7426,5 +7366,53 @@
  "technode.com/2026/12/11/xiaomi-launches-ai-glasses-pro-with-50mp-camera-4k-video-and-eye-tracking": {
   "at": "2026-12-11T04:01:23.313Z",
   "title": "Xiaomi launches AI Glasses Pro with 50MP camera, 4K video and eye tracking"
+ },
+ "bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "Who is Time Person of The Year Dario Amodei?"
+ },
+ "shiftdelete.net/bae-systems-raf-eurofighter-typhoon-bakim-sozlesmesi": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "BAE, Eurofighter Typhoon için dev sözleşme aldı"
+ },
+ "digg.com/ai/t63hivbs": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "Google announces eight Nano Banana 3 tools for Flow"
+ },
+ "digitaltrends.com/computing/ai-toys-may-be-collecting-way-more-data-on-your-kid-than-any-santa-should": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "AI toys may be collecting way more data on your kid than any Santa should"
+ },
+ "digg.com/ai/2hzsm7l4": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "GuanyangW says Peng Zhang’s tool translates Lean statements into English"
+ },
+ "analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "Voice AI Started Speaking India's Language in 2026"
+ },
+ "shiftdelete.net/gemini-bagli-uygulamalar-apple-health": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "Gemini'ye Apple Health desteği geliyor"
+ },
+ "digg.com/ai/vtg4x6u8": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "Mila: NeurIPS 2026 climate workshop is free to watch online"
+ },
+ "digg.com/ai/l0hpibpa": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "@nikitamounier introduces Reflex, a “toy” full-duplex model for robotics"
+ },
+ "digg.com/ai/ewf8qdy6": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "GLM-5.4’s provider choice changes the bill: Artificial Analysis reports a roughly 6x task-cost gap"
+ },
+ "hurriyet.com.tr/dunya/ask-skandalinin-faturasi-kesildi-1-5-milyonluk-maas-1-dolara-dustu-43409897": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "Aşk skandalının faturası kesildi… 1.5 miLyonluk maaş 1 dolara düştü"
+ },
+ "twitter.com/franzbruckhoff/status/2130839147124519241": {
+  "at": "2026-12-11T05:01:15.719Z",
+  "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models"
  }
 }

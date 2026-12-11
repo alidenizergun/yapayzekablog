@@ -13,6 +13,13 @@ keyPoints:
   - "Jeff Klinger 14 yıl çalıştığı Google'dan açık mektupla istifa etti."
   - "Gerekçesi Google'ın otonom silah geliştirmeme sözünden dönmesi ve yapay zekanın hızı."
   - "TechCrunch, Google'dan yorum istedi; haberde şirketin yanıtına yer verilmiyor."
+photo:
+  id: "HsMVmGngmWM"
+  url: "https://images.unsplash.com/photo-1769002240965-7cc4b129d81a?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8NXx8ZW1wdHklMjBvZmZpY2UlMjBkZXNrJTIwcmVzaWduYXRpb258ZW58MXwwfHx8MTc5Njk0MTEwMnww&ixlib=rb-4.1.0"
+  alt: "An empty office desk in front of a window"
+  author: "Jon Tyson"
+  authorUrl: "https://unsplash.com/@jontyson"
+  link: "https://unsplash.com/photos/an-empty-office-desk-in-front-of-a-window-HsMVmGngmWM"
 sources:
   - title: "Google engineer resigns over 'reckless pace of AI development'"
     url: "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"

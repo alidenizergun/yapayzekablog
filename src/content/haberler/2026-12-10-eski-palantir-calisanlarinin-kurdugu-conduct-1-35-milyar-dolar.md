@@ -34,6 +34,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Innovalabs-22783312/"
   link: "https://pixabay.com/photos/software-development-developer-6523979/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1839876"
+  url: "/foto/px-1839876"
+  alt: "laptop, notebook, cellphone, computer, desk"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/laptop-notebook-cellphone-computer-1839876/"
+  source: "pixabay"
 sources:
   - title: "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
     url: "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
