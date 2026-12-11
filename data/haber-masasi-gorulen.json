@@ -1,120 +1,4 @@
 {
- "bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chip"
- },
- "nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions"
- },
- "digg.com/ai/s7josx1t": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Organizers set “Who Verifies the Agents?” workshop for December 12 at NeurIPS 2026"
- },
- "digg.com/ai/g2a08phb": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "@jefftangx highlights Ted Chiang’s vision of scientists decoding superintelligence"
- },
- "digg.com/ai/s0tyaksb": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "@PatrickPyn35903 introduces SDDC, a mix-and-match codebase for diffusion language models"
- },
- "techradar.com/pro/kickstarters-dual-os-piston-v-mini-pc-now-features-a-ryzen-ai-9-hx-370-with-up-to-128gb-of-ram-and-4tb-of-ssd-space-just-as-its-december-ship-date-arrives": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Kickstarter's dual-OS Piston V mini PC now features a Ryzen AI 9 HX 370 with up to 128GB of RAM and 4TB of SSD space, just as its December s"
- },
- "digg.com/ai/mh0owny8": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "@togelius urges AI lab figures to sign anti-personhood letter, singling out Anthropic"
- },
- "digg.com/ai/cpaqd7yi": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Richard Socher: A top-down AI pause would be “self-serving” for race leaders"
- },
- "unite.ai/saviynt-launches-ai-agent-identity-provider-with-delegation-controls": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Saviynt Launches AI Agent Identity Provider with Delegation Controls"
- },
- "metr.org/time-horizons": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "The LLM Scaffolding Fallacy"
- },
- "digg.com/ai/9vr4bqsq": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Amplify Partners spotlights Engram Lab’s work, jxmnop says"
- },
- "engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?"
- },
- "engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "California bill would place third-party safety auditors in major AI companies"
- },
- "latent.space/p/multiply": {
-  "at": "2026-12-08T01:01:17.720Z",
-  "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs"
- },
- "scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Why China plays down immediate threat from AI’s ability to crack encryption"
- },
- "digg.com/ai/ulos4u9a": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Thompson: Kai-Fu Lee is open to an “AI god,” but chooses to believe otherwise"
- },
- "siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium"
- },
- "digg.com/ai/en30nf0p": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "StepFun’s chief scientist says Step 5’s 92 layers have a redundancy problem"
- },
- "digg.com/ai/fqsdtjfz": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Neuralink shares video on what it calls “telepathic robot arm control”"
- },
- "digg.com/ai/3qvogemi": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "LIFE announces Wednesday debut for Neuralink documentary ‘The Merge’"
- },
- "digg.com/ai/4xfy5huh": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Arav Srinivas marks Perplexity’s fourth birthday with a GPT-3.5 throwback"
- },
- "digg.com/ai/kzcyh9ns": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "@skcd42 says 300+ agents helped build and deploy Corebox"
- },
- "digg.com/ai/eqipyas6": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Feynman-0 Flash trained on physics but got better at coding too, RadixArk says"
- },
- "unite.ai/xcity-plans-20gw-argentine-ai-buildout-using-solar-and-gas": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "XCITY Plans 20GW Argentine AI Buildout Using Solar and Gas"
- },
- "digg.com/ai/dcm20ave": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Anthropic’s Claude Code trial: More research starts, no clear paper-output boost after six months"
- },
- "digg.com/ai/z0r2r5xq": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "Viktor announces Series B at $2B valuation, pitches AI goals over task lists"
- },
- "techradar.com/pro/reword-this-without-sound-ing-like-we-broke-the-law-georgia-city-manager-reportedly-drafted-a-data-center-ordinance-with-a-zoning-district-that-doesnt-exist-using-chatgpt": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "'Reword this without sound[ing] like we broke the law': Georgia city manager reportedly drafted a data center ordinance with a zoning distri"
- },
- "digg.com/ai/jubj5vyk": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "AI science can’t brainstorm its way past lab bottlenecks, researchers argue"
- },
- "simonwillison.net/2026/dec/7/llm": {
-  "at": "2026-12-08T02:01:11.618Z",
-  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
- },
  "pandaily.com/alibaba-launches-happywan-ai-video-model": {
   "at": "2026-12-08T03:01:19.384Z",
   "title": "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s"
@@ -7426,5 +7310,65 @@
  "theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic": {
   "at": "2026-12-11T01:01:16.543Z",
   "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’"
+ },
+ "microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026"
+ },
+ "yourstory.com/2026/12/amazon-bets-on-ai-exports-india-pratilipi-unique-platform-for-indian-storytelling": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Amazon bets big on AI and exports in India; How Pratilipi built a unique platform for Indian storytelling"
+ },
+ "digg.com/ai/zu1o0cp6": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Organizers announce ML for Systems’ 10th edition at NeurIPS 2026"
+ },
+ "digg.com/ai/seg0wkri": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "OpenAI taps Uber’s Georgie Jeffreys as CMO, The Information reports"
+ },
+ "yourstory.com/2026/12/parkobot-rent-private-parking-spaces-robotic-barrier-app-kolkata": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "How Parkobot is tackling urban parking problems by monetising unused private spaces"
+ },
+ "digg.com/ai/5e34vojn": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Palantir partners with Thinking Machines on custom AI, Wall St Engine reports"
+ },
+ "businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "This AI shopping app is getting a lot of hate. It’s backed by some of the biggest names in tech."
+ },
+ "digg.com/ai/scgzkndi": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "FT: Nvidia proposes chip rentals to curb smuggling"
+ },
+ "digg.com/ai/20fdei8b": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Anthropic now rates catastrophic risk from automated AI R&D as “uncertain”"
+ },
+ "digg.com/ai/1o66c39f": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Lockheed Martin says it’s widening ChatGPT Desktop access"
+ },
+ "digg.com/ai/rp29mxig": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Gordon Wetzstein reports 4.7× faster FLUX.2 [klein] sampling at 2048×2048 with Spectral Tracing"
+ },
+ "unite.ai/canada-intelligence-strategy-foreign-spying-sovereign-ai": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "Canada Unveils Intelligence Strategy to Expand Overseas Spying and Build Sovereign AI"
+ },
+ "digg.com/ai/ts5p5p25": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "U.S. Southern Command says unmanned boats pursued suspected drug smugglers in Panama Bay"
+ },
+ "github.com/dicklesworthstone/pi_agent_rust": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "pi_agent_rust – Native AI coding agent CLI written in Rust"
+ },
+ "lesswrong.com/posts/eyt5wmyw44lmdcwfw/you-can-just-do-things": {
+  "at": "2026-12-11T02:01:23.249Z",
+  "title": "You can just do things"
  }
 }
