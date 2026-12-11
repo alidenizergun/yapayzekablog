@@ -4342,5 +4342,21 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-11T12:02:21+03:00"
+  },
+  {
+    "slug": "tubitak-turkce-buyuk-dil-modeli-ailesi-bilge-yi-indirilebilir",
+    "title": "TÜBİTAK, Türkçe büyük dil modeli ailesi BİLGE'yi indirilebilir olarak yayımladı",
+    "text": "TÜBİTAK BİLGEM'in Türkçe büyük dil modeli ailesi BİLGE kullanıma sunuldu. Beş modelden oluşan aile sohbet uygulaması değil, kurumların kendi sunucularında çalıştırabileceği açık ağırlıklı modeller. #BİLGE",
+    "importance": 72,
+    "featured": false,
+    "date": "2026-12-11T13:03:17+03:00"
+  },
+  {
+    "slug": "grok-bot-uygulamasi-apple-watch-a-geldi-saatten-sesli",
+    "title": "Grok Bot uygulaması Apple Watch'a geldi, saatten sesli görüşme başlatılıyor",
+    "text": "Grok Bot Apple Watch'a geldi. Saatten sesli görüşme başlatılabiliyor, yanıtlar ekranda yazılı görünüyor. Botlar özelliği yalnızca ücretli planda çalışıyor. #Grok",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-11T13:02:17+03:00"
   }
 ]
