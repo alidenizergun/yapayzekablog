@@ -4470,5 +4470,29 @@
     "importance": 62,
     "featured": false,
     "date": "2026-12-11T19:01:59+03:00"
+  },
+  {
+    "slug": "cloudflare-gpu-basina-daha-fazla-is-cikaran-yapay-zeka",
+    "title": "Cloudflare, GPU başına daha fazla iş çıkaran yapay zeka motoru Infire'ı açık kaynak yaptı",
+    "text": "Cloudflare, Rust ile yazdığı çıkarım motoru Infire'ı Apache 2.0 lisansıyla açık kaynak yaptı. Şirket kendi testlerinde SGLang'dan yüzde 44'e kadar hızlı olduğunu söylüyor ama yeni dağıtımlarda kullanmayacak. #Cloudflare",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-11T20:03:32+03:00"
+  },
+  {
+    "slug": "databricks-kurumsal-verilerde-arama-yapan-yeni-modeli-instructed-retriever",
+    "title": "Databricks, kurumsal verilerde arama yapan yeni modeli Instructed-Retriever-2'yi tanıttı",
+    "text": "Databricks, kurumsal ajanlar için tek bir arama modeli olan Instructed-Retriever-2'yi tanıttı. Şirkete göre model, rakip modellerden yarı gecikmeyle daha iyi sonuç veriyor. #Databricks",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-11T20:02:32+03:00"
+  },
+  {
+    "slug": "openai-ilk-kullanim-verilerini-acikladi-chatgpt-ve-codex-istegi",
+    "title": "OpenAI ilk kullanım verilerini açıkladı: ChatGPT ve Codex isteği ortalama 2,9 watt saat harcıyor",
+    "text": "OpenAI ilk kullanım verilerini açıkladı: medyan ChatGPT ya da Codex isteği 0,33 watt saat, ortalama ise ağır kullanıcıların etkisiyle 2,9 watt saat elektrik harcıyor. #OpenAI",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-11T20:01:32+03:00"
   }
 ]
