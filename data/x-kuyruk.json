@@ -4390,5 +4390,21 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-11T14:01:10+03:00"
+  },
+  {
+    "slug": "elevenlabs-ses-kaybi-yasayan-yedi-sanatcinin-yapay-zekayla-geri",
+    "title": "ElevenLabs, ses kaybı yaşayan yedi sanatçının yapay zekayla geri kazandığı sesleriyle albüm çıkardı",
+    "text": "ElevenLabs, sesini kaybeden yedi sanatçının yapay zekayla geri kazandığı sesleriyle söylediği ilk derleme albümü Impact Album, Volume 1'i ElevenMusic'te yayımladı. #ElevenLabs",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-11T14:37:52+03:00"
+  },
+  {
+    "slug": "cisco-guvenlik-ekipleri-icin-yapay-zeka-yazilimi-gelistiren-crimson",
+    "title": "Cisco, güvenlik ekipleri için yapay zeka yazılımı geliştiren Crimson Ray'i satın aldı",
+    "text": "Cisco, güvenlik ekipleri için yapay zeka yazılımı geliştiren Crimson Ray'i satın aldı. Ekip, Splunk bünyesinde insan denetimli güvenlik iş akışları kuracak. #Cisco",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-11T14:36:52+03:00"
   }
 ]
