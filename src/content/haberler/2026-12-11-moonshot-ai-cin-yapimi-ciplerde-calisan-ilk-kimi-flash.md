@@ -13,6 +13,22 @@ keyPoints:
   - "Modelin Çin yapımı çiplerde çıkarım yapmayı desteklemesi bekleniyor."
   - "Hedef, K3'ün yeteneklerini koruyarak DeepSeek'in benzer modelinin hız ve fiyatına ulaşmak."
 format: kisa
+photo:
+  id: "pixabay-4955429"
+  url: "/foto/px-4955429"
+  alt: "hardware, technology, motherboard, electronics, chip"
+  author: "SlimeyFox"
+  authorUrl: "https://pixabay.com/users/SlimeyFox-6041778/"
+  link: "https://pixabay.com/photos/hardware-technology-motherboard-4955429/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-4254845"
+  url: "/foto/px-4254845"
+  alt: "chip, technology, computer, electronics, board"
+  author: "InWay"
+  authorUrl: "https://pixabay.com/users/InWay-8660028/"
+  link: "https://pixabay.com/photos/chip-technology-computer-4254845/"
+  source: "pixabay"
 sources:
   - title: "Kimi reportedly prepares first Flash model with support for Chinese chips"
     url: "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/"
