@@ -4430,5 +4430,29 @@
     "importance": 28,
     "featured": false,
     "date": "2026-12-11T17:03:07+03:00"
+  },
+  {
+    "slug": "unreal-engine-5-9-cikti-claude-code-ve-codex",
+    "title": "Unreal Engine 5.9 çıktı: Claude Code ve Codex doğrudan editörde çalışıyor",
+    "text": "Epic Games, Unreal Engine 5.9'u yayımladı: Claude Code, OpenAI Codex, Cursor ve OpenCode artık doğrudan editörün içinde çalışabiliyor. #UnrealEngine",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-11T18:04:26+03:00"
+  },
+  {
+    "slug": "yapay-zeka-veri-merkezleri-icin-sudan-tasarruflu-sogutma-yapan",
+    "title": "Yapay zeka veri merkezleri için sudan tasarruflu soğutma yapan Karman 320 milyon dolar aldı",
+    "text": "Yapay zeka veri merkezleri için su kullanmayan soğutma sistemleri üreten Karman Industries, 1,6 milyar dolar değerlemeyle 320 milyon dolar yatırım aldı.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-11T18:03:26+03:00"
+  },
+  {
+    "slug": "google-deepmind-elektrik-sebekesindeki-sikisikligi-milisaniyelerde-gideren-iki-m",
+    "title": "Google DeepMind, elektrik şebekesindeki sıkışıklığı milisaniyelerde gideren iki model tanıttı",
+    "text": "Google DeepMind, şebeke sıkışıklığını milisaniyelerde azaltan CANOS-PST ve CANOS-Switch modellerini tanıttı. Testlerde aşırı yüklenme yüzde 31'e kadar düştü. #GoogleDeepMind",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-11T18:02:26+03:00"
   }
 ]

@@ -27,6 +27,14 @@ byNumbers:
     label: "Toplam finansman"
   - value: "18.000'den fazla"
     label: "Desteklenen MCP bağlayıcısı"
+photo:
+  id: "pixabay-8004994"
+  url: "/foto/px-8004994"
+  alt: "control center, internet, cybersecurity, science fiction, network"
+  author: "cliff1126"
+  authorUrl: "https://pixabay.com/users/cliff1126-2330376/"
+  link: "https://pixabay.com/photos/control-center-internet-8004994/"
+  source: "pixabay"
 sources:
   - title: "Runlayer Raises $90M Series B to Scale Enterprise AI Agent Governance"
     url: "https://www.unite.ai/runlayer-raises-90m-series-b-to-scale-enterprise-ai-agent-governance/"
