@@ -1,64 +1,4 @@
 {
- "webrazzi.com/2026/12/08/nvidia-microsoft-ve-openai-yapay-zeka-ajanlarinin-birlikte-calisabilmesi-icin-guclerini-birlestirdi": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Nvidia, Microsoft ve OpenAI, yapay zeka ajanlarının birlikte çalışabilmesi için güçlerini birleştirdi"
- },
- "nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI "
- },
- "yourstory.com/2026/12/prettyjobs-uses-video-and-ai-to-rank-candidates-leaving-hiring-decisions-to-recruiters": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "PrettyJobs uses video and AI to rank candidates, leaving hiring decisions to recruiters"
- },
- "businessinsider.com/linkedin-cofounder-reid-hoffman-cyber-hurricane-encryption-ai-security-2026-12": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Reid Hoffman says a ‘cyber hurricane’ is coming next year"
- },
- "digg.com/ai/mzwpbz3h": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Doris Tsao says object recognition isn’t the key to consciousness"
- },
- "digg.com/ai/al0dw4fe": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "World-model memory and a physics scorecard: @liu_mingyu highlights Cosmos research"
- },
- "digg.com/ai/0c6rdqf0": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Tal Linzen seeks NYU postdoc to study LLM introspection for AI safety"
- },
- "digg.com/ai/8eq28tw4": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Robert Gower derives a full-matrix Adam-like optimizer—with a hefty memory bill"
- },
- "technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "AI materials startup Kairos Materials raises nearly $100 million in Pre-A funding"
- },
- "technode.com/2026/12/08/deepseek-takes-stake-in-shanghai-robotics-startup": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "DeepSeek takes stake in Shanghai robotics startup"
- },
- "technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs"
- },
- "ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?segmentid=7d4bcc2e-e664-92ba-62e3-5590579f1902": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal t"
- },
- "log.com.tr/googlein-turkiyede-de-kullanilabilen-yapay-zeka-destekli-ucretsiz-pazarlama-araci-pomelli-yeni-video-formatlariyla-guncellendi": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Google’ın Türkiye’de de kullanılabilen, yapay zeka destekli ücretsiz pazarlama aracı Pomelli yeni video formatlarıyla güncellendi"
- },
- "wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7trmh&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "An analysis of 28K messages between the Tumbler Ridge shooting suspect and ChatGPT: the suspect pushed past ChatGPT's refusals hundreds of t"
- },
- "unite.ai/pretrained-ai-image-models-any-order-editing": {
-  "at": "2026-12-08T07:01:16.747Z",
-  "title": "Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training"
- },
  "scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals": {
   "at": "2026-12-08T08:01:13.686Z",
   "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals"
@@ -7382,5 +7322,109 @@
  "gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html": {
   "at": "2026-12-11T06:01:20.416Z",
   "title": "Is your son an open source AI hacker?"
+ },
+ "webrazzi.com/2026/12/11/google-sesi-metne-donusturen-iki-yeni-yapay-zeka-modelini-tanitti": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Google, sesi metne dönüştüren iki yeni yapay zeka modelini tanıttı"
+ },
+ "analyticsindiamag.com/ai-news/openais-gpt-62-astra-cuts-molecular-structure-analysis-from-weeks-to-hours": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours"
+ },
+ "teknoblog.com/nvidia-reflex-2-tum-rtx-ekran-kartlari-icin-yayinlandi": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Nvidia Reflex 2 gecikmeyi yüzde 74 azaltarak tüm RTX kartlara açıldı"
+ },
+ "digg.com/ai/biy689rj": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "CanonMimic’s simulator now accepts AI-agent-built robots, Geng Chen says"
+ },
+ "digg.com/ai/o8h5yl6r": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Mintlify says Autopilot can keep documentation from gathering dust"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/australian-researchers-create-font-to-frustrate-ai-bots/articleshow/136645552.cms": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Australian researchers create font to frustrate AI bots"
+ },
+ "analyticsindiamag.com/ai-startups/after-practo-shashank-nd-wants-to-catch-diseases-before-they-strike": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "After Practo, Shashank ND Wants to Catch Diseases Before They Strike"
+ },
+ "shiftdelete.net/meb-yapay-zeka-kavramlari-ve-terimler-sozlugu": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "MEB yapay zeka sözlüğünü yayımladı"
+ },
+ "digg.com/ai/i6uydw3v": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Instinct says Meta will restrict how personal assistants use WhatsApp on December 14"
+ },
+ "digg.com/ai/6t643315": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "OuterProduct says its post-trained LLMs beat table-data specialists at their own game"
+ },
+ "digg.com/ai/xeecslq1": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "@CatGlossop introduces HARP and FLUTE for robot self-improvement through reflection"
+ },
+ "cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Quantumania: How quantum computers work and why they could threaten digital security"
+ },
+ "cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill"
+ },
+ "teknoblog.com/nvidia-yapay-zeka-cipleri-cin-fleet-intelligence": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "NVIDIA yapay zekâ çiplerinin Çin’e ulaşmasını engellemek için satış modelini değiştiriyor"
+ },
+ "digg.com/ai/h6qu0yrj": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "lqiao previews Forge-cyber-1, reporting Opus-comparable scores at roughly 1/25th the cost"
+ },
+ "lesswrong.com/posts/hwzvs8fexfe4nvoug/an-essay-containing-my-contempt": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "An Essay Containing My Contempt"
+ },
+ "arxiv.org/abs/2612.15599": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening"
+ },
+ "arxiv.org/abs/2612.15625": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification"
+ },
+ "arxiv.org/abs/2612.15631": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+ },
+ "arxiv.org/abs/2612.15677": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems"
+ },
+ "arxiv.org/abs/2612.15697": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context"
+ },
+ "arxiv.org/abs/2612.15820": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI"
+ },
+ "arxiv.org/abs/2612.15841": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation"
+ },
+ "arxiv.org/abs/2612.15861": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Personal Agent Market with Verification"
+ },
+ "arxiv.org/abs/2612.15896": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty"
+ },
+ "arxiv.org/abs/2612.15898": {
+  "at": "2026-12-11T07:01:21.880Z",
+  "title": "Agentic Skill Attribution via Causal Graph Discovery"
  }
 }
