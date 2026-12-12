@@ -1,192 +1,4 @@
 {
- "unite.ai/google-research-reports-local-gauges-improve-global-ai-flood-forecasts": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Google Research Reports Local Gauges Improve Global AI Flood Forecasts"
- },
- "digg.com/ai/xhe54g64": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Asari AI says DeepSeek V4.1 Flash inference hits up to 1,400 tokens per second per user"
- },
- "cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI'"
- },
- "digg.com/ai/rj39ruxl": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Gene Chou announces CityRAG’s December 8 poster session at NeurIPS 2026"
- },
- "digg.com/ai/u3nd9z45": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "OpenAI pitches ChatGPT’s Real Estate Agent plugin as help with the busywork"
- },
- "research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Global models, local rivers: our flood forecasting pilot with the WMO"
- },
- "businessinsider.com/phd-student-anthropic-claude-disovery-new-dwarf-planet-candidate-2026-12": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Anthropic’s latest discovery is out of this world"
- },
- "aa.com.tr/tr/bilim-teknoloji/microsofttan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-iletisim-kurmaya-basladigi-uyarisi/4152527": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Microsoft'tan \"yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı\" uyarısı"
- },
- "digg.com/ai/fyysemt8": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Zhang and McCoy say four AI interpretability methods share one mathematical backbone"
- },
- "openai.com/safety-alignment/update-aware-reasoning": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "OpenAI says an internal model showed instances of \"update-aware reasoning\" during post-training, weighing how its actions in training might "
- },
- "businessinsider.com/how-porsches-2-billion-factory-paints-600-cars-a-day-2026-12": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "How Porsche's $2 billion factory paints 600 cars a day"
- },
- "9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up"
- },
- "digg.com/ai/b24w9wnx": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "NeurIPS authors propose grading AI hallucinations by severity—not just right or wrong"
- },
- "digg.com/ai/25c3f36g": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Inspect says Canvas turns prototype feedback into the next version"
- },
- "techradar.com/pro/video-game-giant-behind-pubg-and-subnautica-is-spending-usd400-million-on-ai-data-center-push": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Video game giant behind PUBG and Subnautica is spending $400 million on AI data center push"
- },
- "fastcompany.com/91655199/mellanox-nvidia-china-scandal?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "The little-known Israeli company caught up in the Nvidia scandal"
- },
- "vercel.com/blog/giving-new-grads-tokens-to-build-the-future": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Giving new grads tokens to build the future"
- },
- "web.eecs.umich.edu/~paulgrub/essay.html": {
-  "at": "2026-12-08T23:01:18.211Z",
-  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
- },
- "techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
- },
- "siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Meta launches Muse Ember 1.1 with major efficiency improvements"
- },
- "digg.com/ai/tmey6qak": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "DemoShift-Bench team says some robot models barely need the demo video"
- },
- "digg.com/ai/uyuo3w3j": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Gillian Hadfield announces Dec. 10 webinar on AI agent ‘license plates’"
- },
- "businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Anthropic job post revealed it's building robots. It was yanked after we asked about it."
- },
- "9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Apple’s experimental AI model lets users interact with video as it is generated"
- },
- "techradar.com/pro/nvidia-sees-no-issue-with-rtx-desktop-pcs-being-larger-so-why-is-every-model-on-sale-the-same-150mm-box-instead-of-embracing-the-steam-machines-design": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Nvidia sees no issue with RTX Desktop PCs being larger, so why is every model on sale the same 150mm box instead of embracing the Steam Mach"
- },
- "unite.ai/samsung-signs-agreement-to-acquire-modexus-for-ai-data-center-cooling": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Samsung Signs Agreement to Acquire Modexus for AI Data Center Cooling"
- },
- "macroscopic.org": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Expert forecasters estimate a 19% chance of deliberate pacing delaying TED-AI by a year or more"
- },
- "siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Google’s Nano Banana 3 image model launches with more precise editing tools"
- },
- "wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=uvvmuu&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by L"
- },
- "digg.com/ai/fnmzm5py": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Nadella says Copilot CLI ties for first on Hugging Face’s harness leaderboard"
- },
- "forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed a"
- },
- "cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push"
- },
- "bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "AI warning from doctors as families blame ChatGPT for sons' deaths"
- },
- "digg.com/ai/vns8t72s": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Bloomberg: Nikita Bier’s next act is Foil, a startup targeting AI-agent fraud"
- },
- "thezvi.wordpress.com/2026/12/08/rtfb-california-bills-ab-1-and-sb-27": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "RTFB: California Bills AB 1 and SB 27"
- },
- "aistatement.com/work/statement-on-ai-extinction-risk": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Should AI research be top secret? (I think it's probably a bad policy)"
- },
- "digg.com/ai/88covs5y": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Together AI previews NeurIPS talks on production, post-training and model compression"
- },
- "digg.com/ai/npwiew8d": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Momentic says its new Mo for Pull Requests tests apps before you merge"
- },
- "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
- },
- "digg.com/ai/akzts9i2": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "small_LM says AI agents helped dig up 200,000 new species in public data"
- },
- "mashable.com/tech/dec-8-askanymodel-ai-pro-plan-lifetime-subscription": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "This extended Cyber Monday deal brings over 50 AI models together for $40"
- },
- "digg.com/ai/i5eu7kei": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Kaggle asks: Can 13 AI models pitch a startup without the slop?"
- },
- "digg.com/ai/0311p3pf": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "WorldBind can freeze a punch while the camera keeps moving, Anand Bhattad says"
- },
- "digg.com/ai/un45nrmz": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "ChatGPT says your dot can join the email thread—with its own address"
- },
- "digg.com/ai/sf3u4gqr": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Agnost AI turns agent traces into self-maintaining evals, ShubhamInTech says"
- },
- "engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Anthropic bans using Claude to break widely used cryptography"
- },
- "digg.com/ai/7gxy96ep": {
-  "at": "2026-12-09T00:01:18.925Z",
-  "title": "Niantic Spatial’s Vega promises a 4D view of the world, @asimahmed says"
- },
  "bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup": {
   "at": "2026-12-09T01:01:18.376Z",
   "title": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy "
@@ -6998,5 +6810,77 @@
  "digg.com/ai/u52jitbl": {
   "at": "2026-12-11T23:01:17.877Z",
   "title": "ACE-Music-V1-Flash lands on Hugging Face, _akhaliq reports"
+ },
+ "digg.com/ai/hiflf4xd": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "@sewon__min says NeurIPS talk will explore how models help build other models"
+ },
+ "digg.com/ai/f158bnaq": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "DeepMind study finds some AI town residents get very into neighborhood surveillance"
+ },
+ "wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxr5wm&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its busines"
+ },
+ "siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Anthropic shares AI risk update based on data from internal ‘Model 7’"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/trump-super-zeka-cagina-yonelik-siber-guvenlik-memorandumunu-imzaladi/4156426": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Trump, \"süper zeka\" çağına yönelik siber güvenlik memorandumunu imzaladı"
+ },
+ "unite.ai/thinking-machines-lab-shares-pre-assistant-checkpoint-for-research": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Thinking Machines Lab Shares Pre-Assistant Checkpoint for Research"
+ },
+ "digg.com/ai/png4hu7g": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "White House orders civilian agencies to harden internet-facing systems"
+ },
+ "unite.ai/waters-seeks-sec-probe-of-nvidias-reinstatement-of-jensen-huang": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Waters Seeks SEC Probe of NVIDIA’s Reinstatement of Jensen Huang"
+ },
+ "digg.com/ai/flyk5311": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "AI Omakase announces Pangram CEO Max Spero as its first guest"
+ },
+ "theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now"
+ },
+ "digg.com/ai/8fslubax": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Trammell says new estimates temper the case for a ‘software intelligence explosion’"
+ },
+ "unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Maryland Mobilizes National Guard for Cyber Incidents It Attributes to AI"
+ },
+ "digg.com/ai/jdw30yyl": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Mini-Frontier-Lab study: AI research agents get eight GPUs and still rarely clear the bar"
+ },
+ "digg.com/ai/yps4n6cj": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Thinking Machines releases Inkling 2 Mini Base—bring your own assistant training"
+ },
+ "digg.com/ai/0hb94sj0": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Clavicular calls “6.3” an “amazing model,” praises OpenAI"
+ },
+ "politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and asses"
+ },
+ "techradar.com/pro/hp-is-betting-on-the-agentic-pc-and-it-doesnt-seem-to-have-minimum-specifications": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "HP is betting on the agentic PC, and it doesn’t seem to have minimum specifications"
+ },
+ "mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription": {
+  "at": "2026-12-12T00:01:22.884Z",
+  "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal"
  }
 }
