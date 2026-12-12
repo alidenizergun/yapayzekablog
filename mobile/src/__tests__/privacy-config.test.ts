@@ -19,3 +19,9 @@ test('iOS Podfile IDFA desteği olmadan derlenir', () => {
   expect(out).toMatch(/^\$RNFirebaseAnalyticsWithoutAdIdSupport = true$/m);
   expect(withoutAdId.addFlag(out)).toBe(out);
 });
+
+test('iOS: Firebase SPM için dinamik framework bağlama (static desteklenmiyor)', () => {
+  const bp = app.plugins.find((p: unknown) => Array.isArray(p) && p[0] === 'expo-build-properties');
+  expect(bp[1].ios.useFrameworks).toBe('dynamic');
+  expect(bp[1].ios.forceStaticLinking).toBeUndefined();
+});
