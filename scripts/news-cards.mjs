@@ -7,6 +7,7 @@
 // Tarayıcı: playwright-core + sistemdeki Chrome (GitHub Actions'ta hazır) ya da PLAYWRIGHT=playwright.
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { parse } from 'yaml';
 
@@ -50,7 +51,10 @@ for (const f of fs.readdirSync(trDir).filter((x) => x.endsWith('.md')).sort().re
     if (e?.slug) jobs.push({ out: path.join(ROOT, 'public/og/news', `${e.slug}.jpg`), title: e.title, cat: catEn(d.category), date: fmtDate(d.date, true), d, en: true });
   }
 }
-let todo = jobs.filter((j) => FORCE || !fs.existsSync(j.out));
+// Başlık, fotoğraf ya da marka değiştiyse kart yeniden üretilir (yoksa yanlış fotoğraf önbellekteki kartta kalır)
+const keyOf = (j) => createHash('sha1').update(JSON.stringify([j.title, j.cat, j.d.photo?.url || '', j.d.brand || ''])).digest('hex');
+const stale = (j) => { try { return fs.readFileSync(`${j.out}.key`, 'utf8') !== keyOf(j); } catch { return true; } };
+let todo = jobs.filter((j) => FORCE || !fs.existsSync(j.out) || stale(j));
 if (LIMIT) todo = todo.slice(0, LIMIT);
 if (!todo.length) { log('yeni kart yok'); process.exit(0); }
 
@@ -130,6 +134,7 @@ for (const j of todo) {
     if (photoOk === false) fallbackCount++;
     fs.mkdirSync(path.dirname(j.out), { recursive: true });
     await page.screenshot({ path: j.out, type: 'jpeg', quality: 85 });
+    if (photoOk !== false) fs.writeFileSync(`${j.out}.key`, keyOf(j));
     ok++;
   } catch (err) {
     log(`HATA ${path.basename(j.out)}: ${err.message}`);

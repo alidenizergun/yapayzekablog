@@ -27,14 +27,6 @@ photo:
   authorUrl: "https://pixabay.com/users/yatsusimnetcojp-14033705/"
   link: "https://pixabay.com/photos/graphics-tablet-drawing-laptop-4570796/"
   source: "pixabay"
-photo2:
-  id: "pixabay-10493144"
-  url: "/foto/px-10493144"
-  alt: "artist, digital drawing, tablet, monitor, sunflower"
-  author: "geralt"
-  authorUrl: "https://pixabay.com/users/geralt-9301/"
-  link: "https://pixabay.com/photos/artist-digital-drawing-tablet-10493144/"
-  source: "pixabay"
 sources:
   - title: "Midjourney is back with a major V9 update to its AI image generator"
     url: "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"

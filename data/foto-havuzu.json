@@ -51,22 +51,6 @@
  ],
  "ajanlar": [
   {
-   "id": "jIBMSMs4_kA",
-   "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MXx8cm9ib3QlMjBoYW5kJTIwbGFwdG9wfGVufDF8MHx8fDE3OTUyNTEyNTB8MA&ixlib=rb-4.1.0",
-   "alt": "closeup photo of white robot arm",
-   "author": "Franck V.",
-   "authorUrl": "https://unsplash.com/@possessedphotography",
-   "link": "https://unsplash.com/photos/closeup-photo-of-white-robot-arm-jIBMSMs4_kA"
-  },
-  {
-   "id": "-0xMiYQmk8g",
-   "url": "https://images.unsplash.com/photo-1684369175833-4b445ad6bfb5?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8cm9ib3QlMjBoYW5kJTIwbGFwdG9wfGVufDF8MHx8fDE3OTUyNTUyNzl8MA&ixlib=rb-4.1.0",
-   "alt": "a white robot with blue eyes and a laptop",
-   "author": "Mohamed Nohassi",
-   "authorUrl": "https://unsplash.com/@coopery",
-   "link": "https://unsplash.com/photos/a-white-robot-with-blue-eyes-and-a-laptop--0xMiYQmk8g"
-  },
-  {
    "id": "pixabay-1850613",
    "url": "/foto/px-1850613",
    "alt": "notebook, typing, coffee, computer, hands",
@@ -74,14 +58,6 @@
    "authorUrl": "https://pixabay.com/users/Pexels-2286921/",
    "link": "https://pixabay.com/photos/notebook-typing-coffee-computer-1850613/",
    "source": "pixabay"
-  },
-  {
-   "id": "mgJQ3aV1LWE",
-   "url": "https://images.unsplash.com/photo-1564320925351-a3c1e0008028?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTF8fHJvYm90JTIwaGFuZCUyMGxhcHRvcHxlbnwxfDB8fHwxNzk1MjU1Mjc5fDA&ixlib=rb-4.1.0",
-   "alt": "robot using laptop",
-   "author": "Brett Jordan",
-   "authorUrl": "https://unsplash.com/@brett_jordan",
-   "link": "https://unsplash.com/photos/robot-using-laptop-mgJQ3aV1LWE"
   },
   {
    "id": "pixabay-923188",
@@ -559,24 +535,6 @@
   }
  ],
  "genel": [
-  {
-   "id": "pixabay-2301646",
-   "url": "/foto/px-2301646",
-   "alt": "robot, machine, technology, mecha, ai",
-   "author": "Computerizer",
-   "authorUrl": "https://pixabay.com/users/Computerizer-4588466/",
-   "link": "https://pixabay.com/photos/robot-machine-technology-mecha-ai-2301646/",
-   "source": "pixabay"
-  },
-  {
-   "id": "pixabay-5288034",
-   "url": "/foto/px-5288034",
-   "alt": "mockup, typewriter, word, artificial intelligence, computer",
-   "author": "viarami",
-   "authorUrl": "https://pixabay.com/users/viarami-13458823/",
-   "link": "https://pixabay.com/photos/mockup-typewriter-word-5288034/",
-   "source": "pixabay"
-  },
   {
    "id": "odyglVvZv18",
    "url": "https://images.unsplash.com/photo-1779444480590-9bf6f021d5d4?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8N3x8bGFwdG9wJTIwb2ZmaWNlJTIwZGVza3xlbnwxfDB8fHwxNzk1NDY3ODE4fDA&ixlib=rb-4.1.0",

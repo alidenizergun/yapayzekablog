@@ -14,14 +14,6 @@ photo:
   author: "Ani Kolleshi"
   authorUrl: "https://unsplash.com/@anikolleshi"
   link: "https://unsplash.com/photos/black-laptop-computer-on-white-table-9dWawdAbpBk"
-photo2:
-  id: "pixabay-4887997"
-  url: "/foto/px-4887997"
-  alt: "laptop, home office, workplace, office"
-  author: "Letiha"
-  authorUrl: "https://pixabay.com/users/Letiha-712799/"
-  link: "https://pixabay.com/photos/laptop-home-office-workplace-office-4887997/"
-  source: "pixabay"
 whyItMatters: "Yapay zekanın zaman kazandırdığı yönündeki genel izlenim, kazancın kimlerde toplandığını göstermiyor; anket faydanın eğitim, gelir ve meslek gruplarına göre eşitsiz dağıldığını öne sürüyor."
 keyPoints:
   - "Çalışanların yaklaşık yüzde 9'u haftada sekiz saat veya daha fazla zaman kazanıyor."

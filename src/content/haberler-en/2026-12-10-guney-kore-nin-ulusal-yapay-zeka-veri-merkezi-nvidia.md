@@ -13,7 +13,6 @@ byNumbers:
     label: "Unauthorized access period"
   - value: "21.3 trillion won"
     label: "Planned AI spending"
-photoAlt: "computers, information technology, cyber security, black computer, black technology"
 ---
 
 NHN Cloud, which operates South Korea's national AI data center, said attackers gained access to its system by exploiting a flaw in an Nvidia GPU driver. The breach reached some hypervisors running customers' virtual servers at the company's facility in Gwangju. NHN Cloud is still working to determine the scope of the attack.

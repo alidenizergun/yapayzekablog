@@ -36,14 +36,6 @@ photo:
   authorUrl: "https://pixabay.com/users/Maharanibegum-58738057/"
   link: "https://pixabay.com/photos/pipe-flange-stainless-steel-10580865/"
   source: "pixabay"
-photo2:
-  id: "pixabay-6215207"
-  url: "/foto/px-6215207"
-  alt: "ice, artificial ice, studio ice, macro, decor"
-  author: "Dragon77"
-  authorUrl: "https://pixabay.com/users/Dragon77-7686405/"
-  link: "https://pixabay.com/photos/ice-artificial-ice-studio-ice-macro-6215207/"
-  source: "pixabay"
 sources:
   - title: "Karman Industries Raises $320M Series B at $1.6B Valuation to Scale HPUs"
     url: "https://www.unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus/"

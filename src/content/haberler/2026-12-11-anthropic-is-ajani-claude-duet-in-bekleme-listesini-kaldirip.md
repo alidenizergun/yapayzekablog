@@ -28,14 +28,6 @@ photo:
   author: "Vagaro"
   authorUrl: "https://unsplash.com/@vagaro"
   link: "https://unsplash.com/photos/red-digital-interface-on-smartphone-and-laptop-with-beauty-products-Ml2Tfl6qmKc"
-photo2:
-  id: "pixabay-7950089"
-  url: "/foto/px-7950089"
-  alt: "ai data collection, ai data annotation, data collection, data annotation, ai data generation"
-  author: "acgence"
-  authorUrl: "https://pixabay.com/users/acgence-34802144/"
-  link: "https://pixabay.com/photos/ai-data-collection-ai-data-annotation-7950089/"
-  source: "pixabay"
 sources:
   - title: "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
     url: "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"

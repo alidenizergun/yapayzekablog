@@ -7,14 +7,6 @@ date: 2026-12-10T04:02:27+03:00
 image: girisim
 popularity: 35
 imageQuery: "mobile banking smartphone"
-photo:
-  id: "pixabay-5513375"
-  url: "/foto/px-5513375"
-  alt: "smartphone, mobile, phone, mobile app, app"
-  author: "Krasutskaya"
-  authorUrl: "https://pixabay.com/users/Krasutskaya-14346318/"
-  link: "https://pixabay.com/photos/smartphone-mobile-phone-mobile-app-5513375/"
-  source: "pixabay"
 whyItMatters: "Yapay zeka ajanları finansal danışmanlığa da giriyor; Oolka'nın kullanıcı ve ortak sayıları bu alanda ölçeklenen örneklerden birini gösteriyor."
 deal:
   type: "Yatırım turu"
@@ -37,14 +29,6 @@ byNumbers:
     label: "Banka ve finans kuruluşu ortağı"
   - value: "60 milyon"
     label: "Kasım'daki ajan mesajı sayısı"
-photo2:
-  id: "pixabay-10563189"
-  url: "/foto/px-10563189"
-  alt: "coins, coin box, pile of coins, money, numismatics"
-  author: "DiyadinFahri98"
-  authorUrl: "https://pixabay.com/users/DiyadinFahri98-58498094/"
-  link: "https://pixabay.com/photos/coins-coin-box-pile-of-coins-money-10563189/"
-  source: "pixabay"
 sources:
   - title: "Oolka raises $45M in Series B led by Bessemer Venture Partners"
     url: "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"

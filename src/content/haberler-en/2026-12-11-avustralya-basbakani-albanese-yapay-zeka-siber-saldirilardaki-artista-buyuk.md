@@ -14,7 +14,6 @@ byNumbers:
     label: "Time from discovering a vulnerability to exploiting it"
   - value: "31 minutes"
     label: "Time taken in a recent incident"
-photoAlt: "hacker, cyber, illegal, technology, computer"
 ---
 
 Australian Prime Minister Anthony Albanese said at a press conference in Sydney on December 11, 2026, that the rapid development of AI is a major factor behind the rise in global cyber incidents. Albanese warned against exaggeration, saying, "AI is not the cause of every attack." He said he would discuss the issue with Anthropic's Dario Amodei, Google's Sundar Pichai and OpenAI's Sam Altman, and that he would tell their companies he expects them not to make the problem worse.

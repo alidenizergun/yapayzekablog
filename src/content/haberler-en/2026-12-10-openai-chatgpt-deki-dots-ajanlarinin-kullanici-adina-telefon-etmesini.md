@@ -8,7 +8,6 @@ keyPoints:
   - "OpenAI is testing calls placed by Dots agents on users' behalf with a small group."
   - "The agent will always identify itself to the person it calls as an AI assistant."
   - "Dots launched worldwide for ChatGPT's paid plans on December 2."
-photoAlt: "pocket, leather goods, purse, notebook, accessories"
 ---
 
 OpenAI has begun testing whether Dots agents in ChatGPT can place outbound phone calls on users' behalf, with a small group of users. Until now, the voice feature was limited to conversations users started with their own Dots. The new test allows the agent to call third parties instead of the user.

@@ -8,14 +8,6 @@ image: pazarlama
 popularity: 45
 imageQuery: "bank customer using smartphone"
 photo:
-  id: "pixabay-791450"
-  url: "/foto/px-791450"
-  alt: "iphone, iphone 6, iphone 6 plus, apple, white desk"
-  author: "kaboompics"
-  authorUrl: "https://pixabay.com/users/kaboompics-1013994/"
-  link: "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/"
-  source: "pixabay"
-photo2:
   id: "pixabay-1841553"
   url: "/foto/px-1841553"
   alt: "apple, iphone, notebook, pen, mobile phone"

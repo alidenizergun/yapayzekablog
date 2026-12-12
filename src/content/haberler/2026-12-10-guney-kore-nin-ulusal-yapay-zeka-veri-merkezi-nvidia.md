@@ -19,14 +19,6 @@ byNumbers:
   - value: "21,3 trilyon won"
     label: "Planlanan yapay zeka harcaması"
 photo:
-  id: "pixabay-2653041"
-  url: "/foto/px-2653041"
-  alt: "computers, information technology, cyber security, black computer, black technology"
-  author: "tstokes"
-  authorUrl: "https://pixabay.com/users/tstokes-6199331/"
-  link: "https://pixabay.com/photos/computers-information-technology-2653041/"
-  source: "pixabay"
-photo2:
   id: "pixabay-499792"
   url: "/foto/px-499792"
   alt: "network cable, rj45, patch, patch cord, network"

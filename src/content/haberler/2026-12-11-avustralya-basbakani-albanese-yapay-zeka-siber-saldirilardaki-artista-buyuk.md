@@ -7,22 +7,6 @@ date: 2026-12-11T16:10:34+03:00
 image: guvenlik
 popularity: 52
 imageQuery: "cybersecurity server room"
-photo:
-  id: "pixabay-6586113"
-  url: "/foto/px-6586113"
-  alt: "hacker, cyber, illegal, technology, computer"
-  author: "Yng_saad"
-  authorUrl: "https://pixabay.com/users/Yng_saad-23159574/"
-  link: "https://pixabay.com/photos/hacker-cyber-illegal-technology-6586113/"
-  source: "pixabay"
-photo2:
-  id: "pixabay-8004999"
-  url: "/foto/px-8004999"
-  alt: "control center, internet, cybersecurity, science fiction, network"
-  author: "cliff1126"
-  authorUrl: "https://pixabay.com/users/cliff1126-2330376/"
-  link: "https://pixabay.com/photos/control-center-internet-8004999/"
-  source: "pixabay"
 whyItMatters: "Bir hükümet başkanının doğrudan yapay zeka şirketlerinin yöneticileriyle görüşeceğini söylemesi, yapay zeka destekli saldırıların artık ulusal güvenlik gündeminde olduğunu gösteriyor."
 keyPoints:
   - "Albanese, yapay zekayı siber olaylardaki artışta büyük etken olarak tanımladı ama her saldırının nedeni olmadığını söyledi."

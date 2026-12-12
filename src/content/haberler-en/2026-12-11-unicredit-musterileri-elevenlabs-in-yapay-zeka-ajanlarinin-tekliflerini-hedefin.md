@@ -14,7 +14,6 @@ byNumbers:
     label: "Customer questions answered"
   - value: "75%"
     label: "Incoming conversations resolved without a advisor"
-photoAlt: "iphone, iphone 6, iphone 6 plus, apple, white desk"
 ---
 
 Voice AI company ElevenLabs has released results from the agents used in the mobile app of UniCredit, one of Europe's largest banks. The agents went live in August 2026 on the mobile banking app in Poland. They answer customer questions by voice or text and can also start conversations with customers about relevant offers.

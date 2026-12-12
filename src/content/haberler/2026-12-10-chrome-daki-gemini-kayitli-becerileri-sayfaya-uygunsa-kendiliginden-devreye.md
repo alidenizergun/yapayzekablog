@@ -22,14 +22,6 @@ photo:
   authorUrl: "https://pixabay.com/users/RoonzNL-17511/"
   link: "https://pixabay.com/photos/laptop-chromebook-notebook-tech-5175029/"
   source: "pixabay"
-photo2:
-  id: "pixabay-1332869"
-  url: "/foto/px-1332869"
-  alt: "olpc, web browser, technology, computer, google"
-  author: "cosmix"
-  authorUrl: "https://pixabay.com/users/cosmix-592642/"
-  link: "https://pixabay.com/photos/olpc-web-browser-technology-1332869/"
-  source: "pixabay"
 sources:
   - title: "Gemini in Chrome can now automatically apply saved AI skills"
     url: "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"

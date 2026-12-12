@@ -8,21 +8,13 @@ image: modeller
 popularity: 62
 brand: openai
 imageQuery: "person holding smartphone phone call"
-photo:
-  id: "pixabay-1565402"
-  url: "/foto/px-1565402"
-  alt: "pocket, leather goods, purse, notebook, accessories"
-  author: "LUM3N"
-  authorUrl: "https://pixabay.com/users/LUM3N-1066559/"
-  link: "https://pixabay.com/photos/pocket-leather-goods-purse-notebook-1565402/"
-  source: "pixabay"
 whyItMatters: "Ajanlar yazılı işlemlerden gerçek dünyadaki konuşmalara geçiyor. Karşıdaki kişiye yapay zeka olduğunun söylenmesi, bu tür aramaların kabul edilebilirliği için belirleyici olacak."
 keyPoints:
   - "OpenAI, Dots ajanlarının kullanıcı adına telefon etmesini küçük bir grupla test ediyor."
   - "Ajan, aradığı kişiye kendini her zaman yapay zeka asistanı olarak tanıtacak."
   - "Dots, 2 Aralık'ta ChatGPT'nin ücretli planlarında dünya genelinde açılmıştı."
 format: kisa
-photo2:
+photo:
   id: "pixabay-1283938"
   url: "/foto/px-1283938"
   alt: "samsung, smartphone, hand, holding, wireless"

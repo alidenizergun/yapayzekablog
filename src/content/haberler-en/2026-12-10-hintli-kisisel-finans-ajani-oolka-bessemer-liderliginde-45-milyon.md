@@ -17,7 +17,6 @@ byNumbers:
     label: "Bank and non-bank financial institution partners"
   - value: "60 million"
     label: "Agent messages in November"
-photoAlt: "smartphone, mobile, phone, mobile app, app"
 dealAmount: "$45 million"
 ---
 

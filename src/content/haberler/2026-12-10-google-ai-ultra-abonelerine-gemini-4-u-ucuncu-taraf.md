@@ -22,14 +22,6 @@ photo:
   authorUrl: "https://pixabay.com/users/doki7-646987/"
   link: "https://pixabay.com/photos/programming-code-development-web-583923/"
   source: "pixabay"
-photo2:
-  id: "pixabay-4523101"
-  url: "/foto/px-4523101"
-  alt: "programmer, code, programming, coding, technology"
-  author: "Alltechbuzz_net"
-  authorUrl: "https://pixabay.com/users/Alltechbuzz_net-13671689/"
-  link: "https://pixabay.com/photos/programmer-code-programming-coding-4523101/"
-  source: "pixabay"
 sources:
   - title: "Try your Google AI Ultra plan in eligible coding agents"
     url: "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"

@@ -7,14 +7,6 @@ date: 2026-12-10T00:02:46+03:00
 image: regulasyon
 popularity: 55
 imageQuery: "data center server room"
-photo:
-  id: "pixabay-6181051"
-  url: "/foto/px-6181051"
-  alt: "cloud, network, finger, cloud computing, internet"
-  author: "Tumisu"
-  authorUrl: "https://pixabay.com/users/Tumisu-148124/"
-  link: "https://pixabay.com/photos/cloud-network-finger-6181051/"
-  source: "pixabay"
 whyItMatters: "Veri merkezi karşıtlığı artık yalnızca Demokratlara özgü bir tutum olmaktan çıkıyor. Yapay zeka altyapı yatırımlarının hızı, ABD siyasetinde iki partide de sorgulanmaya başlıyor."
 keyPoints:
   - "Hawley, veri merkezi inşaatını bir yıl durduracak tasarıyı Senato'ya sundu."
@@ -27,14 +19,6 @@ byNumbers:
     label: "Kamulaştırılan arazi için piyasa değeri üzerinden ödeme"
   - value: "9'da 1"
     label: "Yerel veri merkezini destekleyen Amerikalı oranı"
-photo2:
-  id: "pixabay-242553"
-  url: "/foto/px-242553"
-  alt: "aspen, colorado, nature, sky, courthouse"
-  author: "12019"
-  authorUrl: "https://pixabay.com/users/12019-12019/"
-  link: "https://pixabay.com/photos/aspen-colorado-sky-courthouse-242553/"
-  source: "pixabay"
 sources:
   - title: "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
     url: "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"

@@ -15,7 +15,6 @@ byNumbers:
     label: "AWS certifications held by IBM Consulting"
   - value: "38"
     label: "AWS competencies held by IBM Consulting"
-photoAlt: "businessman, consulting, business, meeting, conference"
 dealCounterparty: "Amazon Web Services"
 ---
 

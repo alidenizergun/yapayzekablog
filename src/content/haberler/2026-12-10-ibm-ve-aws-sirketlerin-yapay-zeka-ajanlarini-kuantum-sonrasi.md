@@ -25,22 +25,6 @@ byNumbers:
     label: "IBM Consulting'in AWS sertifikası sayısı"
   - value: "38"
     label: "IBM Consulting'in AWS yetkinliği"
-photo:
-  id: "pixabay-2606506"
-  url: "/foto/px-2606506"
-  alt: "businessman, consulting, business, meeting, conference"
-  author: "geralt"
-  authorUrl: "https://pixabay.com/users/geralt-9301/"
-  link: "https://pixabay.com/photos/businessman-consulting-business-2606506/"
-  source: "pixabay"
-photo2:
-  id: "pixabay-92369"
-  url: "/foto/px-92369"
-  alt: "modern, furniture, supercomputer, computer, machine"
-  author: "12019"
-  authorUrl: "https://pixabay.com/users/12019-12019/"
-  link: "https://pixabay.com/photos/modern-furniture-supercomputer-92369/"
-  source: "pixabay"
 sources:
   - title: "IBM and AWS Tie Enterprise AI Agent Plans to Post-Quantum Migration"
     url: "https://www.unite.ai/ibm-and-aws-tie-enterprise-ai-agent-plans-to-post-quantum-migration/"

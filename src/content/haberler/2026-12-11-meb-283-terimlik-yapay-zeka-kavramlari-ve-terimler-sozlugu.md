@@ -14,14 +14,6 @@ photo:
   author: "Thomas Park"
   authorUrl: "https://unsplash.com/@thomascpark"
   link: "https://unsplash.com/photos/macbook-pro-on-brown-wooden-table-VdPTlyp60ys"
-photo2:
-  id: "pixabay-4229622"
-  url: "/foto/px-4229622"
-  alt: "to learn, school, laptop, tablet, headphones"
-  author: "geralt"
-  authorUrl: "https://pixabay.com/users/geralt-9301/"
-  link: "https://pixabay.com/photos/to-learn-school-laptop-tablet-4229622/"
-  source: "pixabay"
 whyItMatters: "Türkçede aynı kavram için farklı karşılıkların kullanılması, terminolojinin sistematik biçimde ele alınmasını gerekli kılıyor; resmi bir başvuru kaynağı ortak ve tutarlı bir dil oluşturmayı hedefliyor."
 turkeyAngle: "Sözlüğün, eğitim kurumlarında ve kamuda ortak, tutarlı bir yapay zeka terminolojisinin kullanılmasını hedeflediği belirtiliyor."
 keyPoints:

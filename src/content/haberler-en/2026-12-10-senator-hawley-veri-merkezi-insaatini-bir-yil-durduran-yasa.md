@@ -15,7 +15,6 @@ byNumbers:
     label: "Payment of market value for land taken through eminent domain"
   - value: "1 in 9"
     label: "Americans who support a local data center"
-photoAlt: "cloud, network, finger, cloud computing, internet"
 ---
 
 Missouri Republican Senator Josh Hawley introduced a bill on December 9, 2026, calling for a moratorium on AI data centers. According to TechCrunch, Hawley's office says it is the first call for a data center moratorium from a Republican senator.
