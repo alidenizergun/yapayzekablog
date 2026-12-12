@@ -9,6 +9,10 @@ export default function TabsLayout() {
         <NativeTabs.Trigger.Label>Gündem</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon sf="newspaper" md="newspaper" />
       </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="kesfet">
+        <NativeTabs.Trigger.Label>Keşfet</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="square.grid.2x2" md="explore" />
+      </NativeTabs.Trigger>
       <NativeTabs.Trigger name="kaydedilenler">
         <NativeTabs.Trigger.Label>Kaydedilenler</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon sf="bookmark" md="bookmark" />

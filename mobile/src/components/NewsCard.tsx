@@ -14,7 +14,7 @@ export function NewsCard({ item, lead, onPress }: Props) {
         <Image source={item.image} style={lead ? s.leadImg : s.thumb} contentFit="cover" transition={150} accessibilityIgnoresInvertColors />
       ) : null}
       <View style={lead ? undefined : s.text}>
-        <Text style={[s.cat, { color: c.accentText }]}>{item.category.toLocaleUpperCase('tr-TR')}</Text>
+        {lead ? <Text style={[s.cat, { color: c.accentText }]}>{item.category.toLocaleUpperCase('tr-TR')}</Text> : null}
         <Text style={[lead ? s.leadTitle : s.title, { color: c.fg }]} numberOfLines={lead ? 4 : 3}>{item.title}</Text>
         {lead && item.spot ? <Text style={[s.spot, { color: c.muted }]} numberOfLines={3}>{item.spot}</Text> : null}
         <Text style={[s.date, { color: c.muted }]}>{formatDay(item.date)}</Text>

@@ -50,3 +50,12 @@ test('boş akışta kategori değil genel mesaj', async () => {
   render(<Gundem />);
   await waitFor(() => expect(screen.getByText('Henüz haber yok.')).toBeTruthy());
 });
+
+test('küçük kartlarda kategori yazısı yok, manşette var', async () => {
+  jest.spyOn(api, 'fetchFeed').mockResolvedValue({ leadId: 'b', items: [item('a', 'ajanlar'), item('b', 'donanim')], fromCache: false });
+  render(<Gundem />);
+  await waitFor(() => expect(screen.getByText('Başlık a')).toBeTruthy());
+  // AJANLAR yalnızca kategori çipinde (buton) geçer, kartta geçmez
+  expect(screen.getAllByText('AJANLAR')).toHaveLength(1);
+  expect(screen.getByTestId('lead')).toHaveTextContent(/DONANIM/);
+});

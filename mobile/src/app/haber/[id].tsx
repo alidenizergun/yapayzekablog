@@ -54,7 +54,7 @@ export default function Haber() {
   };
 
   return (
-    <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={s.content}>
+    <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={s.content} contentInsetAdjustmentBehavior="automatic">
       <Text style={[s.cat, { color: c.accentText }]}>{d.category.toLocaleUpperCase('tr-TR')}</Text>
       <Text style={[s.title, { color: c.fg }]} accessibilityRole="header">{d.title}</Text>
       {d.spot ? <Text style={[s.spot, { color: c.muted }]}>{d.spot}</Text> : null}
@@ -95,7 +95,7 @@ export default function Haber() {
 }
 
 const s = StyleSheet.create({
-  content: { padding: 16, paddingBottom: 40 },
+  content: { paddingHorizontal: 16, paddingTop: 20, paddingBottom: 40 },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24 },
   cat: { fontFamily: fonts.bodyBold, fontSize: 12, letterSpacing: 0.6, marginBottom: 8 },
   title: { fontFamily: fonts.displayHeavy, fontSize: 28, lineHeight: 34 },

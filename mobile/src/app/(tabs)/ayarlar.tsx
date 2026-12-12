@@ -50,10 +50,7 @@ export default function Ayarlar() {
         <Row title="Kullanım istatistiği paylaş" note="Uygulamayı geliştirmemiz için anonim kullanım verisi. Kişisel bilgi toplanmaz." value={stats} onChange={toggleStats} />
         <Text style={[s.section, { color: c.muted }]}>YZ GÜNDEMİ</Text>
         <Link label="Web sitesi" path="/" />
-        <Link label="Hakkımızda" path="/hakkimizda/" />
-        <Link label="Künye" path="/kunye/" />
         <Link label="Gizlilik" path="/gizlilik/" />
-        <Link label="Hata bildir" path="/hata-bildir/" />
         <Text style={[s.version, { color: c.muted }]}>Sürüm {Constants.expoConfig?.version ?? ''}</Text>
       </ScrollView>
     </SafeAreaView>
