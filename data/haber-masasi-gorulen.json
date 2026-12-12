@@ -1,56 +1,4 @@
 {
- "unite.ai/tier-iv-plans-level-2-autonomous-truck-trials-for-port-logistics": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics"
- },
- "pandaily.com/minimax-code-technical-report-harness-efficiency": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "MiniMax Releases MiniMax Code Technical Report Comparing Eight Agent Harnesses on 230 Tasks"
- },
- "unite.ai/samsung-deploys-ai-ran-systems-for-industrial-robots-in-korea": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "Samsung Deploys AI RAN Systems for Industrial Robots in Korea"
- },
- "bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the "
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development/articleshow/136577833.cms": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "Nobel laureates urge AI lab employees to define limits of AI development"
- },
- "businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "Trump's AI task force summons CEOs for cybersecurity roundtable"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-prohibits-use-of-claude-to-break-encryption/articleshow/136577790.cms": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "Anthropic prohibits use of Claude to break encryption"
- },
- "digg.com/ai/7hq6fj9c": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "Macrogrants says typical $500–$25,000 grants start with a text, not an application form"
- },
- "scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products"
- },
- "siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme"
- },
- "digg.com/ai/7zijrmlg": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "WE-Dream team reports 72.5% success on previously unseen robot tasks"
- },
- "digg.com/ai/z4kus2lz": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "HarnessTax study: Claude Code cost 2.1× Pi in one test, with no statistically detectable success-rate edge"
- },
- "mashable.com/tech/school-shooter-conversations-chatgpt-released": {
-  "at": "2026-12-09T03:01:17.538Z",
-  "title": "Excerpts of school shooters conversations with ChatGPT released"
- },
  "technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring": {
   "at": "2026-12-09T04:01:21.166Z",
   "title": "ByteDance CEO Liang Rubo takes charge of AI models in major restructuring"
@@ -6870,5 +6818,53 @@
  "fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen": {
   "at": "2026-12-12T02:01:15.364Z",
   "title": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)"
+ },
+ "digg.com/ai/68wv52la": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "Meta’s Muse leads on day-14 retention, Eugene Ng says"
+ },
+ "digg.com/ai/ya0bva07": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "GLM 5.4 had two PostTrainBench runs reset over banned training data, results post says"
+ },
+ "economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "OpenAI will not reveal hardware device in 2026 as planned: Fortune"
+ },
+ "digg.com/ai/5vfut5nj": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "NeurIPS world-models workshop spotlights drift, AdaJEPA and agents, @cindy_x_wu says"
+ },
+ "digg.com/ai/xii1f6pk": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "ProgramAsWeights says it compiles English into neural programs that run locally"
+ },
+ "digg.com/ai/g8k8110c": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "NVIDIA announces Perplexity’s NIM debut with Decider"
+ },
+ "analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "TCS Unveils Agentic AI Tool for US Health Insurers"
+ },
+ "digitaltrends.com/computing/openais-first-gadget-skips-its-big-reveal-this-year-with-no-explanation-offered": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "OpenAI’s first gadget skips its big reveal this year, with no explanation offered"
+ },
+ "pandaily.com/baai-peking-university-streamdlm-streaming-video-understanding": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "BAAI and Peking University Release StreamDLM for Streaming Video Understanding"
+ },
+ "brennancenter.org/our-work/research-reports/artificial-intelligence-legislation-tracker": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "Open problems for technical researchers thinking about AI policy"
+ },
+ "pandaily.com/unitree-robotskills-open-source-robot-skill-library": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "Unitree Open-Sources RobotSkills Library for Agent-Driven Robot Tasks"
+ },
+ "digg.com/ai/scqcmxt2": {
+  "at": "2026-12-12T03:01:18.735Z",
+  "title": "PokeBot turns pokes into digital twins for robots, @mangahomanga says"
  }
 }
