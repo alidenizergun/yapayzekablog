@@ -1,56 +1,4 @@
 {
- "webrazzi.com/2026/12/09/webrazzi-fintech-2026-da-yapay-zeka-destekli-ticaretin-gelecegi-konusuldu": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Webrazzi Fintech 2026'da yapay zeka destekli ticaretin geleceği konuşuldu"
- },
- "teknoblog.com/nvidia-cin-cip-sevkiyati-megaspeed-abd-dava": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "NVIDIA çiplerinin Çin’e yasa dışı sevkiyatı iddiasında soruşturma genişliyor"
- },
- "asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip developm"
- },
- "shiftdelete.net/whatsapp-hafiza-ekran-goruntusu-silme-araci-android": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "WhatsApp'a hafıza boşaltan yeni araç geliyor"
- },
- "technode.com/2026/12/09/bytedance-reorganizes-for-ai-and-bets-on-homegrown-models": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "ByteDance reorganizes for AI and bets on homegrown models"
- },
- "digg.com/ai/70zbhmsy": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "@ben_j_todd forecasts AI matching experts on LMCA argument-scoring benchmark in 2028"
- },
- "log.com.tr/anthropic-claudeun-yaygin-sifreleme-sistemlerindeki-guvenlik-aciklarinin-arastirilmasi-icin-kullanilmasini-yasakladi": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Anthropic, Claude’un yaygın şifreleme sistemlerindeki güvenlik açıklarının araştırılması için kullanılmasını yasakladı"
- },
- "techradar.com/pro/amazon-favorite-to-build-uks-largest-data-center-will-be-bigger-than-anything-else-in-the-eu": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Amazon favorite to build UK's largest data center, will be bigger than anything else in the EU"
- },
- "bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been d"
- },
- "log.com.tr/gemini-notebook-artik-nano-banana-3u-kullanarak-cizgi-romanlar-olusturabiliyor": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Gemini Notebook artık Nano Banana 3’ü kullanarak çizgi romanlar oluşturabiliyor"
- },
- "analyticsindiamag.com/ai-news/anthropics-claude-discovers-new-dwarf-planet-in-public-telescope-data": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Claude Looks to the Stars and Finds a New Dwarf Planet"
- },
- "bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "Sources: PaleBlueDot AI's lenders urge the neocloud startup to replace key Chinese offtaker Xiaohongshu at its South Korea and Japan sites a"
- },
- "teknoblog.com/youtube-deepfake-tespit-ozelligi-tum-kullanicilar": {
-  "at": "2026-12-09T08:01:18.514Z",
-  "title": "YouTube yapay zekâ ile oluşturulan sahte yüzlere karşı korumayı genişletti"
- },
  "webrazzi.com/2026/12/09/onur-guven-yapay-zeka-ve-blokzincir-in-kesisimine-odaklananlar-kazanacak": {
   "at": "2026-12-09T09:01:19.726Z",
   "title": "Onur Güven: \"Yapay zeka ve blockchain'in kesişimine odaklananlar kazanacak\""
@@ -6798,5 +6746,21 @@
  "github.com/danwills/rdui": {
   "at": "2026-12-12T08:01:18.001Z",
   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/kvkk-baskani-bilirden-yapay-zeka-kullanimi-veri-koruma-yukumlulugunu-ortadan-kaldirmaz-uyarisi/4156569": {
+  "at": "2026-12-12T09:01:14.440Z",
+  "title": "KVKK Başkanı Bilir'den \"Yapay zeka kullanımı veri koruma yükümlülüğünü ortadan kaldırmaz\" uyarısı"
+ },
+ "scmp.com/opinion/hong-kong-opinion/article/3377234/banks-need-post-quantum-post-ai-upgrade-starting-now": {
+  "at": "2026-12-12T09:01:14.440Z",
+  "title": "Banks need a post-quantum, post-AI upgrade – starting now"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/havacilikta-yapay-zeka-uygulamalarinin-2027-ve-2028de-hiz-kazanmasi-bekleniyor/4156531": {
+  "at": "2026-12-12T09:01:14.440Z",
+  "title": "Havacılıkta yapay zeka uygulamalarının 2027 ve 2028'de hız kazanması bekleniyor"
+ },
+ "blog.peng.ly/advent-of-code-is-shrinking": {
+  "at": "2026-12-12T09:01:14.440Z",
+  "title": "Is AI killing Advent of Code? It's half the size it used to be"
  }
 }
