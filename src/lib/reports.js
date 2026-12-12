@@ -2,7 +2,7 @@
 // Her rakam raporun resmi sayfasından veya basın bülteninden alınmıştır; kaynak bağlantısı her kayıtta.
 // Yeni rapor eklerken: tarih (YYYY-MM-DD), resmi adres, yöntem (örneklem) ve 3-4 doğrulanmış bulgu.
 
-export const REPORTS_CHECKED = '2026-12-06';
+export const REPORTS_CHECKED = '2026-12-12';
 
 /** Konular (süzgeç) */
 export const REPORT_TOPICS = [
@@ -646,6 +646,26 @@ export const REPORTS = [
       { value: '%72,6 → %57,5', valueEn: '72.6% → 57.5%', tr: 'Otomasyonun yeni kariyer fırsatları yarattığına inananlar', en: 'Believe automation creates new career opportunities' },
       { value: '%76,5 → %63,6', valueEn: '76.5% → 63.6%', tr: 'İşe almada yapay zeka becerisinin öne çıktığını düşünenler', en: 'Agree that hiring favors AI skills' },
       { value: '%68,8 → %55,5', valueEn: '68.8% → 55.5%', tr: 'Yöneticilerinin yapay zekanın nasıl kullanılacağını anlattığını söyleyenler', en: 'Say managers communicate how to use AI' },
+    ],
+  },
+  {
+    slug: 'ey-trust-in-agentic-ai-2026',
+    publisher: 'EY (Oxford Economics ile)',
+    title: 'EY Trust in Agentic AI survey',
+    titleTr: 'EY Ajan Tabanlı Yapay Zekaya Güven Anketi',
+    date: '2026-12-03',
+    topics: ['is-dunyasi', 'guvenlik'],
+    url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth',
+    method: { tr: '25 ülke ve 17 sektörden 1.754 üst düzey yönetici (1.606 üst yönetim, 148 kamu yöneticisi); saha çalışması 17 Temmuz - 19 Ağustos 2026; yanıtlar bildirime dayalı ve ağırlıklandırılmamış', en: '1,754 senior leaders (1,606 C-suite, 148 senior government officials) in 25 countries and 17 sectors; fieldwork July 17 - August 19, 2026; self-reported and unweighted' },
+    summary: {
+      tr: 'EY’nin Oxford Economics ile yaptığı ilk anket, ajan kullanan kuruluşların neredeyse hepsinin son bir yılda müdahale gerektiren bir ajan sorunu ya da ucuz atlatılan olay yaşadığını gösteriyor. Ajanları izleme, durdurma ve geri alma denetimi olan kuruluşlar daha fazla tasarruf bildiriyor; EY bunun neden-sonuç değil ilişki olduğunu belirtiyor.',
+      en: 'EY’s first survey with Oxford Economics finds that nearly all organizations using AI agents had an issue or near miss requiring intervention in the past year. Organizations with monitoring, detection and recovery controls report greater savings, though EY notes this is correlation, not causation.',
+    },
+    findings: [
+      { value: '%41', valueEn: '41%', tr: 'Yapay zeka ajanlarının önemli iş kararlarını vermesine ya da onaylamasına izin veren kuruluşlar', en: 'Organizations letting AI agents make or approve material business decisions' },
+      { value: '%99', valueEn: '99%', tr: 'Son 12 ayda müdahale ya da düzeltme gerektiren bir ajan sorunu ya da ucuz atlatılan olay bildirenler', en: 'Reported an AI agent issue or near miss requiring intervention or remediation in the past 12 months' },
+      { value: '%6', valueEn: '6%', tr: 'Ajanların çoğunu ya da tamamını izleme, tespit ve geri alma yetisini kapsayan “ajan denetim zincirine” sahip olanlar', en: 'Have an “agentic chain of control” covering monitoring, detection and recovery across most or all agents' },
+      { value: '%64 - %39', valueEn: '64% vs 39%', tr: 'Ajanların en değerli çıktıları arasında görev düzeyinde zaman ya da maliyet tasarrufunu sayanlar (denetim zinciri olanlar ve olmayanlar)', en: 'Cite task-level time or cost savings among agents’ most valuable outcomes (with vs. without a chain of control)' },
     ],
   },
 ];
