@@ -50,6 +50,10 @@ on:
         description: 'Yöntem: boş = repo ayarı (NEWS_ENGINE), klasik, ajan = haber masası, claudecode = Claude aboneliği'
         required: false
         default: ''
+      no_factcheck:
+        description: 'Son kontrolü (API) atla; yalnızca elle turda, API anahtarı çalışmıyorsa'
+        type: boolean
+        default: false
       shadow:
         description: 'Deneme: ajanlar çalışır, sonuç yalnızca tur özetinde görünür, siteye haber eklenmez'
         type: boolean
@@ -184,6 +188,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_ENGINE: claudecode
           CC_PHASE: publish
+          FACTCHECK: ${{ inputs.no_factcheck && 'false' || 'true' }}
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
           MAX_ARTICLES: ${{ inputs.max_articles || vars.CC_MAX_ARTICLES || '2' }}
           EDITOR_PASS: 'false'
@@ -253,6 +258,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           NEWS_ENGINE: claudecode
           CC_PHASE: publish
+          FACTCHECK: ${{ inputs.no_factcheck && 'false' || 'true' }}
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || vars.CC_LOOKBACK_HOURS || '8' }}
           MAX_ARTICLES: ${{ steps.kalan.outputs.kalan }}
           EDITOR_PASS: 'false'
