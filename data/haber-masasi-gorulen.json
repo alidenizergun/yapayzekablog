@@ -6882,5 +6882,53 @@
  "mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription": {
   "at": "2026-12-12T00:01:22.884Z",
   "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal"
+ },
+ "marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model"
+ },
+ "computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections"
+ },
+ "digg.com/ai/9mn3nh5j": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Google DeepMind says its grid AI finds detours in milliseconds—in simulations"
+ },
+ "digg.com/ai/p7xo2jvb": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Inc.: Anthropic’s Daniela Amodei casts stuffed animals as mock employees"
+ },
+ "unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Trump Orders Civilian Agencies to Use SI for Cybersecurity"
+ },
+ "digg.com/ai/3clwhs9f": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Buehler says AI-assisted proof shows cracks can outrun sound in an atomistic model"
+ },
+ "techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+ },
+ "digg.com/ai/7jf8dehu": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "White House weighs industry-funded AI safety institute, Politico reports"
+ },
+ "cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to i"
+ },
+ "simonwillison.net/2026/dec/11/adding-graphql-support-to-datasette": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
+ },
+ "simonwillison.net/2026/dec/11/gpt-63-astra": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "GPT-6.3 Astra"
+ },
+ "simonwillison.net/2026/dec/11/datasette-graphql": {
+  "at": "2026-12-12T01:01:12.757Z",
+  "title": "datasette-graphql 3.2a0"
  }
 }
