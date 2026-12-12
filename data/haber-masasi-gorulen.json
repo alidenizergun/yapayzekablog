@@ -1,180 +1,4 @@
 {
- "teknoblog.com/microsoft-yapay-zeka-guvenligi-yasal-sinir-onerisi": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Microsoft, en riskli yapay zekâ yeteneklerine yasal sınır istiyor"
- },
- "analyticsindiamag.com/ai-news/googles-nano-banana-3-brings-layer-based-editing-to-ai-images": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3"
- },
- "teknoblog.com/levent-alpoge-abc-sanisi-lean-dosyalari": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Levent Alpöge abc sanısı için Lean dosyalarını paylaştı"
- },
- "digg.com/ai/gdso34yh": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "AMD announces Anush Elangovan’s promotion to SVP of Central Software Engineering"
- },
- "analyticsindiamag.com/ai-news/samsung-to-acquire-modexus-for-145-billion-in-ai-data-centre-cooling-push": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Samsung's Biggest Acquisition is a $14.5 Bn Bet on AI Data Centre Cooling"
- },
- "teknoblog.com/italya-yapay-zeka-borclanma-2008-uyarisi": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "İtalya yapay zeka yatırımlarındaki borçlanma için 2008’i hatırlattı"
- },
- "teknoblog.com/samsung-kt-sk-telecom-ai-ran-5g-robotlar": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Samsung, KT ve SK Telecom ile 5G ağlarına endüstriyel robotları bağladı"
- },
- "unite.ai/abu-dhabi-securities-exchange-lists-humanoid-robotics-etf": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF"
- },
- "unite.ai/mits-network-of-theseus-converts-ai-models-for-efficient-deployment": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "MIT’s Network of Theseus Converts AI Models for Efficient Deployment"
- },
- "digitaltrends.com/computing/gemini-notebook-may-make-cramming-from-your-notes-a-lot-less-boring-if-you-pay": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Gemini Notebook may make cramming from your notes a lot less boring, if you pay"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Claude helped find dwarf planet candidate, Anthropic says"
- },
- "shiftdelete.net/youtube-deepfake-tespit-araci-herkese-acildi": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "YouTube'un deepfake tespit aracı herkese açıldı"
- },
- "unite.ai/geekplus-ships-gino-1-humanoids-for-live-warehouse-validation": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Geekplus Ships Gino 1 Humanoids for Live Warehouse Validation"
- },
- "analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "After Identifying Cryptographic Weakness, Anthropic Tightens Guardrails Around Claude"
- },
- "scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes"
- },
- "digg.com/ai/44xx2bfa": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Amodei's description of drafting AI regulation draws criticism over regulatory capture"
- },
- "digg.com/ai/3rf5ppfd": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Private codebase benchmarks? @iamtrask points to DeepMind’s double-blind tests"
- },
- "digg.com/ai/ro6bjrd0": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "willdepue on resurfaced Hassabis AGI quote: “wow insane how wrong this feels now”"
- },
- "arxiv.org/abs/2612.11759": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy"
- },
- "arxiv.org/abs/2612.11765": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes"
- },
- "arxiv.org/abs/2612.11766": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance"
- },
- "arxiv.org/abs/2612.11771": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking"
- },
- "arxiv.org/abs/2612.11820": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture"
- },
- "arxiv.org/abs/2612.11826": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LL"
- },
- "arxiv.org/abs/2612.11856": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization"
- },
- "arxiv.org/abs/2612.11870": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study"
- },
- "arxiv.org/abs/2508.19308": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions and Time-Frequency Recurrent Neural Network"
- },
- "arxiv.org/abs/2612.02142": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models"
- },
- "theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption": {
-  "at": "2026-12-09T06:01:19.337Z",
-  "title": "Anthropic bans using Claude chatbot to crack encryption systems"
- },
- "donanimhaber.com/tesla-dan-dev-guncelleme-fsd-v15-grok-ve-dahasi--213938": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Tesla’dan yıl sonunda dev güncelleme: FSD v15, Grok ve dahası"
- },
- "anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in just five hours after being prompted to analyze public"
- },
- "digg.com/ai/mmqvtkx0": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "xingyudang says an LLM can run GPT-2 or Qwen from weights in its prompt"
- },
- "webtekno.com/whatsapp-yapay-zeka-depolama-alani-temizleme-h230251.html": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "\"Hafıza Doldu\" Derdi Bitiyor: WhatsApp’a Telefon Hafızasını Rahatlatacak Yapay Zekâ Özelliği Geliyor"
- },
- "log.com.tr/microsoft-baskani-kendi-dilini-dahi-icat-eden-yapay-zeka-uzerindeki-kontrolu-simdiden-kaybettik": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Microsoft Başkanı: “Kendi dilini dahi icat eden yapay zeka üzerindeki kontrolü şimdiden kaybettik”"
- },
- "cnbc.com/2026/12/09/white-house-ai-security-meeting.html": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "A US official says JPMorgan CEO Jamie Dimon is among executives set to attend a White House roundtable on AI and critical infrastructure sec"
- },
- "webrazzi.com/2026/12/09/nothing-yapay-zeka-destekli-not-alabilen-kablosuz-kulakligi-ear-noteu-tanitti": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Nothing, yapay zeka destekli not alabilen kablosuz kulaklığı Ear (note)'u tanıttı"
- },
- "teknoblog.com/anthropic-claude-sifreleme-kirma-yasagi": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Anthropic, Claude’un şifreleme sistemlerini kırmak için kullanılmasını yasakladı"
- },
- "arxiv.org/abs/1401.5577": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Two tribes of FairBots, and doing what modal agents can't"
- },
- "log.com.tr/apple-robotik-homeview-modelini-2027de-satisa-sunmayi-amacliyor": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Apple, robotik HomeView modelini 2027’de satışa sunmayı amaçlıyor"
- },
- "log.com.tr/meta-yuksek-verimli-muse-ember-1-1-yapay-zeka-modelini-kullanima-sundu": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Meta, yüksek verimli “Muse Ember 1.1” yapay zeka modelini kullanıma sundu"
- },
- "digg.com/ai/jcgrwoh1": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Philipp Schmid says he deleted 90% of his AI agent harness"
- },
- "ntv.com.tr/teknoloji/video-insansi-robot-asker-egitiminde-hedef-kuculterek-surunebiliyor-1754618": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "İnsansı robot asker eğitiminde: Hedef küçülterek sürünebiliyor"
- },
- "digg.com/ai/rir1v3t7": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Waymo rider says car jumped a curb and cut close to a pedestrian"
- },
- "theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims": {
-  "at": "2026-12-09T07:01:14.712Z",
-  "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims"
- },
  "webrazzi.com/2026/12/09/webrazzi-fintech-2026-da-yapay-zeka-destekli-ticaretin-gelecegi-konusuldu": {
   "at": "2026-12-09T08:01:18.514Z",
   "title": "Webrazzi Fintech 2026'da yapay zeka destekli ticaretin geleceği konuşuldu"
@@ -6870,5 +6694,49 @@
  "economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms": {
   "at": "2026-12-12T06:01:17.434Z",
   "title": "OpenAI sets up first mainland China subsidiary"
+ },
+ "donanimhaber.com/google-dan-8-saate-kadar-ses-kaydini-yaziya-doken-yapay-zeka--214081": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Google'dan 8 saate kadar ses kaydını yazıya döken yapay zeka"
+ },
+ "shiftdelete.net/abd-ordusu-otonom-kamyon-carnegie-robotics-atv-s-sozlesmesi": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "ABD Ordusu'ndan otonom kamyon için dev sözleşme"
+ },
+ "teknoblog.com/chatgptnin-arkasindaki-dunya-yapay-zeka-imparatorlugu-ne-anlatiyor": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "ChatGPT’nin arkasındaki dünya: Yapay Zekâ İmparatorluğu ne anlatıyor?"
+ },
+ "digg.com/ai/w5jrzzqs": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Garry Tan accuses @MLNow of blaming AI for 40 years of blue-collar job losses"
+ },
+ "economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% "
+ },
+ "economictimes.indiatimes.com/tech/startups/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app/articleshow/136674190.cms": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Popular AI agent Instinct expands from iMessage to Android and own app"
+ },
+ "bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating ex"
+ },
+ "digg.com/ai/9tbbvix5": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Shellenberger alleges Obama wants government control of AI and social media"
+ },
+ "digg.com/ai/xfoxi87b": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Chenhao Tan shares Interpretability4Discovery’s 80-paper lineup for December 12"
+ },
+ "digg.com/ai/o9qi8my3": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "NeurIPS Meta-agent Workshop organizers say Chris Manning’s panel packed the room"
+ },
+ "cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html": {
+  "at": "2026-12-12T07:01:17.208Z",
+  "title": "Europe is betting on homegrown energy startups to power its AI ambitions"
  }
 }
