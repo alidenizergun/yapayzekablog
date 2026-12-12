@@ -46,7 +46,7 @@ export default function RootLayout() {
     <ThemeProvider value={{ ...base, colors: { ...base.colors, background: c.bg, card: c.bg, text: c.fg, border: c.line, primary: c.accent } }}>
       <Stack screenOptions={{ headerTintColor: c.fg, headerBackButtonDisplayMode: 'minimal' }}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="haber/[id]" options={{ title: '' }} />
+        <Stack.Screen name="haber/[id]" options={{ title: '', headerShown: true, headerTransparent: false, headerShadowVisible: false, headerStyle: { backgroundColor: c.bg } }} />
       </Stack>
     </ThemeProvider>
   );
