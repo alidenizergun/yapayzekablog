@@ -16,7 +16,6 @@ byNumbers:
     label: "Robotaxis approved to operate without a human driver in the U.S."
   - value: "$29,990"
     label: "Cybercab purchase price"
-photoAlt: "Interior view of an autonomous vehicle with digital screens displaying ride information and city streets"
 ---
 
 Tesla has begun carrying passengers in Miami with the Cybercab, its two-seat robotaxi with no steering wheel, pedals or mirrors. According to The Next Web, Miami is the third city for the Cybercab after Austin and Dallas, and the first outside Texas. Riders summon the vehicles through the Robotaxi app.

@@ -1178,7 +1178,7 @@ async function backfillPhotos() {
   const used = usedPhotoIds(CONTENT_DIR);
   for (const list of Object.values(readPool())) for (const p of list) used.add(p.id);
   // Kategori havuzu (illüstrasyon yerine yedek gerçek fotoğraflar)
-  try { photoNote.pool = await fillPool(used, { limit: 8 }); } catch (err) { photoNote.error = err.message; return; }
+  try { photoNote.pool = await fillPool(used, { limit: 8, judge: (await photoOpts('')).judge }); } catch (err) { photoNote.error = err.message; return; }
   const files = fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith('.md')).sort().reverse();
   // Önce fotoğrafı hiç olmayan haberler (manşet ve listelerde illüstrasyon görünmesin), sonra ikinci fotoğraflar
   const jobs = [];

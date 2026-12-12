@@ -61,7 +61,7 @@ async function unsplashFind(queries, used, opts = {}) {
     if (opts.judge && opts.context) {
       // İçerik uyumu: model, adayların açıklamalarından haberle en uyumlu olanı seçer (yoksa sonraki sorgu)
       const top = candidates.slice(0, 10);
-      const k = await opts.judge(opts.context, top.map((p) => ({ text: text(p) })));
+      const k = await opts.judge(opts.context, top.map((p) => ({ text: text(p), image: p.urls?.small })));
       pick = k >= 0 ? top[k] : null;
       dbg('unsplash', JSON.stringify(query), 'aday', top.length, 'seçim', k, k >= 0 ? text(top[k]).slice(0, 80) : '');
     } else for (const p of candidates) { const sc = score(p); if (sc > best) { best = sc; pick = p; } }
@@ -104,7 +104,7 @@ async function pexelsFind(queries, used, opts = {}) {
     let pick = null; let best = qi === 0 ? 0 : -1;
     if (opts.judge && opts.context) {
       const top = candidates.slice(0, 10);
-      const k = await opts.judge(opts.context, top.map((p) => ({ text: text(p) })));
+      const k = await opts.judge(opts.context, top.map((p) => ({ text: text(p), image: p.src?.medium })));
       pick = k >= 0 ? top[k] : null;
       dbg('pexels', JSON.stringify(query), 'aday', top.length, 'seçim', k, k >= 0 ? text(top[k]).slice(0, 80) : '');
     } else for (const p of candidates) { const sc = score(p); if (sc > best) { best = sc; pick = p; } }
@@ -145,7 +145,7 @@ async function pixabayFind(queries, used, opts = {}) {
     let pick = null; let best = qi === 0 ? 0 : -1;
     if (opts.judge && opts.context) {
       const top = candidates.slice(0, 10);
-      const k = await opts.judge(opts.context, top.map((p) => ({ text: text(p) })));
+      const k = await opts.judge(opts.context, top.map((p) => ({ text: text(p), image: p.webformatURL })));
       pick = k >= 0 ? top[k] : null;
       dbg('pixabay', JSON.stringify(query), 'aday', top.length, 'seçim', k, k >= 0 ? text(top[k]).slice(0, 80) : '');
     } else for (const p of candidates) { const sc = score(p); if (sc > best) { best = sc; pick = p; } }
@@ -263,7 +263,7 @@ export function readPool(root = '.') {
   try { return JSON.parse(fs.readFileSync(path.join(root, POOL_FILE), 'utf8')); } catch { return {}; }
 }
 /** Havuzdaki eksikleri tamamlar; en fazla `limit` fotoğraf ekler. Eklenen sayıyı döndürür. */
-export async function fillPool(used, { root = '.', limit = 12 } = {}) {
+export async function fillPool(used, { root = '.', limit = 12, judge } = {}) {
   if (!process.env.UNSPLASH_ACCESS_KEY && !process.env.PEXELS_API_KEY && !process.env.PIXABAY_API_KEY) return 0;
   const pool = readPool(root);
   for (const list of Object.values(pool)) for (const p of list) used.add(p.id);
@@ -274,7 +274,8 @@ export async function fillPool(used, { root = '.', limit = 12 } = {}) {
     while (pool[cat].length < POOL_MIN) {
       if (added >= limit) break outer;
       const q = queries[qi % queries.length]; qi++;
-      const photo = await findPhoto([q], used, { generic: false });
+      const context = `"${cat}" kategorisindeki haberlerde yedek görsel: ${q}. Belirli bir şirket, ürün, kişi ya da olay çağrıştırmayan, sade bir gerçek fotoğraf olmalı.`;
+      const photo = await findPhoto([q], used, { generic: false, judge, context });
       if (photo) { pool[cat].push(photo); added++; }
       if (qi >= queries.length * 3) break;
     }

@@ -7,14 +7,7 @@ date: 2026-12-11T23:02:41+03:00
 image: altyapi
 popularity: 60
 brand: tesla
-imageQuery: "autonomous car city street"
-photo:
-  id: "rp_aMFxMtd8"
-  url: "https://images.unsplash.com/photo-1795990180974-a7728adf50d6?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8YXV0b25vbW91cyUyMGNhciUyMGNpdHklMjBzdHJlZXR8ZW58MXwwfHx8MTc5NzAxOTQwOXww&ixlib=rb-4.1.0"
-  alt: "Interior view of an autonomous vehicle with digital screens displaying ride information and city streets"
-  author: "John Cameron"
-  authorUrl: "https://unsplash.com/@john_cameron"
-  link: "https://unsplash.com/photos/autonomous-vehicle-interior-with-digital-screens-rp_aMFxMtd8"
+imageQuery: "self driving taxi exterior street"
 whyItMatters: "Direksiyonsuz aracın üçüncü şehre taşınması Tesla'nın robotaksi ölçeğini büyüttüğünü gösteriyor; ancak soruşturma ve elle şarj gibi kısıtlar yaygınlaşmanın hâlâ sınırlı olduğunu da ortaya koyuyor."
 keyPoints:
   - "Cybercab Miami'de yolcu taşımaya başladı; Austin ve Dallas'tan sonra üçüncü şehir."
@@ -28,13 +21,6 @@ byNumbers:
     label: "ABD'de denetçisiz çalışma izinli robotaksi"
   - value: "29.990 dolar"
     label: "Cybercab satın alma fiyatı"
-photo2:
-  id: "W55ZEjvAGwU"
-  url: "https://images.unsplash.com/photo-1739194062045-0280b2101603?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fGF1dG9ub21vdXMlMjBjYXIlMjBjaXR5JTIwc3RyZWV0fGVufDF8MHx8fDE3OTcwMTk0MDl8MA&ixlib=rb-4.1.0"
-  alt: "A car driving down a street next to tall buildings"
-  author: "0xk"
-  authorUrl: "https://unsplash.com/@0xk"
-  link: "https://unsplash.com/photos/a-car-driving-down-a-street-next-to-tall-buildings-W55ZEjvAGwU"
 sources:
   - title: "Tesla's steering-wheel-free Cybercab starts giving rides in Miami"
     url: "https://thenextweb.com/news/tesla-cybercab-robotaxi-miami-launch"
