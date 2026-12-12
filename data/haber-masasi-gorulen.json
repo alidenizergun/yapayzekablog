@@ -1,72 +1,4 @@
 {
- "unite.ai/google-begins-phased-global-rollout-of-gemini-agent-for-work": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Google Begins Phased Global Rollout of Gemini Agent for Work"
- },
- "unite.ai/google-expands-gemini-agent-globally-ahead-of-openai-model-preview": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Google Expands Gemini Agent Globally Ahead of OpenAI Model Preview"
- },
- "cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers"
- },
- "axios.com/2026/12/09/google-gemini-agent-openai-anthropic": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to hand"
- },
- "digg.com/ai/6io9w24v": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Tognoni’s AI evals guide wants receipts, not just a great demo"
- },
- "unite.ai/latentworlds-secures-31m-seed-to-expand-physical-ai-data-tools": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "LatentWorlds Secures $31M Seed to Expand Physical AI Data Tools"
- },
- "thenextweb.com/news/amazon-delivery-robots-rivr-austin-test": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Amazon confirms it is testing stair-climbing delivery robots in Austin"
- },
- "thenextweb.com/news/canva-cora-ai-agent-jumped-the-gun": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Canva launches Cora, a single AI agent, after pausing its last AI rollout"
- },
- "thenextweb.com/news/baibys-sperm-selection-robot-first-baby": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "First baby born from sperm picked by an autonomous robot, BAIBYS says"
- },
- "unite.ai/stibo-systems-upload-anything-and-content-optimizer-agents-go-live": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Stibo Systems’ Upload Anything and Content Optimizer Agents Go Live"
- },
- "techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
- },
- "theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Google is rolling out its Gemini AI agent for work"
- },
- "9to5google.com/2026/12/09/gemini-agent-google-workspace": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace"
- },
- "salesforce.com/news/stories/geminiforce-announcement": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps"
- },
- "theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco an"
- },
- "unite.ai/io-net-reports-network-earnings-milestone-as-inference-demand-grows": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "Io.net Reports Network Earnings Milestone as Inference Demand Grows"
- },
- "unite.ai/measuring-ai-advertising-effectiveness": {
-  "at": "2026-12-09T15:01:19.929Z",
-  "title": "AI Is Everywhere in Advertising. Proof That It Works Is Much Rarer."
- },
  "siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers": {
   "at": "2026-12-09T16:01:26.478Z",
   "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers"
@@ -6346,5 +6278,33 @@
  "9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else": {
   "at": "2026-12-12T15:01:12.039Z",
   "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else"
+ },
+ "digg.com/ai/mu0m014p": {
+  "at": "2026-12-12T16:01:15.027Z",
+  "title": "Macroscope says Murmur’s cloud coding-agent platform is now in public beta"
+ },
+ "digg.com/ai/trjxt4u7": {
+  "at": "2026-12-12T16:01:15.027Z",
+  "title": "Gemini 4 Neon joins the Clocktower bluffing table, @dwarkesh_sp says"
+ },
+ "defensesindepth.bio/quantifying-the-mathocalypse": {
+  "at": "2026-12-12T16:01:15.027Z",
+  "title": "Have AIs built new mathematical theories? Have humans, recently?"
+ },
+ "digg.com/ai/2cvvxxss": {
+  "at": "2026-12-12T16:01:15.027Z",
+  "title": "AI peer-review study wins NeurIPS workshop award. The ban wasn’t an off switch."
+ },
+ "9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps": {
+  "at": "2026-12-12T16:01:15.027Z",
+  "title": "CarPlay now has two different Claude apps"
+ },
+ "shiftdelete.net/bill-gates-yapay-zeka-siber-saldiri-her-hafta": {
+  "at": "2026-12-12T16:01:15.027Z",
+  "title": "Bill Gates: Siber saldırılar her hafta yaşanacak"
+ },
+ "engadget.com/2344029/director-brad-bird-on-ray-gunn-ai-and-his-advice-to-new-animators": {
+  "at": "2026-12-12T16:01:15.027Z",
+  "title": "Director Brad Bird on Ray Gunn, AI and his advice to new animators"
  }
 }
