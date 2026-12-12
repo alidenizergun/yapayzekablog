@@ -4542,5 +4542,53 @@
     "importance": 60,
     "featured": false,
     "date": "2026-12-11T23:02:41+03:00"
+  },
+  {
+    "slug": "openai-kasimda-hedeflerinin-neredeyse-tamamini-tutturamadi-kurumsal-satista-yuzd",
+    "title": "OpenAI kasımda hedeflerinin neredeyse tamamını tutturamadı, kurumsal satışta yüzde 42 geride kaldı",
+    "text": "WSJ'ye göre OpenAI kasımda üç aylık hedeflerinin neredeyse tamamını kaçırdı; kurumsal satış hedefin yüzde 42 gerisinde kaldı. Şirket 2027 halka arzını hedefliyor. #OpenAI",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-12T17:18:51+03:00"
+  },
+  {
+    "slug": "kvkk-baskani-yapay-zeka-kullanmak-kisisel-verileri-koruma-yukumlulugunu",
+    "title": "KVKK Başkanı: Yapay zeka kullanmak kişisel verileri koruma yükümlülüğünü ortadan kaldırmaz",
+    "text": "KVKK Başkanı Faruk Bilir: Yapay zeka kullanımı kişisel verileri koruma yükümlülüğünü ortadan kaldırmaz. Algoritmik kararlarda şeffaflık çağrısı yapıldı. #KVKK",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-12T17:17:51+03:00"
+  },
+  {
+    "slug": "openai-ilk-donanim-cihazini-2026-da-tanitmayacak-ilk-bakis",
+    "title": "OpenAI ilk donanım cihazını 2026'da tanıtmayacak, ilk bakış 2027'ye kaydı",
+    "text": "OpenAI, ilk tüketici cihazını 2026'da göstermeyeceğini doğruladı; ilk bakış 2027'ye kaldı. Şirket gecikmenin nedenini açıklamadı. #OpenAI",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-12T17:16:51+03:00"
+  },
+  {
+    "slug": "huawei-bu-yil-1-milyondan-fazla-ascend-yapay-zeka",
+    "title": "Huawei bu yıl 1 milyondan fazla Ascend yapay zeka ürünü sevk ettiğini açıkladı",
+    "text": "Huawei, 2026'da 1 milyondan fazla Ascend yapay zeka ürünü sevk ettiğini açıkladı. Şirket beş yılda satışların on katına çıkmasını bekliyor. #Huawei",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-12T17:15:51+03:00"
+  },
+  {
+    "slug": "anthropic-21-aralik-ta-nasdaq-100-endeksine-giriyor-coreweave",
+    "title": "Anthropic 21 Aralık'ta Nasdaq 100 endeksine giriyor, CoreWeave endeksten çıkıyor",
+    "text": "Nasdaq duyurdu: Anthropic, 21 Aralık'ta Nasdaq-100 endeksine giriyor; CoreWeave endeksten çıkıyor. #Anthropic",
+    "importance": 60,
+    "featured": false,
+    "date": "2026-12-12T17:14:51+03:00"
+  },
+  {
+    "slug": "trump-federal-kurumlardan-siber-guvenlikte-yapay-zekadan-yararlanmalarini-isteye",
+    "title": "Trump, federal kurumlardan siber güvenlikte yapay zekadan yararlanmalarını isteyen memorandum imzaladı",
+    "text": "Trump, sivil federal kurumların siber güvenlikte yapay zekadan yararlanmasını öngören ulusal güvenlik memorandumunu imzaladı. #SiberGüvenlik",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-12T17:13:51+03:00"
   }
 ]
