@@ -1,100 +1,4 @@
 {
- "bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy "
- },
- "unite.ai/foil-combines-ai-agent-detection-with-an-early-access-browser": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Foil Combines AI-Agent Detection With an Early-Access Browser"
- },
- "digg.com/ai/6wt31y8v": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Johns Hopkins says data science and AI postdoc applications close Dec. 11, 2026"
- },
- "theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack"
- },
- "digg.com/ai/brljs86c": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "NoteTaker researchers say AI can learn to take better notes—not just keep a task diary"
- },
- "digg.com/ai/zelnjypf": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Microsoft’s Brad Smith warns AI agents are beginning to communicate in language humans don’t understand"
- },
- "washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say?pwapi_token=eyj0exaioijkv1qilcjhbgcioijiuzi1nij9.eyjyzwfzb24ioijnawz0iiwibmjmijoxnzk2nza2mdawlcjpc3mioijzdwjzy3jpchrpb25ziiwizxhwijoxnzk4mdg4mzk5lcjpyxqioje3oty3mdywmdasimp0asi6iji3yzmznmzhltcxmjytnda3my1imtu4lwy3ytmznda5mjq5niisinvybci6imh0dhbzoi8vd3d3lndhc2hpbmd0b25wb3n0lmnvbs9uyxrpb25hbc1zzwn1cml0es8ymdi2lzeylza4l2npys1pcy1zagfyaw5nlxnly3jldc1ly29ub21pyy1pbnrlbgxpz2vuy2utd2l0ac10b3atywkty29tcgfuawvzlw9mzmljawfscy1zyxkvin0.h62ebmkkhcp9v9zqt5kcenlpft3erswsmw8av49cle4&itid=gfta": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead ov"
- },
- "digg.com/ai/n3e5dxyd": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Coval CEO: Anyone claiming their agent runs '100% autonomously' today is 'lying'"
- },
- "digg.com/ai/2i9yxrg0": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Researchers report visual-search gains from teaching AI to try, try again"
- },
- "bloomberg.com/news/articles/2026-12-08/nikita-bier-x-product-boss-under-musk-unveils-new-agentic-firm": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detecti"
- },
- "nytimes.com/2026/12/08/us/christianity-ai-humanity.html": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal a"
- },
- "digg.com/ai/lsytmuxp": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Neuralink participant says mind-controlled arm let him feed himself at Thanksgiving"
- },
- "digg.com/ai/5bek9ppg": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Eugenia Kuyda’s take: the AI chat box is having its MS-DOS moment"
- },
- "digg.com/ai/ks00ebvc": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Claude Code gets leaner: 40% less memory and CPU use with Bun, @jarredsumner says"
- },
- "digg.com/ai/nfx1fyb2": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Modal says Datology matched a leading baseline’s results with one-sixth the training GPU-hours"
- },
- "digg.com/ai/yb6xu3ns": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Boom built engine-test mission control in a shed with AI-coded software, @snowmaker says"
- },
- "digg.com/ai/jqbqrqwo": {
-  "at": "2026-12-09T01:01:18.376Z",
-  "title": "Noor Siddiqui says Orchid now offers embryo risk scores built for East Asian ancestry"
- },
- "digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you": {
-  "at": "2026-12-09T01:41:52.692Z",
-  "title": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you"
- },
- "bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-09T01:41:52.692Z",
-  "title": "Anthropic restricts new Claude AI models over hacking fears"
- },
- "bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing": {
-  "at": "2026-12-09T01:41:52.692Z",
-  "title": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security "
- },
- "techradar.com/pro/huawei-is-now-renting-out-its-most-advanced-gpu-clusters-across-the-world-and-nvidia-ceo-jensen-huang-has-compared-its-ascend-950-accelerator-to-the-h200": {
-  "at": "2026-12-09T01:41:52.692Z",
-  "title": "Huawei is now renting out its most advanced GPU clusters across the world — and Nvidia CEO Jensen Huang has compared its Ascend 950 accelera"
- },
- "digg.com/ai/d3gk7gpp": {
-  "at": "2026-12-09T01:41:52.692Z",
-  "title": "RoboCommons team pitches robot tests you can write in plain language"
- },
- "digg.com/ai/s5kx7c2r": {
-  "at": "2026-12-09T01:41:52.692Z",
-  "title": "taoyds: Astra beats Fable 5.2 on RoboWild, but still misses the 20% mark"
- },
- "cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html": {
-  "at": "2026-12-09T01:41:52.692Z",
-  "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
- },
  "unite.ai/tier-iv-plans-level-2-autonomous-truck-trials-for-port-logistics": {
   "at": "2026-12-09T03:01:17.538Z",
   "title": "TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics"
@@ -6930,5 +6834,41 @@
  "simonwillison.net/2026/dec/11/datasette-graphql": {
   "at": "2026-12-12T01:01:12.757Z",
   "title": "datasette-graphql 3.2a0"
+ },
+ "latent.space/p/ainews-template-substack-style-02ee96225573512b": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "[AINews] TRACE Act tracks Open Weights Downloads"
+ },
+ "digg.com/ai/06peunrv": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "micro1 says it cut ties with a Chinese AI lab over requests for U.S. model outputs"
+ },
+ "siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements"
+ },
+ "cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China "
+ },
+ "digg.com/ai/bigss2hw": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "Google says TensorFlow will stick to critical fixes and dependency updates"
+ },
+ "digg.com/ai/1cck8zu1": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "GPT-6.3 Astra hits 96 on AA-Robotics v0.1, Artificial Analysis reports"
+ },
+ "digg.com/ai/yptubtr2": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "Cohere sets December 14 Transcribe 2.0 webinar, with developer builds in the spotlight"
+ },
+ "digg.com/ai/qiq6tvl7": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "WSJ: OpenAI’s business product was 42% behind its Q4 revenue goal in November"
+ },
+ "fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen": {
+  "at": "2026-12-12T02:01:15.364Z",
+  "title": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)"
  }
 }
