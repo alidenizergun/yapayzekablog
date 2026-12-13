@@ -20,6 +20,14 @@ byNumbers:
     label: "Eylülde duyurulan ek geri alım programı"
   - value: "5 gün"
     label: "Üç aylık raporlar için tek seferlik ek süre"
+photo:
+  id: "pixabay-6525084"
+  url: "/foto/px-6525084"
+  alt: "stock trading, investing, stock market, forex, finance"
+  author: "sergeitokmakov"
+  authorUrl: "https://pixabay.com/users/sergeitokmakov-3426571/"
+  link: "https://pixabay.com/photos/stock-trading-investing-stock-market-6525084/"
+  source: "pixabay"
 sources:
   - title: "Nvidia races to meet earnings report deadline as directors mull further delay"
     url: "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay"

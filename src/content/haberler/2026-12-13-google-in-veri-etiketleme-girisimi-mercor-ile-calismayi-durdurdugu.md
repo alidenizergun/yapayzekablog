@@ -14,6 +14,13 @@ keyPoints:
   - "Kaynaklara göre karar Mercor'un Çin işiyle ilgili değil."
   - "Mercor, Çin'deki işini kapatmakta olduğunu The Economist'e söyledi."
 format: kisa
+photo:
+  id: "D7K_RlI7Ctw"
+  url: "https://images.unsplash.com/photo-1790509757219-3d0ff1034a48?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OXx8b2ZmaWNlJTIwd29ya2VycyUyMGFubm90YXRpbmclMjBkYXRhJTIwb24lMjBjb21wdXRlcnN8ZW58MXwwfHx8MTc5NzE5OTMzMXww&ixlib=rb-4.1.0"
+  alt: "People working at computers in a bright open plan office workspace"
+  author: "Dan Counsell"
+  authorUrl: "https://unsplash.com/@dancounsell"
+  link: "https://unsplash.com/photos/people-working-in-open-office-workspace-D7K_RlI7Ctw"
 sources:
   - title: "Google may have paused its work with data labeling startup Mercor"
     url: "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"

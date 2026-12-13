@@ -28,6 +28,14 @@ photo:
   authorUrl: "https://pixabay.com/users/geralt-9301/"
   link: "https://pixabay.com/photos/board-school-university-research-4444443/"
   source: "pixabay"
+photo2:
+  id: "pixabay-2853022"
+  url: "/foto/px-2853022"
+  alt: "board, school, university, research, teaching"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/board-school-university-research-2853022/"
+  source: "pixabay"
 sources:
   - title: "OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs"
     url: "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
