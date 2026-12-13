@@ -1,284 +1,4 @@
 {
- "siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "NextLM launches Savant 4.0, an AI model that helps take guesswork out of business prospecting"
- },
- "siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Exclusive: Speakeasy introduces ‘Okta for agents’ to manage identities"
- },
- "theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "I wore Google’s trendy new AI glasses for a week"
- },
- "webrazzi.com/2026/12/10/exa-7-milyar-dolar-degerleme-uzerinden-500-milyon-dolar-yatirim-aldi": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Exa, 7 milyar dolar değerleme üzerinden 500 milyon dolar yatırım aldı"
- },
- "9to5google.com/2026/12/10/android-xr-audio-glasses-review": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Android XR audio glasses review: No display, no problem"
- },
- "latent.space/p/decision-models-security": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double"
- },
- "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
- },
- "unite.ai/layer-health-to-expand-ai-assisted-registry-work-at-penn-medicine": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Layer Health to Expand AI-Assisted Registry Work at Penn Medicine"
- },
- "thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Nscale pauses work on Anthropic’s data centre and drops its Anyscale deal"
- },
- "unite.ai/conduct-raises-100m-series-b-at-1-35b-valuation-to-add-staff": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Conduct Raises $100M Series B at $1.35B Valuation to Add Staff"
- },
- "donanimhaber.com/nvidia-reflex-2-kullanima-sunuldu-tum-rtx-kartlarina-geliyor--214018": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Nvidia Reflex 2 kullanıma sunuldu: Tüm RTX ekran kartlarına geliyor"
- },
- "thenextweb.com/news/nhn-cloud-breach-nvidia-gpu-driver-korea-national-ai-data-centre": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "South Korea’s national AI data centre hacked through an Nvidia GPU driver"
- },
- "bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units,"
- },
- "webtekno.com/chatgpt-siddet-sohbet-24-saat-hesap-kilitleme-h230435.html": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "ChatGPT'de Şiddet İçerikli Sohbetler Kesilecek: Israr Eden Hesaplar 24 Saat Kilitlenecek"
- },
- "digg.com/ai/hn0mgi6o": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Meta’s Universal Brain Model puts five recording types under one roof"
- },
- "webtekno.com/nvidia-reflex-2-yayinlandi-oyunlarda-gecikme-yuzde-74-azaliyor-h230434.html": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "NVIDIA Reflex 2 Yayınlandı: Oyunlarda Gecikme Yüzde 74 Azalıyor"
- },
- "siliconangle.com/2026/12/10/ai-startup-harmoneyes-debuts-new-age-verification-tool-that-works-by-tracking-eye-movements": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "AI startup HarmonEyes debuts new age verification tool that works by tracking eye movements"
- },
- "unite.ai/harmoneyes-theia-eye-tracking-age-assurance": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "HarmonEyes Opens Early Access to On-Device Age Estimation"
- },
- "unite.ai/abbvie-to-use-latent-labs-ai-models-and-agents-for-biologics-design": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "AbbVie to Use Latent Labs AI Models and Agents for Biologics Design"
- },
- "unite.ai/scale-ai-to-build-and-evaluate-gemini-agents-on-google-cloud": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Scale AI to Build and Evaluate Gemini Agents on Google Cloud"
- },
- "time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"re"
- },
- "tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns"
- },
- "log.com.tr/anthropic-ceosu-dario-amodei-time-tarafindan-2026-yilinin-kisisi-secildi": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Anthropic CEO’su Dario Amodei, TIME tarafından 2026 yılının kişisi seçildi"
- },
- "thenextweb.com/news/uipath-signs-agreement-with-dubai-health-to-automate-claim-denials": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "UiPath signs agreement with Dubai Health to automate claim denials"
- },
- "unite.ai/reported-eu-draft-would-require-human-decisions-on-dismissals": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Reported EU Draft Would Require Human Decisions on Dismissals"
- },
- "unite.ai/palantir-adds-inkling-models-to-aip-and-plans-opt-in-tinker-access": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Palantir Adds Inkling Models to AIP and Plans Opt-In Tinker Access"
- },
- "technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "The Download: An AI doomsday forecast and the end of gas stations"
- },
- "techradar.com/ai-platforms-assistants/anthropics-usd1-5-trillion-empire-is-built-on-piracy-lawsuit-claims-publishers-say-ceo-dario-amodei-approved-torrenting-on-millions-of-copyrighted-books": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Anthropic CEO approved 'illegal' access to copyrighted books, says lawsuit"
- },
- "github.com/qwenlm/qwen-svg": {
-  "at": "2026-12-10T14:01:17.961Z",
-  "title": "Qwen-SVG"
- },
- "techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
- },
- "computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter"
- },
- "unite.ai/xpeng-adds-hong-kong-centre-to-global-physical-ai-research-network": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "XPENG Adds Hong Kong Centre to Global Physical AI Research Network"
- },
- "donanimhaber.com/yandex-turkiye-2026-yili-verilerini-acikladi--214035": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Yandex Türkiye, 2026 yılı verilerini açıkladı: Yandex AI milyonlarca kullanıcıya ulaştı"
- },
- "webtekno.com/time-2026-yilin-insani-anthropic-ceo-dario-amodei-h230438.html": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Time Dergisi, ‘Yılın Kişisini’ Seçti"
- },
- "unite.ai/us-officials-warn-frontier-ai-labs-over-office-security-gaps": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "US Officials Warn Frontier AI Labs Over Office Security Gaps"
- },
- "yudkowsky.net/singularity/aibox": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "It's Time to Accept That We're at War"
- },
- "x.com/_nathancalvin/status/2130776899542790609": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "AI #198: Introduction to Cryptography"
- },
- "aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "The UK AISI releases drafts of its first three frontier AI best practices: monitor high-risk internal deployments, disclose R&D automation, "
- },
- "thezvi.wordpress.com/2026/12/10/ai-198-introduction-to-cryptography": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "AI #198: Introduction to Cryptography"
- },
- "unite.ai/alphafold-kinome-predicts-kinase-substrate-links-in-six-species": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species"
- },
- "digg.com/ai/s7z1pylg": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Ideogram asks about ‘instant precise editing’—but two steps still come with a catch"
- },
- "digg.com/ai/olr2oslw": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Thomas Kipf’s NeurReps talk asks: ‘Do World Models need Objects?’"
- },
- "thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Getty Images loses UK appeal against Stability AI over Stable Diffusion"
- },
- "webrazzi.com/2026/12/10/yapay-zeka-destekli-kurumsal-yazilim-gelistirme-girisimi-hercules-41-milyon-dolar-yatirim-aldi": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Yapay zeka destekli kurumsal yazılım geliştirme girişimi Hercules, 41 milyon dolar yatırım aldı"
- },
- "teknoblog.com/chatgpt-sorulmamasi-gereken-8-soru": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "ChatGPT’ye bu 8 soruyu sormadan önce iki kez düşünün"
- },
- "unite.ai/coreweave-plans-192-5-mw-ai-data-center-campus-in-indiantown-florida": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "CoreWeave Plans 192.5 MW AI Data Center Campus in Indiantown, Florida"
- },
- "digg.com/ai/dw706a6i": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "DeepMind’s AlphaFold Kinome tackles the cell’s big ‘who tagged it?’ mystery"
- },
- "trthaber.com/haber/bilim-teknoloji/turk-matematikcinin-yapay-zeka-yardimiyla-cozdugunu-soyledigi-sorular-dunya-gundeminde-966132.html": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Türk matematikçinin yapay zeka yardımıyla çözdüğünü söylediği sorular dünya gündeminde"
- },
- "shiftdelete.net/claude-code-winamp-klonu-soranix-spotify": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Claude'un yazdığı Winamp klonu Spotify çalıyor"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI"
- },
- "digg.com/ai/pu2ctgfn": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Johns Hopkins is hiring AI professors. Computer science doesn’t get all the fun."
- },
- "unite.ai/tech-mahindra-brings-agentic-ai-to-medical-device-safety-monitoring": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Tech Mahindra Brings Agentic AI to Medical Device Safety Monitoring"
- },
- "engadget.com/2341637/google-intelligent-eyewear-review": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listen"
- },
- "digg.com/ai/au6d2woo": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Dario Amodei named TIME’s 2026 Person of the Year, @wallstengine says"
- },
- "digitaltrends.com/computing/amazon-alexa-mobile-ai-devices-2027": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Amazon confirms a bunch of mobile AI devices are coming next year, and it’s looking at glasses, too."
- },
- "unite.ai/zoominfo-acquires-lavender-to-add-reply-intelligence-to-ai-agents": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "ZoomInfo Acquires Lavender to Add Reply Intelligence to AI Agents"
- },
- "9to5mac.com/2026/12/10/siri-cofounder-wants-to-ensure-ai-agents-get-the-best-deal-for-us-when-shopping": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Siri cofounder wants to ensure AI agents get the best deal for us when shopping"
- },
- "analyticsindiamag.com/it-services/indian-it-wants-gcc-talenteven-if-it-comes-with-a-mild-headache": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Indian IT Wants GCC Talent—Even If It Comes With a Mild Headache"
- },
- "donanimhaber.com/nvidia-dan-yeni-yaptirim-jensen-huang-in-maasi-1-dolara-dustu--214017": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Nvidia'dan yeni yaptırım: Jensen Huang'ın maaşı 1 dolara düştü"
- },
- "unite.ai/enterprise-ai-governance-trust": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "From Experimentation to Adoption: The Trust Gap in AI"
- },
- "thenextweb.com/news/runpod-vulnerability-lava-security-164-tb-data": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Lava Security uncovers critical RunPod vulnerability exposing 164 TB"
- },
- "openai.com/index/honoring-human-rights-defenders": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Honoring human rights defenders"
- },
- "wired.com/story/flora-ai-ivy-agent": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps"
- },
- "fastcompany.com/91655874/i-tried-googles-new-ai-glasses-meta-has-some-serious-competition?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "I tried Google’s new AI glasses. Meta has some serious competition"
- },
- "mashable.com/tech/ai-chatbot-child-safety-video": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Ads turn chatbot transcripts with kids into alarming videos"
- },
- "unite.ai/runpod-gpu-cloud-storage-isolation-disclosure": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Lava Security Reports RunPod Fixed a Cloud Storage Isolation Flaw"
- },
- "unite.ai/sesimi-bulk-create-ai-localized-ad-creation": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "Sesimi Adds AI-Assisted Bulk Ad Creation for Multi-Location Brands"
- },
- "unite.ai/onetrust-fabrik-live-vendor-evidence-risk-reviews": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "OneTrust Adds Live Vendor Evidence to Risk Reviews With Fabrik"
- },
- "fastcompany.com/91656211/17-states-hit-ai-attacks-unemployment-systems-causing-some-offline?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "17 states hit by AI attacks to unemployment systems, causing some to go offline"
- },
- "theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides": {
-  "at": "2026-12-10T15:01:27.341Z",
-  "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides"
- },
  "techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms": {
   "at": "2026-12-10T16:01:19.122Z",
   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms"
@@ -4622,5 +4342,41 @@
  "businessinsider.com/amazon-aws-quick-ai-context-employee-adoption-2026-12": {
   "at": "2026-12-13T14:01:17.836Z",
   "title": "How Amazon's Quick AI tool took off so quickly inside the company"
+ },
+ "teknoblog.com/best-buy-gemini-yi-magazada-denemeye-acti": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "Google ve Best Buy, Gemini’yi mağazada denemeye açtı"
+ },
+ "thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "Microsoft’s Suleyman answers Amodei’s Huang jab with a call for humility"
+ },
+ "the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes"
+ },
+ "tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code"
+ },
+ "shiftdelete.net/playstation-yapay-zeka-oyun-gelistirme-maliyeti": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "PlayStation yapay zekayla maliyeti düşürecek"
+ },
+ "news.ycombinator.com/item?id=50876719": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "Has anyone written a complex software system with Claude?"
+ },
+ "digg.com/ai/sxytmk1k": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "dummerspast39 claims AI flagged reused Alzheimer’s research images for under $100"
+ },
+ "digg.com/ai/85byvif8": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "Lichtman announces six-page proof of twin prime and Goldbach conjectures for polynomials over finite fields"
+ },
+ "unite.ai/mining-ai-in-2027-real-time-ore-decisions-will-reshape-mine-economics": {
+  "at": "2026-12-13T15:01:27.984Z",
+  "title": "Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics"
  }
 }
