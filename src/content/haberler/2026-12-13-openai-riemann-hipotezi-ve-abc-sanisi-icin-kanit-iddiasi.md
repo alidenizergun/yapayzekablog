@@ -20,6 +20,14 @@ byNumbers:
     label: "Depodaki toplam makale"
   - value: "yaklaşık yüzde 42"
     label: "Lean'de biçimselleştirilen sonuçlar"
+photo:
+  id: "pixabay-4444443"
+  url: "/foto/px-4444443"
+  alt: "board, school, university, research, teaching"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/board-school-university-research-4444443/"
+  source: "pixabay"
 sources:
   - title: "OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs"
     url: "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
