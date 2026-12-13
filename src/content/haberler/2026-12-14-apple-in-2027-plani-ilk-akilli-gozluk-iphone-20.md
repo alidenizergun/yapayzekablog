@@ -23,6 +23,13 @@ keyPoints:
   - "Planın ortak teması Siri ve yapay zeka."
 format: kisa
 whatsNext: "Akıllı gözlüğün WWDC 2027'de tanıtılması bekleniyor."
+photo2:
+  id: "fRellSxhFi8"
+  url: "https://images.unsplash.com/photo-1768137348738-ce11911f54f6?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8N3x8c21hcnRwaG9uZSUyMHN0b3JlJTIwZGlzcGxheXxlbnwxfDB8fHwxNzk3MjAzNTQzfDA&ixlib=rb-4.1.0"
+  alt: "Crowd of people in a busy electronics store"
+  author: "Raymond Yeung"
+  authorUrl: "https://unsplash.com/@optiny"
+  link: "https://unsplash.com/photos/crowd-of-people-in-a-busy-electronics-store-fRellSxhFi8"
 sources:
   - title: "Next year, Apple could launch smart glasses and so many iPhones"
     url: "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"

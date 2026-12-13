@@ -26,6 +26,13 @@ byNumbers:
     label: "Tamamlanan hedeflerdeki azalma"
   - value: "2,7 kat"
     label: "Değerlendirme süresindeki uzama"
+photo2:
+  id: "i5bepBqY_5w"
+  url: "https://images.unsplash.com/photo-1595355115488-f18d14e02afe?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8cmV0cm8lMjBhcmNhZGUlMjBnYW1lJTIwbWFjaGluZXxlbnwxfDB8fHwxNzk3MjAzNTUyfDA&ixlib=rb-4.1.0"
+  alt: "black and red arcade machine"
+  author: "Kyle Smith"
+  authorUrl: "https://unsplash.com/@kymasm"
+  link: "https://unsplash.com/photos/black-and-red-arcade-machine-i5bepBqY_5w"
 sources:
   - title: "Researchers found that video games like Tetris can hinder AI cyberattacks"
     url: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"

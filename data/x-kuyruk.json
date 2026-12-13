@@ -4702,5 +4702,21 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-14T01:14:28+03:00"
+  },
+  {
+    "slug": "google-deepmind-hucre-ici-sinyallesmeyi-tahmin-eden-alphafold-kinome",
+    "title": "Google DeepMind, hücre içi sinyalleşmeyi tahmin eden AlphaFold Kinome modelini tanıttı",
+    "text": "Google DeepMind, hücre süreçlerini yöneten kinaz enzimlerinin etkileşimlerini tahmin eden AlphaFold Kinome'u tanıttı. 150 milyondan fazla tahmin ücretsiz erişime açıldı. #GoogleDeepMind",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-14T02:16:16+03:00"
+  },
+  {
+    "slug": "daniela-amodei-yapay-zekanin-herkesi-oldurecegi-korkusu-anthropic-te",
+    "title": "Daniela Amodei: Yapay zekanın herkesi öldüreceği korkusu Anthropic'te yaygın değil",
+    "text": "Anthropic Başkanı Daniela Amodei: Yapay zekanın herkesi öldüreceği inancı şirkette yaygın değil. Anthropic'in kodunun yaklaşık yüzde 90'ını Claude yazıyor. #Anthropic",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-14T02:15:16+03:00"
   }
 ]
