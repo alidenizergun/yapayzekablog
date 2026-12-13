@@ -1,64 +1,4 @@
 {
- "digg.com/ai/sm6nxdix": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "@zixianma02 pitches Action Decision Models: better decisions, not longer thinking"
- },
- "siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut"
- },
- "digg.com/ai/jgj7anqu": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Factory says it’s free for individual developers with an existing AI partner plan"
- },
- "bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project"
- },
- "digg.com/ai/ohu2fffh": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "AI safety study says models at least match rivals’ catastrophe risk in tests; critic disputes the metric"
- },
- "digg.com/ai/uc74ht09": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "ReflectionBots unveils RM-1, promising precision manufacturing in hours"
- },
- "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Nvidia just issued a slew of new warnings about problems with its business"
- },
- "9to5google.com/2026/12/09/gemini-lab-best-buy": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more"
- },
- "yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners"
- },
- "digg.com/ai/t4ecakrx": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Sebastian Thrun joins AIX Ventures as AI Partner, Richard Socher announces"
- },
- "businessinsider.com/nvidia-analysts-warn-export-probes-jensen-huang-turmoil-2026-12": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Nvidia dodged an accounting crisis. Its ability to do business globally is under threat."
- },
- "businessinsider.com/nvidia-colette-kress-interim-ceo-pay-package-jensen-huang-salary-2026-12": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Colette Kress earned the equivalent of $77,000 per hour for her 11 days as interim Nvidia CEO"
- },
- "techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run"
- },
- "techradar.com/pro/we-had-our-biggest-launch-ever-and-we-thought-we-totally-crushed-it-this-is-why-canva-rolled-back-ai-2-0-and-why-cora-is-better-than-ever": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "'We had our biggest launch ever and we thought we totally crushed it': This is why Canva rolled back AI 2.0, and why Cora is better than eve"
- },
- "simonwillison.net/2026/dec/9/running-local-llms": {
-  "at": "2026-12-10T01:01:20.984Z",
-  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
- },
  "techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
   "at": "2026-12-10T02:01:18.236Z",
   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
@@ -5338,5 +5278,17 @@
  "digg.com/ai/h76l9bxy": {
   "at": "2026-12-13T01:01:11.353Z",
   "title": "AI conference program chairs spar over AI-use policy at NeurIPS, @yuxiangw_cs says"
+ },
+ "digg.com/ai/o0fd4xgc": {
+  "at": "2026-12-13T02:01:12.815Z",
+  "title": "David Sacks says an open model helped Hugging Face investigate an attack by OpenAI’s closed models"
+ },
+ "unite.ai/hi3d-review": {
+  "at": "2026-12-13T02:01:12.815Z",
+  "title": "Hi3D Review: I Turned My Running Shoe Into a 3D Model"
+ },
+ "digg.com/ai/fmgt8g3h": {
+  "at": "2026-12-13T02:01:12.815Z",
+  "title": "Beffjezos calls for Anthropic’s breakup, alleging a “power grab”"
  }
 }
