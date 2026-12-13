@@ -4686,5 +4686,13 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-13T23:02:55+03:00"
+  },
+  {
+    "slug": "google-in-acik-agirlikli-muzik-modeli-magenta-realtime-3",
+    "title": "Google'ın açık ağırlıklı müzik modeli Magenta RealTime 3, müzisyenlere canlı eşlik ediyor",
+    "text": "Google'ın açık ağırlıklı müzik modeli Magenta RealTime 3, enstrüman veya mikrofondan gelen sesi anlık dinleyip müzisyene eşlik edebiliyor. Apple Silicon'lu Mac'lerde yerelde çalışıyor. #Google",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-14T00:03:02+03:00"
   }
 ]
