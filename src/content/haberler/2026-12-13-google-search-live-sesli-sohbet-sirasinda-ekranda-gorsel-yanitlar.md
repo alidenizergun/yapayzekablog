@@ -14,6 +14,14 @@ keyPoints:
   - "Özellik 10 Aralık 2026'da başladı ve dünya genelinde açık."
   - "Google'a göre Gemini 4 Live'ın ilk yanıtı Gemini 3.8 Live'dan üç kattan fazla hızlı."
 whatsNext: "Google, yakın zamanda tanıttığı akıllı gözlüklerin de Gemini 4 Live güncellemesi alacağını doğruladı."
+photo:
+  id: "pixabay-3149992"
+  url: "/foto/px-3149992"
+  alt: "smartphone, hand, technology, computer, company"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/smartphone-hand-technology-computer-3149992/"
+  source: "pixabay"
 sources:
   - title: "Google Search Live stops making you memorize every spoken step with new visual responses"
     url: "https://www.digitaltrends.com/computing/google-search-live-stops-making-you-memorize-every-spoken-step-with-new-visual-responses/"
