@@ -4638,5 +4638,29 @@
     "importance": 66,
     "featured": false,
     "date": "2026-12-13T20:34:19+03:00"
+  },
+  {
+    "slug": "google-search-live-sesli-sohbet-sirasinda-ekranda-gorsel-yanitlar",
+    "title": "Google Search Live, sesli sohbet sırasında ekranda görsel yanıtlar göstermeye başladı",
+    "text": "Google Search Live, konuşma sürerken adımları, karşılaştırmaları ve yakındaki mağazaları ekranda gösteren görsel yanıtlar sunmaya başladı. Özellik Gemini 4 Live ile çalışıyor. #Google",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-13T21:11:13+03:00"
+  },
+  {
+    "slug": "yapay-zeka-ajani-monitor-yazilimlarinda-12-gizli-hdcp-anahtari",
+    "title": "Yapay zeka ajanı monitör yazılımlarında 12 gizli HDCP anahtarı buldu, HDMI koruması aşıldı",
+    "text": "Bir yapay zeka ajanı 303 monitör modelinin yazılımında 12 gizli HDCP anahtarı buldu. Araştırmacı bu anahtarlarla HDMI kopyalama korumasını aştı; anahtarlar henüz iptal edilmedi.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-13T21:10:13+03:00"
+  },
+  {
+    "slug": "nvidia-yazilim-projelerini-yapay-zeka-ajanlariyla-sifirdan-yeniden-yazan",
+    "title": "Nvidia, yazılım projelerini yapay zeka ajanlarıyla sıfırdan yeniden yazan Nanolize'ı tanıttı",
+    "text": "Nvidia Research, yazılım projelerini yapay zeka ajanlarına sıfırdan yazdıran Nanolize yöntemini tanıttı. Hedef, kod miktarını ortalama yüzde 45 ile 59 azaltmak. #Nvidia",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-13T21:09:13+03:00"
   }
 ]
