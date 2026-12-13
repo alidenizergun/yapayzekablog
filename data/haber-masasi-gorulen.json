@@ -1,76 +1,4 @@
 {
- "techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
- },
- "businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "AI startup Magic says it laid off about a third of its staff and turned down a $10B valuation to pivot to alignment research; it was valued "
- },
- "unite.ai/nscale-ramps-down-monarch-ai-campus-construction-as-financing-lags": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Nscale Ramps Down Monarch AI Campus Construction as Financing Lags"
- },
- "digg.com/ai/ueb63ctj": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Tavus introduces PAL Portal, giving its AI teammate a kiosk of its own"
- },
- "digg.com/ai/4v053dfx": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Swarat Chaudhuri announces ‘Verifying Everything with AI’ keynote at POPL 2027"
- },
- "digg.com/ai/hps55t89": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Mila previews NeurIPS workshop on AI agents and the company knowledge nobody writes down"
- },
- "pandaily.com/horizon-robotics-hwm-0-embodied-world-model": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Horizon Robotics Releases HWM-0 Embodied World Model Trained on Over 107,000 Hours"
- },
- "digg.com/ai/r9ssj6f3": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "infoxiao gives Magnus Carlsen’s reported NeurIPS appearance the Lady Gaga treatment"
- },
- "siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Vibe coding startup Hercules raises $41M in funding"
- },
- "digg.com/ai/kjf1pcag": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "LOrE researchers say bigger AI models don’t automatically make better bosses"
- },
- "digg.com/ai/ytq2nrsp": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "@hardmaru says NeurIPS panel with @chrmanning tackled AI self-improvement"
- },
- "unite.ai/inside-production-ai-agents-state-control-loops-and-runtime-architecture": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Inside Production AI Agents: State, Control Loops, and Runtime Architecture"
- },
- "digg.com/ai/k62jdsed": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Lutnick touts H20 restrictions; @ohlennart suggests making them a formal rule"
- },
- "digg.com/ai/g9bfedc0": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Déjà View’s announcement claims one block on repeat rivals 3D models 8–10× its size"
- },
- "unite.ai/broadcoms-ai-chip-revenue-jumps-245-as-semiconductors-lead-growth": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Broadcom’s AI Chip Revenue Jumps 245% as Semiconductors Lead Growth"
- },
- "mashable.com/tech/mormon-apostle-ai-cannot-create-god": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "Mormon apostle tells followers, AI cannot create God’"
- },
- "simonwillison.net/2026/dec/9/datasette-llama-server-mac": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "datasette-llama-server-mac 1.1.1a0"
- },
- "simonwillison.net/2026/dec/9/datasette-llama-server": {
-  "at": "2026-12-10T02:01:18.236Z",
-  "title": "datasette-llama-server 0.1a0"
- },
  "digg.com/ai/pj27i7un": {
   "at": "2026-12-10T03:01:17.775Z",
   "title": "@dummerspast39 claims Gemini 4 solved q-stability with a 1.78-billion-line proof"
@@ -5290,5 +5218,41 @@
  "digg.com/ai/fmgt8g3h": {
   "at": "2026-12-13T02:01:12.815Z",
   "title": "Beffjezos calls for Anthropic’s breakup, alleging a “power grab”"
+ },
+ "marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI"
+ },
+ "yourstory.com/2026/12/finance-ai-health-business-creativity-entrepreneur-quiz": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "Finance, AI, health: Test your business creativity with Edition 262 of our weekly quiz!"
+ },
+ "unite.ai/lg-displays-real-face-adds-software-driven-expressions-to-humanoids": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "LG Display’s Real Face Adds Software-Driven Expressions to Humanoids"
+ },
+ "technode.com/2026/12/13/ant-group-backs-hong-kongs-ai-ambitions-as-atec2026-takes-robotics-into-the-wild": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "Ant Group Backs Hong Kong’s AI Ambitions as ATEC2026 Takes Robotics into the Wild"
+ },
+ "digg.com/ai/frog53xq": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "Neocloud stocks sell off on financing worries, per a market recap by swaniawski40236"
+ },
+ "pandaily.com/china-telecom-teleagent-ai-native-skill-compiler-agent-skills": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "China Telecom TeleAgent Team Open-Sources AI-Native Skill Compiler for Agent Skills"
+ },
+ "pandaily.com/xiaohongshu-redrsi-rl-open-source-post-training-rl-infrastructure": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "Xiaohongshu Open-Sources RedRSI-RL to Let Agents Tune Post-Training and RL Infrastructure"
+ },
+ "pandaily.com/deepseek-harness-v0-3-0-rc-1-code-review-connectors-im-plugin": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "DeepSeek Harness Releases v0.3.0-rc.1 Pre-Release With Code Review, Connectors and IM Plugin"
+ },
+ "digg.com/ai/v7qbpbg8": {
+  "at": "2026-12-13T03:01:17.584Z",
+  "title": "Mainframe wants more designers for hands-on onboarding, @jsngr says"
  }
 }
