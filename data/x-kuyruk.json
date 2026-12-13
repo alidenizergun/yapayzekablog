@@ -4590,5 +4590,13 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-12T17:13:51+03:00"
+  },
+  {
+    "slug": "openai-ve-anthropic-in-eski-arastirmacilari-daha-siki-yapay",
+    "title": "OpenAI ve Anthropic'in eski araştırmacıları, daha sıkı yapay zeka yasası için Encode'a katıldı",
+    "text": "Anthropic'ten ayrılan Gavin Weinberg ile OpenAI'ın işten çıkardığı Jasmine Wang, gelişmiş yapay zekaya daha sıkı sınırlar isteyen Encode'a katıldı.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-13T20:03:14+03:00"
   }
 ]

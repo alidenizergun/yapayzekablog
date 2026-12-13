@@ -21,6 +21,21 @@ byNumbers:
     label: "Endekse giriş tarihi"
   - value: "442 milyar dolar"
     label: "Invesco QQQ Trust büyüklüğü"
+photo:
+  id: "tcJ6sJTtTWI"
+  url: "https://images.unsplash.com/photo-1651340981821-b519ad14da7c?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8NXx8c3RvY2slMjBtYXJrZXQlMjBzY3JlZW58ZW58MXwwfHx8MTc5NzE4MTU0Mnww&ixlib=rb-4.1.0"
+  alt: "a close-up of a screen"
+  author: "Anne Nygård"
+  authorUrl: "https://unsplash.com/@polarmermaid"
+  link: "https://unsplash.com/photos/a-close-up-of-a-screen-tcJ6sJTtTWI"
+photo2:
+  id: "pixabay-2616931"
+  url: "/foto/px-2616931"
+  alt: "stock market, charts, graphs, finance, money"
+  author: "StockSnap"
+  authorUrl: "https://pixabay.com/users/StockSnap-894430/"
+  link: "https://pixabay.com/photos/stock-market-charts-graphs-finance-2616931/"
+  source: "pixabay"
 sources:
   - title: "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle"
     url: "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle"

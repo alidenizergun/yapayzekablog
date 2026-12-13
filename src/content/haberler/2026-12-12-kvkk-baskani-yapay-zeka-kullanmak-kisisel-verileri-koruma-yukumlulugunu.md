@@ -14,6 +14,21 @@ keyPoints:
   - "Yapay zeka sistemlerinde veri kaynağı, amaç ve hukuki sebep değerlendirilmeli."
   - "Algoritmik kararlarda şeffaflık ve hesap verebilirlik istendi."
 format: kisa
+photo:
+  id: "5m4-lY2FXto"
+  url: "https://images.unsplash.com/photo-1752697589018-64fc6b19cc9a?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8N3x8bGF3JTIwYm9va3MlMjBnYXZlbHxlbnwxfDB8fHwxNzk3MTgxNDk2fDA&ixlib=rb-4.1.0"
+  alt: "Books related to law and human rights are visible"
+  author: "Krists Luhaers"
+  authorUrl: "https://unsplash.com/@kristsll"
+  link: "https://unsplash.com/photos/books-related-to-law-and-human-rights-are-visible-5m4-lY2FXto"
+photo2:
+  id: "pixabay-620008"
+  url: "/foto/px-620008"
+  alt: "hammer, books, law, dish, lawyer"
+  author: "succo"
+  authorUrl: "https://pixabay.com/users/succo-96729/"
+  link: "https://pixabay.com/photos/hammer-books-law-dish-lawyer-620008/"
+  source: "pixabay"
 sources:
   - title: "KVKK Başkanı Bilir'den \"Yapay zeka kullanımı veri koruma yükümlülüğünü ortadan kaldırmaz\" uyarısı"
     url: "https://www.aa.com.tr/tr/bilim-teknoloji/kvkk-baskani-bilirden-yapay-zeka-kullanimi-veri-koruma-yukumlulugunu-ortadan-kaldirmaz-uyarisi/4156569"

@@ -12,6 +12,13 @@ keyPoints:
   - "Memorandum dört alanı kapsıyor: federal ağlar, eyaletler, eski teknolojiler ve olay müdahalesi."
   - "Sivil kurumlar işlerini hızlandırmak için yapay zeka kullanacak."
   - "Eyalet hibelerine siber güvenlik şartı getirilmesi değerlendirilecek."
+photo:
+  id: "0hXWp8GyiG4"
+  url: "https://images.unsplash.com/photo-1703107819041-5c1d6c35c085?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTJ8fGdvdmVybm1lbnQlMjBidWlsZGluZyUyMGN5YmVyc2VjdXJpdHl8ZW58MXwwfHx8MTc5NzE4MTQ1M3ww&ixlib=rb-4.1.0"
+  alt: "a large white building with a flag on top of it"
+  author: "terry bazemore iii"
+  authorUrl: "https://unsplash.com/@thrzl"
+  link: "https://unsplash.com/photos/a-large-white-building-with-a-flag-on-top-of-it-0hXWp8GyiG4"
 sources:
   - title: "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity"
     url: "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"

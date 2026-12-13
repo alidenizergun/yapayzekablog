@@ -75,6 +75,31 @@
    "author": "Brecht Corbeel",
    "authorUrl": "https://unsplash.com/@brechtcorbeel",
    "link": "https://unsplash.com/photos/rockwell-automation-text-on-a-red-surface-with-reflective-elements-J89hdnKRDqI"
+  },
+  {
+   "id": "BJx8whKXCgc",
+   "url": "https://images.unsplash.com/photo-1504270856906-58da8a7e7102?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTR8fGxhcHRvcCUyMHR5cGluZ3xlbnwxfDB8fHwxNzk3MDY5NzQzfDA&ixlib=rb-4.1.0",
+   "alt": "MacBook Pro",
+   "author": "NordWood Themes",
+   "authorUrl": "https://unsplash.com/@nordwood",
+   "link": "https://unsplash.com/photos/macbook-pro-BJx8whKXCgc"
+  },
+  {
+   "id": "pixabay-516279",
+   "url": "/foto/px-516279",
+   "alt": "mark, marker, hand, write, production planning",
+   "author": "geralt",
+   "authorUrl": "https://pixabay.com/users/geralt-9301/",
+   "link": "https://pixabay.com/photos/mark-marker-hand-write-516279/",
+   "source": "pixabay"
+  },
+  {
+   "id": "sSJ44vZRTHw",
+   "url": "https://images.unsplash.com/photo-1606223226320-fc37669d0a4d?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OXx8Y29tcHV0ZXIlMjBkZXNrJTIwd29ya3NwYWNlfGVufDF8MHx8fDE3OTcxODE0MzB8MA&ixlib=rb-4.1.0",
+   "alt": "black office rolling chair beside white wooden desk",
+   "author": "Arthur Lambillotte",
+   "authorUrl": "https://unsplash.com/@artlambi",
+   "link": "https://unsplash.com/photos/black-office-rolling-chair-beside-white-wooden-desk-sSJ44vZRTHw"
   }
  ],
  "araclar": [
@@ -566,6 +591,22 @@
    "author": "Tyler",
    "authorUrl": "https://unsplash.com/@tylergm",
    "link": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U"
+  },
+  {
+   "id": "Kx4DzUnAIFg",
+   "url": "https://images.unsplash.com/photo-1746792613213-c154e2891449?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fGxhcHRvcCUyMG9mZmljZSUyMGRlc2t8ZW58MXwwfHx8MTc5NzE4MTQzOHww&ixlib=rb-4.1.0",
+   "alt": "Laptop, coffee, and plant on a wooden desk",
+   "author": "Andrea Stuart",
+   "authorUrl": "https://unsplash.com/@andreastuart",
+   "link": "https://unsplash.com/photos/laptop-coffee-and-plant-on-a-wooden-desk-Kx4DzUnAIFg"
+  },
+  {
+   "id": "3Nwt6w-KU3E",
+   "url": "https://images.unsplash.com/photo-1667264501379-c1537934c7ab?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OXx8c2VydmVyJTIwcm9vbXxlbnwxfDB8fHwxNzk3MTgxNDQ2fDA&ixlib=rb-4.1.0",
+   "alt": "Black cables and wires connected to the back of modular LED display panels",
+   "author": "Kier in Sight Archives",
+   "authorUrl": "https://unsplash.com/@kierinsightarchives",
+   "link": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E"
   }
  ]
 }

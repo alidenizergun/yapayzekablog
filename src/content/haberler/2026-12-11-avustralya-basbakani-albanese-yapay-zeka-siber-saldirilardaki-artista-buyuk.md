@@ -18,6 +18,14 @@ byNumbers:
     label: "Açığın bulunmasından istismarına geçen süre"
   - value: "31 dakika"
     label: "Yakın tarihli bir olayda geçen süre"
+photo:
+  id: "pixabay-6586113"
+  url: "/foto/px-6586113"
+  alt: "hacker, cyber, illegal, technology, computer"
+  author: "Yng_saad"
+  authorUrl: "https://pixabay.com/users/Yng_saad-23159574/"
+  link: "https://pixabay.com/photos/hacker-cyber-illegal-technology-6586113/"
+  source: "pixabay"
 sources:
   - title: "Albanese Calls AI a Major Factor in Global Cyberattack Surge"
     url: "https://www.unite.ai/albanese-calls-ai-a-major-factor-in-global-cyberattack-surge/"

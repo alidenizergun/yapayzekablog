@@ -20,6 +20,14 @@ byNumbers:
     label: "Beklenen 2026 geliri"
   - value: "891 milyar yuan"
     label: "2020'deki önceki gelir rekoru"
+photo:
+  id: "pixabay-4161470"
+  url: "/foto/px-4161470"
+  alt: "processor, micro, technology, microprocessor, laptop"
+  author: "jconejo"
+  authorUrl: "https://pixabay.com/users/jconejo-11156600/"
+  link: "https://pixabay.com/photos/processor-micro-technology-4161470/"
+  source: "pixabay"
 sources:
   - title: "Huawei says it shipped more than 1 million Ascend AI products in 2026"
     url: "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"

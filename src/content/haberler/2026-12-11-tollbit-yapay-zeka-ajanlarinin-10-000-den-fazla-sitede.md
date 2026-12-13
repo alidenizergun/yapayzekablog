@@ -18,6 +18,14 @@ byNumbers:
     label: "Kapsanan web sitesi"
   - value: "5,5 kat"
     label: "Dokuz haftada gelişmiş ajan trafiği artışı"
+photo:
+  id: "pixabay-1867745"
+  url: "/foto/px-1867745"
+  alt: "plans, design, web design, designer, desk"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/plans-design-web-design-designer-1867745/"
+  source: "pixabay"
 sources:
   - title: "TollBit Lets AI Agents Complete Tasks on 10,000+ Agent Sites"
     url: "https://www.unite.ai/tollbit-lets-ai-agents-complete-tasks-on-10-000-plus-agent-sites/"

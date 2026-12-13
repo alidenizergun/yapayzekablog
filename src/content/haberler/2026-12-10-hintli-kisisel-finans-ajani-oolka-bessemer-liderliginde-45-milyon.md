@@ -29,6 +29,14 @@ byNumbers:
     label: "Banka ve finans kuruluşu ortağı"
   - value: "60 milyon"
     label: "Kasım'daki ajan mesajı sayısı"
+photo:
+  id: "pixabay-5219587"
+  url: "/foto/px-5219587"
+  alt: "save up, money, earn, capital, dollar"
+  author: "viarami"
+  authorUrl: "https://pixabay.com/users/viarami-13458823/"
+  link: "https://pixabay.com/photos/save-up-money-earn-capital-dollar-5219587/"
+  source: "pixabay"
 sources:
   - title: "Oolka raises $45M in Series B led by Bessemer Venture Partners"
     url: "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
