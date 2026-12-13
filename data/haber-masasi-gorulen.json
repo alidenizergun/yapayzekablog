@@ -1,172 +1,4 @@
 {
- "9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "New Soundscapes app now available with HomeView 27.3"
- },
- "teknoblog.com/35-metrelik-insansi-robotun-ilk-kolu-basaksehirde-uretildi": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "3,5 metrelik insansı robotun ilk kolu Başakşehir’de üretildi"
- },
- "aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context"
- },
- "reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses"
- },
- "techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Gemini in Chrome can now automatically apply saved AI skills"
- },
- "digg.com/ai/hy16cqei": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "BabyView says its 2026.1 release expands child’s-eye video data to 2,701 hours"
- },
- "nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing"
- },
- "9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update"
- },
- "donanimhaber.com/nvidia-geforce-rtx-3070-ti-uretimine-tekrar-basliyor--214024": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Nvidia, GeForce RTX 3070 Ti üretimine tekrar başlıyor"
- },
- "unite.ai/cox-automotive-unveils-dealer-data-links-for-claude-and-chatgpt": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Cox Automotive Unveils Dealer Data Links for Claude and ChatGPT"
- },
- "engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks"
- },
- "9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Claude Duet drops waitlist, expands to more than 150 countries"
- },
- "wired.com/story/great-the-robots-are-speaking-in-tongues-now": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans"
- },
- "huggingface.co/blog/nvidia/how-to-fine-tune-open-models": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Why Open Models Matter, and When Should Teams Customize Them"
- },
- "digg.com/ai/nyo0r476": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "NeDO jumps from cloth to smoke with about four seconds of fine-tuning, @zhojyu says"
- },
- "digg.com/ai/oinefuo3": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "@weberwongwong introduces Ivy with an ambitious pitch: “every creative tool,” one canvas"
- },
- "digg.com/ai/tuap7b0z": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "GMI Cloud pitches Dedicated Inference: open models without the shared GPU pool"
- },
- "digg.com/ai/3jef2l8r": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "UK AI Security Institute releases three voluntary frontier AI safety drafts"
- },
- "zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "How Spotify’s new 10,000-title Audiobooks+ compares to Audible and Kindle+"
- },
- "digg.com/ai/zvv27490": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Rylan Schaeffer questions Nemotron-Cascade’s core claims"
- },
- "unite.ai/google-expands-geminis-connected-app-catalog-with-seven-integrations": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Google Expands Gemini’s Connected App Catalog with Seven Integrations"
- },
- "salesforce.com/news/stories/ai-shopping-brand-agents": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "As Shopping Goes AI, Brand Agents Step up as Stores’ Star Associates"
- },
- "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for "
- },
- "digg.com/ai/1ire827w": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Zyphra’s ZAYA1.5 races itself—and claims up to 2.1x the decoding speed"
- },
- "unite.ai/gemini-in-chrome-rolls-out-chat-creation-and-automatic-skill-selection": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Gemini in Chrome Rolls Out Chat Creation and Automatic Skill Selection"
- },
- "donanimhaber.com/rivian-araclarina-claude-ve-gpt-live-entegre-ediyor--214029": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Rivian otomobiller artık sizin yerinize kahve siparişi verebilecek"
- },
- "9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Apple releases HomeView 27.3 update with these new features"
- },
- "digg.com/ai/z08eu9u2": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "OpenAI simplifies ChatGPT and Codex on web and desktop, @edbayes says"
- },
- "digg.com/ai/t6ya3d30": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Meta says one Vera Rubin rack hits 10M total tokens/sec on Muse Spark Open"
- },
- "unite.ai/us-incorporation-foreign-ai-startups": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Landing in America: Why AI Founders Want the US, and What to Set Up First"
- },
- "unite.ai/coursemojo-jackson-public-schools-ai-literacy-study": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Jackson Study Finds Reading Gains With AI-Assisted Classroom Practice"
- },
- "zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "ChatGPT users can book doctor appointments through the app now – how it works"
- },
- "zdnet.com/business/holiday-shoppers-ai-agents-cyber-week": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "8 ways AI agents changed our holiday shopping during Cyber Week"
- },
- "teknoblog.com/google-home-androidde-coklu-kamera-yayinini-kesen-hataya-el-atti": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Google Home, Android’de çoklu kamera yayınını kesen hataya el attı"
- },
- "unite.ai/cycode-ai-coding-outside-engineering-security-controls": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "AI Coding Has Spread Beyond Engineering, but Security Controls Lag"
- },
- "unite.ai/ciena-lifts-fiscal-2027-forecast-as-cloud-revenue-climbs-74": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Ciena Lifts Fiscal 2027 Forecast as Cloud Revenue Climbs 74%"
- },
- "youtube.com/watch?v=claxn4oxduy": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us"
- },
- "unite.ai/google-cloud-brings-governed-looker-workflows-to-antigravity": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Google Cloud Brings Governed Looker Workflows to Antigravity"
- },
- "digg.com/ai/co6tvdef": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "RSI-Exam study finds AI research agents lose ground on hidden data"
- },
- "github.com/alibaba/rtp-llm": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Some weird things about chips: part 1"
- },
- "unite.ai/ai-photo-apps-security-privacy-risks": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Beyond Deepfakes: The Lesser-Known Security Risks of AI Photo Apps"
- },
- "benchmarks.cekura.ai": {
-  "at": "2026-12-10T19:01:22.549Z",
-  "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI"
- },
  "log.com.tr/anthropic-muse-ve-dotsa-rakip-olarak-gelistirdigi-claude-dueti-turkiyedeki-kullanicilara-acti": {
   "at": "2026-12-10T20:01:23.498Z",
   "title": "Anthropic, Muse ve Dots’a rakip olarak geliştirdiği Claude Duet’i Türkiye’deki kullanıcılara açtı"
@@ -2806,5 +2638,65 @@
  "donanimhaber.com/motorola-kamerali-kulakliklariyla-apple-in-onune-gecebilir--214118": {
   "at": "2026-12-13T18:36:00.863Z",
   "title": "Motorola, kameralı kulaklıklarıyla Apple'ın önüne geçebilir"
+ },
+ "digg.com/ai/xth2ejka": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "The Symbolic World Models pitch: AI agents that don’t stay rookies forever"
+ },
+ "businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Terence Tao says humanity is no longer the center of the intellectual universe"
+ },
+ "digg.com/ai/xokvk97x": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "AI-written job applications may push hiring toward referrals, researchers cited by a16z argue"
+ },
+ "digg.com/ai/k7xrtyuh": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Anthropic can’t confidently call the catastrophic risk from automated AI research ‘low’ anymore"
+ },
+ "techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Claude users’ biggest request is AI safety"
+ },
+ "digg.com/ai/vc9lp7d9": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Gavin Baker criticizes Senate over Chinese farmland purchases"
+ },
+ "washingtonpost.com/technology/2026/12/13/biden-era-commerce-secretary-accuses-lutnick-dereliction-duty-nvidia": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia"
+ },
+ "tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028"
+ },
+ "the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "People worry they'll forget how to think for themselves, Anthropic survey finds"
+ },
+ "sid.ai/research/llm-output-vs-human-text": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "AI is writing the equivalent of the public internet every 15 days"
+ },
+ "thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Daniela Amodei says fear AI will kill us all is not common at Anthropic"
+ },
+ "donanimhaber.com/kovulan-yazilimcilar-yapay-zekayla-sirketlere-meydan-okuyor--214149": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Yapay zeka yüzünden işsiz kalan yazılımcılar yapay zeka ile şirketlere savaş açtı"
+ },
+ "bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers"
+ },
+ "air.security/blog-posts/ai-hulud": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+ },
+ "engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens": {
+  "at": "2026-12-13T20:01:18.510Z",
+  "title": "Why your GPU is making noise (and when you need to worry)"
  }
 }
