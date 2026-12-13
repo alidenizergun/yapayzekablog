@@ -1,244 +1,4 @@
 {
- "9to5google.com/2026/12/09/google-ai-ultra-gemini-agents": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents"
- },
- "nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Nvidia Outlines New Risks to Its Business in Filing"
- },
- "unite.ai/nvidia-cuts-ceo-salary-and-grants-four-executives-retention-rsus": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "NVIDIA Cuts CEO Salary and Grants Four Executives Retention RSUs"
- },
- "digg.com/ai/jshe208q": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Dex-DAgger lets humans correct robot hands mid-fumble, researchers say"
- },
- "wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal"
- },
- "digg.com/ai/r1bqde2i": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Noble Machines opens Moby pre-orders, investor South Park Commons says"
- },
- "unite.ai/globant-launches-ai-application-support-priced-per-resolved-ticket": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Globant Launches AI Application Support Priced Per Resolved Ticket"
- },
- "digg.com/ai/go0qbjvv": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Dan Shapiro flags ‘search smuggling’: AI queries with guesses baked in"
- },
- "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Try your Google AI Ultra plan in eligible coding agents"
- },
- "cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang's affairs, and"
- },
- "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Former product chief at X launches trust infrastructure startup called Foil"
- },
- "unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "NVIDIA Files Delayed 10-Q With Reporting Controls Still Ineffective"
- },
- "techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
- },
- "digg.com/ai/4lkwybrq": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "NVIDIA says early Ergo tests show up to 10x throughput per GPU on Vera Rubin versus GB300 at high per-user token rates"
- },
- "digg.com/ai/xz0gkrm1": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Amin Karbasi announces Efficient Intelligence Lab launch at Stanford for January 5, 2027"
- },
- "digg.com/ai/a67phjv7": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Your dot could handle the phone calls: @_samirism says a small-group test is underway"
- },
- "crates.io/crates/zerostack-client-sdk": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Zerostack Client SDK – the Unix-like library for building agents"
- },
- "digg.com/ai/hiuf0f83": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Anthropic held a secretive encryption briefing, @dnvolz reports"
- },
- "digg.com/ai/is07707k": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "OpenAI says a typical ChatGPT or Codex query uses 0.33 Wh. The average is nearly nine times that"
- },
- "blog.aifutures.org/p/q35-timelines-update-looks-like-the": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Should We Pause False Facts Science for the sake of Preserving Trust in Deals with AI?"
- },
- "digg.com/ai/osd6fdex": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "AI skips the hardest part—finding the right problem—a fast.ai essay argues"
- },
- "sec.gov/edgar/browse?cik=1045810": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Nvidia 10Q"
- },
- "pandaily.com/hyperhands-pin-free-tendon-driven-hands-last-centimeter-embodied-ai": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Solving the \"Last Centimeter\" of Embodied AI: Why Hyperhands Is Betting on Pin-Free Tendon-Driven Hands"
- },
- "digg.com/ai/jpqmqvia": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Prime Intellect says Model Factory recipes put 20+ training runs one click away"
- },
- "pandaily.com/kunlun-skywork-skyaudio-audio-understanding-generation-editing": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Kunlun Tech’s Skywork AI Releases SkyAudio for Audio Understanding, Generation, and Editing"
- },
- "bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Nvidia files its 10-Q before the SEC's final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in r"
- },
- "claude.ai/artifact/cy2d8vn63cnzctona1lsah": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Last Boring Slide"
- },
- "axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Nvidia just filed its delayed quarterly financial report"
- },
- "blog.aifutures.org/p/analyzing-sb-27-keeping-human-control": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Analyzing SB 27: Keeping Human Control of AI Act"
- },
- "nearauth.ai/continuous-authentication": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor"
- },
- "theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’"
- },
- "theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "Abuse of women and girls through tech is increasing, UK attorney general says"
- },
- "theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests": {
-  "at": "2026-12-09T23:01:22.449Z",
-  "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit"
- },
- "digg.com/ai/ehqynuod": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Conner Brown says bipartisan bill would require identity checks for open-weight AI"
- },
- "9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls"
- },
- "astralcodexten.com/p/against-against-handover": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Hand over what, exactly?"
- },
- "digg.com/ai/41k3o6b8": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Marco Fumero asks why earlier work is only ‘further reading’ in Platonic Representation Hypothesis essay"
- },
- "unite.ai/openai-tests-outbound-phone-calls-by-dots-agents-in-small-group-trial": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "OpenAI Tests Outbound Phone Calls by Dots Agents in Small-Group Trial"
- },
- "digg.com/ai/hxrpsguw": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Chenhao Tan announces SAI Incident Index to test AI against reported real-world failures"
- },
- "digg.com/ai/otctv29b": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Min-p sampling’s claimed gains aren’t established, Rylan Schaeffer says"
- },
- "aa.com.tr/tr/bilim-teknoloji/nvidia-uc-aylik-finansal-raporunu-gecikmeli-olarak-sece-sundu/4153776": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Nvidia, üç aylık finansal raporunu gecikmeli olarak SEC'e sundu"
- },
- "marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model"
- },
- "alignment.anthropic.com/2026/pretraining-misalignment": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Please don't filter pretraining data"
- },
- "9to5google.com/2026/12/09/gemini-4-notebook": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search"
- },
- "bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents dis"
- },
- "digg.com/ai/04gqvhbr": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Kristian Ronn says $25M raised for two AI verification testbeds"
- },
- "engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Missouri senator proposes a one-year moratorium on AI data center construction"
- },
- "digg.com/ai/sfyotvco": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "scaling01 says Anthropic’s ‘Model 4’ proposed a secret language to hide its reasoning"
- },
- "unite.ai/anthropic-finds-data-filtering-reduces-rare-model-misalignment": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Anthropic Finds Data Filtering Reduces Rare Model Misalignment"
- },
- "digg.com/ai/fxe8x9o7": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "ChatGPT’s launch felt like a “disaster movie” at NeurIPS, @pfau recalls"
- },
- "digg.com/ai/s52xjp5x": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "ICML organizers say LLM review policies barely changed paper decisions—but rule-breaking was common"
- },
- "digg.com/ai/4yw65gbc": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Linear announces tools to write and review code—not just track work"
- },
- "unite.ai/google-adds-gemini-4-and-source-controls-to-gemini-notebook": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Google Adds Gemini 4 and Source Controls to Gemini Notebook"
- },
- "9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Judge orders ex-Apple executive to revisit his handling of 600 files in OpenAI lawsuit"
- },
- "digg.com/ai/qowgwpi9": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Databricks introduces Agent Memory beta—and gives agents a “dreaming” pipeline"
- },
- "unite.ai/amca-lands-960m-series-c-to-join-ai-design-with-physical-testing": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Amca Lands $960M Series C to Join AI Design With Physical Testing"
- },
- "techradar.com/pro/security/ai-generated-attacks-are-now-the-leading-data-threat": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "'You cannot secure data you cannot see': AI-generated attacks are now the leading data threat"
- },
- "digg.com/ai/gx2vldhw": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Zaharia says evolved AI kits solve RNA puzzles humans hadn't cracked"
- },
- "digg.com/ai/pv1glxso": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Anjney Midha shares Rob Riachi’s Stanford lecture on building Nano Banana"
- },
- "theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas": {
-  "at": "2026-12-10T00:01:18.387Z",
-  "title": "Amazon trials step-climbing robot delivery dog in Texas"
- },
  "digg.com/ai/sm6nxdix": {
   "at": "2026-12-10T01:01:20.984Z",
   "title": "@zixianma02 pitches Action Decision Models: better decisions, not longer thinking"
@@ -5534,5 +5294,41 @@
  "digg.com/ai/zt0glbim": {
   "at": "2026-12-12T23:01:18.593Z",
   "title": "‘I have my mobility back’: Musk reposts a blind user’s Tesla testimonial"
+ },
+ "lesswrong.com/posts/yt3dtywtyebvsjhhs/you-don-t-need-to-be-a-doomer-to-work-on-ai-safety": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "You Don't Need to Be a Doomer to Work on AI Safety"
+ },
+ "digg.com/ai/3uwybv8d": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "FT’s Camilla Cavendish calls for a robotaxi ban to protect drivers’ jobs"
+ },
+ "nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest"
+ },
+ "testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "Anthropic prepares to merge Chat and Code in Claude"
+ },
+ "digg.com/ai/tvtve8su": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "An old GPT-5.1 hexagon post gets the time-capsule treatment"
+ },
+ "engadget.com/2338739/nvidia-graphics-card-ti-meaning": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "What 'Ti' means on an NVIDIA graphics card"
+ },
+ "math.mit.edu/~drew/erh": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
+ },
+ "github.com/openai/math/blob/main/preprints/algebraic-independence-of-odd-zeta-values-december-11-2026/paper.pdf": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "Algebraic Independence of Odd Zeta Values [pdf]"
+ },
+ "wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": {
+  "at": "2026-12-13T00:01:19.957Z",
+  "title": "OpenAI reportedly sees major revenue slowdown"
  }
 }
