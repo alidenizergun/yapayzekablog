@@ -4598,5 +4598,45 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-13T20:03:14+03:00"
+  },
+  {
+    "slug": "openai-24-saati-asan-gorevleri-tek-basina-yurutebilen-gpt",
+    "title": "OpenAI, 24 saati aşan görevleri tek başına yürütebilen GPT-6.3 Astra'yı duyurdu",
+    "text": "OpenAI, GPT-6.3 Astra'yı duyurdu. Model ses ve videoyu doğrudan analiz ediyor; kalıcı çalışma modunda görevleri 24 saati aşan sürelerle sürdürebiliyor. #OpenAI",
+    "importance": 80,
+    "featured": false,
+    "date": "2026-12-13T20:38:19+03:00"
+  },
+  {
+    "slug": "tetris-ve-frogger-tuzaklari-yapay-zeka-siber-saldirilarini-yuzde",
+    "title": "Tetris ve Frogger tuzakları, yapay zeka siber saldırılarını yüzde 21 oranında yavaşlattı",
+    "text": "Tracebit araştırmacıları, saldırgan yapay zeka ajanlarının önüne Tetris ve Frogger benzeri oyunlar koydu. Ajanlar oyalandı, hedeflerin yüzde 21'i daha az tamamlandı.",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-13T20:37:19+03:00"
+  },
+  {
+    "slug": "google-in-veri-etiketleme-girisimi-mercor-ile-calismayi-durdurdugu",
+    "title": "Google'ın veri etiketleme girişimi Mercor ile çalışmayı durdurduğu bildirildi",
+    "text": "Forbes'a göre Google, yapay zeka veri etiketleme girişimi Mercor ile çalışmayı askıya aldı. Mercor, Çin'deki işini sonlandırdığını açıkladı.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-13T20:36:19+03:00"
+  },
+  {
+    "slug": "kacir-milli-yapay-zeka-modeli-bilge-nin-buyuk-surumu",
+    "title": "Kacır: Millî yapay zeka modeli Bilge'nin büyük sürümü 13 Haziran 2027'de gelecek",
+    "text": "Bakan Kacır, millî yapay zeka modeli Bilge'nin daha büyük sürümünün 13 Haziran 2027'de kullanıma sunulmasının planlandığını açıkladı. Geliştirici ağı yurt dışına da açılıyor.",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-13T20:35:19+03:00"
+  },
+  {
+    "slug": "openai-riemann-hipotezi-ve-abc-sanisi-icin-kanit-iddiasi",
+    "title": "OpenAI, Riemann hipotezi ve abc sanısı için kanıt iddiası taşıyan 12 matematik makalesi yayımladı",
+    "text": "OpenAI, genişletilmiş Riemann hipotezi ve abc sanısı için kanıt iddiaları içeren 12 matematik makalesini Lean doğrulamalarıyla yayımladı. Sonuçlar henüz incelenmedi.",
+    "importance": 66,
+    "featured": false,
+    "date": "2026-12-13T20:34:19+03:00"
   }
 ]

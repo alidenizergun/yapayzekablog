@@ -20,6 +20,14 @@ keyPoints:
   - "Sözlüğü MEB Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü hazırladı."
   - "Sözlük 283 kavram ve terim içeriyor ve beş kategoriye ayrılıyor."
   - "Maddelerde Türkçe terimin yanında İngilizce karşılığı ve tanım veriliyor."
+photo2:
+  id: "pixabay-4229622"
+  url: "/foto/px-4229622"
+  alt: "to learn, school, laptop, tablet, headphones"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/to-learn-school-laptop-tablet-4229622/"
+  source: "pixabay"
 sources:
   - title: "Yapay Zeka Kavramları ve Terimler Sözlüğü yayımlandı"
     url: "https://www.meb.gov.tr/yapay-zeka-kavramlari-ve-terimler-sozlugu-yayimlandi/haber/42806/tr"

@@ -13,6 +13,14 @@ keyPoints:
   - "Qwen-SVG görüntü, animasyon, yazı ve sesi kod olarak üretiyor."
   - "Ses, CodeAudio biçimiyle kosinüs dalgası toplamı olarak yazılıyor."
   - "Kıyaslama sonucu ve model ağırlıkları paylaşılmadı."
+photo:
+  id: "pixabay-1076533"
+  url: "/foto/px-1076533"
+  alt: "code, html, digital, coding, web"
+  author: "jamesmarkosborne"
+  authorUrl: "https://pixabay.com/users/jamesmarkosborne-1640589/"
+  link: "https://pixabay.com/photos/code-html-digital-coding-web-1076533/"
+  source: "pixabay"
 sources:
   - title: "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code"
     url: "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"

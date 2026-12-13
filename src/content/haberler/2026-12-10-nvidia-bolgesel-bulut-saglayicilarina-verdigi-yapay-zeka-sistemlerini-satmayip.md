@@ -15,6 +15,14 @@ keyPoints:
   - "Planın öngördüğüne göre sağlayıcılar son müşterilerini Nvidia'ya bildirmek zorunda olacak."
   - "Plan Huang'ın Kongre'ye sunduğu yazılı ifadede yer aldı."
 format: kisa
+photo:
+  id: "pixabay-4922449"
+  url: "/foto/px-4922449"
+  alt: "engineer, engineering, broadcast, broadcast engineer, workshop"
+  author: "This_is_Engineering"
+  authorUrl: "https://pixabay.com/users/This_is_Engineering-11384528/"
+  link: "https://pixabay.com/photos/engineer-engineering-broadcast-4922449/"
+  source: "pixabay"
 sources:
   - title: "Nvidia Plans to Retain Ownership of AI Systems at Smaller Clouds"
     url: "https://www.unite.ai/nvidia-plans-to-retain-ownership-of-ai-systems-at-smaller-clouds/"
