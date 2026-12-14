@@ -1,116 +1,4 @@
 {
- "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Easing power grid congestion"
- },
- "9to5mac.com/2026/12/11/amex-offers-chatgpt-integration": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Amex’s new ChatGPT integration could help you find savings before you buy"
- },
- "shiftdelete.net/ogrenci-ve-oyuncu-icin-laptop-nasil-secilir": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Öğrenci ve Oyuncu İçin Laptop Nasıl Seçilir?"
- },
- "testingcatalog.com/spacexsi-testing-collaborative-projects-for-grok-bot": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "SpaceXSI testing collaborative Projects for Grok Bot"
- },
- "shiftdelete.net/atomic-heart-the-cube-dlss-5-destegi": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Atomic Heart: The CUBE DLSS 5 ile geliyor"
- },
- "cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says"
- },
- "thenextweb.com/news/kirsten-davies-cyber-director-hearing-rogue-ai-blumenthal-hold": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Trump’s cyber pick Kirsten Davies says threats are the worst ‘in history’"
- },
- "digg.com/ai/d2h3qx3y": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Axios: AI ‘soft nationalization’ talks face a security-clearance hurdle"
- },
- "unite.ai/feedzai-and-ciklum-pair-ai-risk-tools-with-bank-onboarding-migration": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Feedzai and Ciklum Pair AI Risk Tools with Bank Onboarding Migration"
- },
- "thenextweb.com/news/nscale-monarch-site-sale-board-financing-ft": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Nscale’s board weighs selling its Anthropic data centre site, FT reports"
- },
- "unite.ai/cloudflare-open-sources-infire-as-a-research-reference-implementation": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Cloudflare Open-Sources Infire as a Research Reference Implementation"
- },
- "teknoblog.com/samsung-ve-verizon-yapay-zeka-destekli-5g-altyapisini-abd-de-ticari-sahaya-tasidi": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Samsung ve Verizon, yapay zekâ destekli 5G altyapısını ABD’de ticari sahaya taşıdı"
- },
- "tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration"
- },
- "unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Karman Industries Raises $320M Series B at $1.6B Valuation to Scale HPUs"
- },
- "teknoblog.com/unreal-engine-5-9-cikti-claude-code-ve-webgpu-destegi": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Unreal Engine 5.9, Claude Code desteği ve tarayıcıda oyun çalıştırma özelliğiyle yayınlandı"
- },
- "tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection"
- },
- "shiftdelete.net/microsoft-ignite-2026-duyurulari": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Microsoft Ignite 2026 duyuruları belli oldu"
- },
- "unite.ai/serve-robotics-to-connect-1-700-robots-to-t-mobiles-5g-network": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Serve Robotics to Connect 1,700 Robots to T-Mobile’s 5G Network"
- },
- "digg.com/ai/yo8ad653": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Dr_Atoosa backs peer review, not an ‘AI doomer’ brush-off"
- },
- "unite.ai/caris-adds-treatment-benefit-estimates-to-breast-cancer-ai-test": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Caris Adds Treatment-Benefit Estimates to Breast Cancer AI Test"
- },
- "thenextweb.com/news/bill-gates-cyberattacks-every-week-not-doom-marketing-cnbc": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Bill Gates tells CNBC AI cyberattack warnings are ‘not doom marketing’"
- },
- "unite.ai/ai-resume-screeners-can-randomly-change-the-rules": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "AI Resume Screeners Can Randomly Change the Rules"
- },
- "unite.ai/running-26-ai-agents-in-production": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "We Put 26 AI Agents to Work on a Live Website. Here’s What Broke"
- },
- "donanimhaber.com/dijital-dunya-yikiliyor-adeta-hackpocalypse-yasaniyor--214077": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Dijital dünya yıkılıyor: Adeta “hackpocalypse” yaşanıyor"
- },
- "unite.ai/construction-ai-in-2027-site-cameras-become-early-warning-systems-for-delays": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Construction AI in 2027: Site Cameras Become Early-Warning Systems for Delays"
- },
- "digg.com/ai/7s4zhz9r": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "SpaceX’s $50B-plus Arizona AI campus clears an early hurdle, Merritt reports"
- },
- "unite.ai/anthropic-set-to-join-russell-1000-in-first-year-end-reset-since-1988": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Anthropic Set to Join Russell 1000 in First Year-End Reset Since 1988"
- },
- "thenextweb.com/news/brad-smith-ai-accident-critical-infrastructure-60-days-fortune": {
-  "at": "2026-12-11T15:01:21.105Z",
-  "title": "Brad Smith tells Fortune an AI accident could hit infrastructure in 60 days"
- },
  "techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": {
   "at": "2026-12-11T16:01:15.371Z",
   "title": "Jensen Huang had another bad day in Congress"
@@ -2030,5 +1918,101 @@
  "thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis": {
   "at": "2026-12-14T14:01:28.731Z",
   "title": "AI-powered hackers hit NASA and dozens of US agencies, Reuters reports"
+ },
+ "theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Stack Overflow’s boss insists it isn’t dying"
+ },
+ "tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Wikipedia owner says hardware costs have tripled in one year, pushing $13 million"
+ },
+ "teknoblog.com/openai-ve-anthropic-calisanlarindan-yapay-zeka-guvenligi": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Eski OpenAI ve Anthropic çalışanları yasal sınır için Encode’a katıldı"
+ },
+ "9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "John Ternus highlights two things he uses Siri AI for"
+ },
+ "webtekno.com/gemini-live-hem-yazmaniza-hem-konusmaniza-izin-veriyor-h230590.html": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Gemini Live Artık Aynı Sohbette Hem Yazmanıza Hem Konuşmanıza İzin Veriyor"
+ },
+ "donanimhaber.com/yapay-zeka-istediginiz-oyunu-sizin-icin-gelistirip-test-ediyor--214174": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "GameAnything adlı yapay zekâ, istediğiniz her konuda oyun üretebiliyor"
+ },
+ "cremieux.xyz/p/high-frequency-trading-is-good": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Update: I'm joining HFT for... moral reasons?"
+ },
+ "cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20"
+ },
+ "the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "South Korea launches free, government-backed AI service to rival ChatGPT"
+ },
+ "webrazzi.com/2026/12/14/google-yapay-zeka-girisimi-mercor-ile-calismalarini-askiya-aldi": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Google, yapay zeka girişimi Mercor ile çalışmalarını askıya aldı"
+ },
+ "unite.ai/stag-raises-10-2m-infrastructure-change-simulation": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Stag Raises $10.2M to Simulate Infrastructure Changes Before Deployment"
+ },
+ "the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory"
+ },
+ "donanimhaber.com/openai-in-ekransiz-yapay-zeka-cihazi-dots-ortaya-cikti--214176": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "OpenAI'ın ekransız yapay zeka cihazı Dots ortaya çıktı: 2027'de piyasaya sürülebilir"
+ },
+ "bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expan"
+ },
+ "unite.ai/hundreds-of-millions-of-yuan-flow-to-daimon-robotics-in-strategic-round": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Hundreds of Millions of Yuan Flow to Daimon Robotics in Strategic Round"
+ },
+ "unite.ai/ntt-ai-cybersecurity-post-quantum-encryption": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Some Hackers Are Stealing Data Now to Unlock It Later. Companies Are Rethinking How to Keep It Safe"
+ },
+ "thenextweb.com/news/g20-ai-rules-without-us-china": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Europe and allies start writing AI rules while the US and China stall"
+ },
+ "thenextweb.com/news/huskeys-alignment-captcha-ai-agents": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Huskeys introduces Alignment CAPTCHA to control AI agents"
+ },
+ "thenextweb.com/news/bloom-atlas-report-ai-agents-enterprise-endpoints": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Bloom’s Atlas report finds AI agents running on 94% of enterprise endpoints"
+ },
+ "unite.ai/huskeys-alignment-captcha-ai-agent-policy": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Huskeys Wants Websites to Set Ground Rules for AI Agents"
+ },
+ "unite.ai/ai-research-assistants-in-2027-universities-will-demand-results-they-can-reproduce": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "AI Research Assistants in 2027: Universities Will Demand Results They Can Reproduce"
+ },
+ "digg.com/ai/gqvugtp8": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "DavidSunok47 says he’s “completely solved JEPA,” promises open source"
+ },
+ "news.ycombinator.com/item?id=50889337": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs"
+ },
+ "theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks": {
+  "at": "2026-12-14T15:01:24.575Z",
+  "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20"
  }
 }

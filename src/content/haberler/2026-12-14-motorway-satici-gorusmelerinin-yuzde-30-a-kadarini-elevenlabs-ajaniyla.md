@@ -20,6 +20,22 @@ byNumbers:
     label: "Deneyimi kullanan müşteri"
   - value: "8.000'den fazla"
     label: "Platformdaki doğrulanmış bayi"
+photo:
+  id: "pixabay-718781"
+  url: "/foto/px-718781"
+  alt: "car, automobile, car wallpapers, wagon, cars"
+  author: "niekverlaan"
+  authorUrl: "https://pixabay.com/users/niekverlaan-80788/"
+  link: "https://pixabay.com/photos/car-automobile-wagon-cars-trade-718781/"
+  source: "pixabay"
+photo2:
+  id: "pixabay-3631086"
+  url: "/foto/px-3631086"
+  alt: "cars, car wallpapers, autotransport, new car, car industry"
+  author: "Didgeman"
+  authorUrl: "https://pixabay.com/users/Didgeman-153208/"
+  link: "https://pixabay.com/photos/cars-autotransport-new-car-3631086/"
+  source: "pixabay"
 sources:
   - title: "Motorway handles 30% of seller conversations autonomously with ElevenAgents"
     url: "https://elevenlabs.io/blog/motorway"
