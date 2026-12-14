@@ -4718,5 +4718,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-14T02:15:16+03:00"
+  },
+  {
+    "slug": "analiz-tencent-ve-alibaba-modellerinde-nvidia-blackwell-ciplerinin-izi",
+    "title": "Analiz: Tencent ve Alibaba modellerinde Nvidia Blackwell çiplerinin izi var",
+    "text": "Bağımsız araştırmacı Will DePue'ye göre Tencent ve Alibaba'nın yeni modelleri de Nvidia Blackwell çiplerinin izini taşıyor; sayı altı Çinli laboratuvara çıktı. Analiz çiplerin nasıl alındığını kanıtlamıyor. #Nvidia",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-14T03:14:55+03:00"
+  },
+  {
+    "slug": "megaspeed-haberine-yardim-eden-c4ads-cip-kacakciliginda-gorulen-yalnizca",
+    "title": "Megaspeed haberine yardım eden C4ADS: Çip kaçakçılığında görülen yalnızca buzdağının ucu",
+    "text": "C4ADS'in başkanı, New York Times'ın Megaspeed haberinde görülenin çip yönlendirme ağının yalnızca buzdağının ucu olduğunu söylüyor. Megaspeed suçlamaları reddediyor. #Nvidia",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-14T03:13:55+03:00"
   }
 ]

@@ -14,6 +14,20 @@ keyPoints:
   - "Anthropic'in kodunun yaklaşık yüzde 90'ını Claude yazıyor."
   - "Amodei, ihracat denetimlerinin iyi politika olduğunu yineledi."
 format: kisa
+photo:
+  id: "UUPpu2sYV6E"
+  url: "https://images.unsplash.com/photo-1554200876-907f9286c2a1?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fHBvZGNhc3QlMjBzdHVkaW8lMjBtaWNyb3Bob25lfGVufDF8MHx8fDE3OTcyMDY1MDh8MA&ixlib=rb-4.1.0"
+  alt: "black condenser microphone"
+  author: "CoWomen"
+  authorUrl: "https://unsplash.com/@cowomen"
+  link: "https://unsplash.com/photos/black-condenser-microphone-UUPpu2sYV6E"
+photo2:
+  id: "tVv4i-X3yBE"
+  url: "https://images.unsplash.com/photo-1659083725992-9d88c12e719c?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8cG9kY2FzdCUyMHN0dWRpbyUyMG1pY3JvcGhvbmV8ZW58MXwwfHx8MTc5NzIwNjUwOHww&ixlib=rb-4.1.0"
+  alt: "a black and silver camera"
+  author: "Ritupon Baishya"
+  authorUrl: "https://unsplash.com/@clynt"
+  link: "https://unsplash.com/photos/a-black-and-silver-camera-tVv4i-X3yBE"
 sources:
   - title: "Daniela Amodei says fear AI will kill us all is not common at Anthropic"
     url: "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast"
