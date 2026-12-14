@@ -4966,5 +4966,37 @@
     "importance": 60,
     "featured": false,
     "date": "2026-12-14T20:19:16+03:00"
+  },
+  {
+    "slug": "google-alisveris-yapan-ve-isletmeleri-arayan-gemini-ajanini-ucretsiz",
+    "title": "Google, alışveriş yapan ve işletmeleri arayan Gemini ajanını ücretsiz açıyor",
+    "text": "Google, Gemini'ye alışveriş yapan, sitelere giriş yapıp işletmeleri arayan ücretsiz bir kişisel ajan ekledi. Dağıtım ABD, Kanada, Avustralya ve Güney Kore'de başladı. #Gemini",
+    "importance": 78,
+    "featured": false,
+    "date": "2026-12-14T21:04:35+03:00"
+  },
+  {
+    "slug": "anthropic-claude-enterprise-icin-sohbete-uygun-modeli-kendisi-secen",
+    "title": "Anthropic, Claude Enterprise için sohbete uygun modeli kendisi seçen Auto'yu açtı",
+    "text": "Anthropic, Claude Enterprise için her sohbette modeli ve çaba düzeyini seçen Auto yönlendiricisini beta olarak açtı. Ek ücret yok, sohbet seçilen modelin fiyatından faturalanıyor. #Claude",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-14T21:03:35+03:00"
+  },
+  {
+    "slug": "280-den-fazla-sifreleme-uzmani-anthropic-ve-openai-dan",
+    "title": "280'den fazla şifreleme uzmanı Anthropic ve OpenAI'dan yapay zeka kısıtlarını gevşetmesini istedi",
+    "text": "280'den fazla kriptograf, aralarında Martin Hellman ve AES tasarımcıları da var, Anthropic ve OpenAI'dan şifreleme araştırmalarına getirilen yapay zeka kısıtlarını gevşetmesini istedi.",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-14T21:02:35+03:00"
+  },
+  {
+    "slug": "perplexity-nvidia-nin-destegiyle-35-milyar-dolar-degerlemeyle-yatirim",
+    "title": "Perplexity, Nvidia'nın desteğiyle 35 milyar dolar değerlemeyle yatırım turunu kapattı",
+    "text": "Perplexity, son yatırım turunu 35 milyar dolar değerlemeyle ve Nvidia'nın önemli desteğiyle kapattı. CEO Srinivas'a göre gelir bir yılda 4,5 kat arttı. #Perplexity",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-14T21:01:35+03:00"
   }
 ]
