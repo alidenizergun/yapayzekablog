@@ -20,6 +20,14 @@ byNumbers:
     label: "Ekime göre gelir artışı"
   - value: "750 milyar dolar"
     label: "Hesaplama sözleşmeleri toplamı"
+photo:
+  id: "pixabay-6693060"
+  url: "/foto/px-6693060"
+  alt: "stock market, chart, phone, stocks, dow"
+  author: "sergeitokmakov"
+  authorUrl: "https://pixabay.com/users/sergeitokmakov-3426571/"
+  link: "https://pixabay.com/photos/stock-market-chart-phone-stocks-6693060/"
+  source: "pixabay"
 sources:
   - title: "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO"
     url: "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"

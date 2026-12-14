@@ -18,6 +18,14 @@ byNumbers:
     label: "Kanıtın Claude Tag içinde üretildiği tarih"
   - value: "2 Aralık"
     label: "Makalenin ve Lean kanıtının yayımlandığı tarih"
+photo:
+  id: "pixabay-4126483"
+  url: "/foto/px-4126483"
+  alt: "book, read, college student, students, board"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/book-read-college-student-students-4126483/"
+  source: "pixabay"
 sources:
   - title: "Anthropic says Claude has settled the invariant subspace problem"
     url: "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"
