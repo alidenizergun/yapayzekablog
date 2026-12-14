@@ -4934,5 +4934,21 @@
     "importance": 55,
     "featured": false,
     "date": "2026-12-14T18:03:33+03:00"
+  },
+  {
+    "slug": "meta-yapay-zeka-egitimi-icin-20-milyon-fiziksel-kitabi",
+    "title": "Meta, yapay zeka eğitimi için 20 milyon fiziksel kitabı tarama planı yapmış",
+    "text": "Meta'nın, yapay zeka eğitimi için aylar içinde 20 milyona kadar basılı kitabı satın alıp taramayı planladığı, telif davalarının iç belgelerinde ortaya çıktı. #Meta",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-14T19:03:46+03:00"
+  },
+  {
+    "slug": "suno-muzik-uretim-modelinin-v6-1-surumunu-cikardi-ses",
+    "title": "Suno, müzik üretim modelinin v6.1 sürümünü çıkardı: ses kalitesi ve komut uyumu iyileşti",
+    "text": "Suno, müzik üretim modelinin v6.1 sürümünü abonelerine açtı: uzun şarkılarda daha tutarlı ses kalitesi, komutlara daha sıkı uyum ve daha temiz kanal ayrımı. #Suno",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-14T19:02:46+03:00"
   }
 ]
