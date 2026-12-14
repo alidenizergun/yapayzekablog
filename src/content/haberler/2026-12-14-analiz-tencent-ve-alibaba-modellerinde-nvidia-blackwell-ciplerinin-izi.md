@@ -28,6 +28,13 @@ photo:
   author: "Patrik Kernstock"
   authorUrl: "https://unsplash.com/@pkernstock"
   link: "https://unsplash.com/photos/green-and-black-computer-motherboard-8yN3T4XDJ70"
+photo2:
+  id: "EUsVwEOsblE"
+  url: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fGNvbXB1dGVyJTIwY2hpcCUyMHNlbWljb25kdWN0b3J8ZW58MXwwfHx8MTc5NzIwNjU1OXww&ixlib=rb-4.1.0"
+  alt: "teal LED panel"
+  author: "Adi Goldstein"
+  authorUrl: "https://unsplash.com/@adigold1"
+  link: "https://unsplash.com/photos/teal-led-panel-EUsVwEOsblE"
 sources:
   - title: "Checkpoint Forensics 2"
     url: "https://unemploymentlabs.com/checkpoint-forensics-2"

@@ -1,44 +1,4 @@
 {
- "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Nvidia’s stock gives back its Huang bump entirely"
- },
- "unite.ai/anthropic-reclassifies-model-7s-automated-r-and-d-risk-as-uncertain": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain"
- },
- "github.com/baarai/artex": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Artex: AI autonomous penetration testing system"
- },
- "anthropic.com/research/working-papers/2026-04": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Anthropic Report on RSI (Linkpost)"
- },
- "digg.com/ai/1z2b378h": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Matt Van Horn says REA’s browser game hides a “low-refusal” AI model tease"
- },
- "businessinsider.com/jensen-huang-gives-house-intel-few-answers-2026-12": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "'A lot he doesn't recall': Jensen Huang gives House Intel few answers"
- },
- "digg.com/ai/9r8jloj9": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Tim Sweeney calls AI committee push “un-American” in reply to Brad Smith"
- },
- "digg.com/ai/tz19hrqn": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Ai2’s next Olmo trains on 3,072 TPU v4 chips, @DynamicWebPaige says"
- },
- "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle"
- },
- "theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic": {
-  "at": "2026-12-11T01:01:16.543Z",
-  "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’"
- },
  "microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026": {
   "at": "2026-12-11T02:01:23.249Z",
   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026"
@@ -2250,5 +2210,25 @@
  "simonwillison.net/2026/dec/13/shot-scraper-video": {
   "at": "2026-12-14T01:01:15.910Z",
   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"
+ },
+ "scmp.com/tech/tech-trends/article/3377814/how-chinese-firms-breathed-life-dancing-robots-will-they-ever-outperform-humans": {
+  "at": "2026-12-14T02:01:19.088Z",
+  "title": "How Chinese firms breathed life into dancing robots: will they ever outperform humans?"
+ },
+ "unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding": {
+  "at": "2026-12-14T02:01:19.088Z",
+  "title": "Microsoft Reports Azure Storage Recovery with Manual Work Outstanding"
+ },
+ "digg.com/ai/51n8uc72": {
+  "at": "2026-12-14T02:01:19.088Z",
+  "title": "@math_rachel cheers NeurIPS 2026 workshop’s prize for the most surprising negative result"
+ },
+ "unite.ai/lg-electronics-earns-ul-safety-certification-for-industrial-robot-ai": {
+  "at": "2026-12-14T02:01:19.088Z",
+  "title": "LG Electronics Earns UL Safety Certification for Industrial Robot AI"
+ },
+ "unite.ai/faraday-future-plans-auto-business-sale-to-focus-on-physical-ai": {
+  "at": "2026-12-14T02:01:19.088Z",
+  "title": "Faraday Future Plans Auto Business Sale to Focus on Physical AI"
  }
 }

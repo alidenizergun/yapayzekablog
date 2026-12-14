@@ -4734,5 +4734,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-14T03:13:55+03:00"
+  },
+  {
+    "slug": "azure-daki-depolama-kesintisinde-etkilenen-sanal-makinelerin-yaklasik-yuzde",
+    "title": "Azure'daki depolama kesintisinde etkilenen sanal makinelerin yaklaşık yüzde 80'i toparlandı",
+    "text": "Microsoft: Azure depolama kesintisinde etkilenen sanal makinelerin yaklaşık yüzde 80'i toparlandı. Bazı depolama kümeleri hâlâ elle kurtarma bekliyor. #Azure",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-14T05:02:59+03:00"
+  },
+  {
+    "slug": "lg-electronics-endustriyel-robotlarindaki-yapay-zeka-icin-ul-solutions",
+    "title": "LG Electronics, endüstriyel robotlarındaki yapay zeka için UL Solutions'tan güvenlik sertifikası aldı",
+    "text": "LG, üretim robotlarındaki görsel-dil-eylem yapay zekası için UL Solutions'tan güvenlik sertifikası aldı. Şirket, bu alanda ilk olduğunu söylüyor. #LG",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-14T05:01:59+03:00"
   }
 ]

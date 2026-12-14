@@ -22,6 +22,14 @@ byNumbers:
     label: "2027'de yapay zeka ürünleri gelir beklentisi"
   - value: "6,87 milyar dolar"
     label: "Dördüncü çeyrek geliri"
+photo:
+  id: "pixabay-1834294"
+  url: "/foto/px-1834294"
+  alt: "office, desk, computer, technology, laptop"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/office-desk-computer-technology-1834294/"
+  source: "pixabay"
 sources:
   - title: "Adobe expects 3% recurring revenue growth in its new CEO's first year"
     url: "https://thenextweb.com/news/adobe-recurring-revenue-3-percent-2027-ai-headwind"
