@@ -18,6 +18,14 @@ byNumbers:
     label: "Toparlanan sanal makine oranı"
   - value: "17.30 UTC"
     label: "Kesintinin yaklaşık başlangıç saati"
+photo:
+  id: "pixabay-1572617"
+  url: "/foto/px-1572617"
+  alt: "network, cable, ethernet, computer science, technology"
+  author: "Martinelle"
+  authorUrl: "https://pixabay.com/users/Martinelle-495565/"
+  link: "https://pixabay.com/photos/network-cable-ethernet-1572617/"
+  source: "pixabay"
 sources:
   - title: "Microsoft Reports Azure Storage Recovery with Manual Work Outstanding"
     url: "https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/"
