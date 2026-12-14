@@ -4774,5 +4774,21 @@
     "importance": 68,
     "featured": false,
     "date": "2026-12-14T08:16:03+03:00"
+  },
+  {
+    "slug": "kakao-kakaotalk-in-icinde-calisan-yapay-zeka-ajani-toktok",
+    "title": "Kakao, KakaoTalk'ın içinde çalışan yapay zeka ajanı Toktok Baksa'yı tanıttı",
+    "text": "Kakao, KakaoTalk ve PC web üzerinden ayrı uygulama kurmadan çalışan yapay zeka ajanı Toktok Baksa'yı tanıttı. Ajan 15 Aralık'ta kullanıma açılıyor.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-14T09:04:07+03:00"
+  },
+  {
+    "slug": "korea-eximbank-yapay-zeka-cipi-ureticisi-deepx-e-20",
+    "title": "Korea Eximbank, yapay zeka çipi üreticisi DEEPX'e 20 milyar won yatıracak",
+    "text": "Korea Eximbank, cihaz üstü yapay zeka çipi geliştiren DEEPX'e 20 milyar won doğrudan yatırım yapmayı planlıyor. Banka bu yıl FuriosaAI'ye de benzer bir yatırım yapmıştı.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-14T09:03:07+03:00"
   }
 ]
