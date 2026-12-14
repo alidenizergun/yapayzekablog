@@ -5046,5 +5046,29 @@
     "importance": 40,
     "featured": false,
     "date": "2026-12-15T00:03:06+03:00"
+  },
+  {
+    "slug": "claude-artik-iphone-ve-android-ana-ekrani-icin-ozel",
+    "title": "Claude artık iPhone ve Android ana ekranı için özel widget'lar hazırlıyor",
+    "text": "Anthropic, Claude'a ana ekran widget'ı yaptırma özelliğini iOS ve Android'de beta olarak açtı. Özellik Pro, Max ve Ultra aboneliklerinde kullanılabiliyor. #Claude",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-15T01:19:53+03:00"
+  },
+  {
+    "slug": "grok-bot-artik-sohbetten-web-uygulamasi-yapip-barindirarak-yayinlayabiliyor",
+    "title": "Grok Bot artık sohbetten web uygulaması yapıp barındırarak yayınlayabiliyor",
+    "text": "Grok Bot artık sohbetten web uygulaması geliştirip barındırarak yayınlayabiliyor. Veritabanı ve kullanıcı girişi hazır geliyor, her yayın öncesi güvenlik kontrolleri çalışıyor.",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-15T01:18:53+03:00"
+  },
+  {
+    "slug": "jensen-huang-trump-in-g20-aksam-yemegine-son-anda",
+    "title": "Jensen Huang, Trump'ın G20 akşam yemeğine son anda katılmadı",
+    "text": "Politico'ya göre Nvidia CEO'su Jensen Huang, G20 zirvesinden son anda çekildi ve Trump'ın liderler yemeğine katılmadı. Yemekte Musk, Altman ve Pichai'nin yer aldığı bildirildi. #Nvidia",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-15T01:17:53+03:00"
   }
 ]

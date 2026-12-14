@@ -34,6 +34,13 @@ photo:
   author: "Anne Nygård"
   authorUrl: "https://unsplash.com/@polarmermaid"
   link: "https://unsplash.com/photos/graphical-user-interface-application-x07ELaNFt34"
+photo2:
+  id: "DfjJMVhwH_8"
+  url: "https://images.unsplash.com/photo-1563986768711-b3bde3dc821e?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8M3x8c3RvY2slMjBleGNoYW5nZSUyMHRyYWRpbmclMjBzY3JlZW5zfGVufDF8MHx8fDE3OTcyNzUwNjJ8MA&ixlib=rb-4.1.0"
+  alt: "turned-on MacBook Pro"
+  author: "Austin Distel"
+  authorUrl: "https://unsplash.com/@austindistel"
+  link: "https://unsplash.com/photos/turned-on-macbook-pro-DfjJMVhwH_8"
 sources:
   - title: "Perplexity Secures Major NVIDIA Support in Round at $35B Valuation"
     url: "https://www.unite.ai/perplexity-secures-major-nvidia-support-in-round-at-35b-valuation/"
