@@ -1,80 +1,4 @@
 {
- "9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "You’ll soon be vibe coding too, whether you know it or not"
- },
- "digg.com/ai/k563i2en": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Grok Bot gets an Apple Watch app, Baconbrix says"
- },
- "adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Ube"
- },
- "digg.com/ai/dyd4ysd4": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Jay Alammar says he’s mapped 9,094 NeurIPS 2026 papers, one dot at a time"
- },
- "techradar.com/computing/gpu/nvidias-next-trick-is-to-resurrect-the-rtx-3070-ti-rumor-claims-are-more-past-gen-gpus-coming-as-band-aids-for-the-rtx-5000-stock-shortage": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Nvidia's rumored to resurrect the RTX 3070 Ti — are things really that bad?"
- },
- "wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee"
- },
- "digg.com/ai/btl92br7": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Stripe says Claude Duet can set up services, manage funds and help incorporate—in preview"
- },
- "digg.com/ai/d7puh4x1": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "ReLearn organizers announce ICLR 2027 workshop asking whether AI helps people learn—or just finish tasks"
- },
- "digg.com/ai/oh7cn9xk": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Ehud Reiter says TACL may desk-reject 80% of new submissions this round"
- },
- "digg.com/ai/24k6e1l5": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Instinct says its AI now works in Google Messages—no new app required"
- },
- "unite.ai/quest-diagnostics-rolls-out-opt-in-lab-data-and-scheduling-links-in-chatgpt": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT"
- },
- "digg.com/ai/gr0pf6qi": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Shreya Shankar says Quail’s AI “map” gets 2.1–6.3× the throughput of a vLLM-based solution"
- },
- "digg.com/ai/qenntwi6": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "MetaAgentWkshop says its workshop is live in person and on Zoom"
- },
- "unite.ai/davies-outlines-ai-era-cyber-agenda-at-senate-nomination-hearing": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Davies Outlines AI-Era Cyber Agenda at Senate Nomination Hearing"
- },
- "digg.com/ai/le2babjm": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "JeffSchmeff says he resigned from Google, alleging it broke its autonomous-weapons AI pledge"
- },
- "digg.com/ai/nc0jsi0s": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Anthropic Institute paper models a steep AI capability climb by 2028"
- },
- "nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return"
- },
- "github.com/meyqy/automated-monitor-researcher": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "Automated Monitor Researcher"
- },
- "bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-11T00:01:23.687Z",
-  "title": "AI firms want Australia to change copyright laws - artists are crying foul"
- },
  "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
   "at": "2026-12-11T01:01:16.543Z",
   "title": "Nvidia’s stock gives back its Huang bump entirely"
@@ -2306,5 +2230,25 @@
  "digg.com/ai/jdie78mf": {
   "at": "2026-12-14T00:01:22.558Z",
   "title": "Mollick says he asked AI to rethink 1,012 industries. It had a lot to say."
+ },
+ "digg.com/ai/tauqnnr7": {
+  "at": "2026-12-14T01:01:15.910Z",
+  "title": "Yann LeCun clarifies his LLM ‘dead end’ claim: scaling won’t reach human-level intelligence"
+ },
+ "digg.com/ai/6jbttbs2": {
+  "at": "2026-12-14T01:01:15.910Z",
+  "title": "Can the U.S. ban open-weight AI? Jacob Robinson puts the question to free-speech lawyers"
+ },
+ "digg.com/ai/x6g8drz5": {
+  "at": "2026-12-14T01:01:15.910Z",
+  "title": "NeurIPS’ first Resource-Aware Agentic AI workshop wraps up, organizer says"
+ },
+ "digg.com/ai/75sztx3k": {
+  "at": "2026-12-14T01:01:15.910Z",
+  "title": "Dario Amodei 60 Minutes clips on AI building AI and the China race"
+ },
+ "simonwillison.net/2026/dec/13/shot-scraper-video": {
+  "at": "2026-12-14T01:01:15.910Z",
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"
  }
 }

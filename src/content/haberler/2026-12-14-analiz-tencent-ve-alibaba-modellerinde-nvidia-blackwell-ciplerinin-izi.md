@@ -21,6 +21,13 @@ byNumbers:
     label: "GB200/GB300 ile uyuşan akış işlemcisi sayısı"
   - value: "126.000"
     label: "Çin'in dünya genelinde kullanabileceği tahmini Blackwell GPU"
+photo:
+  id: "8yN3T4XDJ70"
+  url: "https://images.unsplash.com/photo-1595633060827-ac7651e89a7a?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fGRhdGElMjBjZW50ZXIlMjBHUFUlMjBzZXJ2ZXJzfGVufDF8MHx8fDE3OTcyMTAxMzh8MA&ixlib=rb-4.1.0"
+  alt: "green and black computer motherboard"
+  author: "Patrik Kernstock"
+  authorUrl: "https://unsplash.com/@pkernstock"
+  link: "https://unsplash.com/photos/green-and-black-computer-motherboard-8yN3T4XDJ70"
 sources:
   - title: "Checkpoint Forensics 2"
     url: "https://unemploymentlabs.com/checkpoint-forensics-2"

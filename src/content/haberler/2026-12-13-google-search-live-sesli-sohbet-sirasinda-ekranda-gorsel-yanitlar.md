@@ -22,6 +22,14 @@ photo:
   authorUrl: "https://pixabay.com/users/geralt-9301/"
   link: "https://pixabay.com/photos/smartphone-hand-technology-computer-3149992/"
   source: "pixabay"
+photo2:
+  id: "pixabay-791450"
+  url: "/foto/px-791450"
+  alt: "iphone, iphone 6, iphone 6 plus, apple, white desk"
+  author: "kaboompics"
+  authorUrl: "https://pixabay.com/users/kaboompics-1013994/"
+  link: "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/"
+  source: "pixabay"
 sources:
   - title: "Google Search Live stops making you memorize every spoken step with new visual responses"
     url: "https://www.digitaltrends.com/computing/google-search-live-stops-making-you-memorize-every-spoken-step-with-new-visual-responses/"

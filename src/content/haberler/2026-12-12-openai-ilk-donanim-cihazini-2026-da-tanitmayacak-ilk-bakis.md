@@ -15,6 +15,13 @@ keyPoints:
   - "Altman, gazetecilerden sızıntıları yazmamalarını istedi."
 format: kisa
 whatsNext: "OpenAI cihazın ilk görünümünü 2027'de paylaşacak."
+photo:
+  id: "LJGdVKuWmQM"
+  url: "https://images.unsplash.com/photo-1705579607342-13c6dad7b51d?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTJ8fGNvbnN1bWVyJTIwZWxlY3Ryb25pY3MlMjBwcm90b3R5cGUlMjB3b3Jrc2hvcHxlbnwxfDB8fHwxNzk3MjA2NTQ5fDA&ixlib=rb-4.1.0"
+  alt: "a table topped with lots of electronics on top of a wooden table"
+  author: "ThisisEngineering"
+  authorUrl: "https://unsplash.com/@thisisengineering"
+  link: "https://unsplash.com/photos/a-table-topped-with-lots-of-electronics-on-top-of-a-wooden-table-LJGdVKuWmQM"
 sources:
   - title: "OpenAI will not reveal hardware device in 2026 as planned"
     url: "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
