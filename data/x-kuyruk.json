@@ -4894,5 +4894,21 @@
     "importance": 48,
     "featured": false,
     "date": "2026-12-14T15:03:05+03:00"
+  },
+  {
+    "slug": "deepseek-flash-modelini-guncelledi-bilgisayari-arka-planda-kullanabiliyor-fiyat",
+    "title": "DeepSeek, Flash modelini güncelledi: bilgisayarı arka planda kullanabiliyor, fiyat sabit",
+    "text": "DeepSeek, V4.1 Flash modelinin 1214 sürümünü çıkardı: uzun görevlerde bilgisayarı arka planda kullanabiliyor, API fiyatları değişmedi. #DeepSeek",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-14T16:03:43+03:00"
+  },
+  {
+    "slug": "tencent-in-acik-modeli-hy4-cozulmemis-140-matematik-probleminin",
+    "title": "Tencent'in açık modeli Hy4, çözülmemiş 140 matematik probleminin 52'sine çözüm üretti",
+    "text": "Tencent'in açık modeli Hy4, çözülmemiş 140 matematik probleminin 52'sine çözüm üretti. Çözümleri GPT-6 Astra ve uzmanlar inceledi; bağımsız doğrulama hâlâ gerekiyor.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-14T16:02:43+03:00"
   }
 ]
