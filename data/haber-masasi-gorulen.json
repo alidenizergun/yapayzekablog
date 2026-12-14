@@ -1,64 +1,4 @@
 {
- "technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Kimi reportedly prepares first Flash model with support for Chinese chips"
- },
- "scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in ‘edge’ AI"
- },
- "webrazzi.com/2026/12/11/conduct-1-35-milyar-dolar-degerleme-uzerinden-100-milyon-dolar-yatirim-aldi": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Conduct, 1,35 milyar dolar değerleme üzerinden 100 milyon dolar yatırım aldı"
- },
- "teknoblog.com/adobe-meta-muse-yapay-zeka-entegrasyonu": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Adobe, Photoshop ve Acrobat özelliklerini Meta’nın yapay zekâsına taşıdı"
- },
- "analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants"
- },
- "digg.com/ai/m1vk0cut": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "@zhujiajun reports a “smooth” 40-minute driverless ride from Nuro HQ"
- },
- "digg.com/ai/gopfluuc": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Replit’s @amasad says AI trained on public data should be a public good"
- },
- "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
- },
- "teknoblog.com/meta-whatsapp-muse-rakibi-instinct-yapay-zeka-engeli": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Meta, WhatsApp’ta rakip yapay zekâ asistanını engelliyor ama Türkiye kapsam dışında"
- },
- "digg.com/ai/j6z0uiyv": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Perplexity’s Lequn Chen says its Lotus LLM trainer was built entirely with coding agents"
- },
- "teknoblog.com/gemini-notebook-gemini-4-modelleriyle-guncellendi": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Gemini Notebook, Gemini 4’e geçti: Google testinde hatalı yanıtlar azaldı"
- },
- "businessinsider.com/cognition-ceo-scott-wu-job-safe-from-ai-devin-2026-12": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Cognition CEO Scott Wu says he believes the AI coding agent his company built will someday replace him"
- },
- "bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "A look at growing data center protests in India, threatening $200B+ in planned investments by the Ambani and Adani families, Google, Amazon,"
- },
- "digg.com/ai/a3rdxvxt": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Sakana AI announces Hitachi alliance on cybersecurity and sovereign AI"
- },
- "teknoblog.com/xiaomi-watch-6-ai-glasses-ozellikleri-fiyati": {
-  "at": "2026-12-11T08:01:25.454Z",
-  "title": "Xiaomi Watch 6 ve AI Glasses iddialı donanım özellikleriyle tanıtıldı"
- },
  "webrazzi.com/2026/12/11/anthropic-claude-dueti-turkiye-dahil-153-ulkede-kullanima-sundu": {
   "at": "2026-12-11T09:01:18.061Z",
   "title": "Anthropic, Claude Duet'i Türkiye dahil 153 ülkede kullanıma sundu"
@@ -2202,5 +2142,37 @@
  "arxiv.org/abs/2612.17495": {
   "at": "2026-12-14T08:01:23.351Z",
   "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis"
+ },
+ "quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularitie"
+ },
+ "log.com.tr/openaiin-ilk-donanim-urunu-icin-cinden-yeni-iddialar-geldi": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "OpenAI’ın ilk donanım ürünü için Çin’den yeni iddialar geldi"
+ },
+ "thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work"
+ },
+ "forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English"
+ },
+ "donanimhaber.com/huawei-cin-de-yapay-zeka-nvidia-siz-gelisecek--214156": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "Huawei'den Nvidia'ya rakip geliyor: \"Çin'de 10 trilyon parametreli yapay zekâ\""
+ },
+ "elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka"
+ },
+ "unite.ai/advokatfirman-fylgia-plans-firmwide-harvey-rollout-after-pilot": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot"
+ },
+ "digg.com/ai/jtd72yxb": {
+  "at": "2026-12-14T09:01:14.768Z",
+  "title": "@eliebakouch offers a decimal-point check on @beffjezos’s 8T Grok 4.8 speculation"
  }
 }

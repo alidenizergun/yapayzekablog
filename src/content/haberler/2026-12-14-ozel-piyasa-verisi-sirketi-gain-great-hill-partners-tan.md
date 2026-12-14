@@ -28,6 +28,14 @@ byNumbers:
     label: "Veri grafiğindeki anlaşma sayısı"
   - value: "yaklaşık 500"
     label: "Platformu kullanan kuruluş sayısı"
+photo:
+  id: "pixabay-668616"
+  url: "/foto/px-668616"
+  alt: "buildings, river, city, cityscape, skyline"
+  author: "mpewny"
+  authorUrl: "https://pixabay.com/users/mpewny-777390/"
+  link: "https://pixabay.com/photos/buildings-river-city-cityscape-668616/"
+  source: "pixabay"
 sources:
   - title: "Gain Announces $150M Minority Investment to Fund AI and US Expansion"
     url: "https://www.unite.ai/gain-announces-150m-minority-investment-to-fund-ai-and-us-expansion/"
