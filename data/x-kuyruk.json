@@ -4854,5 +4854,13 @@
     "importance": 18,
     "featured": false,
     "date": "2026-12-14T12:02:43+03:00"
+  },
+  {
+    "slug": "n8n-yapay-zeka-ajanlarini-microsoft-teams-whatsapp-ve-api",
+    "title": "n8n, yapay zeka ajanlarını Microsoft Teams, WhatsApp ve API üzerinden kullanıma açtı",
+    "text": "n8n, yapay zeka ajanlarını Microsoft Teams, WhatsApp ve API üzerinden kullanıma açtı. Kanallar kararlı sürümde, ajan ürünü hâlâ önizlemede. #n8n",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-14T13:06:30+03:00"
   }
 ]

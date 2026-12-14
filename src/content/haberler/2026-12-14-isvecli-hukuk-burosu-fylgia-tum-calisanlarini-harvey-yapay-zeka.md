@@ -22,6 +22,13 @@ keyPoints:
   - "Büro, pilotta Harvey'i mevcut araçlarla yan yana denedi."
 format: kisa
 whatsNext: "Tüm büronun Harvey'e geçişi Ocak 2027'de tamamlanacak."
+photo2:
+  id: "iPheGw7_UaI"
+  url: "https://images.unsplash.com/photo-1758518731462-d091b0b4ed0d?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8bGF3JTIwb2ZmaWNlJTIwZGVzayUyMGRvY3VtZW50c3xlbnwxfDB8fHwxNzk3MjQzNTgyfDA&ixlib=rb-4.1.0"
+  alt: "Business people signing a contract at a table"
+  author: "Vitaly Gariev"
+  authorUrl: "https://unsplash.com/@silverkblack"
+  link: "https://unsplash.com/photos/business-people-signing-a-contract-at-a-table-iPheGw7_UaI"
 sources:
   - title: "Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot"
     url: "https://www.unite.ai/advokatfirman-fylgia-plans-firmwide-harvey-rollout-after-pilot/"
