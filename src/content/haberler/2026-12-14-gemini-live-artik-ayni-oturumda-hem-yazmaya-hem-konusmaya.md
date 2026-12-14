@@ -14,6 +14,14 @@ keyPoints:
   - "Gemini sesle yanıt veriyor ve ekranda yazılı döküm gösteriyor."
   - "Özellik Live, Gemini ana sayfasından açıldığında görünüyor."
 format: kisa
+photo:
+  id: "pixabay-5115827"
+  url: "/foto/px-5115827"
+  alt: "flatlay, home, gadgets, laptop, equipment"
+  author: "RahulPandit"
+  authorUrl: "https://pixabay.com/users/RahulPandit-10453326/"
+  link: "https://pixabay.com/photos/flatlay-home-gadgets-laptop-5115827/"
+  source: "pixabay"
 sources:
   - title: "Gemini Live Artık Aynı Sohbette Hem Yazmanıza Hem Konuşmanıza İzin Veriyor"
     url: "https://www.webtekno.com/gemini-live-hem-yazmaniza-hem-konusmaniza-izin-veriyor-h230590.html"

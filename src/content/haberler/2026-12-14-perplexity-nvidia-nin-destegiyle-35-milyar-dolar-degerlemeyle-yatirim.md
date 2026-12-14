@@ -27,6 +27,13 @@ byNumbers:
     label: "Kurumsal müşterilerin gelir payı"
   - value: "yüzde 74"
     label: "Ajan görevlerinin token payı"
+photo:
+  id: "x07ELaNFt34"
+  url: "https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MXx8c3RvY2slMjBleGNoYW5nZSUyMHRyYWRpbmclMjBzY3JlZW5zfGVufDF8MHx8fDE3OTcyNzUwNjJ8MA&ixlib=rb-4.1.0"
+  alt: "graphical user interface, application"
+  author: "Anne Nygård"
+  authorUrl: "https://unsplash.com/@polarmermaid"
+  link: "https://unsplash.com/photos/graphical-user-interface-application-x07ELaNFt34"
 sources:
   - title: "Perplexity Secures Major NVIDIA Support in Round at $35B Valuation"
     url: "https://www.unite.ai/perplexity-secures-major-nvidia-support-in-round-at-35b-valuation/"
