@@ -4862,5 +4862,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-14T13:06:30+03:00"
+  },
+  {
+    "slug": "opera-nin-yapay-zeka-asistani-artik-sitelerin-sundugu-araclari",
+    "title": "Opera'nın yapay zeka asistanı artık sitelerin sunduğu araçları doğrudan kullanabiliyor",
+    "text": "Opera, WebMCP desteğiyle Opera AI ve Neon Chat'in açık sitedeki araçları doğrudan kullanmasını sağladı. Sayfada değişiklik yapan araçlar her seferinde onay istiyor. #Opera",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-14T14:05:00+03:00"
+  },
+  {
+    "slug": "motorway-satici-gorusmelerinin-yuzde-30-a-kadarini-elevenlabs-ajaniyla",
+    "title": "Motorway, satıcı görüşmelerinin yüzde 30'a kadarını ElevenLabs ajanıyla kendiliğinden çözüyor",
+    "text": "İngiltere'deki ikinci el araç platformu Motorway, ElevenLabs'in ElevenAgents altyapısıyla kurduğu ajanla satıcı görüşmelerinin yüzde 30'a kadarını insana devretmeden çözüyor. #ElevenLabs",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-14T14:04:00+03:00"
+  },
+  {
+    "slug": "tcs-avrupa-daki-ilk-gemini-deneyim-merkezi-ni-londra",
+    "title": "TCS, Avrupa'daki ilk Gemini Deneyim Merkezi'ni Londra'da açtı",
+    "text": "TCS, Google'ın Gemini modellerini kullanan küresel 10. deneyim merkezini Londra'da açtı. Merkez Avrupa'daki ilk ve beş sektöre odaklanıyor. #Gemini",
+    "importance": 25,
+    "featured": false,
+    "date": "2026-12-14T14:03:00+03:00"
   }
 ]

@@ -36,6 +36,14 @@ photo:
   authorUrl: "https://pixabay.com/users/mpewny-777390/"
   link: "https://pixabay.com/photos/buildings-river-city-cityscape-668616/"
   source: "pixabay"
+photo2:
+  id: "pixabay-540807"
+  url: "/foto/px-540807"
+  alt: "new york, skyline, manhattan, hudson, skyscraper"
+  author: "FrankyFromGermany"
+  authorUrl: "https://pixabay.com/users/FrankyFromGermany-64960/"
+  link: "https://pixabay.com/photos/new-york-skyline-manhattan-hudson-540807/"
+  source: "pixabay"
 sources:
   - title: "Gain Announces $150M Minority Investment to Fund AI and US Expansion"
     url: "https://www.unite.ai/gain-announces-150m-minority-investment-to-fund-ai-and-us-expansion/"

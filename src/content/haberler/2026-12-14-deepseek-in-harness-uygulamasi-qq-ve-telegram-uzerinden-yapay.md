@@ -13,6 +13,14 @@ keyPoints:
   - "Harness 0.3.0'ın ilk aday sürümü 12 Aralık'ta yayımlandı."
   - "Deneysel eklenti QQ, Telegram, Feishu ve Lark'tan görev göndermeye izin veriyor."
   - "Codex ve Claude Code'daki MCP sunucu ayarları içe aktarılabiliyor."
+photo:
+  id: "pixabay-3113279"
+  url: "/foto/px-3113279"
+  alt: "internet, whatsapp, smartphone, communication, phone"
+  author: "LoboStudioHamburg"
+  authorUrl: "https://pixabay.com/users/LoboStudioHamburg-13838/"
+  link: "https://pixabay.com/photos/internet-whatsapp-smartphone-3113279/"
+  source: "pixabay"
 sources:
   - title: "DeepSeek Harness adds messaging app support for assigning AI tasks"
     url: "https://technode.com/2026/12/14/deepseek-harness-adds-messaging-app-support-for-assigning-ai-tasks/"
