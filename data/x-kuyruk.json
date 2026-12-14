@@ -4814,5 +4814,29 @@
     "importance": 35,
     "featured": false,
     "date": "2026-12-14T10:02:29+03:00"
+  },
+  {
+    "slug": "guney-kore-chatgpt-ye-alternatif-ucretsiz-devlet-destekli-yapay",
+    "title": "Güney Kore, ChatGPT'ye alternatif ücretsiz devlet destekli yapay zeka hizmetini açıyor",
+    "text": "Güney Kore, ChatGPT'ye yerli alternatif olarak tasarlanan ücretsiz \"AI for All\" hizmetini 15 Aralık'ta açıyor. SK Telecom, KT ve Kakao hizmetin ortakları arasında.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-14T11:04:20+03:00"
+  },
+  {
+    "slug": "deepseek-in-harness-uygulamasi-qq-ve-telegram-uzerinden-yapay",
+    "title": "DeepSeek'in Harness uygulaması QQ ve Telegram üzerinden yapay zeka ajanına görev vermeyi deneyecek",
+    "text": "DeepSeek, Harness 0.3.0'ın ilk aday sürümünde QQ, Telegram, Feishu ve Lark üzerinden yapay zeka ajanlarına görev gönderme eklentisini deneme aşamasında sunuyor. #DeepSeek",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-14T11:03:20+03:00"
+  },
+  {
+    "slug": "black-box-adi-aciklanmayan-bir-bulut-devinden-abd-deki",
+    "title": "Black Box, adı açıklanmayan bir bulut devinden ABD'deki veri merkezi için 500 milyon dolarlık sipariş aldı",
+    "text": "Black Box, adı açıklanmayan bir hyperscaler'dan ABD'deki veri merkezi projesi için 500 milyon doları aşan sipariş aldı. Şirket, bunu tarihindeki en büyük tekil proje siparişi olarak tanımlıyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-14T11:02:20+03:00"
   }
 ]
