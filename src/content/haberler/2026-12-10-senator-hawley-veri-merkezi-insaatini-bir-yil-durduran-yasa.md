@@ -19,6 +19,13 @@ byNumbers:
     label: "Kamulaştırılan arazi için piyasa değeri üzerinden ödeme"
   - value: "9'da 1"
     label: "Yerel veri merkezini destekleyen Amerikalı oranı"
+photo:
+  id: "H5Lf0nGyetk"
+  url: "https://images.unsplash.com/photo-1505547828843-176834e42154?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Mnx8Z292ZXJubWVudCUyMGJ1aWxkaW5nJTIwbGF3fGVufDF8MHx8fDE3OTcxODEzNjl8MA&ixlib=rb-4.1.0"
+  alt: "brown concrete pillars indoors"
+  author: "Patrick Fore"
+  authorUrl: "https://unsplash.com/@patrickian4"
+  link: "https://unsplash.com/photos/brown-concrete-pillars-indoors-H5Lf0nGyetk"
 sources:
   - title: "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
     url: "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
