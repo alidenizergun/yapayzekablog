@@ -21,6 +21,14 @@ photo:
   authorUrl: "https://pixabay.com/users/LoboStudioHamburg-13838/"
   link: "https://pixabay.com/photos/internet-whatsapp-smartphone-3113279/"
   source: "pixabay"
+photo2:
+  id: "pixabay-5551318"
+  url: "/foto/px-5551318"
+  alt: "smartphone, phone, iphone, hands holding a phone, technology"
+  author: "truyentranhmoi123"
+  authorUrl: "https://pixabay.com/users/truyentranhmoi123-18205159/"
+  link: "https://pixabay.com/photos/smartphone-phone-iphone-5551318/"
+  source: "pixabay"
 sources:
   - title: "DeepSeek Harness adds messaging app support for assigning AI tasks"
     url: "https://technode.com/2026/12/14/deepseek-harness-adds-messaging-app-support-for-assigning-ai-tasks/"
