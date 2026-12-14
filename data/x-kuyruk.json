@@ -4790,5 +4790,29 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-14T09:03:07+03:00"
+  },
+  {
+    "slug": "bytedance-doubao-yapay-zeka-telefonlarinda-uygulamalari-kontrol-eden-ajan",
+    "title": "ByteDance, Doubao yapay zeka telefonlarında uygulamaları kontrol eden ajan özelliğini kapatıyor",
+    "text": "ByteDance'in Doubao ekibi, Nubia M153 ve NaviX Ultra telefonlarında uygulamaları kontrol eden yapay zeka ajanı hizmetini kapatıyor. Doubao uygulaması ve sesli asistan sürecek.",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-14T10:04:29+03:00"
+  },
+  {
+    "slug": "sk-telecom-a-ll-yapay-zeka-ajanini-uygulama-kurmadan",
+    "title": "SK Telecom, A.ll yapay zeka ajanını uygulama kurmadan telefon ve mesajla kullanıma açıyor",
+    "text": "SK Telecom, A.ll yapay zeka ajanına 15 Aralık'tan itibaren sıradan telefon aramaları ve mesajlarla erişim sağlayacak; uygulama kurmak ya da kayıt olmak gerekmeyecek.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-14T10:03:29+03:00"
+  },
+  {
+    "slug": "ozel-piyasa-verisi-sirketi-gain-great-hill-partners-tan",
+    "title": "Özel piyasa verisi şirketi Gain, Great Hill Partners'tan yaklaşık 150 milyon dolar yatırım alıyor",
+    "text": "Özel piyasa verisi şirketi Gain, Great Hill Partners'tan yaklaşık 150 milyon dolarlık azınlık yatırımı alacak. Para ABD'de büyümeye ve yapay zeka ürününe gidecek.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-14T10:02:29+03:00"
   }
 ]

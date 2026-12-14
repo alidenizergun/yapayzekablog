@@ -28,6 +28,21 @@ byNumbers:
     label: "Yurt dışı siparişlerin sipariş değerindeki payı"
   - value: "5 nanometre"
     label: "DX-M1 çipinin üretim süreci"
+photo:
+  id: "pixabay-7130603"
+  url: "/foto/px-7130603"
+  alt: "future, science and technology, mystery, chip, decadent"
+  author: "poto_qin"
+  authorUrl: "https://pixabay.com/users/poto_qin-26729951/"
+  link: "https://pixabay.com/photos/future-science-and-technology-7130603/"
+  source: "pixabay"
+photo2:
+  id: "gWclE_nl4Xo"
+  url: "https://images.unsplash.com/photo-1532883031962-d3574f99541b?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8NHx8c2VtaWNvbmR1Y3RvciUyMGNoaXAlMjBjbG9zZXVwfGVufDF8MHx8fDE3OTcyMzE5NzB8MA&ixlib=rb-4.1.0"
+  alt: "a close up of a cell phone with a pattern on it"
+  author: "Jason Leung"
+  authorUrl: "https://unsplash.com/@ninjason"
+  link: "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-pattern-on-it-gWclE_nl4Xo"
 sources:
   - title: "Korea Eximbank Plans ₩20B Direct Investment in DEEPX for AI Chips"
     url: "https://www.unite.ai/korea-eximbank-plans-20b-direct-investment-in-deepx-for-ai-chips/"

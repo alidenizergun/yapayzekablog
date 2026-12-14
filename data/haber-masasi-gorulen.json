@@ -1,108 +1,4 @@
 {
- "webrazzi.com/2026/12/11/google-sesi-metne-donusturen-iki-yeni-yapay-zeka-modelini-tanitti": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Google, sesi metne dönüştüren iki yeni yapay zeka modelini tanıttı"
- },
- "analyticsindiamag.com/ai-news/openais-gpt-62-astra-cuts-molecular-structure-analysis-from-weeks-to-hours": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours"
- },
- "teknoblog.com/nvidia-reflex-2-tum-rtx-ekran-kartlari-icin-yayinlandi": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Nvidia Reflex 2 gecikmeyi yüzde 74 azaltarak tüm RTX kartlara açıldı"
- },
- "digg.com/ai/biy689rj": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "CanonMimic’s simulator now accepts AI-agent-built robots, Geng Chen says"
- },
- "digg.com/ai/o8h5yl6r": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Mintlify says Autopilot can keep documentation from gathering dust"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/australian-researchers-create-font-to-frustrate-ai-bots/articleshow/136645552.cms": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Australian researchers create font to frustrate AI bots"
- },
- "analyticsindiamag.com/ai-startups/after-practo-shashank-nd-wants-to-catch-diseases-before-they-strike": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "After Practo, Shashank ND Wants to Catch Diseases Before They Strike"
- },
- "shiftdelete.net/meb-yapay-zeka-kavramlari-ve-terimler-sozlugu": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "MEB yapay zeka sözlüğünü yayımladı"
- },
- "digg.com/ai/i6uydw3v": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Instinct says Meta will restrict how personal assistants use WhatsApp on December 14"
- },
- "digg.com/ai/6t643315": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "OuterProduct says its post-trained LLMs beat table-data specialists at their own game"
- },
- "digg.com/ai/xeecslq1": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "@CatGlossop introduces HARP and FLUTE for robot self-improvement through reflection"
- },
- "cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Quantumania: How quantum computers work and why they could threaten digital security"
- },
- "cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill"
- },
- "teknoblog.com/nvidia-yapay-zeka-cipleri-cin-fleet-intelligence": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "NVIDIA yapay zekâ çiplerinin Çin’e ulaşmasını engellemek için satış modelini değiştiriyor"
- },
- "digg.com/ai/h6qu0yrj": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "lqiao previews Forge-cyber-1, reporting Opus-comparable scores at roughly 1/25th the cost"
- },
- "lesswrong.com/posts/hwzvs8fexfe4nvoug/an-essay-containing-my-contempt": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "An Essay Containing My Contempt"
- },
- "arxiv.org/abs/2612.15599": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening"
- },
- "arxiv.org/abs/2612.15625": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification"
- },
- "arxiv.org/abs/2612.15631": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
- },
- "arxiv.org/abs/2612.15677": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems"
- },
- "arxiv.org/abs/2612.15697": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context"
- },
- "arxiv.org/abs/2612.15820": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI"
- },
- "arxiv.org/abs/2612.15841": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation"
- },
- "arxiv.org/abs/2612.15861": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Personal Agent Market with Verification"
- },
- "arxiv.org/abs/2612.15896": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty"
- },
- "arxiv.org/abs/2612.15898": {
-  "at": "2026-12-11T07:01:21.880Z",
-  "title": "Agentic Skill Attribution via Causal Graph Discovery"
- },
  "technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips": {
   "at": "2026-12-11T08:01:25.454Z",
   "title": "Kimi reportedly prepares first Flash model with support for Chinese chips"
@@ -2162,5 +2058,53 @@
  "digg.com/ai/6ykmg42h": {
   "at": "2026-12-14T06:01:21.933Z",
   "title": "Amodei 'we don't know how they work' quote shared by Polymarket and WatcherGuru"
+ },
+ "scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?"
+ },
+ "webrazzi.com/2026/12/14/openai-yeni-yapay-zeka-modeli-gpt-63-astrayi-tanitti": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "OpenAI, yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı"
+ },
+ "technode.com/2026/12/14/bytedance-to-disable-app-control-features-on-doubao-ai-phones": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "ByteDance to disable app-control features on Doubao AI phones"
+ },
+ "digg.com/ai/ummsq5ts": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "Diamandis says California regulators voted 5–0 to expand driverless airport pickups"
+ },
+ "unite.ai/constl-secures-about-60m-in-equity-to-expand-ai-ready-networks": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "Constl Secures About $60M in Equity to Expand AI-Ready Networks"
+ },
+ "unite.ai/gain-announces-150m-minority-investment-to-fund-ai-and-us-expansion": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "Gain Announces $150M Minority Investment to Fund AI and US Expansion"
+ },
+ "nytimes.com/2026/12/13/business/china-us-rare-earths.html": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supp"
+ },
+ "analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "OpenAI Eyes Telangana for Major AI Data Centre Push"
+ },
+ "analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "Noida's Alphadroid Enters Warehouse Automation With 5 Indian-Made Robots"
+ },
+ "digg.com/ai/4585jt7q": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "Gergely Orosz says IBM Bob is taking on Claude Code, Bobcoins and all"
+ },
+ "unite.ai/sk-telecom-to-launch-a-ll-ai-agent-with-phone-and-text-access": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "SK Telecom to Launch A.ll AI Agent With Phone and Text Access"
+ },
+ "forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed": {
+  "at": "2026-12-14T07:01:23.408Z",
+  "title": "Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed "
  }
 }
