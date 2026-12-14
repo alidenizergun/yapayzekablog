@@ -28,6 +28,13 @@ byNumbers:
     label: "En hızlı katmanda yanıt hızı artışı"
   - value: "11 dakikadan 2 dakikaya"
     label: "OSWorld 2.1'de görev başına süre"
+photo2:
+  id: "iwJscb2Ezsk"
+  url: "https://images.unsplash.com/photo-1543128639-4cb7e6eeef1b?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OHx8bGFwdG9wJTIwZGVza3RvcCUyMHdvcmtzcGFjZSUyMHZvaWNlJTIwY29tbWFuZHxlbnwxfDB8fHwxNzk3MjgyOTg5fDA&ixlib=rb-4.1.0"
+  alt: "MacBook Pro beside black smartphone and notebook"
+  author: "Ash"
+  authorUrl: "https://unsplash.com/@strystyl"
+  link: "https://unsplash.com/photos/macbook-pro-beside-black-smartphone-and-notebook-iwJscb2Ezsk"
 sources:
   - title: "Meet Skydive"
     url: "https://openai.com/index/meet-skydive"

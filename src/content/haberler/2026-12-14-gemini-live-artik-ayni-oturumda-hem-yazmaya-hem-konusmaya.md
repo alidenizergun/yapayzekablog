@@ -22,6 +22,14 @@ photo:
   authorUrl: "https://pixabay.com/users/RahulPandit-10453326/"
   link: "https://pixabay.com/photos/flatlay-home-gadgets-laptop-5115827/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1842297"
+  url: "/foto/px-1842297"
+  alt: "laptop, hands, gadgets, iphone, apple"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/laptop-hands-gadgets-iphone-apple-1842297/"
+  source: "pixabay"
 sources:
   - title: "Gemini Live Artık Aynı Sohbette Hem Yazmanıza Hem Konuşmanıza İzin Veriyor"
     url: "https://www.webtekno.com/gemini-live-hem-yazmaniza-hem-konusmaniza-izin-veriyor-h230590.html"

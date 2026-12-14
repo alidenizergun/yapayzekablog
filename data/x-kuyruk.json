@@ -5030,5 +5030,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-14T23:01:43+03:00"
+  },
+  {
+    "slug": "swiss-re-analizi-waymo-surucusuz-araclari-sigorta-hasar-taleplerini",
+    "title": "Swiss Re analizi: Waymo sürücüsüz araçları sigorta hasar taleplerini yüzde 90'dan fazla azalttı",
+    "text": "Swiss Re'nin analizine göre Waymo, aynı bölgelerdeki insan sürücülere kıyasla mal hasarı taleplerini yüzde 93,7, yaralanma taleplerini yüzde 95,2 azalttı.",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-15T00:04:06+03:00"
+  },
+  {
+    "slug": "google-gemini-nin-konusma-hizini-elle-ayarlamaya-izin-veren",
+    "title": "Google, Gemini'nin konuşma hızını elle ayarlamaya izin veren bir kaydırıcıyı deniyor",
+    "text": "Google, Gemini'nin konuşma hızını kaydırıcıyla ayarlamaya izin veren bir seçeneği bazı Android telefonlarda deniyor. Ayar hem Gemini Live'da hem sesli okunan yanıtlarda çalışıyor.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-15T00:03:06+03:00"
   }
 ]

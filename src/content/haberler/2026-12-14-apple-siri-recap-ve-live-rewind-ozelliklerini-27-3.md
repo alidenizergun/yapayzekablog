@@ -15,6 +15,20 @@ keyPoints:
   - "Apple kesin tarih vermedi, \"yakında\" diyor."
 format: kisa
 whatsNext: "Apple, özelliklerin yakında daha fazla kullanıcıya ulaşmasını bekliyor; kesin tarih açıklanmadı."
+photo:
+  id: "iheX8bQjSzk"
+  url: "https://images.unsplash.com/photo-1698729616671-698072e478e3?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTR8fHNtYXJ0d2F0Y2glMjBvbiUyMHdyaXN0fGVufDF8MHx8fDE3OTcyODI0MzZ8MA&ixlib=rb-4.1.0"
+  alt: "a smart watch sitting on top of a table next to a mouse"
+  author: "Al Amin Mir"
+  authorUrl: "https://unsplash.com/@alaminip"
+  link: "https://unsplash.com/photos/a-smart-watch-sitting-on-top-of-a-table-next-to-a-mouse-iheX8bQjSzk"
+photo2:
+  id: "Yxmk4-mO31w"
+  url: "https://images.unsplash.com/photo-1698729617018-7475086abd54?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTJ8fHNtYXJ0d2F0Y2glMjBvbiUyMHdyaXN0fGVufDF8MHx8fDE3OTcyODI0MzZ8MA&ixlib=rb-4.1.0"
+  alt: "a smart watch sitting on top of a table"
+  author: "Al Amin Mir"
+  authorUrl: "https://unsplash.com/@alaminip"
+  link: "https://unsplash.com/photos/a-smart-watch-sitting-on-top-of-a-table-Yxmk4-mO31w"
 sources:
   - title: "Apple says Siri Recap and Live Rewind won't ship with its latest software update"
     url: "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
