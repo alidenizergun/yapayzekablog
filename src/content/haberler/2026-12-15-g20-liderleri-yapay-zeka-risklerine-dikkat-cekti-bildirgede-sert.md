@@ -13,6 +13,13 @@ keyPoints:
   - "Taslak bildirgenin ABD'nin hafif düzenleme çizgisine yakın olduğu bildiriliyor."
   - "Burnham, gelecek yıl Manchester'daki zirveye kadar küresel yapay zeka mutabakatı hedefliyor."
 whatsNext: "Burnham'ın salı günü yapay zeka çerçevesini açıklaması bekleniyor; zirve aynı gün sona erecek."
+photo:
+  id: "YeO44yVTl20"
+  url: "https://images.unsplash.com/photo-1512076249812-fd58fb2c8748?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8Nnx8c3VtbWl0JTIwY29uZmVyZW5jZSUyMGZsYWdzfGVufDF8MHx8fDE3OTcyOTY2MTR8MA&ixlib=rb-4.1.0"
+  alt: "assorted-flag"
+  author: "Vladislav Klapin"
+  authorUrl: "https://unsplash.com/@lemonvlad"
+  link: "https://unsplash.com/photos/assorted-flag-YeO44yVTl20"
 sources:
   - title: "G20 leaders warn of AI risks as summit heads for light-touch rules"
     url: "https://thenextweb.com/news/g20-leaders-ai-warnings-light-touch-rules"

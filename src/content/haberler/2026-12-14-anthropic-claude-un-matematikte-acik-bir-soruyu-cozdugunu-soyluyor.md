@@ -18,6 +18,14 @@ byNumbers:
     label: "Makalenin ve Lean kanıtının yüklendiği tarih"
   - value: "14 Kasım"
     label: "Kanıtın model tarafından üretildiği tarih"
+photo:
+  id: "pixabay-3789462"
+  url: "/foto/px-3789462"
+  alt: "chalk, chalkboard, blackboard, math, addition"
+  author: "Julia_S"
+  authorUrl: "https://pixabay.com/users/Julia_S-4109630/"
+  link: "https://pixabay.com/photos/chalk-chalkboard-blackboard-math-3789462/"
+  source: "pixabay"
 sources:
   - title: "Anthropic says Claude has settled the invariant subspace problem"
     url: "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"
