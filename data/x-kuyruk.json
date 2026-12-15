@@ -5262,5 +5262,37 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-15T13:02:25+03:00"
+  },
+  {
+    "slug": "elevenlabs-in-dubbing-v2-5-modeli-sarkilari-da-90",
+    "title": "ElevenLabs'in Dubbing v2.5 modeli şarkıları da 90'dan fazla dile dublajlayabiliyor",
+    "text": "ElevenLabs, şarkı söyleyebilen ilk dublaj modeli olduğunu söylediği Dubbing v2.5'i duyurdu. Model, müzik ve videoları özgün sesi koruyarak 90'dan fazla dile çeviriyor. #ElevenLabs",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-15T14:04:27+03:00"
+  },
+  {
+    "slug": "florida-meta-nin-yapay-zeka-ajani-muse-un-kisisel",
+    "title": "Florida, Meta'nın yapay zeka ajanı Muse'un kişisel verilere erişimi nedeniyle celp çıkardı",
+    "text": "Florida Başsavcısı, Meta'nın yapay zeka ajanı Muse'un kullanıcı mesajlarını izinsiz okuduğu iddiaları üzerine şirkete celp çıkardı. Montana liderliğinde çok eyaletli soruşturma da sürüyor. #Meta",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-15T14:03:27+03:00"
+  },
+  {
+    "slug": "anthropic-claude-kullanimini-olcen-economic-index-i-aylik-veri",
+    "title": "Anthropic, Claude kullanımını ölçen Economic Index'i aylık veri yayınına geçirdi",
+    "text": "Anthropic, Claude'un meslekler ve ülkelerdeki kullanımını gösteren Economic Index'i aylık yayımlamaya başladı. İlk sürüm ekim 2026'ya kadar olan verileri kapsıyor. #Anthropic",
+    "importance": 42,
+    "featured": false,
+    "date": "2026-12-15T14:02:27+03:00"
+  },
+  {
+    "slug": "romali-gracex-sirket-verilerini-dis-modellerden-koruyan-yapay-zeka",
+    "title": "Romalı GraceX, şirket verilerini dış modellerden koruyan yapay zeka platformu için 7 milyon euroyu aştı",
+    "text": "Roma merkezli GraceX, şirket bilgisini müşterinin denetiminde tutan özel yapay zeka platformu için 7 milyon euronun üzerinde pre-seed yatırım aldı. Turu United Ventures yönetti.",
+    "importance": 28,
+    "featured": false,
+    "date": "2026-12-15T14:01:27+03:00"
   }
 ]
