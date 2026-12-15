@@ -15,6 +15,13 @@ keyPoints:
   - "Bir kaynak Huang'ın davetli olduğunu ama katılamadığını söyledi."
   - "Yemekte Musk, Altman, Pichai, Cook ve Amodei'nin bulunduğu bildirildi."
 whatsNext: "Trump ile Şi Cinping'in salı günü özel bir yemek yemesi planlanıyor."
+photo:
+  id: "ToZNFpgubG0"
+  url: "https://images.unsplash.com/photo-1770308144171-77831cf9130a?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8NXx8c3VtbWl0JTIwY29uZmVyZW5jZSUyMHRhYmxlJTIwZmxhZ3N8ZW58MXwwfHx8MTc5NzMwMDIyM3ww&ixlib=rb-4.1.0"
+  alt: "Row of national flags displayed indoors"
+  author: "Thomas Lohmann"
+  authorUrl: "https://unsplash.com/@thomaslohmann"
+  link: "https://unsplash.com/photos/row-of-national-flags-displayed-indoors-ToZNFpgubG0"
 sources:
   - title: "Jensen Huang reportedly pulls out of Trump's G20 dinner at the last minute"
     url: "https://thenextweb.com/news/jensen-huang-pulls-out-trump-g20-dinner"

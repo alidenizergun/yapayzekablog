@@ -5294,5 +5294,29 @@
     "importance": 28,
     "featured": false,
     "date": "2026-12-15T14:01:27+03:00"
+  },
+  {
+    "slug": "mistral-paris-yakinindaki-yapay-zeka-tesisi-icin-devlet-garantili",
+    "title": "Mistral, Paris yakınındaki yapay zeka tesisi için devlet garantili 229 milyon euro borç aldı",
+    "text": "Mistral AI, Paris yakınındaki Les Ulis'te yapay zeka kapasitesi için altı bankadan 229 milyon euro finansman aldı; riskin bir bölümünü Fransız devleti üstleniyor. #Mistral",
+    "importance": 52,
+    "featured": false,
+    "date": "2026-12-15T15:03:27+03:00"
+  },
+  {
+    "slug": "nvidia-amazon-a-yapay-zeka-ciplerinin-odemesi-icin-bir",
+    "title": "Nvidia, Amazon'a yapay zeka çiplerinin ödemesi için bir yıla kadar süre tanıdı",
+    "text": "Financial Times: Nvidia, Amazon'a on milyarlarca dolarlık yapay zeka çipinin ödemesi için 364 güne kadar süre tanıdı. Meta'nın ödeme süresi 90 gün. #Nvidia",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-15T15:02:27+03:00"
+  },
+  {
+    "slug": "perplexity-guclu-modelin-isi-ucuz-modele-devretmesi-otomatik-yonlendiricilerden",
+    "title": "Perplexity: Güçlü modelin işi ucuz modele devretmesi, otomatik yönlendiricilerden daha iyi sonuç verdi",
+    "text": "Perplexity'ye göre güçlü bir modelin alt işleri ucuz modele devretmesi, otomatik yönlendiricilerden daha iyi sonuç verdi: aynı puan, yarıya yakın maliyet. #Perplexity",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-15T15:01:27+03:00"
   }
 ]
