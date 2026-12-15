@@ -20,6 +20,13 @@ photo:
   author: "Sable Flow"
   authorUrl: "https://unsplash.com/@sableflow"
   link: "https://unsplash.com/photos/people-in-sunlit-office-workspace-meeting-KHpjeuaWOec"
+photo2:
+  id: "XZkk5xT8Xrk"
+  url: "https://images.unsplash.com/photo-1563461660947-507ef49e9c47?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fHNvZnR3YXJlJTIwdGVhbSUyMG1lZXRpbmd8ZW58MXwwfHx8MTc5NzMwODExOXww&ixlib=rb-4.1.0"
+  alt: "people sitting and using laptops"
+  author: "Product School"
+  authorUrl: "https://unsplash.com/@productschool"
+  link: "https://unsplash.com/photos/people-sitting-and-using-laptops-XZkk5xT8Xrk"
 sources:
   - title: "ByteDance's TRAE Launches Agent Team With Role-Based Agents and Cloud Workflows"
     url: "https://pandaily.com/bytedance-trae-agent-team-role-based-agents-agent-flow"
