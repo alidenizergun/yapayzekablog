@@ -5150,5 +5150,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-15T08:02:14+03:00"
+  },
+  {
+    "slug": "nvidia-hissesi-jensen-huang-in-donusunden-bu-yana-kazandigi",
+    "title": "Nvidia hissesi, Jensen Huang'ın dönüşünden bu yana kazandığı her şeyi geri verdi",
+    "text": "Nvidia hissesi yüzde 3,1 düşüp 123,62 dolara indi; Mayıs 2025'ten bu yana en düşük kapanış. Jensen Huang'ın CEO'luğa dönüşünün ardından gelen yükselişin tamamı silindi. #Nvidia",
+    "importance": 62,
+    "featured": false,
+    "date": "2026-12-15T09:02:51+03:00"
+  },
+  {
+    "slug": "apple-xcode-27-3-ile-github-copilot-u-kodlama",
+    "title": "Apple, Xcode 27.3 ile GitHub Copilot'u kodlama asistanına ekledi",
+    "text": "Apple, Xcode 27.3 ile GitHub Copilot'u Xcode'un yerleşik kodlama asistanına ekledi. Sürümle uygulama çevirileri için de yapay zeka araçları geldi. #Xcode #GitHubCopilot",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-15T09:01:51+03:00"
   }
 ]
