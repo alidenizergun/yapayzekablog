@@ -15,6 +15,14 @@ keyPoints:
   - "Dağıtım ABD, Kanada, Avustralya ve Güney Kore'de başladı."
   - "Satın alma ve mesajlar için kullanıcı onayı gerekiyor."
 whatsNext: "Diğer ülkeler gelecek yılın başında eklenecek ve Google yoğun kullanıcılar için ücretli bir katman planlıyor."
+photo:
+  id: "pixabay-1478814"
+  url: "/foto/px-1478814"
+  alt: "handbag, fashion, female, purse, accessories"
+  author: "freephotocc"
+  authorUrl: "https://pixabay.com/users/freephotocc-2275370/"
+  link: "https://pixabay.com/photos/handbag-fashion-female-purse-1478814/"
+  source: "pixabay"
 sources:
   - title: "Google turns Gemini into a free agent that shops, calls and nudges you"
     url: "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
