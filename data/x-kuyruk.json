@@ -5206,5 +5206,29 @@
     "importance": 58,
     "featured": false,
     "date": "2026-12-15T11:02:19+03:00"
+  },
+  {
+    "slug": "nubank-brezilya-da-musterilerinin-yapay-zeka-asistanlarina-hesap-ve",
+    "title": "Nubank, Brezilya'da müşterilerinin yapay zeka asistanlarına hesap ve Pix erişimi verdi",
+    "text": "Nubank, Brezilya'da müşterilerinin ChatGPT, Claude ve Grok Bot gibi asistanları hesaplarına bağlamasına izin verdi. Asistan Pix ödemesi hazırlıyor, onayı müşteri veriyor.",
+    "importance": 35,
+    "featured": false,
+    "date": "2026-12-15T12:05:02+03:00"
+  },
+  {
+    "slug": "openai-siber-saldirilarla-bogusan-avustralya-ya-gelismis-guvenlik-modellerini",
+    "title": "OpenAI, siber saldırılarla boğuşan Avustralya'ya gelişmiş güvenlik modellerini önerdi",
+    "text": "OpenAI, Avustralya'daki siber saldırı dalgasına karşı ülkeye en gelişmiş siber güvenlik modellerine erişim önerdi. Şirket, modellerini saldırılarla ilişkilendiren bir bulgu görmediğini söylüyor. #OpenAI",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-15T12:04:02+03:00"
+  },
+  {
+    "slug": "neura-robotics-reutlingen-deki-hastanelerde-bos-yataklari-tasiyan-robotu",
+    "title": "NEURA Robotics, Reutlingen'deki hastanelerde boş yatakları taşıyan robotu denemeye başlıyor",
+    "text": "NEURA Robotics, Reutlingen'deki hastanelerde boş yatakları kendiliğinden taşıyan robotun saha testlerine başladı. Şirket, bakım ekiplerine yılda 1.300 saatten fazla zaman kazandırmayı tahmin ediyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-15T12:03:02+03:00"
   }
 ]
