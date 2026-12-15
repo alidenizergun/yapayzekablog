@@ -20,6 +20,13 @@ photo:
   author: "Vladislav Klapin"
   authorUrl: "https://unsplash.com/@lemonvlad"
   link: "https://unsplash.com/photos/assorted-flag-YeO44yVTl20"
+photo2:
+  id: "tI_DEyjWOkY"
+  url: "https://images.unsplash.com/photo-1563711246253-b4af863acbd4?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OXx8c3VtbWl0JTIwY29uZmVyZW5jZSUyMGZsYWdzfGVufDF8MHx8fDE3OTczMDA4NDh8MA&ixlib=rb-4.1.0"
+  alt: "assorted national flags"
+  author: "Sebastiano Piazzi"
+  authorUrl: "https://unsplash.com/@sebastiano_piazzi"
+  link: "https://unsplash.com/photos/assorted-national-flags-tI_DEyjWOkY"
 sources:
   - title: "G20 leaders warn of AI risks as summit heads for light-touch rules"
     url: "https://thenextweb.com/news/g20-leaders-ai-warnings-light-touch-rules"

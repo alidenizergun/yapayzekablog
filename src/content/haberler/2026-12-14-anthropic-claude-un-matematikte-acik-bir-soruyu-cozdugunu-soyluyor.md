@@ -26,6 +26,14 @@ photo:
   authorUrl: "https://pixabay.com/users/Julia_S-4109630/"
   link: "https://pixabay.com/photos/chalk-chalkboard-blackboard-math-3789462/"
   source: "pixabay"
+photo2:
+  id: "pixabay-3437465"
+  url: "/foto/px-3437465"
+  alt: "economics, class room, teacher, course, training"
+  author: "Mohamed_hassan"
+  authorUrl: "https://pixabay.com/users/Mohamed_hassan-5229782/"
+  link: "https://pixabay.com/photos/economics-class-room-teacher-course-3437465/"
+  source: "pixabay"
 sources:
   - title: "Anthropic says Claude has settled the invariant subspace problem"
     url: "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"

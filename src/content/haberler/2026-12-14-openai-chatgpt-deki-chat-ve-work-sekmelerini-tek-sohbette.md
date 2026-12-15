@@ -22,6 +22,13 @@ photo:
   author: "Vitaly Gariev"
   authorUrl: "https://unsplash.com/@silverkblack"
   link: "https://unsplash.com/photos/two-women-work-in-a-bright-office-setting-XKqjsw1T7PM"
+photo2:
+  id: "ObmcizNcoq4"
+  url: "https://images.unsplash.com/photo-1752650733475-11cbbd28a886?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTV8fHBlcnNvbiUyMHR5cGluZyUyMG9uJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDF8MHx8fDE3OTcyODIyODB8MA&ixlib=rb-4.1.0"
+  alt: "Two women work together at a laptop"
+  author: "Vitaly Gariev"
+  authorUrl: "https://unsplash.com/@silverkblack"
+  link: "https://unsplash.com/photos/two-women-work-together-at-a-laptop-ObmcizNcoq4"
 sources:
   - title: "ChatGPT is combining Chat and Work so you won't need to switch tabs anymore"
     url: "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/"

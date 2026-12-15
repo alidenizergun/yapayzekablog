@@ -5102,5 +5102,13 @@
     "importance": 58,
     "featured": false,
     "date": "2026-12-15T04:02:27+03:00"
+  },
+  {
+    "slug": "thinking-machines-lab-tinker-da-egitim-ile-ornekleme-ciktilarini",
+    "title": "Thinking Machines Lab, Tinker'da eğitim ile örnekleme çıktılarını birebir eşitleyen KL0'ı açtı",
+    "text": "Thinking Machines Lab, Tinker platformuna KL0 özelliğini ekledi: eğitim ve örnekleme tarafı artık aynı girdilerde bit düzeyinde aynı sonucu veriyor. Çoğu modelde ek ücret yok.",
+    "importance": 22,
+    "featured": false,
+    "date": "2026-12-15T05:02:49+03:00"
   }
 ]
