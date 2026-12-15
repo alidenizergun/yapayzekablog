@@ -2854,5 +2854,89 @@
  "nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html": {
   "at": "2026-12-15T06:01:14.790Z",
   "title": "Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree \"without lear"
+ },
+ "teknoblog.com/google-gemini-agent-ozellikleri": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Google Gemini’a telefon görüşmesi yapma ve randevu alma yeteneği kazandırıyor"
+ },
+ "scottaaronson.blog?p=10494": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Statement from Cryptographers"
+ },
+ "digg.com/ai/58sf6q8g": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Arav Srinivas touts Perplexity’s 645-frame 3D home reconstruction"
+ },
+ "businessinsider.com/chinese-ceo-kunlun-tech-fang-han-formula-hooked-microdramas-2026-12": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "A Chinese CEO dropped his ‘magic’ formula for getting people hooked on AI microdramas"
+ },
+ "webtekno.com/apple-iphone-yapay-zeka-sunucu-guncellemesi-2027-h230611.html": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Apple’dan iPhone Satışlarını Uçuracak Yapay Zeka Hamlesi"
+ },
+ "log.com.tr/openai-chatgptdeki-sohbet-ve-calisma-sekmelerini-birlestiriyor": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "OpenAI, ChatGPT’deki Sohbet ve Çalışma sekmelerini birleştiriyor"
+ },
+ "webtekno.com/lg-hem-tuyler-urperten-hem-hayret-ettiren-teknoloji-h230599.html": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "LG’den Hem Tüyler Ürperten Hem Hayret Ettiren Teknoloji: Robotların Yüzleri Daha Gerçekçi Olacak!"
+ },
+ "digg.com/ai/bl03em2p": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Ar_Douillard jokes that Levent is “the first human distilled from Claude’s raw thoughts”"
+ },
+ "bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from O"
+ },
+ "businessinsider.com/how-to-pronounce-nvidia-jensen-huang-2026-12": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "How to pronounce Nvidia, according to Nvidia"
+ },
+ "shiftdelete.net/deepseek-v4-1-flash-1214-huawei-nvidia-cipleri": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "DeepSeek, yeni modelini Huawei çipleriyle eğitti"
+ },
+ "businessinsider.com/cloudflare-ceo-matthew-prince-banks-y2k-cybersecurity-ai-safety-2026-12": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws"
+ },
+ "webrazzi.com/2026/12/15/openai-bilgisayari-sesle-kontrol-etmeyi-saglayan-skydive-i-tanitti": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "OpenAI, bilgisayarı sesle kontrol etmeyi sağlayan Skydive'ı tanıttı"
+ },
+ "digg.com/ai/vbfdqcxu": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Researchers pitch FLEx as an exit ramp from LLMs’ wrong-answer loops"
+ },
+ "log.com.tr/turkce-dil-destegi-kazanan-siri-ai-homepod-mini-2ye-de-geldi": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Türkçe dil desteği kazanan Siri AI, HomePod Mini 2’ye de geldi"
+ },
+ "reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant "
+ },
+ "yourstory.com/2026/12/india-becoming-ai-laboratory-world-says-googles-wilson-white": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "India is becoming an AI laboratory for the world, says Google’s Wilson White"
+ },
+ "techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to"
+ },
+ "technode.com/2026/12/15/deepseek-v4-1-flash-1214-vs-gpt-6-3-astra-are-ai-models-evolving-along-two-different-paths": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "DeepSeek V4.1 Flash-1214 vs. GPT-6.3 Astra: are AI models evolving along two different paths?"
+ },
+ "unite.ai/lovable-adds-databricks-workspace-deployment-for-ai-built-apps": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "Lovable Adds Databricks Workspace Deployment for AI-Built Apps"
+ },
+ "alignment.anthropic.com/2026/pretraining-misalignment": {
+  "at": "2026-12-15T07:01:18.146Z",
+  "title": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time"
  }
 }

@@ -19,6 +19,14 @@ byNumbers:
     label: "Mal hasarı talebindeki azalma"
   - value: "yüzde 95,2"
     label: "Bedensel yaralanma talebindeki azalma"
+photo:
+  id: "pixabay-3612474"
+  url: "/foto/px-3612474"
+  alt: "traffic, road, street, cars, vehicles"
+  author: "pixel2013"
+  authorUrl: "https://pixabay.com/users/pixel2013-2364555/"
+  link: "https://pixabay.com/photos/traffic-road-street-cars-vehicles-3612474/"
+  source: "pixabay"
 sources:
   - title: "Waymo robotaxis outperform even the safest human drivers"
     url: "https://www.techradar.com/pro/waymo-robotaxis-outperform-even-the-safest-human-drivers-insurance-giant-analyzed-220-million-miles-of-driving-and-found-some-intriguing-insights"
