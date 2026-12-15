@@ -27,6 +27,14 @@ byNumbers:
     label: "Ana turun büyüklüğü"
   - value: "2 milyon euro"
     label: "Kapanışta eklenen uzantı"
+photo:
+  id: "pixabay-445153"
+  url: "/foto/px-445153"
+  alt: "privacy policy, data security, encrypted, password, access data"
+  author: "422737"
+  authorUrl: "https://pixabay.com/users/422737-422737/"
+  link: "https://pixabay.com/photos/privacy-policy-data-security-445153/"
+  source: "pixabay"
 sources:
   - title: "GraceX Raises Over €7M Pre-Seed to Expand Its Private AI Platform"
     url: "https://www.unite.ai/gracex-raises-over-7m-pre-seed-to-expand-its-private-ai-platform/"
