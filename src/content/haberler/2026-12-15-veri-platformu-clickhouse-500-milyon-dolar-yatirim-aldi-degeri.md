@@ -28,6 +28,13 @@ byNumbers:
     label: "Ocak 2026'daki değerleme"
   - value: "5.000'den fazla"
     label: "Müşteri sayısı (şirket beyanı)"
+photo:
+  id: "IrRbSND5EUc"
+  url: "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8OHx8ZGF0YSUyMGFuYWx5dGljcyUyMGRhc2hib2FyZCUyMHNjcmVlbnxlbnwxfDB8fHwxNzk3MzIxODU3fDA&ixlib=rb-4.1.0"
+  alt: "stock market chart displayed on laptop screen"
+  author: "Markus Winkler"
+  authorUrl: "https://unsplash.com/@markuswinkler"
+  link: "https://unsplash.com/photos/stock-market-chart-displayed-on-laptop-screen-IrRbSND5EUc"
 sources:
   - title: "ClickHouse Raises $500M Series E at $25B Valuation to Scale Data Platform"
     url: "https://www.unite.ai/clickhouse-raises-500m-series-e-at-25b-valuation-to-scale-data-platform/"

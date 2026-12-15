@@ -5230,5 +5230,37 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-15T12:03:02+03:00"
+  },
+  {
+    "slug": "apple-intelligence-cin-de-basladi-siri-ve-yazi-araclarinda",
+    "title": "Apple Intelligence Çin'de başladı: Siri ve yazı araçlarında Alibaba'nın Qwen modeli çalışıyor",
+    "text": "Apple, Apple Intelligence'ı Çin anakarasında açtı. Siri, yazma araçları ve görsel zeka özelliklerinde Alibaba'nın Qwen modeli kullanılıyor. #Apple",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-15T13:05:25+03:00"
+  },
+  {
+    "slug": "renesas-yapay-zeka-veri-merkezleri-icin-sharp-in-lcd",
+    "title": "Renesas, yapay zeka veri merkezleri için Sharp'ın LCD fabrikasını 85 milyar yene alıyor",
+    "text": "Renesas, Sharp'ın Kameyama'daki eski LCD fabrikasını 85 milyar yene alıyor. Tesis, yapay zeka veri merkezleri için güç yarı iletkeni üretecek.",
+    "importance": 40,
+    "featured": false,
+    "date": "2026-12-15T13:04:25+03:00"
+  },
+  {
+    "slug": "zurihli-mentiora-musteri-hizmetleri-yapay-zeka-ajanlari-icin-12",
+    "title": "Zürihli Mentiora, müşteri hizmetleri yapay zeka ajanları için 12 milyon euro tohum yatırımı aldı",
+    "text": "Zürihli Mentiora, müşteri hizmetleri yapay zeka ajanları için OneTarget liderliğinde 12 milyon euro tohum yatırımı aldı.",
+    "importance": 33,
+    "featured": false,
+    "date": "2026-12-15T13:03:25+03:00"
+  },
+  {
+    "slug": "anthropic-raporu-daha-buyuk-claude-ajan-ekipleri-sonuca-yaklasik",
+    "title": "Anthropic raporu: Daha büyük Claude ajan ekipleri sonuca yaklaşık 10 kat hızlı ulaşıyor",
+    "text": "Anthropic Institute raporu: 100 ajanlık Claude ekipleri, 10 ajanlık ekiplere göre nihai skorun yüzde 95'ine ortalama yaklaşık 10 kat hızlı ulaştı. #Anthropic",
+    "importance": 45,
+    "featured": false,
+    "date": "2026-12-15T13:02:25+03:00"
   }
 ]
