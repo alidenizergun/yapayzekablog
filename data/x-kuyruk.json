@@ -5110,5 +5110,21 @@
     "importance": 22,
     "featured": false,
     "date": "2026-12-15T05:02:49+03:00"
+  },
+  {
+    "slug": "bytedance-in-trae-i-urun-tasarim-gelistirme-ve-test",
+    "title": "ByteDance'in TRAE'i, ürün, tasarım, geliştirme ve test ajanlarını bir arada çalıştıran Agent Team'i çıkardı",
+    "text": "ByteDance'in TRAE'i, ürün, tasarım, geliştirme ve test ajanlarını tek ekip asistanıyla yöneten Agent Team'i kullanıma açtı. #ByteDance",
+    "importance": 38,
+    "featured": false,
+    "date": "2026-12-15T06:04:16+03:00"
+  },
+  {
+    "slug": "sensetime-3b-sahne-ve-kodla-video-uretebilen-sensenova-6",
+    "title": "SenseTime, 3B sahne ve kodla video üretebilen SenseNova 6.9 Flash modelini çıkardı",
+    "text": "SenseTime, 3B sahne ve kodla video üretebilen SenseNova 6.9 Flash'ı duyurdu. API'de milyon girdi tokeni 1 yuan.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-15T06:03:16+03:00"
   }
 ]

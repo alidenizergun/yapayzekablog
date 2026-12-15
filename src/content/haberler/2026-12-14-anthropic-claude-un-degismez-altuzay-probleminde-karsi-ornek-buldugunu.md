@@ -26,6 +26,14 @@ photo:
   authorUrl: "https://pixabay.com/users/geralt-9301/"
   link: "https://pixabay.com/photos/book-read-college-student-students-4126483/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1072366"
+  url: "/foto/px-1072366"
+  alt: "black, board, traces of chalk, laptop wallpaper, school"
+  author: "stux"
+  authorUrl: "https://pixabay.com/users/stux-12364/"
+  link: "https://pixabay.com/photos/black-board-traces-of-chalk-school-1072366/"
+  source: "pixabay"
 sources:
   - title: "Anthropic says Claude has settled the invariant subspace problem"
     url: "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"

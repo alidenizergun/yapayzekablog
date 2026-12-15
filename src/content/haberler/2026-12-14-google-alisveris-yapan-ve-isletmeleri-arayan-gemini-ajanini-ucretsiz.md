@@ -23,6 +23,14 @@ photo:
   authorUrl: "https://pixabay.com/users/freephotocc-2275370/"
   link: "https://pixabay.com/photos/handbag-fashion-female-purse-1478814/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1565402"
+  url: "/foto/px-1565402"
+  alt: "pocket, leather goods, purse, notebook, accessories"
+  author: "LUM3N"
+  authorUrl: "https://pixabay.com/users/LUM3N-1066559/"
+  link: "https://pixabay.com/photos/pocket-leather-goods-purse-notebook-1565402/"
+  source: "pixabay"
 sources:
   - title: "Google turns Gemini into a free agent that shops, calls and nudges you"
     url: "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
