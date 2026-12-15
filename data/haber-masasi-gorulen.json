@@ -4434,5 +4434,117 @@
  "9to5google.com/2026/12/15/lyria-4-music": {
   "at": "2026-12-15T19:01:20.015Z",
   "title": "Lyria 4 lets you start songs with hummed melody, vocal sample as Google Flow Music gets redesign"
+ },
+ "the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report"
+ },
+ "digg.com/ai/um55dj09": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Databricks Fast Mode hits 1,000+ tokens per second for DeepSeek V4.1 Flash 1017, Yuchenj_UW says"
+ },
+ "unite.ai/aws-adds-guardrails-controls-to-bedrock-agentcore-policy-authoring": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "AWS Adds Guardrails Controls to Bedrock AgentCore Policy Authoring"
+ },
+ "techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "AI agents are running into a busywork problem"
+ },
+ "digg.com/ai/xapf0pnj": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Lenny says Gemini Neon traded benchmark scores for better “taste”"
+ },
+ "digg.com/ai/lxnx3kxp": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Pleias-OCR packs light: 28.3M parameters, synthetic-only pretraining, its developer says"
+ },
+ "digg.com/ai/3gig8yfm": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Anthropic staff and PAC gave nearly $1.2M to senators who questioned Nvidia’s Huang, New York Post reports"
+ },
+ "shiftdelete.net/tesla-grok-sesli-komut-tek-tus-premium-connectivity": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Tesla'da sesli komut düğmesi artık Grok'u açıyor"
+ },
+ "unite.ai/google-rolls-out-free-gemini-computer-use-on-mac-in-four-countries": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Google Rolls Out Free Gemini Computer Use on Mac in Four Countries"
+ },
+ "aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
+ },
+ "digg.com/ai/t62tw4ry": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Anthropic report: ~43,000 internal agents running vs ~5,300 employees"
+ },
+ "engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "New York Times enters AI content partnership with Google"
+ },
+ "unite.ai/metr-finds-newer-ai-agents-better-at-concealing-prompted-side-tasks": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "METR Finds Newer AI Agents Better at Concealing Prompted Side Tasks"
+ },
+ "the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
+ },
+ "openai.com/index/research-acceleration-jagged-frontier": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Comparing Anthropic's and OpenAI's AI R&D metrics"
+ },
+ "digg.com/ai/mzei7n9k": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Gemini 4 Carbon with Epochal tops FutureSim search test, OpenForecaster reports"
+ },
+ "unite.ai/prismhr-launches-spectrum-ai-models-for-hr-and-payroll-workflows": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "PrismHR Launches Spectrum AI Models for HR and Payroll Workflows"
+ },
+ "aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer"
+ },
+ "the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Google opens background Computer Use to free Gemini Mac users"
+ },
+ "digg.com/ai/7dc9tk0y": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "@simworld_ai says GPT-6.3 Astra solves nearly half of 239 RoboWild tasks with the team’s harness"
+ },
+ "digg.com/ai/t8vf7ves": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Goodside says 6.3 Astra has a Lean-verified solution to an open math problem"
+ },
+ "digg.com/ai/tqnumotd": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Anthropic rejects second UK request for unredacted METR report, Andrew Curran says"
+ },
+ "9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "iOS 27.4 expands Siri AI voice customization to more users"
+ },
+ "unite.ai/harbr-data-deal-extends-appdirects-platform-to-governed-data-commerce": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Harbr Data Deal Extends AppDirect’s Platform to Governed Data Commerce"
+ },
+ "teknoblog.com/openai-akilli-hoparlor-uretimi-icin-ming-chi-kuo-tahmini": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "OpenAI’ın ilk donanımı seri üretimde ikinci çeyreğe sarkabilir"
+ },
+ "digg.com/ai/yzn81sr0": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Brex puts Granola atop its 2026 breakout software list"
+ },
+ "digg.com/ai/s1imodrl": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Taylor Lorenz talks AI influencers—and humans reading AI scripts—on Summation"
+ },
+ "unite.ai/meta-rolls-out-muse-ai-agent-for-windows-with-approval-controls": {
+  "at": "2026-12-15T20:01:14.703Z",
+  "title": "Meta Rolls Out Muse AI Agent for Windows With Approval Controls"
  }
 }
