@@ -28,6 +28,14 @@ photo:
   author: "Vagaro"
   authorUrl: "https://unsplash.com/@vagaro"
   link: "https://unsplash.com/photos/red-digital-interface-on-smartphone-and-laptop-with-beauty-products-Ml2Tfl6qmKc"
+photo2:
+  id: "pixabay-1478822"
+  url: "/foto/px-1478822"
+  alt: "laptop, coffee, notebook, pen, glasses"
+  author: "freephotocc"
+  authorUrl: "https://pixabay.com/users/freephotocc-2275370/"
+  link: "https://pixabay.com/photos/laptop-coffee-notebook-pen-glasses-1478822/"
+  source: "pixabay"
 sources:
   - title: "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
     url: "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"

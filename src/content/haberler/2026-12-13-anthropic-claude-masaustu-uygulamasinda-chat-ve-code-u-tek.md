@@ -22,6 +22,14 @@ keyPoints:
   - "Tek giriş alanında Chat, Local, Cloud ve SSH modları bulunuyor."
   - "Anthropic özelliği resmen duyurmadı; çıkış tarihi ve kapsam belli değil."
 format: kisa
+photo2:
+  id: "pixabay-4570799"
+  url: "/foto/px-4570799"
+  alt: "coding, programming, css, html, php"
+  author: "yatsusimnetcojp"
+  authorUrl: "https://pixabay.com/users/yatsusimnetcojp-14033705/"
+  link: "https://pixabay.com/photos/coding-programming-css-html-php-4570799/"
+  source: "pixabay"
 sources:
   - title: "Anthropic prepares to merge Chat and Code in Claude"
     url: "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/"

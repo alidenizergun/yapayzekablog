@@ -21,6 +21,20 @@ byNumbers:
     label: "En yaygın görevlerin ilk yüzde 1'inin konuşma payı"
   - value: "yüzde 85"
     label: "Gelirin açıkladığı ülkeler arası kullanım farkı"
+photo:
+  id: "hpjSkU2UYSU"
+  url: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8M3x8ZGF0YSUyMGFuYWx5dGljcyUyMGRhc2hib2FyZHxlbnwxfDB8fHwxNzk3MzM2NDI2fDA&ixlib=rb-4.1.0"
+  alt: "laptop computer on glass-top table"
+  author: "Carlos Muza"
+  authorUrl: "https://unsplash.com/@kmuza"
+  link: "https://unsplash.com/photos/laptop-computer-on-glass-top-table-hpjSkU2UYSU"
+photo2:
+  id: "yqaskj8lQBE"
+  url: "https://images.unsplash.com/photo-1686061592689-312bbfb5c055?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fGRhdGElMjBhbmFseXRpY3MlMjBkYXNoYm9hcmR8ZW58MXwwfHx8MTc5NzMzNjQyNnww&ixlib=rb-4.1.0"
+  alt: "a computer screen with a bar chart on it"
+  author: "1981 Digital"
+  authorUrl: "https://unsplash.com/@1981digital"
+  link: "https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE"
 sources:
   - title: "Anthropic Moves Its Economic Index to Monthly Data Releases"
     url: "https://www.unite.ai/anthropic-moves-its-economic-index-to-monthly-data-releases/"

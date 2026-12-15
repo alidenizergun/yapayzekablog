@@ -27,6 +27,14 @@ byNumbers:
     label: "Otomatik çözülen talep oranı"
   - value: "3 dakikadan 10 saniyeye"
     label: "Faydalı yanıta ulaşma süresi"
+photo:
+  id: "pixabay-10365490"
+  url: "/foto/px-10365490"
+  alt: "office, call center, customer service, teamwork, technology"
+  author: "erwinbosman"
+  authorUrl: "https://pixabay.com/users/erwinbosman-50462252/"
+  link: "https://pixabay.com/photos/office-call-center-customer-service-10365490/"
+  source: "pixabay"
 sources:
   - title: "Mentiora Secures €12M Seed Financing For Policy-Governed Service Agents"
     url: "https://www.unite.ai/mentiora-secures-12m-seed-financing-for-policy-governed-service-agents/"
