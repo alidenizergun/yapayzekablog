@@ -26,6 +26,13 @@ byNumbers:
     label: "Milyon çıktı tokeni başına API fiyatı"
   - value: "0,1 yuan"
     label: "Milyon önbellekli girdi tokeni fiyatı"
+photo2:
+  id: "tiq3jPqUsTI"
+  url: "https://images.unsplash.com/photo-1727799680087-ab413f070912?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTN8fDNkJTIwYW5pbWF0aW9uJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTczMDgwNzN8MA&ixlib=rb-4.1.0"
+  alt: "A photo studio set up with green lighting"
+  author: "Gustavo Leighton"
+  authorUrl: "https://unsplash.com/@gustavoleighton"
+  link: "https://unsplash.com/photos/a-photo-studio-set-up-with-green-lighting-tiq3jPqUsTI"
 sources:
   - title: "SenseTime Releases SenseNova 6.9 Flash for 3D Creation, Code-Generated Video and Agent Workflows"
     url: "https://pandaily.com/sensetime-sensenova-6-9-flash-3d-creation-code2video"

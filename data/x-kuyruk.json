@@ -5134,5 +5134,21 @@
     "importance": 45,
     "featured": false,
     "date": "2026-12-15T07:02:42+03:00"
+  },
+  {
+    "slug": "apple-siri-ai-i-homepod-mini-2-ye-getirdi",
+    "title": "Apple, Siri AI'ı HomePod mini 2'ye getirdi: kişisel verilerle çalışan konuşma asistanı",
+    "text": "Apple, HomePod Software 27.3 ile Siri AI'ı HomePod mini 2'ye getirdi. Asistan kişisel verilere erişip doğal sohbet edebiliyor. #Apple",
+    "importance": 48,
+    "featured": false,
+    "date": "2026-12-15T08:03:14+03:00"
+  },
+  {
+    "slug": "abb-robotics-endustriyel-robotlarini-dis-yapay-zeka-yazilimlarinin-kontrolune",
+    "title": "ABB Robotics, endüstriyel robotlarını dış yapay zeka yazılımlarının kontrolüne açtı",
+    "text": "ABB Robotics, OmniCore robotlarını harici yapay zeka yazılımlarının kontrolüne açan RobotDriver kütüphanesini duyurdu. Kütüphane model eğitimi için hareket verisi de kaydedebiliyor.",
+    "importance": 30,
+    "featured": false,
+    "date": "2026-12-15T08:02:14+03:00"
   }
 ]
