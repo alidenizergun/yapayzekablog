@@ -5174,5 +5174,37 @@
     "importance": 50,
     "featured": false,
     "date": "2026-12-15T10:02:38+03:00"
+  },
+  {
+    "slug": "nvidia-cin-e-sattigi-ihracat-kurallarina-uygun-dort-yapay",
+    "title": "Nvidia, Çin'e sattığı ihracat kurallarına uygun dört yapay zeka çipinin sevkiyatını durdurdu",
+    "text": "Reuters: Nvidia, Çinli müşterilerine ABD ihracat kurallarına uygun dört yapay zeka çipinin sevkiyatını askıya aldığını bildirdi. Neden ve süre açıklanmadı. #Nvidia",
+    "importance": 72,
+    "featured": false,
+    "date": "2026-12-15T11:05:19+03:00"
+  },
+  {
+    "slug": "anthropic-sidney-deki-macquarie-technology-veri-merkezinin-tek-kiracisi",
+    "title": "Anthropic, Sidney'deki Macquarie Technology veri merkezinin tek kiracısı oldu: 15 yıllık kira",
+    "text": "Macquarie Technology, Sidney'deki IC3 SuperWest veri merkezini 15 yıllık ilk dönemli sözleşmeyle Anthropic'e kiraladı. Sözleşme 55 megavat kapasiteyi kapsıyor. #Anthropic",
+    "importance": 55,
+    "featured": false,
+    "date": "2026-12-15T11:04:19+03:00"
+  },
+  {
+    "slug": "veri-platformu-clickhouse-500-milyon-dolar-yatirim-aldi-degeri",
+    "title": "Veri platformu ClickHouse 500 milyon dolar yatırım aldı, değeri 25 milyar dolara çıktı",
+    "text": "ClickHouse, Goldman Sachs Alternatives liderliğindeki turda 500 milyon dolar yatırım aldı. Şirketin değerlemesi 25 milyar dolara yükseldi.",
+    "importance": 50,
+    "featured": false,
+    "date": "2026-12-15T11:03:19+03:00"
+  },
+  {
+    "slug": "microsoft-yapay-zeka-destekli-saldirgan-deutz-un-guncelleme-sistemi",
+    "title": "Microsoft: Yapay zeka destekli saldırgan, DEUTZ'un güncelleme sistemi üzerinden yüzlerce kuruma ulaştı",
+    "text": "Microsoft: Saldırganlar Alman motor üreticisi DEUTZ'un SerDia güncelleme kanalını ele geçirdi, 1.000'den fazla cihaz etkilendi. Saldırıda ajan tabanlı bir çerçeve kullanıldığı değerlendiriliyor.",
+    "importance": 58,
+    "featured": false,
+    "date": "2026-12-15T11:02:19+03:00"
   }
 ]
