@@ -2,7 +2,7 @@
 // Her rakam raporun resmi sayfasından veya basın bülteninden alınmıştır; kaynak bağlantısı her kayıtta.
 // Yeni rapor eklerken: tarih (YYYY-MM-DD), resmi adres, yöntem (örneklem) ve 3-4 doğrulanmış bulgu.
 
-export const REPORTS_CHECKED = '2026-12-12';
+export const REPORTS_CHECKED = '2026-12-16';
 
 /** Konular (süzgeç) */
 export const REPORT_TOPICS = [
@@ -666,6 +666,46 @@ export const REPORTS = [
       { value: '%99', valueEn: '99%', tr: 'Son 12 ayda müdahale ya da düzeltme gerektiren bir ajan sorunu ya da ucuz atlatılan olay bildirenler', en: 'Reported an AI agent issue or near miss requiring intervention or remediation in the past 12 months' },
       { value: '%6', valueEn: '6%', tr: 'Ajanların çoğunu ya da tamamını izleme, tespit ve geri alma yetisini kapsayan “ajan denetim zincirine” sahip olanlar', en: 'Have an “agentic chain of control” covering monitoring, detection and recovery across most or all agents' },
       { value: '%64 - %39', valueEn: '64% vs 39%', tr: 'Ajanların en değerli çıktıları arasında görev düzeyinde zaman ya da maliyet tasarrufunu sayanlar (denetim zinciri olanlar ve olmayanlar)', en: 'Cite task-level time or cost savings among agents’ most valuable outcomes (with vs. without a chain of control)' },
+    ],
+  },
+  {
+    slug: 'anthropic-economic-index-2026-12',
+    publisher: 'Anthropic',
+    title: 'Anthropic Economic Index report: Undercurrents',
+    titleTr: 'Anthropic Ekonomi Endeksi: Alttaki akıntılar',
+    date: '2026-12-15',
+    topics: ['is-gucu', 'teknoloji'],
+    url: 'https://www.anthropic.com/research/economic-index-december-2026-report',
+    method: { tr: 'Kişisel planlı Claude kullanıcılarına aylık anket; Nisan ve Ekim’de yeniden görüşülen yaklaşık 650 çalışan; 63 sektörde verimlilik verisi (BEA, BLS)', en: 'Monthly survey of Claude users on personal plans; about 650 workers re-interviewed in April and October; productivity data for 63 industries (BEA, BLS)' },
+    summary: {
+      tr: 'Anthropic’in Ekonomi Endeksi’nin bu sayısı, yapay zekaya en açık sektörlerde verimlilik artışının daha hızlı olduğunu ama işsizlik ve ücretlerde henüz görünür bir etki bulunmadığını söylüyor. Şirket bundan sonra endeks verisini her ay yayımlayacak.',
+      en: 'This edition of Anthropic’s Economic Index finds productivity growing faster in the most AI-exposed industries, while unemployment and pay show no visible AI effect yet. The company will now publish index data monthly.',
+    },
+    findings: [
+      { value: '0,3 - 1 puan', valueEn: '0.3-1 pt', tr: 'Yapay zekanın 2025’ten beri ABD’de emek verimliliği büyümesine yıllık ek katkısına dair temkinli tahmin', en: 'Cautious estimate of AI’s added annual contribution to US labor productivity growth since 2025' },
+      { value: '%73 → %84', valueEn: '73% → 84%', tr: 'Yapay zekanın verimliliği "çok" ya da "muazzam" artırdığını söyleyen, yapay zekaya daha açık işlerdeki çalışanlar (Nisan - Ekim)', en: 'Workers in more AI-exposed jobs saying AI raises productivity "a lot" or "enormously" (April to October)' },
+      { value: '%49 - %69', valueEn: '49% vs 69%', tr: 'Yapay zekanın kendi ücreti için iyi olacağını düşünen çalışanlar ve kendi hesabına çalışanlar', en: 'Employees vs. self-employed who expect AI to be good for their pay' },
+      { value: '~%20', valueEn: '~20%', tr: 'ABD’de dört yıllık okullarda bilgisayar bilimleri kayıtlarının 2024 zirvesinden beri düşüşü', en: 'Fall in four-year US computing enrollment since its 2024 peak' },
+    ],
+  },
+  {
+    slug: 'google-ai-economy-atlas-2026',
+    publisher: 'Google',
+    title: 'Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0',
+    titleTr: 'Yararlı, yaygın, eşitsiz: Google Yapay Zeka ve Ekonomi ATLAS 2.0 bulguları',
+    date: '2026-12-15',
+    topics: ['teknoloji', 'is-gucu'],
+    url: 'https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/',
+    method: { tr: 'Gemini uygulaması, Arama’daki Yapay Zeka Modu ve Gemini API’sinden 60 milyon kimliksizleştirilmiş etkileşim; 151 ülke', en: '60 million de-identified interactions from the Gemini app, AI Mode in Search and the Gemini API; 151 countries' },
+    summary: {
+      tr: 'Google’ın ATLAS 2.0 çalışması, sohbet tabanlı yapay zekanın 100’e yakın ülkede "erken çoğunluk" düzeyine ulaştığını gösteriyor. Konuşmaların çoğu iş dışında geçiyor; ülkeler arasındaki farkın asıl nedeni talep değil internet erişimi.',
+      en: 'Google’s ATLAS 2.0 study finds conversational AI reaching "early majority" adoption in nearly 100 countries. Most conversations happen outside work, and internet access rather than demand is the main barrier between countries.',
+    },
+    findings: [
+      { value: '%43', valueEn: '43%', tr: 'OECD ülkelerinde sohbet tabanlı yapay zeka kullanan yetişkinlerin medyan oranı', en: 'Median share of adults using conversational AI in OECD countries' },
+      { value: '9/10', tr: 'Yapay zeka konuşmalarından iş dışında geçenlerin oranı', en: 'Share of AI conversations that happen outside work' },
+      { value: '26 kat - 7 kat', valueEn: '26x vs 7x', tr: 'En yüksek ve en düşük kullanımlı ülke gruplarının farkı: tüm yetişkinlerde ve etkin internet kullanıcılarında', en: 'Adoption gap between top and bottom fifth of countries: all adults vs. active internet users' },
+      { value: '%17', valueEn: '17%', tr: 'Yetişkinlerin yapay zeka etkileşimlerinde öğrenmenin payı; işten fazla', en: 'Learning’s share of adult AI interactions, more than work' },
     ],
   },
 ];
