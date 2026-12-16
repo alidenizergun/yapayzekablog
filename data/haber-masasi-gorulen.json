@@ -1,32 +1,4 @@
 {
- "businessinsider.com/openai-math-solutions-list-2026-12": {
-  "at": "2026-12-13T23:01:14.336Z",
-  "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with "
- },
- "digg.com/ai/kt7gtp5z": {
-  "at": "2026-12-13T23:01:14.336Z",
-  "title": "Tibo gave xQc “unlimited tokens,” @alexmichael says"
- },
- "digg.com/ai/4jo2cvvb": {
-  "at": "2026-12-13T23:01:14.336Z",
-  "title": "Reported Anthropic internal warning: safeguards may not contain a self-copying model"
- },
- "digg.com/ai/kpqd7at9": {
-  "at": "2026-12-13T23:01:14.336Z",
-  "title": "Reported feedback: Users ask for stronger AI safety and express concern about losing independent thinking"
- },
- "digg.com/ai/vvn3teya": {
-  "at": "2026-12-13T23:01:14.336Z",
-  "title": "Sculta skips the buttons: HeLi8866 touts a 3D engine for AI agents"
- },
- "simonwillison.net/2026/dec/13/astra-is-a-beast": {
-  "at": "2026-12-13T23:01:14.336Z",
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
- },
- "engadget.com/2338825/how-get-better-results-claude": {
-  "at": "2026-12-13T23:01:14.336Z",
-  "title": "How to get better results from Claude"
- },
  "digg.com/ai/ryxypre4": {
   "at": "2026-12-14T00:01:22.558Z",
   "title": "Tracebit says an impossible NetHack level ate into AI agents’ hacking time"
@@ -6746,5 +6718,81 @@
  "astralcodexten.com/p/questionable-metaphors": {
   "at": "2026-12-16T22:01:18.875Z",
   "title": "More Or Less Than You Could Ever Want To Know About The Ring From Lord Of The Rings As A Metaphor For Our Relationship With AI (MOLTYCEWTKAT"
+ },
+ "testingcatalog.com/google-will-let-users-publish-10-apps-for-free-via-antigravity": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Google will let users publish 10 apps for free via Antigravity"
+ },
+ "digg.com/ai/qf8easth": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Anna’s Archive says server lockout may mark its end"
+ },
+ "testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs"
+ },
+ "digg.com/ai/l5uzt2x5": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "DOJ emergency alert system hit in AI-assisted attack, Forbes reports"
+ },
+ "washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Google will allow students to use search engine without AI in $1B settlement"
+ },
+ "digg.com/ai/vdgpj76d": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Muse Video 2 and Muse Image 2 begin rolling out, @finkd says"
+ },
+ "digg.com/ai/gf4bst72": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Researchers say VisualReasoningGym gives existing image datasets a difficulty slider"
+ },
+ "unite.ai/ai-agent-permissions-risk-management": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Five Things to Consider Before Giving AI Agents More Authority"
+ },
+ "unite.ai/how-to-scale-ai-products": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Building an AI Product Has Never Been Easier. Scaling It Has Never Been Harder"
+ },
+ "unite.ai/google-launches-outbreak-resilience-with-early-access-to-earth-ai": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Google Launches Outbreak Resilience With Early Access to Earth AI"
+ },
+ "digg.com/ai/3lorusiq": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Researcher says GPT-6.3 Astra helped devise an encryption attack—but it’s not yet practical"
+ },
+ "simonwillison.net/2026/dec/16/xkcd-3338-internet-friends": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "xkcd 3338: Internet Friends"
+ },
+ "digg.com/ai/lfykp41l": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Q-HOP estimates 3D hand and object poses—grip optional, Bristol researchers say"
+ },
+ "digg.com/ai/yplkmckc": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "WildTrack3D tracks objects in 3D—no depth sensor needed, its creators say"
+ },
+ "unite.ai/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "SpaceX Reportedly Turns to Broadcom for In-House AI Chip"
+ },
+ "unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Cohere Launches North Code for Governed Enterprise AI Coding"
+ },
+ "techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Google launches Titanium, its first dedicated frontier cyber model"
+ },
+ "digg.com/ai/5kcl3mj5": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "Cohere’s Parse 5.1 pitch: 1,000 pages for $1"
+ },
+ "opencode.ai/status": {
+  "at": "2026-12-16T23:01:18.803Z",
+  "title": "OpenCode – Degraded Performance"
  }
 }
