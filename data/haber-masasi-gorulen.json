@@ -1,64 +1,4 @@
 {
- "digg.com/ai/xth2ejka": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "The Symbolic World Models pitch: AI agents that don’t stay rookies forever"
- },
- "businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Terence Tao says humanity is no longer the center of the intellectual universe"
- },
- "digg.com/ai/xokvk97x": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "AI-written job applications may push hiring toward referrals, researchers cited by a16z argue"
- },
- "digg.com/ai/k7xrtyuh": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Anthropic can’t confidently call the catastrophic risk from automated AI research ‘low’ anymore"
- },
- "techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Claude users’ biggest request is AI safety"
- },
- "digg.com/ai/vc9lp7d9": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Gavin Baker criticizes Senate over Chinese farmland purchases"
- },
- "washingtonpost.com/technology/2026/12/13/biden-era-commerce-secretary-accuses-lutnick-dereliction-duty-nvidia": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia"
- },
- "tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028"
- },
- "the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "People worry they'll forget how to think for themselves, Anthropic survey finds"
- },
- "sid.ai/research/llm-output-vs-human-text": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "AI is writing the equivalent of the public internet every 15 days"
- },
- "thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Daniela Amodei says fear AI will kill us all is not common at Anthropic"
- },
- "donanimhaber.com/kovulan-yazilimcilar-yapay-zekayla-sirketlere-meydan-okuyor--214149": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Yapay zeka yüzünden işsiz kalan yazılımcılar yapay zeka ile şirketlere savaş açtı"
- },
- "bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers"
- },
- "air.security/blog-posts/ai-hulud": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
- },
- "engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens": {
-  "at": "2026-12-13T20:01:18.510Z",
-  "title": "Why your GPU is making noise (and when you need to worry)"
- },
  "digg.com/ai/9vflvwpe": {
   "at": "2026-12-13T21:01:17.973Z",
   "title": "swyx says The Coding Career Handbook covers what remains if coding is solved"
@@ -6438,5 +6378,165 @@
  "digitaltrends.com/computing/what-should-executives-look-for-in-a-laptop-for-hybrid-work": {
   "at": "2026-12-16T19:01:22.365Z",
   "title": "What Should Executives Look for in a Laptop for Hybrid Work?"
+ },
+ "the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks"
+ },
+ "aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak"
+ },
+ "9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more"
+ },
+ "unite.ai/linux-foundation-pitches-shared-ai-skills-framework-to-end-fragmentation": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Linux Foundation Pitches Shared AI Skills Framework to End Fragmentation"
+ },
+ "digg.com/ai/iauxkm72": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Arena launches its API, promising 40-plus models with no token-price markup"
+ },
+ "9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade"
+ },
+ "forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier t"
+ },
+ "digg.com/ai/l65fcr3l": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Caramel-2’s creator touts offline Mac voices, laughs and stutters included"
+ },
+ "digg.com/ai/xifk759h": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Speechify announces Homer dictation API with a claimed 69ms median wait"
+ },
+ "digg.com/ai/z1f6yszr": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "CNBC: Jeffries releases Democrats’ AI Bill of Rights ahead of planned House vote"
+ },
+ "digg.com/ai/3ej2gvlh": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Google says schools will get an AI off switch for Search after FTC agreement"
+ },
+ "unite.ai/tb-and-newborn-ai-research-to-receive-openai-foundations-first-200m-in-r-and-d-grants": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "TB and Newborn AI Research to Receive OpenAI Foundation’s First $200M in R&D Grants"
+ },
+ "unite.ai/perplexitys-guardian-checks-security-logs-against-plain-english-policies": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Perplexity’s Guardian Checks Security Logs Against Plain-English Policies"
+ },
+ "digg.com/ai/ftmtj0au": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Comma says openpilot 1.0 combines steering, gas and brakes in one model"
+ },
+ "claude.com/resources/articles/connect-plugins-with-claude-account": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and o"
+ },
+ "businessinsider.com/nvidia-chips-california-200-million-arrest-2026-12": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Police say this is what $200 million in stolen Nvidia chips looks like"
+ },
+ "digg.com/ai/jy2yso94": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "owenhuang117 says IDEdit helps AI video editors leave the rest alone"
+ },
+ "digg.com/ai/rw7alhz4": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Waymo reports 95% fewer serious-injury-or-worse crashes than human drivers"
+ },
+ "digg.com/ai/8sfkg9xk": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Devi Parikh recalls when image-questioning AI drew a conference crowd"
+ },
+ "digg.com/ai/36jbsoo0": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Humanity Sets the Pace campaign proposes 1,000-person global citizens’ assembly on AI"
+ },
+ "digg.com/ai/1wts4hf9": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Trillium Labs says it’s kicking off three projects on AI personality"
+ },
+ "digg.com/ai/4fpj2z2s": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Taste Labs pitches Taste Search API as an antidote to AI design “slop”"
+ },
+ "digg.com/ai/gmu1h5p6": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Study: AI defenders cut a rogue swarm’s time in control of test machines from 45% to 4%"
+ },
+ "unite.ai/openais-pre-ipo-revolving-credit-talks-meet-caution-from-some-banks": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "OpenAI’s Pre-IPO Revolving Credit Talks Meet Caution From Some Banks"
+ },
+ "unite.ai/google-rolls-out-immersive-audio-overviews-beta-for-gemini-notebook": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Google Rolls Out Immersive Audio Overviews Beta for Gemini Notebook"
+ },
+ "mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Linkpost: Why I Believe Anthropic Is Not Trustworthy"
+ },
+ "math.mit.edu/~drew/alpoge-anon-claude/further/index.html": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude"
+ },
+ "teknoblog.com/openai-yapay-zeka-ajanlari-icin-2027-planini-paylasti": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "OpenAI, yapay zekâ ajanlarını tek ekranda sadeleştirmek istiyor"
+ },
+ "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
+ },
+ "digg.com/ai/6lfawymj": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Anthropic and Arm announce a standard for AI agents to operate hardware, Techmeme reports"
+ },
+ "teknoblog.com/gemini-google-bul-konum-paylasimi": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Google, konumunu sizinle paylaşan kişilerin nerede olduğunu Gemini’ye sorabilmeniz için çalışıyor"
+ },
+ "techradar.com/pro/anthropic-says-it-now-has-eight-times-as-many-ai-workers-as-humans-but-admits-agents-are-getting-work-done-faster-and-more-effectively": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Anthropic says it now has eight times as many AI workers as humans — but admits agents are getting work done faster and more effectively"
+ },
+ "digg.com/ai/qibq5697": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Builder says OpenAI’s Skydive lets him control a Mac by voice from his phone"
+ },
+ "the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden"
+ },
+ "teknoblog.com/google-okullarda-yapay-zekasiz-arama-secenegini-geri-getirdi": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Google 1 milyar dolar ödeyecek, okullarda yapay zekâ şartı kalktı"
+ },
+ "digg.com/ai/89krzxe9": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "SuperSafe researchers say their humanoid can dodge without ditching the dance"
+ },
+ "mashable.com/tech/hey-siri-112-ai-what-happens-dont-try": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Hey Siri 112: What happens if you say this to Siri AI? Read this before trying it."
+ },
+ "unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "Tera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI"
+ },
+ "theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers": {
+  "at": "2026-12-16T20:01:19.911Z",
+  "title": "They were laid off in the AI boom. But they’re still betting on tech"
  }
 }
