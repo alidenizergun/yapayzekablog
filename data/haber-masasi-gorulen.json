@@ -1,44 +1,4 @@
 {
- "digg.com/ai/i6g3uipm": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Ramp: OpenAI token spending fell 6.2% in November; Anthropic’s rose 5.5%"
- },
- "digg.com/ai/u6wrvbdm": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Muse Ember 1.1 gets an early-stopping fix, shenbokui says"
- },
- "marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params"
- },
- "digitaltrends.com/computing/ex-openai-and-anthropic-researchers-join-forces-to-push-for-stricter-ai-regulation": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Ex-OpenAI and Anthropic researchers join forces to push for stricter AI regulation"
- },
- "yourstory.com/2026/12/guardrails-will-build-confidence-around-ai-agents-salesforce-south-asia-ceo": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Guardrails will build confidence around AI agents: Salesforce South Asia CEO"
- },
- "nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China"
- },
- "bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink "
- },
- "digg.com/ai/5xbul52f": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Nscale says it’s not selling Monarch. Financing is still unfinished."
- },
- "techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "There’s more to the AI viking slop that’s circulating the internet"
- },
- "cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html": {
-  "at": "2026-12-13T17:01:00.935Z",
-  "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned"
- },
  "shiftdelete.net/yapay-zeka-ile-rom-yukleme-htc-one-m8-qwen4-hermes": {
   "at": "2026-12-13T17:26:11.053Z",
   "title": "Yapay zeka ajanı 12 yıllık HTC One M8'i kurtardı"
@@ -6394,5 +6354,177 @@
  "huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
   "at": "2026-12-16T16:01:17.386Z",
   "title": "Hugging Face Memo Series"
+ },
+ "9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Claude has a new way to give you fewer logins to remember"
+ },
+ "digg.com/ai/0bg2nsyh": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Google paused work with Mercor after another hack, Forbes reports"
+ },
+ "thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says"
+ },
+ "digitaltrends.com/computing/adobe-photoshop-lightroom-ai-kill-switch": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Adobe is giving you a kill switch to stop AI features in Photoshop and Lightroom"
+ },
+ "unite.ai/google-restricts-gemini-titanium-access-to-vetted-cyber-defenders": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Google Restricts Gemini Titanium Access to Vetted Cyber Defenders"
+ },
+ "digg.com/ai/w4fu0om8": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Ashlee Vance shares The Merge’s second episode, following Neuralink patient Brad Smith"
+ },
+ "donanimhaber.com/sunucu-gelirleri-rekor-kirdi--214296": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Yapay zekâ, sunucu gelirlerini uçurdu"
+ },
+ "digg.com/ai/4ou5yq4i": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Ramp says it raised $3B at a $78B valuation"
+ },
+ "unite.ai/ai-xr-experiential-marketing-2027": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "From Wow Factor to Lead Sheet: How to Judge an Event Activation"
+ },
+ "bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia a"
+ },
+ "aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Trust in Depth at work: Let agents do more, on your terms"
+ },
+ "unite.ai/lily-dash-founder-of-future-caribbean-interview-series": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Lily Dash, Founder of Future Caribbean – Interview Series"
+ },
+ "cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
+ },
+ "thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "OpenAI says big websites now block its ChatGPT agents half as often"
+ },
+ "bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipme"
+ },
+ "theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "OpenAI thinks AI agents need to get simpler"
+ },
+ "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date ("
+ },
+ "salesforce.com/news/stories/future-of-salesforce": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Agents at Work, at Home, and the Human Premium: Salesforce Leaders’ 2027 Predictions"
+ },
+ "donanimhaber.com/gitex-2026-sahadan-anlatim-yapay-zek-ekranlardan-sehirlere-indi--214298": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Müthiş bir organizasyon: GITEX 2026! Yapay zekâ ekranlardan çıkıp şehirlere indi, aramıza katıldı"
+ },
+ "digg.com/ai/wl4gx5f2": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Mira Murati on OpenAI’s crisis: ‘From my perspective, I didn’t betray anyone’"
+ },
+ "businessinsider.com/timeline-nvidia-ceo-jensen-huang-affair-disclosure-china-investigation-2026-11": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "A timeline of Jensen Huang's scandal, including new report he had sex with more foreign nationals"
+ },
+ "digg.com/ai/6tockxwo": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Exponential’s AI security hiring pitch comes with “artisanal” evals"
+ },
+ "techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI"
+ },
+ "9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "iOS 27.3 upgrades Apple’s Calendar app, here’s what’s new"
+ },
+ "digg.com/ai/ebg3iwyx": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Crosby CEO says AI is shaking up law—but “lawyers aren’t going anywhere”"
+ },
+ "digg.com/ai/vlo279jh": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "OpenAI wants a bigger credit line. Some banks reportedly aren’t sold."
+ },
+ "unite.ai/kanaiya-vasani-chief-product-and-marketing-officer-at-extrahop-interview-series": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Kanaiya Vasani, Chief Product Officer and Chief Marketing Officer at ExtraHop – Interview Series"
+ },
+ "allstate.com/serviceupdate": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Allstate has been attacked almost continuously by AI tools"
+ },
+ "the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding"
+ },
+ "thenextweb.com/news/tasq-yoav-ziv-physical-ai-data-robots-interview": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Tasq CEO Yoav Ziv says no lab can teach a robot the real world yet"
+ },
+ "digg.com/ai/lseb384k": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "SpAItial’s Proxima-1 wants your scanned kitchen to moonlight as a robot training ground"
+ },
+ "eleosai.org/research/claude-4-interview-notes": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Brain-Anchored Interpretability: The Brain as a Reference Case for AI Consciousness"
+ },
+ "unite.ai/decagon-mcp-lets-teams-build-ai-agents-in-codex-and-claude-code": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Decagon MCP Lets Teams Build AI Agents in Codex and Claude Code"
+ },
+ "digg.com/ai/y1707qop": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Google launches Gemini Titanium, a cybersecurity model with a guest list"
+ },
+ "unite.ai/europe-ai-sovereignty-subsea-cables": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "European AI Sovereignty Is Incomplete Without Subsea Resilience"
+ },
+ "unite.ai/arm-helps-anthropic-extend-model-hardware-standard-to-device-fleets": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Arm Helps Anthropic Extend Model Hardware Standard to Device Fleets"
+ },
+ "digg.com/ai/0t9m5mmu": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "0xaneri’s 20 AI-agent tips include a performance review for the bot"
+ },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of "
+ },
+ "digg.com/ai/pryzvdrc": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "ColBERTv2 beats bigger rivals on RELEVER, but hold the victory lap"
+ },
+ "zdnet.com/innovation/google-gemini-titanium-model-cybersecurity": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access"
+ },
+ "computerworld.com/article/4261826/apples-ai-pause-is-a-reality-check-for-ambient-surveillance.html": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Apple’s AI pause is a reality check for ambient surveillance"
+ },
+ "tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing"
+ },
+ "thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez": {
+  "at": "2026-12-16T17:01:30.486Z",
+  "title": "Seedance now makes 75% of studios’ AI video on Magnific, data chief says"
  }
 }
