@@ -7458,5 +7458,113 @@
  "azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale": {
   "at": "2026-12-17T20:01:29.222Z",
   "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale"
+ },
+ "techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Mercor acknowledges customers paused projects after security incident"
+ },
+ "techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+ },
+ "unite.ai/databricks-improves-experimental-genie-document-reasoning": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Databricks Improves Experimental Genie Document Reasoning"
+ },
+ "digg.com/ai/uonbqtah": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Cognition says it’s shifting many Devin tasks from Opus 5.5 to Gemini 4 Neon"
+ },
+ "digg.com/ai/66oq0ufm": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Littlebird’s team pitches V2 as an AI assistant that gets to work before you ask"
+ },
+ "digg.com/ai/b7o8hdy4": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "EnactraAI says Astra cleaned a real-world table in “one shot”"
+ },
+ "unite.ai/newsweek-seeks-class-certification-in-openai-copyright-lawsuit": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Newsweek Seeks Class Certification in OpenAI Copyright Lawsuit"
+ },
+ "anthropic.com/dec-2026-aird-risk-update": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "RSI-too-soon & more web estimation problems with AI trials"
+ },
+ "digg.com/ai/4e267la2": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Cyan Banister explains her belief that AI is conscious on The Method"
+ },
+ "unite.ai/mercor-says-security-incident-was-contained-within-24-hours": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Mercor Says Security Incident Was Contained Within 24 Hours"
+ },
+ "digg.com/ai/s4s9ljea": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Inkling Interaction wants to multitask without putting you on hold"
+ },
+ "unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "GPT-6.3 Astra Reconstructs Unseen Writing in Mixed Privacy Tests"
+ },
+ "tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China"
+ },
+ "digg.com/ai/f5mzn3nh": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Stanford’s mechanistic interpretability course materials are out, @rkapur102 says"
+ },
+ "unite.ai/gustave-roussy-bioptimus-cancer-treatment-outcomes": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Gustave Roussy Joins Bioptimus to Link Tumor Samples With Treatment Outcomes"
+ },
+ "9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Google will soon let parents and schools block AI in search"
+ },
+ "unite.ai/chai-hospital-ai-cybersecurity-playbooks": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "CHAI Gives Hospitals New Playbooks for AI-Enabled Cyberattacks"
+ },
+ "siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models"
+ },
+ "unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Thinking Machines Lab Launches Inkling Interaction for Real-Time AI"
+ },
+ "engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Faraday Future is selling its EV business to focus on 'Physical AI'"
+ },
+ "unite.ai/lutnick-proposes-rule-to-disable-ai-chips-smuggled-into-china": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Lutnick Proposes Rule to Disable AI Chips Smuggled Into China"
+ },
+ "digg.com/ai/rd2zl7cp": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Arena says Claude sweeps the top six spots on its revamped Tool Use Index"
+ },
+ "thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Anthropic lets Claude-based apps offer customers zero data retention"
+ },
+ "epoch.ai/benchmarks/eci": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Why I like input controls for pacing AI development"
+ },
+ "unite.ai/mcp-for-ai-assistants-in-procurement": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "How MCP helps AI assistants work with existing business applications – A procurement use case"
+ },
+ "the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app"
+ },
+ "digg.com/ai/hm9k37ob": {
+  "at": "2026-12-17T21:01:13.275Z",
+  "title": "@anvisha pitches Voyager Cloud as extra rendering muscle for AI agents"
  }
 }
