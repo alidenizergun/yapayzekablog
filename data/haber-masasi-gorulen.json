@@ -1,132 +1,4 @@
 {
- "thenextweb.com/news/south-korea-ai-for-all-free-service-launch": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT"
- },
- "unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "SERES Launches AIROB to Extend Vehicle Engineering Into Physical AI"
- },
- "teknoblog.com/meta-erisim-sorunu-instagram-ve-whatsapp-ta-kesinti": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Meta kesintisi Instagram, Facebook ve WhatsApp erişimini vurdu"
- },
- "donanimhaber.com/2-700-yillik-istanbul-tarihi-yapay-zekayla-boyle-canlandirildi--214155": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Yapay zeka İstanbul'un 2.700 yıllık tarihini 7 dakikaya sığdırdı"
- },
- "webtekno.com/microsoft-baskanindan-yapay-zeka-uyarisi-h230545.html": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Microsoft Başkanı'ndan Uyarı: \"Yapay Zekâya Önümüzdeki İki Ay İçinde Dikkat Edilmeli\""
- },
- "pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17"
- },
- "pandaily.com/deptrum-nova-egocentric-data-capture-system-embodied-ai": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "DEPTRUM Launches Nova Egocentric Data Capture System for Embodied AI Training"
- },
- "pandaily.com/doubao-phone-assistant-system-level-agent-service-offline-nubia": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Doubao Phone Assistant to Take System-Level Agent Service Offline on Two Nubia Models"
- },
- "pandaily.com/striding-ai-lento-1-ruainfer-real-time-robot-use-agent": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Striding AI, Tsinghua and Infinigence AI Open-Source Lento 1.0 Robot-Use Agent and RUAInfer"
- },
- "digg.com/ai/eygt7v85": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Xi concerned AI is becoming too powerful to control, WatcherGuru says, citing New York Post"
- },
- "thenextweb.com/news/albanese-ai-chiefs-human-control-australia-cyberattacks": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Australian PM asks AI companies to help fight AI-driven cyberattacks"
- },
- "technode.com/2026/12/14/deepseek-harness-adds-messaging-app-support-for-assigning-ai-tasks": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "DeepSeek Harness adds messaging app support for assigning AI tasks"
- },
- "unite.ai/black-box-secures-expanded-hyperscaler-order-for-us-data-center": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Black Box Secures Expanded Hyperscaler Order for US Data Center"
- },
- "unite.ai/dnp-and-atom-sign-mou-for-japanese-humanoid-robot-development": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "DNP and ATOM Sign MOU for Japanese Humanoid Robot Development"
- },
- "arxiv.org/abs/2612.17398": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem"
- },
- "arxiv.org/abs/2612.17405": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "LLMs as Automated Trading Strategy Generators"
- },
- "arxiv.org/abs/2612.17422": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards"
- },
- "arxiv.org/abs/2612.17425": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports"
- },
- "arxiv.org/abs/2612.17446": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Proof-carrying hypothesis testing: certified statistical inference by AI"
- },
- "arxiv.org/abs/2612.17451": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Learning Reusable Partial-Order Skills from Agent Traces"
- },
- "arxiv.org/abs/2612.17452": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought"
- },
- "arxiv.org/abs/2612.17453": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants"
- },
- "arxiv.org/abs/2612.17463": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "When Should Agents Build Reusable Tools?"
- },
- "arxiv.org/abs/2612.17495": {
-  "at": "2026-12-14T08:01:23.351Z",
-  "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis"
- },
- "quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularitie"
- },
- "log.com.tr/openaiin-ilk-donanim-urunu-icin-cinden-yeni-iddialar-geldi": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "OpenAI’ın ilk donanım ürünü için Çin’den yeni iddialar geldi"
- },
- "thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work"
- },
- "forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English"
- },
- "donanimhaber.com/huawei-cin-de-yapay-zeka-nvidia-siz-gelisecek--214156": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "Huawei'den Nvidia'ya rakip geliyor: \"Çin'de 10 trilyon parametreli yapay zekâ\""
- },
- "elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka"
- },
- "unite.ai/advokatfirman-fylgia-plans-firmwide-harvey-rollout-after-pilot": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot"
- },
- "digg.com/ai/jtd72yxb": {
-  "at": "2026-12-14T09:01:14.768Z",
-  "title": "@eliebakouch offers a decimal-point check on @beffjezos’s 8T Grok 4.8 speculation"
- },
  "webrazzi.com/2026/12/14/openai-ve-anthropic-in-eski-calisanlarindan-yapay-zeka-guvenliginde-yasal-duzenleme-cagrisi": {
   "at": "2026-12-14T10:01:20.081Z",
   "title": "OpenAI ve Anthropic'in eski çalışanlarından yapay zeka güvenliğinde yasal düzenleme çağrısı"
@@ -7242,5 +7114,61 @@
  "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136812605.cms": {
   "at": "2026-12-17T08:01:16.517Z",
   "title": "Anthropic eyes $17 billion debt for Nvidia chips"
+ },
+ "webrazzi.com/2026/12/17/adobe-photoshop-ve-lightroomda-uretken-yapay-zekayi-kapatma-secenegi-sunacak": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Adobe, Photoshop ve Lightroom’da üretken yapay zekayı kapatma seçeneği sunacak"
+ },
+ "analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service"
+ },
+ "latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity"
+ },
+ "analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "After AI Agent Warnings, CERT-In Tests Cyber Readiness With 400+ BFSI Firms"
+ },
+ "github.com/adam-jb/qwen3-body-vectors-replication": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Null finding: Embodiment doesn’t mediate emotion in Qwen3-14B"
+ },
+ "unite.ai/meta-extends-its-muse-personal-ai-agent-rollout-to-israel": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Meta Extends Its Muse Personal AI Agent Rollout to Israel"
+ },
+ "analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive"
+ },
+ "log.com.tr/turk-telekomun-grup-sirketi-argela-yapay-zeka-odakli-pasbani-kullanima-sundu": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Türk Telekom’un grup şirketi Argela, yapay zeka odaklı PASBAN’ı kullanıma sundu"
+ },
+ "shiftdelete.net/gemini-live-duplex-1-gemini-live-1-tanitildi": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Gemini Live Duplex 1 hem dinliyor hem konuşuyor"
+ },
+ "unite.ai/neura-robotics-plans-stuttgart-center-for-industrial-robot-training": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "NEURA Robotics Plans Stuttgart Center for Industrial Robot Training"
+ },
+ "unite.ai/xoople-partners-with-multiverse-computing-on-ai-earth-intelligence": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Xoople Partners with Multiverse Computing on AI Earth Intelligence"
+ },
+ "teknoblog.com/abd-adalet-bakanligi-yapay-zeka-siber-saldiri": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Microsoft’un yazılımındaki açık ABD Adalet Bakanlığını da vurdu"
+ },
+ "businessinsider.com/fired-openai-researcher-decades-long-pause-ai-superintelligence-training-2026-12": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "A fired OpenAI researcher is calling for a decades-long pause in training superintelligence"
+ },
+ "theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia": {
+  "at": "2026-12-17T09:01:21.373Z",
+  "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern"
  }
 }
