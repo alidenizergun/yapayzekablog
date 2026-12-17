@@ -1,124 +1,4 @@
 {
- "testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Claude now builds custom widgets on iOS and Android"
- },
- "xkcd.com/992": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "How to write a good quiz"
- },
- "huggingface.co/blog/ibm-research/programmatic-inference": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs"
- },
- "digg.com/ai/3mbd9t6a": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Gemini 4 Neon turned a fake-apocalypse weather check into a survivor search, miu21590 says"
- },
- "engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Claude can build widgets for iOS and Android devices"
- },
- "washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Z"
- },
- "digg.com/ai/y1j4c9p4": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "AI agents risk putting human overseers on autopilot, @mmitchell_ai warns"
- },
- "unite.ai/battery-ventures-state-of-ai-2026-cloud-backlog-agent-economics": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs"
- },
- "testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "DeepSeek releases V4.1-Flash-1214 with better computer use"
- },
- "9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more"
- },
- "engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training"
- },
- "openai.com/index/is-insurance-the-answer": {
-  "at": "2026-12-14T22:01:13.475Z",
-  "title": "Is insurance the answer?"
- },
- "digg.com/ai/fw4vqw9d": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "AcerFur questions cryptic names in Levent’s Lean code"
- },
- "digg.com/ai/y6xuev7y": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "AM Podcast announces a year-end AI roundtable for episode 10"
- },
- "thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "Cloudflare signs $8.6B deal to supply CPUs to an unnamed AI company"
- },
- "digg.com/ai/pt07vgqn": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "UniverseTBD invites AI stargazers to show their work at AstroPop"
- },
- "digg.com/ai/90i9mcee": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "@stevehou says he’s hiring for @silicondata’s research team of basically one"
- },
- "reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks"
- },
- "siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac"
- },
- "digg.com/ai/c06wl8ky": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "Atlas coauthor promises open-source code and models in early 2027"
- },
- "thenextweb.com/news/g20-leaders-ai-warnings-light-touch-rules": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "G20 leaders warn of AI risks as summit heads for light-touch rules"
- },
- "digg.com/ai/cwnyz5q0": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "Andrew Ilyas says meaningless-looking training data can program complex AI behavior"
- },
- "digg.com/ai/2sii2fq0": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "@ZhiruoW announces academic job search, spotlighting adaptive AI agents"
- },
- "digg.com/ai/hmwd7mh2": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "@typesfast says Gemini Neon turned Pinewood Derby prep into a simulation marathon"
- },
- "digg.com/ai/x9npmub4": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "Modal says Windows Sandboxes beta is now open to all its users"
- },
- "digg.com/ai/h6yd4rat": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "ARC Prize says its first Grand Prize winner, Yi-Chia Chen, joined its Atlanta NeurIPS party"
- },
- "digg.com/ai/r9oiqu4s": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "CMU’s AI Agents videos are up—and so is the homework, instructors say"
- },
- "digg.com/ai/t8ffx9hz": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "Cloudflare signs $8.6 billion deal with unnamed AI lab, MTSlive says"
- },
- "tandfonline.com/doi/full/10.1080/14650045.2026.2626266": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "An AI Pause May Require the US to Abandon Strategic Containment of China"
- },
- "thenextweb.com/news/un-panel-10-ai-risks-children-rights": {
-  "at": "2026-12-14T23:01:17.155Z",
-  "title": "UN scientific panel lists 10 ways AI puts children’s rights at risk"
- },
  "bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project": {
   "at": "2026-12-15T00:01:22.222Z",
   "title": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B Tera"
@@ -7602,5 +7482,97 @@
  "engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia": {
   "at": "2026-12-17T21:50:04.806Z",
   "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA"
+ },
+ "digg.com/ai/90a1ahtl": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Thom_Wolf: Four SmolSwarm agents beat 16 base agents while using fewer tokens"
+ },
+ "digg.com/ai/5hwtme7v": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Sepanta Zeighami announces Lighthouse to keep AI agents in the loop across apps"
+ },
+ "huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+ },
+ "digg.com/ai/uypjh3nx": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Andrew Curran claims Ethereum Foundation found a ‘devastating attack’ on elliptic curve cryptography"
+ },
+ "businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "What smart people are saying about Howard Lutnick’s Senate grilling over Nvidia chip smuggling"
+ },
+ "digg.com/ai/f9nrxjtb": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "RLC says it’s dropping its separate call for papers starting in 2027"
+ },
+ "digg.com/ai/dnv3bc30": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "@bertgodel announces Ultramarine 1.5 Flash and a work assistant starting at $5/month"
+ },
+ "digg.com/ai/n6gi0hll": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Skild AI’s Abhinav Gupta: ‘I want to go and deploy, deploy, deploy’"
+ },
+ "siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants"
+ },
+ "digg.com/ai/9zflss63": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "@snowmaker says Astra 6.3 gave San Francisco’s 1915 world’s fair a 3D encore"
+ },
+ "blog.redwoodresearch.org/p/making-deals-with-early-schemers": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Interventions to reduce reward hacking: promises help, deals don't"
+ },
+ "digg.com/ai/lp69r4ed": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "@asanso reports an elliptic-curve attack advance—but the computing bill is still “galactic”"
+ },
+ "digg.com/ai/lv1gpvso": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Garry Tan says he moved all 13 engineering orchestrators to Gemini 4 Neon"
+ },
+ "techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+ },
+ "cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide"
+ },
+ "unite.ai/openai-smart-speaker-reportedly-delayed-as-business-use-is-weighed": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "OpenAI Smart Speaker Reportedly Delayed as Business Use Is Weighed"
+ },
+ "testingcatalog.com/thinking-machines-opens-inkling-interaction-playground": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Thinking Machines opens Inkling Interaction playground"
+ },
+ "arxiv.org/abs/2605.06390": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "AI safety needs structured evidence"
+ },
+ "theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Congress found a guy they’re madder at than Jensen Huang"
+ },
+ "eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search."
+ },
+ "digg.com/ai/leycwy40": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Jaydeep Borkar says he’s seeking industry research roles for 2027"
+ },
+ "techpolicy.press/multiple-polls-find-most-americans-think-ai-is-moving-too-fast": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Where you can help with AI safety communications work"
+ },
+ "digg.com/ai/mlljzqe1": {
+  "at": "2026-12-17T23:01:22.007Z",
+  "title": "Intern’s makers pitch small AI for a big pile of busywork"
  }
 }
