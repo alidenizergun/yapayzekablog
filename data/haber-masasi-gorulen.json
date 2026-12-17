@@ -1,72 +1,4 @@
 {
- "businessinsider.com/menlo-ventures-launching-new-2-billion-fund-after-anthropic-ipo-2026-12": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "The Anthropic effect: Just months after raising $3 billion, Menlo Ventures is launching a new $2 billion fund"
- },
- "digg.com/ai/tjwp548m": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Linear pitches Workbench as a cloud home for coding agents"
- },
- "thenextweb.com/news/bytedance-seed3d-3-0-3d-model-parts-robot-simulation": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "ByteDance’s new 3D model builds objects robots can take apart"
- },
- "digg.com/ai/33cz9g83": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Gavin Purcell says he asked GPT-6.3 Astra to price passing cars"
- },
- "techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Perplexity raises at $35 billion valuation with participation from Nvidia"
- },
- "techradar.com/pro/waymo-robotaxis-outperform-even-the-safest-human-drivers-insurance-giant-analyzed-220-million-miles-of-driving-and-found-some-intriguing-insights": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Waymo robotaxis outperform even the safest human drivers — insurance giant analyzed 220 million miles of driving and found some intriguing i"
- },
- "donanimhaber.com/dlss-5-destekleyen-laptop-modelleri-ve-secim-rehberi--214037": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "DLSS 5 destekleyen laptop modelleri ve seçim rehberi"
- },
- "digg.com/ai/qu631zhz": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "@tallinzen says open models were crucial to NYU’s LLM introspection workshop"
- },
- "digg.com/ai/o2ye2wen": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Finbarr says he’s joined OpenAI to work on Codex"
- },
- "bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-plans-to-attend-dinner-with-trump-at-g20-summit": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the"
- },
- "shiftdelete.net/claude-ana-ekran-widget-olusturma": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Claude ile ana ekran widget'ı yapabilirsiniz"
- },
- "digg.com/ai/xd5vl3kt": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "ElevenLabs says Architect now proposes agent updates in the background"
- },
- "teknoblog.com/gemini-konusma-hizi-ayari": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Google, Gemini’nin konuşma hızını elle değiştirmeye izin veren bir ayarı deniyor"
- },
- "thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe"
- },
- "unite.ai/aspen-digital-q-day-cryptography-emergency-playbook": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition"
- },
- "aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale"
- },
- "deploymentsafety.openai.com/gpt-6-3-astra": {
-  "at": "2026-12-14T21:01:19.982Z",
-  "title": "Astra 6.3: The System Card"
- },
  "testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android": {
   "at": "2026-12-14T22:01:13.475Z",
   "title": "Claude now builds custom widgets on iOS and Android"
@@ -7566,5 +7498,109 @@
  "digg.com/ai/hm9k37ob": {
   "at": "2026-12-17T21:01:13.275Z",
   "title": "@anvisha pitches Voyager Cloud as extra rendering muscle for AI agents"
+ },
+ "arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use"
+ },
+ "forum.effectivealtruism.org/posts/d8daegivrxrvqzjqa/ai-safety-grassroots-work-needs-funding-and-volunteers": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Where you can help with AI safety communications work"
+ },
+ "digg.com/ai/43x4gghg": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Different AI logos, similar ideas: study finds brainstorming clusters cross lab lines"
+ },
+ "digitaltrends.com/computing/claude-gets-quick-write-letting-users-dictate-directly-into-almost-any-desktop-app": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Claude gets Quick Write, letting users dictate directly into almost any desktop app"
+ },
+ "coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "AI companies said the quiet part out loud"
+ },
+ "digg.com/ai/66qypqcc": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Parasail launches a paid AI priority lane, Rohan Paul reports"
+ },
+ "cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Micron beats on earnings as revenue more than quadruples"
+ },
+ "unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Micron Posts Record Quarter as AI Demand Lifts Memory Sales"
+ },
+ "siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Meta launches Muse Realtime Voice speech model"
+ },
+ "perplexity.ai/hub/blog/introducing-perplexity-for-engineering": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch"
+ },
+ "wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?"
+ },
+ "digg.com/ai/q4h1v4mh": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Polsia’s creator says its AI will do the pitching for a $100M round"
+ },
+ "digg.com/ai/3q1hpqbs": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "@natolambert says their first public RL blog post is almost eight years old"
+ },
+ "testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Perplexity turns into coding agent, Perplexity for Engineering"
+ },
+ "digg.com/ai/un1a3wn4": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Black Forest Labs says FLUX 3.1 Image and Video now work inside AI chats"
+ },
+ "cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
+ },
+ "fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick"
+ },
+ "digg.com/ai/h7c0ilzv": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "@theojaffee says he appeared on Fox News to discuss AI"
+ },
+ "digg.com/ai/n1issz5c": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Google says Agent Substrate launched 1 million sandboxes in under 28 seconds in a burst test"
+ },
+ "mashable.com/tech/anthropic-claude-conjectures-biology-grants": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Anthropic asks scientists to put Claudes biology ideas to the test"
+ },
+ "digg.com/ai/gq3lrp46": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Meta plans a corporate day job for Muse in 2027, The Information reports"
+ },
+ "digg.com/ai/2gjliv4b": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Valar Atomics says Ward 250 now powers Nvidia’s Nemotron AI"
+ },
+ "aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Build and refine dashboards through conversation in AWS Quick"
+ },
+ "workatastartup.com/jobs/131519": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco"
+ },
+ "thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "HeyOpen brings 200+ AI models and privacy by choice to one platform"
+ },
+ "engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia": {
+  "at": "2026-12-17T21:50:04.806Z",
+  "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA"
  }
 }
