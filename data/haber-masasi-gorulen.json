@@ -1,176 +1,4 @@
 {
- "vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Vercel Agent can now clean up Vercel Flags"
- },
- "9to5google.com/2026/12/14/gemini-app-agent": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Gemini agent can pull info from Google apps, make phone calls in the US, and make purchases with Google Pay, rolling out in the US, Australi"
- },
- "wired.com/story/google-takes-on-metas-muse-with-gemini-agent": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMe"
- },
- "digg.com/ai/yg3hqm2h": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "@omooretweets pitches a checker for AI-yassified holiday cards"
- },
- "donanimhaber.com/happywan-wan-4-0-ai-ile-video-uretiminde-citayi-yukseltti--214180": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "HappyWan (Wan 4.0), AI ile video üretiminde çıtayı yükseltti: Tek seferde 45 saniye"
- },
- "shiftdelete.net/openai-yapay-zeka-cihazi-ozellikleri-sizdi": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "OpenAI yapay zeka cihazının özellikleri sızdı"
- },
- "microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists"
- },
- "9to5google.com/2026/12/14/gemini-live-agentic-google-messages": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic"
- },
- "blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "What Should Companies Invest in When AI Models Keep Getting Better?"
- },
- "engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Exploring AI-Assisted Privacy Vulnerability Discovery"
- },
- "eff.org/press/releases/eff-launches-tool-help-people-take-control-ai": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "EFF Launches Tool to Help People Take Control of AI"
- },
- "teknoblog.com/tv-yeni-reklaminda-oyuncu-cekimlerini-uretken-yapay-zekayla-birlestirdi": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "TV+ yeni reklamında oyuncu çekimlerini üretken yapay zekâyla birleştirdi"
- },
- "businessinsider.com/google-gemini-agent-ai-ecosystem-advantage-gmail-2026-12": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Google's new Gemini AI agent has a killer edge over Muse and Instinct"
- },
- "arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "The free Gemini Agent begins rolling out in Gemini app today"
- },
- "techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Google’s new Gemini agent takes on Muse and Instinct"
- },
- "theverge.com/tech/1055733/google-gemini-ai-agent": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Gemini AI is getting a Muse-like agentic makeover"
- },
- "eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Just the Links: Giving you Control Over AI Overviews"
- },
- "digg.com/ai/m7f4tkpk": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Legora introduces Atlas with a pitch: legal AI needs a map"
- },
- "digg.com/ai/eca6mtss": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Reid Hoffman warns of a “cyber hurricane”; Martin Casado isn’t buying the branding"
- },
- "unite.ai/jim-martindale-ceo-of-bluecloud-interview-series": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Jim Martindale, CEO of BlueCloud – Interview Series"
- },
- "digg.com/ai/xiccp3pi": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Perplexity touts 4.5x revenue and lower burn, minus the dollar figures"
- },
- "news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets"
- },
- "donanimhaber.com/microsoft-taki-acik-abd-nin-hassas-kurumlarini-vurdu--214181": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Microsoft açığı yapay zekaya davetiye çıkardı: ABD’nin hassas kurumlarına sızıldı"
- },
- "thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Anthropic says Claude has settled the invariant subspace problem"
- },
- "zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know"
- },
- "9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "iOS 27.4 will expand this Siri AI feature to more users, per leak"
- },
- "9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "OpenAI teases mysterious livestream announcement today: ‘Dive in’"
- },
- "aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent"
- },
- "unite.ai/sharkninja-pilots-live-video-and-voice-ai-for-autobarista-setup": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "SharkNinja Pilots Live Video and Voice AI for AutoBarista Setup"
- },
- "unite.ai/enterprise-ai-governance-accountability": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "When AI Starts Running Parts of Your Business, Who’s Really in Control?"
- },
- "donanimhaber.com/turk-yapimi-yapay-zeka-filmleri-hbo-max-e-satildi--214183": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Türkiye'den çıkan üç yapay zekâ filmi HBO Max'te yayınlanacak"
- },
- "shiftdelete.net/chatgpt-dots-nedir-nasil-kullanilir": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "ChatGPT Dots nedir, nasıl kullanılır?"
- },
- "yourstory.com/2026/12/elevenlabs-sets-up-its-first-india-office-to-support-1000-karnataka-startups": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "ElevenLabs sets up its first India office to support 1,000 Karnataka startups"
- },
- "unite.ai/tim-grant-ceo-of-tensorx-interview-series": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Tim Grant, CEO of TensorX – Interview Series"
- },
- "digg.com/ai/mvv5bwf7": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Dyna’s Taku rolls into MuJoCo Menagerie, claws and caveats included"
- },
- "the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control"
- },
- "unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec"
- },
- "donanimhaber.com/insansi-robot-yapay-zeka-sayesinde-315-kilogramlik-araci-itti--214187": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Yeni yapay zekâ, robotların normalde kaldıramayacağı ağırlıkları kaldırmasını sağlıyor"
- },
- "thenextweb.com/news/meta-project-vellum-book-scanning-politico": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Meta’s Project Vellum eyed 1M books in two weeks, Politico reports"
- },
- "agentjam.com": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
- },
- "theverge.com/tech/1055677/meta-project-vellum-book-scanning": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles"
- },
- "github.com/zach0028/oxil/blob/main/docs/architecture.md": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max"
- },
- "elevenlabs.io/blog/new-in-elevenagents-architect": {
-  "at": "2026-12-14T17:17:30.307Z",
-  "title": "New in ElevenAgents Architect: self-improving agents, reports, campaigns and routines"
- },
  "shiftdelete.net/gemini-live-agent-yapay-zeka-ajani-oldu": {
   "at": "2026-12-14T18:01:18.190Z",
   "title": "Gemini Live artık sizin yerinize iş yapabiliyor"
@@ -7562,5 +7390,165 @@
  "tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut": {
   "at": "2026-12-17T17:01:35.181Z",
   "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup"
+ },
+ "the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Arm and Anthropic want one standard for AI agents in robotics and industry"
+ },
+ "donanimhaber.com/yapay-zeka-parayi-yonetmeye-basladi-peki-ya-hata-yaparsa--214337": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Yapay zeka bankanızdaki paranızı yönetmeye başladı: Peki ya hata yaparsa?"
+ },
+ "axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "AG Blanche says he has no knowledge on Alice Huang indictment"
+ },
+ "anthropic.com/conjectures": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M"
+ },
+ "unite.ai/google-org-funds-nine-teams-testing-ai-generated-hypotheses": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Google.org Funds Nine Teams Testing AI-Generated Hypotheses"
+ },
+ "digg.com/ai/iebaqs1b": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Gradium announces Full-Duplex TTS—and AI radio that never signs off"
+ },
+ "digg.com/ai/3n0hyq22": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Google says EmbeddingGemma for Biomedicine has offline versions starting under 200 MB"
+ },
+ "techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Spotify's finally taken a break from AI-related perks to let you upload and share old audio files — and I love it"
+ },
+ "axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Anthropic reveals trove of biological targets identified by AI"
+ },
+ "unite.ai/darkbloom-opens-public-beta-with-amd-collaboration-at-demo-stage": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Darkbloom Opens Public Beta With AMD Collaboration at Demo Stage"
+ },
+ "digg.com/ai/kixhymgo": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "JacobMolBio introduces MolBio, an Obsidian alpha that puts lab work in Markdown"
+ },
+ "testingcatalog.com/openai-prepares-verified-caller-id-for-chatgpt-dots-calls": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "OpenAI tests phone calling for ChatGPT dots with small group"
+ },
+ "siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Infinity announces Ignition: a universal model compiler for any AI chip"
+ },
+ "cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO"
+ },
+ "unite.ai/google-finance-launches-globally-on-ios-with-ai-research-tools": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Google Finance Launches Globally on iOS With AI Research Tools"
+ },
+ "digg.com/ai/u984mswx": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Eli Lilly taps Edison Scientific for AI agents in R&D, SGRodriques says"
+ },
+ "thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1"
+ },
+ "unite.ai/ai-and-investor-trust-in-digital-assets": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "The Dictionary Just Told Us Something About AI"
+ },
+ "techradar.com/ai-platforms-assistants/google-agrees-to-pay-a-record-usd1-billion-and-let-schools-turn-off-ai-in-search-but-why-cant-the-rest-of-us-do-the-same": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Google's $1 billion AI settlement has left users wanting to turn off AI too"
+ },
+ "axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures an"
+ },
+ "9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI"
+ },
+ "digg.com/ai/p44u1txj": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "@rheags previews Flow, pitching voice AI for errands and ridiculous songs"
+ },
+ "thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre"
+ },
+ "digg.com/ai/se3dhxes": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Stripe’s AI pitch: somebody still has to send the bill"
+ },
+ "digg.com/ai/qdqnm5ek": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Agensh 1.5’s creators say 16 coding agents beat one on ProgramBench’s five hardest tasks"
+ },
+ "digg.com/ai/mnzgsvki": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "One prompt, two platforms: Lovable launches native mobile app building, Tomas Halgas says"
+ },
+ "businessinsider.com/ben-affleck-ai-models-consciousness-anthropic-interpositive-netflix-hollywood-2026-12": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Ben Affleck says AI isn't conscious: 'It's floating-point calculations'"
+ },
+ "digg.com/ai/gpxau8h8": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Heidy Khlaaf challenges AI-doom coverage: Who has to show their work?"
+ },
+ "techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'check every pickle file "
+ },
+ "businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says"
+ },
+ "the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Google Finance lands on iPhone with AI answers about your portfolio"
+ },
+ "blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+ },
+ "tasklet.ai/careers/customer-success-engineer": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF"
+ },
+ "unite.ai/panzura-launches-read-only-mcp-server-with-per-query-permission-checks": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Panzura Launches Read-Only MCP Server with Per-Query Permission Checks"
+ },
+ "openai.com/index/global-post-election-report": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Global post-election report"
+ },
+ "blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Introducing EmbeddingGemma for Biomedicine"
+ },
+ "blog.google/products-and-platforms/products/search/google-finance-ios-app": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights."
+ },
+ "fastcompany.com/91659411/hugging-faces-ceo-raises-a-disturbing-question-about-anthropic-and-safety?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety"
+ },
+ "the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues"
+ },
+ "canarics.com/blog/google-suspended-our-gcp-project": {
+  "at": "2026-12-17T17:42:52.482Z",
+  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation"
  }
 }
