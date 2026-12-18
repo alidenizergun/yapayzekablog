@@ -1,172 +1,4 @@
 {
- "bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Karan Johar on ending 'Koffee', single parenting and AI"
- },
- "webrazzi.com/2026/12/15/next-big-appin-cagri-merkezlerine-ozel-gelistirdigi-turkce-ses-modeli-nilly-mini": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Next Big App'in çağrı merkezlerine özel geliştirdiği Türkçe ses modeli: Nilly Mini"
- },
- "shiftdelete.net/samsung-google-islemci-axion-3-lpu-2-nm": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Samsung, Google'ın 2 nm işlemcisini üretebilir"
- },
- "unite.ai/85-billion-sharp-factory-deal-backs-renesas-ai-power-chip-plans": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "¥85 Billion Sharp Factory Deal Backs Renesas’ AI Power Chip Plans"
- },
- "digg.com/ai/2mgtbgvf": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Sakana Code reportedly goes open source, with a $10 credit carrot"
- },
- "unite.ai/mentiora-secures-12m-seed-financing-for-policy-governed-service-agents": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Mentiora Secures €12M Seed Financing For Policy-Governed Service Agents"
- },
- "analyticsindiamag.com/ai-features/ai-layoffs-and-reskilling-in-2026-what-tech-workers-faced": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance"
- },
- "thenextweb.com/news/nvidia-stops-china-ai-chip-shipments": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China"
- },
- "yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech"
- },
- "webtekno.com/chatgpt-klavye-ve-fare-kullanmayi-tarihe-gomecek-ozellik-h230620.html": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "OpenAI, ChatGPT’ye Klavye ve Fare Kullanmayı Tarihe Gömecek Bir Özellik Ekledi"
- },
- "unite.ai/openai-releases-model-generated-proof-of-beals-conjecture": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "OpenAI Releases Model-Generated Proof of Beal’s Conjecture"
- },
- "webtekno.com/ios-27-3-yayimlandi-turkce-siri-yapay-zeka-ozellikleri-h230623.html": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "iOS 27.3 Yayımlandı: İşte Türkçe Siri’den Yapay Zekaya Tüm Yeni Özellikler"
- },
- "thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre"
- },
- "unite.ai/anthropic-finds-larger-claude-agent-teams-speed-up-research": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Anthropic Finds Larger Claude Agent Teams Speed Up Research"
- },
- "technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Seres launches AIROB robotics brand, with consumer robot dog due December 17"
- },
- "technode.com/2026/12/15/motorolas-leaked-camera-equipped-earbuds-could-debut-at-ces-2027": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Motorola’s leaked camera-equipped earbuds could debut at CES 2027"
- },
- "technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Apple Intelligence launches in China with Alibaba Qwen integration"
- },
- "technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "DeepSeek updates V4.1 Flash, trained jointly on Nvidia and Huawei Ascend chips"
- },
- "thenewstack.io/muse-ember-claude-haiku": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at "
- },
- "theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "AI systems tasked with cyber-attacks can be distracted with video games, study finds"
- },
- "github.com/openai/math/blob/main/preprints/beals-conjecture-and-primes-of-order-three-december-14-2026/paper.pdf": {
-  "at": "2026-12-15T10:01:24.697Z",
-  "title": "Beal's Conjecture Solved [pdf]"
- },
- "elevenlabs.io/blog/eleven-dubbing-v2-5": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "The world's first dubbing model that can sing"
- },
- "scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Nvidia halts shipments of four AI chip models to China amid US export scrutiny: sources"
- },
- "webrazzi.com/2026/12/15/claude-ile-artik-telefonunuzun-ana-ekrani-icin-kendi-widget-larinizi-olusturabileceksiniz": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Claude ile artık telefonunuzun ana ekranı için kendi widget'larınızı oluşturabileceksiniz"
- },
- "9to5mac.com/2026/12/15/tuskers-kush-patel-on-why-it-teams-are-building-ai-clusters-out-of-macs": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Apple @ Work: Tusker’s Kush Patel on why IT teams are building AI clusters out of Macs"
- },
- "tomshardware.com/desktops/gaming-pcs/save-almost-usd400-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-and-32gb-ddr5-liquid-cooled-abs-machine-ships-with-an-exclusive-intel-cpu-and-a-1tb-ssd-for-usd1-804": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Save almost $400 on this 1440p gaming PC with an RTX 5060 Ti 16GB and 32GB DDR5"
- },
- "ft.com/content/238c82c1-9208-474f-af95-f498b064698d": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin ar"
- },
- "businessinsider.com/mark-cuban-advice-how-use-ai-work-2026-12": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "The AI mistake Mark Cuban says to avoid at work"
- },
- "thenextweb.com/news/florida-meta-muse-privacy-subpoena": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Florida subpoenas Meta over its Muse AI agent’s access to personal data"
- },
- "shiftdelete.net/g20-yapay-zeka-felaketi-uyarisi-stubb-burnham-merz": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Liderlerden G20'de yapay zeka felaketi uyarısı"
- },
- "unite.ai/gracex-raises-over-7m-pre-seed-to-expand-its-private-ai-platform": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "GraceX Raises Over €7M Pre-Seed to Expand Its Private AI Platform"
- },
- "analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Sarvam Has Startup Founders’ Attention. Keeping Them is the Real Test"
- },
- "techradar.com/pro/security/almost-all-businesses-say-theyve-had-a-printer-hacked-during-the-past-two-years": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Almost all businesses say they've had a printer hacked during the past two years"
- },
- "donanimhaber.com/macos-27-3-guncellemesi-yayinlandi-yenilikler-neler--214213": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "macOS Golden Gate 27.3 yayınlandı: Yenilikler neler?"
- },
- "unite.ai/anthropic-moves-its-economic-index-to-monthly-data-releases": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Anthropic Moves Its Economic Index to Monthly Data Releases"
- },
- "businessinsider.com/box-ceo-aaron-levie-how-ai-disrupts-creative-industries-2026-12": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "5 ways Box CEO predicts creative industries will undergo ‘massive transformation’ due to AI"
- },
- "businessinsider.com/squarespace-ceo-anthony-casalena-founder-mode-ai-coding-agents-forma-2026-12": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Squarespace’s CEO has gone ‘founder mode’ with coding agents for its big AI pivot"
- },
- "fastcompany.com/91657815/how-canva-is-reinventing-itself-for-the-ai-era?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "How Canva is reinventing itself for the AI era"
- },
- "axios.com/2026/12/15/openai-skydive-review-future-computing": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "My first day with Skydive — and the future of computing"
- },
- "wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down"
- },
- "digg.com/ai/wfbpeao1": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "OpenAI claims Beal Conjecture solution, according to kimmonismus"
- },
- "digg.com/ai/xc74kv31": {
-  "at": "2026-12-15T11:01:19.715Z",
-  "title": "The Atlantic's data-center piece draws criticism over Beijing claim"
- },
  "teknoblog.com/apple-john-ternus-siri-yapay-zeka-aciklamalari": {
   "at": "2026-12-15T12:01:15.863Z",
   "title": "Apple CEO’su John Ternus Siri ile yetinmiyor, başka yapay zekâ araçları kullanıyor"
@@ -7658,5 +7490,109 @@
  "hamel.dev/blog/posts/benchmarks": {
   "at": "2026-12-18T10:01:20.933Z",
   "title": "Lies, Damned Lies, and AI Benchmarks"
+ },
+ "wired.com/story/the-20-most-wired-books-of-all-time": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors"
+ },
+ "businessinsider.com/ai-voice-agents-wispr-flow-skydive-offices-2026-12": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Workers talking out loud to AI agents are making offices louder and weirder"
+ },
+ "computerworld.com/article/4258800/gmail-ai-inbox-how-to-find-enable-and-actually-make-it-useful.html": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Inside Gmail’s awkward new AI Inbox — and how to put it to work"
+ },
+ "unite.ai/delaware-bankruptcy-court-clears-disneys-character-ai-ip-license-deal": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Delaware Bankruptcy Court Clears Disney’s Character.AI IP License Deal"
+ },
+ "the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Perplexity wades into the AI coding wars with model-agnostic agents"
+ },
+ "valuationvertigo.com/map": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep"
+ },
+ "digitaltrends.com/computing/openais-skydive-just-landed-on-android-anyway-because-developers-refused-to-wait": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "OpenAI’s Skydive just landed on Android anyway because developers refused to wait"
+ },
+ "wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say"
+ },
+ "analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform"
+ },
+ "axios.com/2026/12/18/natural-gas-gaining-ground-democrats": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "How natural gas is gaining ground among Democrats"
+ },
+ "businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever"
+ },
+ "yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu"
+ },
+ "sfstandard.com/2026/12/17/ai-labs-poaching-university-professors": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and "
+ },
+ "the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
+ },
+ "technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "The shocking methane math of the data center development boom"
+ },
+ "theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "UK immigration used child refugees’ images without consent to test AI age verification"
+ },
+ "arxiv.org/abs/2612.27260": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and v"
+ },
+ "arxiv.org/abs/2612.27282": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Reliable Activation Steering under Sampling"
+ },
+ "arxiv.org/abs/2612.27320": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "From Assistants to Coworkers: AI Agents in the Enterprise"
+ },
+ "arxiv.org/abs/2612.27331": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation"
+ },
+ "arxiv.org/abs/2612.27408": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents"
+ },
+ "arxiv.org/abs/2612.27429": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework"
+ },
+ "arxiv.org/abs/2612.27533": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation"
+ },
+ "arxiv.org/abs/2612.27552": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "acumen: optimizing package-specific agentic skills"
+ },
+ "arxiv.org/abs/2612.27557": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models"
+ },
+ "arxiv.org/abs/2612.27575": {
+  "at": "2026-12-18T11:01:31.494Z",
+  "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals"
  }
 }
