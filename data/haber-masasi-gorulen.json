@@ -1,248 +1,4 @@
 {
- "digg.com/ai/3c4cnulw": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "@withplayground says GPT-6.3 Astra is 15 months ahead of robot-control benchmark trend"
- },
- "digg.com/ai/pr6y5351": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Pompliano says Hugging Face CEO interview tackles AI’s power problem"
- },
- "digg.com/ai/ft3hkvt0": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Vals AI: Amazon’s updated Ergo 1.0 reaches No. 4 among open-weight models"
- },
- "thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Anthropic now runs 43,000 AI agents at once, eight for every employee"
- },
- "unite.ai/oversight-makes-spend-audit-ai-agents-generally-available": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Oversight Makes Spend-Audit AI Agents Generally Available"
- },
- "the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus"
- },
- "thenextweb.com/news/pope-leo-ban-autonomous-weapons-ai-rules": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Pope Leo calls for a ban on autonomous weapons and binding AI rules"
- },
- "digg.com/ai/a32tuoyn": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Cyh1368 disputes ‘solved JEPA’ claim, praises SADL’s collapse results"
- },
- "computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "You say you have AI skills. How do you prove it?"
- },
- "theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Source: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than "
- },
- "scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Chinese student claims to have ‘completely solved’ key physical AI problem"
- },
- "siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations"
- },
- "webrazzi.com/2026/12/15/apple-siri-ai-a-turkce-dil-destegi-getirirken-iki-yapay-zeka-ozelligini-erteledi": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Apple, Siri AI'a Türkçe dil desteği getirirken iki yapay zeka özelliğini erteledi"
- },
- "teknoblog.com/oracle-microsoft-gpu-kapasitesi": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Microsoft vazgeçti, Oracle aynı GPU kapasitesini yüzde 12 daha pahalıya kiraladı"
- },
- "tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays — virtual fab simulations compress developm"
- },
- "webtekno.com/watchos-27-3-yayinlandi-apple-watch-yenilikleri-h230656.html": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "watchOS 27.3 Yayınlandı: İşte Apple Watch’a Gelen Yenilikler"
- },
- "donanimhaber.com/tesla-da-sesli-komut-donemi-bitiyor-grok-devreye-giriyor--214225": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Tesla'da geleneksel sesli komut dönemi bitiyor, Grok devreye giriyor"
- },
- "unite.ai/dexis-plans-panoramic-dental-ai-for-dtx-studio-after-fda-clearance": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "DEXIS Plans Panoramic Dental AI for DTX Studio After FDA Clearance"
- },
- "unite.ai/nvidia-gave-amazon-364-days-to-pay-for-ai-gpus-ft-reports": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "NVIDIA Gave Amazon 364 Days to Pay for AI GPUs, FT Reports"
- },
- "cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI serv"
- },
- "digitaltrends.com/computing/gpu-prices-are-so-bad-that-nvidia-is-bringing-back-the-rtx-3070-ti": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "GPU prices are so bad that Nvidia is bringing back the RTX 3070 Ti"
- },
- "techradar.com/ai-platforms-assistants/google-geminis-new-ai-agent-can-make-phone-calls-shop-online-and-generally-keep-your-life-on-track-but-once-again-there-is-a-catch-for-uk-and-european-users": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Google unveils its new Gemini Agent"
- },
- "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
- },
- "anthropic.com/institute/scaling-agents": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Anthropic details its internal agents: ~43K in October, compared to ~5,300 staff, with 72% collaborating in teams of 10+; many are focused o"
- },
- "unite.ai/forward-deployed-engineers-ai-in-distribution": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Why Hiring Can’t Fix the Enterprise AI Deployment Problem"
- },
- "marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control"
- },
- "unite.ai/neuralwatt-raises-7m-seed-to-expand-ai-power-software-deployment": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Neuralwatt Raises $7M Seed to Expand AI Power Software Deployment"
- },
- "teknoblog.com/perplexity-nvidia-yatirim-35-milyar-dolar": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Nvidia’dan destek alan Perplexity’nin değeri 35 milyar dolara çıktı"
- },
- "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Claude now lets you create widgets on iOS and Android"
- },
- "unite.ai/radcom-extends-neuras-ai-root-cause-analysis-to-packet-level": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "RADCOM Extends Neura’s AI Root Cause Analysis to Packet Level"
- },
- "donanimhaber.com/apple-apple-watch-un-iki-yapay-zeka-ozelligini-erteledi--214216": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Apple, Apple Watch'un iki yapay zeka özelliğini erteledi: İşte nedeni"
- },
- "the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Claude's new widgets hint at a future where you prompt your own phone OS"
- },
- "the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Nvidia halts shipments of four US-compliant AI chips to China"
- },
- "unite.ai/openai-pitches-us-ai-agency-and-companion-international-body": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "OpenAI Pitches US AI Agency and Companion International Body"
- },
- "techradar.com/pro/former-pm-tony-blair-says-the-uk-needs-to-build-more-ai-data-centers-as-a-new-national-mission": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Former PM Tony Blair says the UK needs to build more AI data centers as 'a new national mission'"
- },
- "interconnects.ai/p/can-you-trust-hugging-face-downloads": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Can you trust Hugging Face downloads as a metric of success?"
- },
- "unite.ai/physical-ai-at-the-edge": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Physical AI at the Edge: Less Model, More Trust"
- },
- "techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how"
- },
- "theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "In 2026, AI entertainment was still too sloppy for its own good"
- },
- "9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Google’s Gemini agent could win because it’s already everywhere"
- },
- "sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "Efficiency over scale: How European AI startups are rethinking sovereignty"
- },
- "digg.com/ai/oo6lem1v": {
-  "at": "2026-12-15T13:29:25.246Z",
-  "title": "OpenAI wants a federal AI watchdog with teeth—and a global partner"
- },
- "analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data"
- },
- "thezvi.wordpress.com/2026/12/15/almost-everybody-likes-astra-6-3": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Almost Everybody Likes Astra 6.3"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’"
- },
- "aa.com.tr/tr/bilim-teknoloji/bilge-uluslararasi-medya-izleme-sistemine-entegre-edildi/4159960": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "BİLGE, Uluslararası Medya İzleme Sistemi'ne entegre edildi"
- },
- "thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "All Purpose raises $180M for AI agent teams at $1bn valuation, WSJ reports"
- },
- "unite.ai/sibill-raises-25-6m-series-b-to-expand-ai-accounting-platform": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Sibill Raises €25.6M Series B to Expand AI Accounting Platform"
- },
- "bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro s"
- },
- "shiftdelete.net/hollow-wake-gpt-6-3-astra-korku-oyunu": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Hollow Wake korku oyununu GPT-6.3 Astra yaptı"
- },
- "unite.ai/post-quantum-cryptography-migration-planning": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "What Businesses Should Do About the December Cryptography Warnings"
- },
- "unite.ai/wipfli-brings-construction-ai-agent-to-u-s-sage-intacct-users": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Wipfli Brings Construction AI Agent to U.S. Sage Intacct Users"
- },
- "github.com/jamespetrie": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Problem with ZK Inference in AI safety"
- },
- "wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1pnr7t&reflink=article_copyurl_share": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is a"
- },
- "cnbc.com/2026/12/15/irregular-ai-funding-round.html": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million"
- },
- "unite.ai/salt-labs-bypasses-conversational-guardrails-at-20-major-brands": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Salt Labs Bypasses Conversational Guardrails at 20 Major Brands"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Google’s Antigravity AI tool patched after it was caught writing 287GB to an SSD in 3.5 hours, ate 20% of a drive's lifespan"
- },
- "thenextweb.com/news/anthropic-terawulf-bond-interest-subsidy-kentucky": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Anthropic will cover TeraWulf bond interest above 8.6%, Bloomberg reports"
- },
- "unite.ai/creatio-introduces-ai-accelerator-for-enterprise-software-delivery": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Creatio Introduces AI Accelerator for Enterprise Software Delivery"
- },
- "technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "The Download: Teaching robots to move and the AI clone economy"
- },
- "theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future": {
-  "at": "2026-12-15T14:01:14.427Z",
-  "title": "Is probability ruining my life? Chance would be a fine thing | Julia Carrie Wong"
- },
  "siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist": {
   "at": "2026-12-15T15:01:29.726Z",
   "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist"
@@ -7642,5 +7398,105 @@
  "fastcompany.com/91657895/my-2026-ai-media-predictions-graded-by-ai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
   "at": "2026-12-18T13:01:16.873Z",
   "title": "My 2026 AI media predictions, graded by AI"
+ },
+ "siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities"
+ },
+ "log.com.tr/matematik-dunyasindan-levent-alpogeye-yonelik-boykot-cagrisi-geldi": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Matematik dünyasından Levent Alpöge’ye yönelik boykot çağrısı geldi"
+ },
+ "unite.ai/wolters-kluwer-completes-acquisition-of-legal-ai-startup-zeno": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China"
+ },
+ "unite.ai/what-lengths-did-your-ai-agent-go-to-in-doing-your-bidding": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "What Lengths Did Your AI Agent Go to in Doing Your Bidding?"
+ },
+ "donanimhaber.com/redmi-pad-3-tanitildi-iste-ozellikleri-ve-fiyati--214387": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Bütçe dostu Redmi Pad 3 tanıtıldı: İşte özellikleri ve fiyatı"
+ },
+ "technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Genshin Impact developer miHoYo registers website for in-house AI model Wuyong"
+ },
+ "technode.com/2026/12/18/zte-shifts-smartphone-business-to-independently-operated-subsidiary-in-ai-push": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "ZTE shifts smartphone business to independently operated subsidiary in AI push"
+ },
+ "technode.com/2026/12/18/horizon-robotics-unveils-journey-7p-chip-for-level-4-autonomous-driving": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Horizon Robotics unveils Journey 7P chip for Level 4 autonomous driving"
+ },
+ "technode.com/2026/12/18/deepseek-rolls-out-voice-chat-with-four-voices-and-web-search": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "DeepSeek rolls out voice chat with four voices and web search"
+ },
+ "technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Xpeng reportedly spinning off Turing AI chip business to seek outside funding"
+ },
+ "cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access comput"
+ },
+ "thenextweb.com/news/ft-people-of-the-year-dario-daniela-amodei-anthropic": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "FT names Anthropic’s Dario and Daniela Amodei its People of the Year"
+ },
+ "unite.ai/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Hyundai’s Saemangeum AI Data Center Plan Grows to About KRW 10 Trillion"
+ },
+ "techradar.com/ai-platforms-assistants/us-power-grid-giant-warns-of-mid-2027-blackouts-over-ai-demand-controlled-customer-outages-could-hit-washington-dc-region-without-urgent-action": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Electricity blackouts could blight US cities in 2027 due to AI data centers"
+ },
+ "digg.com/ai/fdaftd9y": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "SaaStr’s AI reviewer is picky: just 41 ‘buy’ verdicts out of 497 products"
+ },
+ "unite.ai/biowings-therapeutics-raises-over-rmb-100m-seed-to-advance-ai-drug-r-and-d": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Biowings Therapeutics Raises Over RMB 100M Seed to Advance AI Drug R&D"
+ },
+ "the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests"
+ },
+ "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments"
+ },
+ "digg.com/ai/01fpvqpz": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Simon Willison’s AI-assisted Grand Canyon puzzle: flip the Beacons"
+ },
+ "businessinsider.com/mercor-gig-worker-pay-issues-google-anthropic-project-pause-hack-2026-12": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "'Mercor, where is my money?' Gig workers unload on Slack after AI training pay snafu"
+ },
+ "thenextweb.com/news/muse-for-enterprise-meta-2027-muse-realtime-voice-api": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Meta plans a Muse for big companies in 2027, The Information reports"
+ },
+ "digg.com/ai/bbhkk5rp": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Kimi K3.2 Flash is with early testers, kimmonismus says"
+ },
+ "theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+ },
+ "theguardian.com/technology/2026/dec/18/doctors-training-ai": {
+  "at": "2026-12-18T14:01:21.575Z",
+  "title": "Doctors fear AI could hurt patients, but they’re still training it"
  }
 }
