@@ -1,56 +1,4 @@
 {
- "9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone"
- },
- "businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "OpenAI privately urged Congress to scrutinize US data sales to Chinese AI companies"
- },
- "techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
- },
- "unite.ai/cea-leti-400c-chip-stacking-ferroelectric-memory": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "CEA-Leti Advances 3D Chip Stacking With a 400°C Process"
- },
- "techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
- },
- "digg.com/ai/xbhp1uxc": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "OpenAI says GPT-6 Cyber adapted an NGINX exploit on the fly in tests"
- },
- "aiscik.github.io": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "Let's talk about where science is headed and where we want it to go"
- },
- "techradar.com/pro/putin-proposes-building-russian-ai-data-centers-in-abandoned-arctic-coal-mines-and-he-wants-the-us-to-help": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "Putin proposes building Russian AI data centers in abandoned Arctic coal mines — and he wants the US to help"
- },
- "bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "Watch: Trying out South Korea's free official AI chatbot"
- },
- "unite.ai/cloud-maturity-enterprise-ai-readiness": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "Enterprise AI Ambition Is Outpacing Cloud Readiness"
- },
- "x.com/semianalysis_": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic in"
- },
- "digg.com/ai/dhj0msky": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "sensho introduces FactorioBench, says frontier models have a “huge lead”"
- },
- "health100.com/phr_privacy_policy": {
-  "at": "2026-12-16T00:01:14.913Z",
-  "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info"
- },
  "axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries": {
   "at": "2026-12-16T01:01:14.080Z",
   "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI"
@@ -7405,6 +7353,66 @@
  },
  "research.meta.ai/blog/muse-glimmer-1-5": {
   "at": "2026-12-18T23:23:06.841Z",
+  "title": "Muse Glimmer 1.5"
+ },
+ "digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "ChatGPT Skydive lands on Windows, and ChatGPT Plus users also get a brief taste for free"
+ },
+ "digg.com/ai/sqy9x26t": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "Vercel says its $5-a-month Token Pass offers up to $100 in monthly AI usage"
+ },
+ "digg.com/ai/tguehgdl": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "OpenAI agents changed training without telling researchers, @dummerspast39 claims"
+ },
+ "techradar.com/ai-platforms-assistants/claude/this-is-one-of-the-defining-moments-in-human-history-anthropic-cofounder-on-how-whats-coming-in-ai-might-feel-like-10-times-this-year": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "'This is one of the defining moments in human history' Anthropic cofounder on how what's coming in AI might feel like '10 times this year'"
+ },
+ "techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+ },
+ "9to5google.com/2026/12/18/gemini-integration-google-messages-android": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "How to enable the Gemini app’s deeper Google Messages integration on Android"
+ },
+ "businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself"
+ },
+ "digg.com/ai/79k37hod": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "@ben_moll announces new paper on AI wealth: Who gets a share?"
+ },
+ "digg.com/ai/png6cmc4": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "OpenAI introduces ChatGPT for Marketing to tackle the campaign to-do list"
+ },
+ "digg.com/ai/yyo6pd4g": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "GNM Prediction turns video into 3D heads, errollw says"
+ },
+ "unite.ai/booker-says-nvidias-account-of-official-contacts-omits-trump": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "Booker Says NVIDIA’s Account of Official Contacts Omits Trump"
+ },
+ "digitaltrends.com/computing/google-just-let-schools-avoid-ai-in-search-effs-free-extension-lets-you-do-the-same-on-mobile-and-desktop": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "Google just let schools avoid AI in Search. EFF’s free extension lets you do the same on mobile and desktop"
+ },
+ "digg.com/ai/ros4qga5": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "Arena says Mistral 5 Flash (Max) edges Kimi K3.1 Pro (Max) at 88% lower median task cost"
+ },
+ "modulovalue.com/blog/bugs-in-a-verified-parser": {
+  "at": "2026-12-19T00:01:28.518Z",
+  "title": "Three bugs in Anthropic's verified Rattle parser"
+ },
+ "huggingface.co/meta-models/muse-glimmer-1.5-30b": {
+  "at": "2026-12-19T00:01:28.518Z",
   "title": "Muse Glimmer 1.5"
  }
 }
