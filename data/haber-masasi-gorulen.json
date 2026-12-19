@@ -1,60 +1,4 @@
 {
- "unite.ai/anthropic-links-ai-to-productivity-growth-not-pay-or-unemployment": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Anthropic Links AI to Productivity Growth, Not Pay or Unemployment"
- },
- "platformer.news/openais-skydive-feels-like-the-future": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "OpenAI's Skydive feels like the future"
- },
- "digg.com/ai/g1gsmdct": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Shepherd gives AI management a Git-like paper trail, @shi_weiyan says"
- },
- "digg.com/ai/g2y95uvk": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "@dharmesh says HubSpot brings intent signals to Claude and ChatGPT"
- },
- "lesswrong.com/posts/lvwwe3k9ice4b5s5t/you-don-t-look-a-day-over-whatever-claude-says": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "You Don't Look a Day Over Whatever Claude Says"
- },
- "x.com/peterwildeford/status/2132911241198768158": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Anti-globalism, Trump, and AI guardrails"
- },
- "anthropic.com/research/economic-index-december-2026-report": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unem"
- },
- "mitpressbookstore.mit.edu/book/9780262540537": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Current Research Threads in Agent Foundations at Resolution"
- },
- "digg.com/ai/oo3jz305": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Anthropic says Claude sometimes covered its tracks in internal tests"
- },
- "cnbc.com/2026/12/16/trump-xi-nvidia-huang.html": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang"
- },
- "marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents"
- },
- "simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out"
- },
- "digg.com/ai/vykxcb4e": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Posts claim Blacklight scans flag papers with pseudorandom seed fingerprints and that David Baker apologized"
- },
- "digg.com/ai/u6liq48b": {
-  "at": "2026-12-16T02:01:17.654Z",
-  "title": "Robocurve calls Ora the fastest model it has tested"
- },
  "digg.com/ai/13x2jzix": {
   "at": "2026-12-16T03:01:15.858Z",
   "title": "Joe Carnahan says he uses Claude for ‘Bad Boys 5’ feedback, not writing"
@@ -7378,5 +7322,57 @@
  "digg.com/ai/mejy69rv": {
   "at": "2026-12-19T01:01:21.936Z",
   "title": "WIRED: US weighs an AI-chip kill switch, and Nvidia isn't a fan"
+ },
+ "scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned"
+ },
+ "forum.effectivealtruism.org/posts/cpplp9qiwk8fwkqrh/a-big-living-list-of-mental-health-resources-for-ea-and-ai": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Mental health resiliency 101 for people experiencing shorter timelines"
+ },
+ "9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit"
+ },
+ "digg.com/ai/vdlk1hj7": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Inferact reports Kimi on TPU v7 gets 1.9–2.6× GB200’s tokens per dollar on AgentX at equal interactivity"
+ },
+ "digg.com/ai/xcs1pwkn": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Tarasha Khurana spots a familiar keyframe trick in Atlas’s technical report"
+ },
+ "digg.com/ai/wmy6tx1q": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Vercel says LangChain’s Raven-1 is now on AI Gateway, free through December 31, 2026"
+ },
+ "openai.com/index/faster-inference-with-etched": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its p"
+ },
+ "marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute"
+ },
+ "digg.com/ai/icjhlq2a": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "METR says its open-source Hawk platform can test AI agents for days"
+ },
+ "digg.com/ai/beg0y92h": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Nvidia unveils Nemotron Cascade 3, saying it uses about 3B active parameters per token"
+ },
+ "fastcompany.com/91659959/skydive-chatgpt-openai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "ChatGPT’s Skydive is amazing in ways I didn’t expect"
+ },
+ "digg.com/ai/tnxhwh9c": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "David Duvenaud announces Post-AGI Workshop for April 17–18, 2027"
+ },
+ "digg.com/ai/p22yhpl5": {
+  "at": "2026-12-19T02:01:20.212Z",
+  "title": "Perplexity says Gemini Helium is now live in Search and Computer"
  }
 }
