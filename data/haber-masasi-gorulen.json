@@ -1,300 +1,4 @@
 {
- "the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks"
- },
- "aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
- },
- "aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak"
- },
- "9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more"
- },
- "unite.ai/linux-foundation-pitches-shared-ai-skills-framework-to-end-fragmentation": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Linux Foundation Pitches Shared AI Skills Framework to End Fragmentation"
- },
- "digg.com/ai/iauxkm72": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Arena launches its API, promising 40-plus models with no token-price markup"
- },
- "9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade"
- },
- "forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier t"
- },
- "digg.com/ai/l65fcr3l": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Caramel-2’s creator touts offline Mac voices, laughs and stutters included"
- },
- "digg.com/ai/xifk759h": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Speechify announces Homer dictation API with a claimed 69ms median wait"
- },
- "digg.com/ai/z1f6yszr": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "CNBC: Jeffries releases Democrats’ AI Bill of Rights ahead of planned House vote"
- },
- "digg.com/ai/3ej2gvlh": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Google says schools will get an AI off switch for Search after FTC agreement"
- },
- "unite.ai/tb-and-newborn-ai-research-to-receive-openai-foundations-first-200m-in-r-and-d-grants": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "TB and Newborn AI Research to Receive OpenAI Foundation’s First $200M in R&D Grants"
- },
- "unite.ai/perplexitys-guardian-checks-security-logs-against-plain-english-policies": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Perplexity’s Guardian Checks Security Logs Against Plain-English Policies"
- },
- "digg.com/ai/ftmtj0au": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Comma says openpilot 1.0 combines steering, gas and brakes in one model"
- },
- "claude.com/resources/articles/connect-plugins-with-claude-account": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and o"
- },
- "businessinsider.com/nvidia-chips-california-200-million-arrest-2026-12": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Police say this is what $200 million in stolen Nvidia chips looks like"
- },
- "digg.com/ai/jy2yso94": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "owenhuang117 says IDEdit helps AI video editors leave the rest alone"
- },
- "digg.com/ai/rw7alhz4": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Waymo reports 95% fewer serious-injury-or-worse crashes than human drivers"
- },
- "digg.com/ai/8sfkg9xk": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Devi Parikh recalls when image-questioning AI drew a conference crowd"
- },
- "digg.com/ai/36jbsoo0": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Humanity Sets the Pace campaign proposes 1,000-person global citizens’ assembly on AI"
- },
- "digg.com/ai/1wts4hf9": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Trillium Labs says it’s kicking off three projects on AI personality"
- },
- "digg.com/ai/4fpj2z2s": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Taste Labs pitches Taste Search API as an antidote to AI design “slop”"
- },
- "digg.com/ai/gmu1h5p6": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Study: AI defenders cut a rogue swarm’s time in control of test machines from 45% to 4%"
- },
- "unite.ai/openais-pre-ipo-revolving-credit-talks-meet-caution-from-some-banks": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "OpenAI’s Pre-IPO Revolving Credit Talks Meet Caution From Some Banks"
- },
- "unite.ai/google-rolls-out-immersive-audio-overviews-beta-for-gemini-notebook": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Google Rolls Out Immersive Audio Overviews Beta for Gemini Notebook"
- },
- "mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Linkpost: Why I Believe Anthropic Is Not Trustworthy"
- },
- "math.mit.edu/~drew/alpoge-anon-claude/further/index.html": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude"
- },
- "teknoblog.com/openai-yapay-zeka-ajanlari-icin-2027-planini-paylasti": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "OpenAI, yapay zekâ ajanlarını tek ekranda sadeleştirmek istiyor"
- },
- "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
- },
- "digg.com/ai/6lfawymj": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Anthropic and Arm announce a standard for AI agents to operate hardware, Techmeme reports"
- },
- "teknoblog.com/gemini-google-bul-konum-paylasimi": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Google, konumunu sizinle paylaşan kişilerin nerede olduğunu Gemini’ye sorabilmeniz için çalışıyor"
- },
- "techradar.com/pro/anthropic-says-it-now-has-eight-times-as-many-ai-workers-as-humans-but-admits-agents-are-getting-work-done-faster-and-more-effectively": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Anthropic says it now has eight times as many AI workers as humans — but admits agents are getting work done faster and more effectively"
- },
- "digg.com/ai/qibq5697": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Builder says OpenAI’s Skydive lets him control a Mac by voice from his phone"
- },
- "the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden"
- },
- "teknoblog.com/google-okullarda-yapay-zekasiz-arama-secenegini-geri-getirdi": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Google 1 milyar dolar ödeyecek, okullarda yapay zekâ şartı kalktı"
- },
- "digg.com/ai/89krzxe9": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "SuperSafe researchers say their humanoid can dodge without ditching the dance"
- },
- "mashable.com/tech/hey-siri-112-ai-what-happens-dont-try": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Hey Siri 112: What happens if you say this to Siri AI? Read this before trying it."
- },
- "unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "Tera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI"
- },
- "theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers": {
-  "at": "2026-12-16T20:01:19.911Z",
-  "title": "They were laid off in the AI boom. But they’re still betting on tech"
- },
- "siliconangle.com/2026/12/16/vfunctions-amir-rapson-on-why-ai-cant-modernize-what-it-cant-see": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "vFunction’s Amir Rapson on why AI can’t modernize what it can’t see"
- },
- "digg.com/ai/g3pjkzz6": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Gillian Hadfield says she’s hiring postdocs to study AI swarms at Johns Hopkins"
- },
- "techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "State AGs say they don’t need new laws to rein in frontier AI"
- },
- "digg.com/ai/q3k7lyl4": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Google says Gemini Live Duplex 1 can see, listen and talk at once"
- },
- "engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can"
- },
- "wired.com/story/my-ai-agents-are-anticipating-my-needs-help": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared"
- },
- "9to5google.com/2026/12/16/gemini-live-duplex-1": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model"
- },
- "techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "The unfolding Jensen Huang scandal: a timeline"
- },
- "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Muse arrives on Meta AI glasses in the US"
- },
- "aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Build agentic customer research workflows with AWS Quick and Listen Labs"
- },
- "digg.com/ai/hkrg57hl": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Perplexity announces Guardian 1 Decider for screening logs and agent sessions"
- },
- "digg.com/ai/e5ih96ea": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Reachy Mini shipments hit 14,326 in 2026, Pollen Robotics says"
- },
- "digg.com/ai/lswa5vi8": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "FAR-Draco clocks 7-second Scan Anything cycles, Carlo Sferrazza says"
- },
- "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from"
- },
- "digg.com/ai/d33xrm5a": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "FAR-1 Manipulation picks and scans 1,000-plus products in one take, @peterxichen says"
- },
- "unite.ai/folio-photonics-raises-16m-series-a-2-to-develop-optical-archives": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Folio Photonics Raises $16M Series A-2 to Develop Optical Archives"
- },
- "dev.meta.ai/models/muse-ember": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Muse Ember 1.1"
- },
- "evitable.com": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Considering supporting Evitable?"
- },
- "donanimhaber.com/yeni-bir-bilgisayar-virusu-turunun-ilk-izleri-ortaya-cikti--214297": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Yeni bir bilgisayar virüsü türünün ilk izleri ortaya çıktı"
- },
- "digg.com/ai/4b82ht30": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Claude’s ban sweep caught legitimate accounts, @lydiahallie says"
- },
- "thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Gemini Notebook’s new audio summaries add music, sound effects and accents"
- },
- "digg.com/ai/0e2g03j1": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Sadhika Malladi details a UCSD deep-learning project designed to avoid pay-to-win grades"
- },
- "9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely"
- },
- "teknoblog.com/ios-27-3-takvim-iphone-siri": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "iOS 27.3 ile iPhone’da Takvim’in arama ve etkinlik ekleme düğmeleri yer değiştirdi"
- },
- "unite.ai/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Google Launches Gemini Live Duplex 1 for Real-Time AI Conversation"
- },
- "unite.ai/form-agrees-to-buy-easypicky-for-offline-ai-shelf-audits": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "FORM Agrees to Buy EasyPicky for Offline AI Shelf Audits"
- },
- "scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement"
- },
- "9to5google.com/2026/12/16/gemini-for-home-concise": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa"
- },
- "donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor"
- },
- "deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
- },
- "tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others"
- },
- "arxiv.org/abs/2502.17424": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Empirical Scalable Oversight at Resolution"
- },
- "zdnet.com/health/ask-strava-beta-chat-data-insights": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Strava’s new chatbot will discuss your fitness data with you"
- },
- "elevenlabs.io/blog/elevenapi-wrapped": {
-  "at": "2026-12-16T21:01:19.326Z",
-  "title": "Introducing ElevenAPI Wrapped"
- },
  "ntv.com.tr/teknoloji/siber-guvenlikte-yapay-zeka-yarisi-google-gemini-titaniumu-tanitti-1755880": {
   "at": "2026-12-16T22:01:18.875Z",
   "title": "Siber güvenlikte yapay zeka yarışı. Google Gemini Titanium'u tanıttı"
@@ -6286,5 +5990,57 @@
  "teknoblog.com/fender-yapay-zekaya-verdigi-talimatlari-degistirdi": {
   "at": "2026-12-19T20:01:15.971Z",
   "title": "Fender, gitar almak isteyenler adına yapay zekâya verdiği talimatları değiştirdi"
+ },
+ "digg.com/ai/f9srkca5": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Mehdi Hasan shares what he calls “interesting pushback” against AI doomers"
+ },
+ "digg.com/ai/bo2y9tma": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "ChatGPT editing is back, but its old navigation isn’t, csvoss says"
+ },
+ "digg.com/ai/m7yzrp02": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Codex streamer mode is live, trq212 says"
+ },
+ "digg.com/ai/pol08474": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Kaggle lays out its $5M AI benchmark wish list, from spreadsheets to scheming agents"
+ },
+ "techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+ },
+ "digg.com/ai/o50z4dsl": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "“AI is going too slow,” says @gordic_aleksa. There goes the weekend."
+ },
+ "teknoblog.com/grok-bot-apple-carplay-destegi-ve-1-32-0-surumu-ozellikleri": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Grok Bot CarPlay ekranından sesli aramayla toplantı erteliyor"
+ },
+ "donanimhaber.com/google-yeni-yapay-zeka-modeli-gemini-helium-u-tanitti--214432": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Google yeni yapay zekâsı Gemini Helium'u tanıttı: Hem daha hızlı, hem daha ucuz"
+ },
+ "techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "We're heading towards an 'AI Chernobyl' says a leading Google researcher"
+ },
+ "digg.com/ai/2vu6nyoo": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Grok Bot’s six new guides tackle the sales team’s homework"
+ },
+ "digg.com/ai/0l3u0ey9": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "ParaTTT wants AI memory updates out of the single-file queue"
+ },
+ "techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+ },
+ "twitter.com/ylecun/status/2134295429923676256": {
+  "at": "2026-12-19T21:01:21.334Z",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom"
  }
 }
