@@ -1,88 +1,4 @@
 {
- "teknoblog.com/meta-muse-akilli-gozlukler": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Meta’nın akıllı gözlüklerinde Muse beta sürümüyle kullanıma sunuldu"
- },
- "analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals"
- },
- "digg.com/ai/iwrjdqbw": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Google Neon user says they paid for a plan, then got blocked"
- },
- "teknoblog.com/ios-27-4-app-store-apple-music-arama": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Apple, App Store’da iki uygulamayı yan yana karşılaştırmayı deniyor"
- },
- "ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Sources: Sergey Brin's growing role in Google's AI strategy marks a shift toward commercial goals, prompting execs including Jeff Dean and N"
- },
- "digg.com/ai/busfxfez": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Juliette Kayyem says her AI criminal-liability article “aged well”"
- },
- "digg.com/ai/w0xes3np": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Jassy says AWS AI tops $25 billion in annual revenue run rate"
- },
- "digg.com/ai/tgl5b8in": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "@ravisparikh launches Physika, claiming physics bakes up to 22x faster than Blender"
- },
- "digitaltrends.com/computing/it-only-took-a-1-billion-ftc-fine-for-google-to-suddenly-hear-schools-on-ai": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "It only took a $1 billion FTC fine for Google to suddenly “hear” schools on AI"
- },
- "digg.com/ai/aclafmre": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "AI scientists’ wet-lab reality check: 7% success versus 87% dry-lab, @0xTongXie says"
- },
- "marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection"
- },
- "analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Character.AI's $25 Million Bankruptcy Sale Gets Court Nod Despite Data Concerns"
- },
- "digg.com/ai/di6c9eyd": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Martin Casado says his ship sequence is all 3D, no Seedance"
- },
- "teknoblog.com/anthropic-ve-arm-model-hardware-standard-i-genisletiyor": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Anthropic ve Arm, yapay zekâ ajanlarını endüstriyel cihazlara bağlayan standardı genişletiyor"
- },
- "teknoblog.com/cloudflare-radar-2026-html-isteklerinin-yuzde-60-i-botlardan": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Cloudflare verilerine göre HTML isteklerinde botlar insanları geçti"
- },
- "sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn"
- },
- "teknoblog.com/rus-asker-toplama-agi-yapay-zeka-takibiyle-engellendi": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Anthropic, OpenAI ve Meta Rus asker toplama ağını durdurdu"
- },
- "techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "How Higgsfield built a fast-growing business around AI video"
- },
- "overcomingbias.com/p/decision-conditional-prices-reflect": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "AI Safety Research Futarchy: A Brief Follow-Up"
- },
- "digg.com/ai/yrqfylg4": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Thijs says he reconstructed 182 shredded Epstein files"
- },
- "proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior": {
-  "at": "2026-12-17T06:01:22.184Z",
-  "title": "Condemn Alpöge and Anthropic's anti-scientific behavior"
- },
  "webrazzi.com/2026/12/17/google-siber-guvenlige-odaklanan-yeni-yapay-zeka-modeli-gemini-titanium-u-tanitti": {
   "at": "2026-12-17T07:01:25.416Z",
   "title": "Google, siber güvenliğe odaklanan yeni yapay zeka modeli Gemini Titanium'u tanıttı"
@@ -5654,5 +5570,53 @@
  "digg.com/ai/oqte1rqp": {
   "at": "2026-12-20T06:01:17.970Z",
   "title": "DBahdanau frames ICML 2027 as a hunt for ‘compute multipliers’"
+ },
+ "digg.com/ai/vv26f9nc": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Nvidia: “Trying to restrict research confuses us”"
+ },
+ "fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participatio"
+ },
+ "bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to"
+ },
+ "asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they"
+ },
+ "donanimhaber.com/gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit--214433": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Gemini Decision 2 duyuruldu: Saniyeler içinde yüzlerce yanıt veriyor!"
+ },
+ "digg.com/ai/7b5orwmf": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Hassabis outlines AI’s homework loop: generate problems, solve them, train again"
+ },
+ "teknoblog.com/grok-build-sanal-mac-destegiyle-xcode-da-ios-testi-sunuyor": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Grok Build artık Mac sahibi olmadan iPhone uygulamaları oluşturabiliyor"
+ },
+ "axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Li"
+ },
+ "marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning"
+ },
+ "asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid"
+ },
+ "teknoblog.com/gemini-decision-2-nedir-ozellikleri-ve-fiyati-ne-kadar": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Google, Gemini Decision 2 modelini açtı: Eskisinden farkı ne?"
+ },
+ "calcalistech.com/ctechnews/article/46krmv61s": {
+  "at": "2026-12-20T07:01:17.465Z",
+  "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, r"
  }
 }
