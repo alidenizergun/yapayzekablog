@@ -1,132 +1,4 @@
 {
- "testingcatalog.com/google-will-let-users-publish-10-apps-for-free-via-antigravity": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Google will let users publish 10 apps for free via Antigravity"
- },
- "digg.com/ai/qf8easth": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Anna’s Archive says server lockout may mark its end"
- },
- "testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs"
- },
- "digg.com/ai/l5uzt2x5": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "DOJ emergency alert system hit in AI-assisted attack, Forbes reports"
- },
- "washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Google will allow students to use search engine without AI in $1B settlement"
- },
- "digg.com/ai/vdgpj76d": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Muse Video 2 and Muse Image 2 begin rolling out, @finkd says"
- },
- "digg.com/ai/gf4bst72": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Researchers say VisualReasoningGym gives existing image datasets a difficulty slider"
- },
- "unite.ai/ai-agent-permissions-risk-management": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Five Things to Consider Before Giving AI Agents More Authority"
- },
- "unite.ai/how-to-scale-ai-products": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Building an AI Product Has Never Been Easier. Scaling It Has Never Been Harder"
- },
- "unite.ai/google-launches-outbreak-resilience-with-early-access-to-earth-ai": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Google Launches Outbreak Resilience With Early Access to Earth AI"
- },
- "digg.com/ai/3lorusiq": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Researcher says GPT-6.3 Astra helped devise an encryption attack—but it’s not yet practical"
- },
- "simonwillison.net/2026/dec/16/xkcd-3338-internet-friends": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "xkcd 3338: Internet Friends"
- },
- "digg.com/ai/lfykp41l": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Q-HOP estimates 3D hand and object poses—grip optional, Bristol researchers say"
- },
- "digg.com/ai/yplkmckc": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "WildTrack3D tracks objects in 3D—no depth sensor needed, its creators say"
- },
- "unite.ai/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "SpaceX Reportedly Turns to Broadcom for In-House AI Chip"
- },
- "unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Cohere Launches North Code for Governed Enterprise AI Coding"
- },
- "techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Google launches Titanium, its first dedicated frontier cyber model"
- },
- "digg.com/ai/5kcl3mj5": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "Cohere’s Parse 5.1 pitch: 1,000 pages for $1"
- },
- "opencode.ai/status": {
-  "at": "2026-12-16T23:01:18.803Z",
-  "title": "OpenCode – Degraded Performance"
- },
- "digg.com/ai/54rl41ls": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Tan Zhi Xuan shares NUS podcast on cooperative AI—and when assistants should ask"
- },
- "digg.com/ai/qiqhqym8": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "OpenAI’s VB announces GPT-6.3 Astra office hours for December 17"
- },
- "digg.com/ai/zei8d4xh": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Base Labs says Nibbling scores about the same as Inkling 2 Small, using a third fewer output tokens"
- },
- "digg.com/ai/jid8nxnq": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Muse says its AI glasses beta is rolling out in the US"
- },
- "digg.com/ai/fn59j6mo": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Deena Shakir announces Consequential Ventures to take AI beyond the screen"
- },
- "unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Replit Acquires Cline to Expand Enterprise AI Deployment Options"
- },
- "9to5google.com/2026/12/16/gemini-agent-rollout": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Gemini agent is widely rolling out in 4 countries for free"
- },
- "unite.ai/university-of-florida-ai-therapeutic-food-safety": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "University of Florida Tests AI to Make Therapeutic Food Safer"
- },
- "theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its intern"
- },
- "businessinsider.com/citi-credit-cards-ai-agents-2026-12": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Citi is telling customers to keep AI agents out of their bank accounts"
- },
- "wisdomtable.ai": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Show HN: I'm 80 and built a wisdom playground with AI"
- },
- "digg.com/ai/mqqw68k6": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "SemiAnalysis: GPT-6.3 Astra hits 29.3% on GDPx, but its alignment score falls"
- },
- "arxiv.org/abs/2612.21142": {
-  "at": "2026-12-16T23:48:17.345Z",
-  "title": "Evaluating AI agents on open-ended computer architecture design"
- },
  "digg.com/ai/dp10wi8l": {
   "at": "2026-12-17T01:01:25.932Z",
   "title": "Cognition is acquiring Zellic and V12, Scott Wu says"
@@ -5986,5 +5858,29 @@
  "youtube.com/watch?v=4gbfng6htaq&lc=ugyfuznnat9cy_qckep4aaabag": {
   "at": "2026-12-19T22:48:41.223Z",
   "title": "Fear and hate impair truth-seeking in AI discourse"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855": {
+  "at": "2026-12-20T00:01:17.896Z",
+  "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak"
+ },
+ "metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking": {
+  "at": "2026-12-20T00:01:17.896Z",
+  "title": "Five Basic Questions About Reward Hacking on METR Tasks"
+ },
+ "huggingface.wtf/print": {
+  "at": "2026-12-20T00:01:17.896Z",
+  "title": "\"America Winning AI\" frames that might plausibly work"
+ },
+ "digg.com/ai/mj3qpn1p": {
+  "at": "2026-12-20T00:01:17.896Z",
+  "title": "furongh says mu0 beats leading vision-language-action models with 1/100 of the data"
+ },
+ "bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-20T00:01:17.896Z",
+  "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead"
+ },
+ "digg.com/ai/jcdo2f3v": {
+  "at": "2026-12-20T00:01:17.896Z",
+  "title": "Researchers report evolving dexterous robots—no human-hand blueprint required"
  }
 }
