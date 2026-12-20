@@ -1,96 +1,4 @@
 {
- "digg.com/ai/90a1ahtl": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Thom_Wolf: Four SmolSwarm agents beat 16 base agents while using fewer tokens"
- },
- "digg.com/ai/5hwtme7v": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Sepanta Zeighami announces Lighthouse to keep AI agents in the loop across apps"
- },
- "huggingface.co/blog/nvidia/nemotron-decide-handoff": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
- },
- "digg.com/ai/uypjh3nx": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Andrew Curran claims Ethereum Foundation found a ‘devastating attack’ on elliptic curve cryptography"
- },
- "businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "What smart people are saying about Howard Lutnick’s Senate grilling over Nvidia chip smuggling"
- },
- "digg.com/ai/f9nrxjtb": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "RLC says it’s dropping its separate call for papers starting in 2027"
- },
- "digg.com/ai/dnv3bc30": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "@bertgodel announces Ultramarine 1.5 Flash and a work assistant starting at $5/month"
- },
- "digg.com/ai/n6gi0hll": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Skild AI’s Abhinav Gupta: ‘I want to go and deploy, deploy, deploy’"
- },
- "siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants"
- },
- "digg.com/ai/9zflss63": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "@snowmaker says Astra 6.3 gave San Francisco’s 1915 world’s fair a 3D encore"
- },
- "blog.redwoodresearch.org/p/making-deals-with-early-schemers": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Interventions to reduce reward hacking: promises help, deals don't"
- },
- "digg.com/ai/lp69r4ed": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "@asanso reports an elliptic-curve attack advance—but the computing bill is still “galactic”"
- },
- "digg.com/ai/lv1gpvso": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Garry Tan says he moved all 13 engineering orchestrators to Gemini 4 Neon"
- },
- "techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
- },
- "cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide"
- },
- "unite.ai/openai-smart-speaker-reportedly-delayed-as-business-use-is-weighed": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "OpenAI Smart Speaker Reportedly Delayed as Business Use Is Weighed"
- },
- "testingcatalog.com/thinking-machines-opens-inkling-interaction-playground": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Thinking Machines opens Inkling Interaction playground"
- },
- "arxiv.org/abs/2605.06390": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "AI safety needs structured evidence"
- },
- "theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Congress found a guy they’re madder at than Jensen Huang"
- },
- "eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search."
- },
- "digg.com/ai/leycwy40": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Jaydeep Borkar says he’s seeking industry research roles for 2027"
- },
- "techpolicy.press/multiple-polls-find-most-americans-think-ai-is-moving-too-fast": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Where you can help with AI safety communications work"
- },
- "digg.com/ai/mlljzqe1": {
-  "at": "2026-12-17T23:01:22.007Z",
-  "title": "Intern’s makers pitch small AI for a big pile of busywork"
- },
  "digitaltrends.com/computing/humans-must-not-torture-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay": {
   "at": "2026-12-18T00:01:13.616Z",
   "title": "Humans must stop torturing AI for the sake of their own safety, experts warn in a chilling essay"
@@ -4154,5 +4062,57 @@
  "digg.com/ai/ktpoaugx": {
   "at": "2026-12-20T22:01:18.443Z",
   "title": "CSProfKGD shares ‘Motion Without Movement’ from SIGGRAPH 1991"
+ },
+ "digg.com/ai/ehrczxyb": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "AI agent security can’t stop at the model, researchers argue"
+ },
+ "digg.com/ai/cb1llbhj": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "@wolfejosh says Astra 6.3 gave Coney Island a 126-year fast-forward"
+ },
+ "digg.com/ai/whloammm": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "Claude Code’s creator says Claude handles all the tool’s code writing. That’s not the whole job."
+ },
+ "digg.com/ai/8iw7fq0g": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "beffjezos says new IT chief’s first job is showing Claude the door"
+ },
+ "digg.com/ai/9nt38qeo": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "Muse Glimmer nearly matches Grok 4.7 on a consumer GPU, one user claims"
+ },
+ "digg.com/ai/40gi33vr": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "Senate passes AI-chip export control package by unanimous consent, X accounts report"
+ },
+ "testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "OpenAI prepares loyalty rewards for ChatGPT Plus and Pro"
+ },
+ "digg.com/ai/k2okzpwf": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "CNN: Timothée Chalamet turns ‘SNL’ goodnights into a call for AI guardrails"
+ },
+ "digg.com/ai/exfp9lk8": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "Biohub released an open-source “world model of protein biology” in May, Techmeme reports"
+ },
+ "washingtonpost.com/entertainment/tv/2026/12/20/timothe-chalamets-snl-plea-ai-guardrails-gets-traction-with-democrats": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails"
+ },
+ "snscratchpad.com": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at"
+ },
+ "theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan"
+ },
+ "engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos": {
+  "at": "2026-12-20T23:01:44.401Z",
+  "title": "Why iOS is hiding an invisible watermark in your AI-edited photos"
  }
 }
