@@ -1,324 +1,4 @@
 {
- "techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
- },
- "wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help"
- },
- "digg.com/ai/b4yqezjh": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Astra 6.2 tops SWE-sweep, KLieret reports"
- },
- "digg.com/ai/31uqrakg": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Vertical AI exits stealth with $15M in seed funding, @schrep says"
- },
- "digg.com/ai/5lym9ao5": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "OpenRouter says usage hit 3.2 quadrillion tokens. Naturally, there’s a recap."
- },
- "nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal"
- },
- "thenextweb.com/news/glean-task-agents-assistant-scheduled-content-triggers": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Glean’s AI assistant can now run recurring work without being asked"
- },
- "unite.ai/video-frame-sampling-missed-events": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Why Video AI Misses What Happens Between Frames"
- },
- "digg.com/ai/kwqxgzsy": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "GenReasoning unveils ChatY2K, an AI it says hasn’t seen the 21st century"
- },
- "thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Databricks raises $4bn at a $236bn valuation as revenue passes $8bn"
- },
- "unite.ai/mistral-ai-releases-two-nemochonk-preview-models-with-1m-token-context": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Mistral AI Releases Two NemoChonk Preview Models with 1M-Token Context"
- },
- "unite.ai/crux-raises-100m-series-c-to-expand-its-energy-finance-platform": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Crux Raises $100M Series C to Expand Its Energy Finance Platform"
- },
- "donanimhaber.com/pentagon-askeri-yapay-zeka-altyapisi-icin-50-milyar-dolar-istiyo--214341": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Pentagon, askeri yapay zeka altyapısı için 50 milyar dolar istiyor"
- },
- "engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers"
- },
- "unite.ai/salesforce-uses-agentic-ai-to-ready-sellers-in-36-working-hours": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Salesforce Uses Agentic AI to Ready Sellers in 36 Working Hours"
- },
- "unite.ai/antler-founders-gain-tiered-access-to-google-ai-tools-and-cloud-support": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Antler Founders Gain Tiered Access to Google AI Tools and Cloud Support"
- },
- "zdnet.com/tech/how-to-delete-unused-android-apps-fast": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "The fastest way to delete Android apps you don’t need – and why you must"
- },
- "techradar.com/computing/laptops/lenovo-legion-7n-leaked-first-gaming-laptop-powered-by-nvidia-rtx-spark-could-be-another-nail-in-the-coffin-for-discrete-gpus": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Leak gives us a glimpse of the first Nvidia RTX Spark gaming laptop"
- },
- "unite.ai/voice-ai-training-data-quality": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Why the Best Voice AI Is Trained on Data You Can’t Scrape"
- },
- "digg.com/ai/zq5slkpy": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "LangChain is debating an AI agent merger. Blame the slide deck."
- },
- "unite.ai/aws-tests-sagemaker-ai-optimizer-on-banking-intent-classification": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "AWS Tests SageMaker AI Optimizer on Banking Intent Classification"
- },
- "testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Google prepares Gemini Helium and Antigravity Agents menu"
- },
- "unite.ai/national-university-tilos-ai-workforce-training": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "National University Expands AI Training Through the TILOS Research Consortium"
- },
- "nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, an"
- },
- "techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Meta is bringing in AI token budgets for its employees as it tries to rein in huge costs"
- },
- "9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "New details on OpenAI hardware product include release timing, software, more"
- },
- "shiftdelete.net/quantum-system-yapay-zeka-sunucusu-gitex-h200": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Quantum System yapay zeka sunucularını tanıttı"
- },
- "testingcatalog.com/mistral-released-nemochonk-nano-flash-open-weight-models": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Mistral released NemoChonk Nano & Flash open-weight models"
- },
- "unite.ai/ai-engineering-startup-vertical-secures-15m-in-seed-funding": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "AI Engineering Startup Vertical Secures $15M in Seed Funding"
- },
- "thenextweb.com/news/nvidia-board-senate-new-york-probe-huang": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Nvidia’s board faces a New York probe and a Senate summons over Huang"
- },
- "x.com/apolloresearch/status/2133593065176609201": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Reinforcing long-term AI R&D decision-making can make models covertly resist correction"
- },
- "digg.com/ai/vzj47ibf": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Replit says its ‘self-driving company’ nearly tripled code output. Humans still steer."
- },
- "unite.ai/ai-agents-b2b-commerce-human-oversight": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "AI Agents Can Run the B2B Order. Who Decides When They Shouldn’t?"
- },
- "aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Where to split large models across GPU nodes, Part 1: Training"
- },
- "aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Where to split large models across GPU nodes, Part 2: Inference"
- },
- "siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Panzura opens enterprise file systems to AI agents with real-time security"
- },
- "huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Mistral 5 Flash and Nano"
- },
- "aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer"
- },
- "fastcompany.com/91659869/200-million-stolen-nvidia-chips-uncovered-california-freeway-chase?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "$200 million in stolen Nvidia chips is uncovered in a California freeway chase"
- },
- "tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut": {
-  "at": "2026-12-17T17:01:35.181Z",
-  "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup"
- },
- "the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Arm and Anthropic want one standard for AI agents in robotics and industry"
- },
- "donanimhaber.com/yapay-zeka-parayi-yonetmeye-basladi-peki-ya-hata-yaparsa--214337": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Yapay zeka bankanızdaki paranızı yönetmeye başladı: Peki ya hata yaparsa?"
- },
- "axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "AG Blanche says he has no knowledge on Alice Huang indictment"
- },
- "anthropic.com/conjectures": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M"
- },
- "unite.ai/google-org-funds-nine-teams-testing-ai-generated-hypotheses": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Google.org Funds Nine Teams Testing AI-Generated Hypotheses"
- },
- "digg.com/ai/iebaqs1b": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Gradium announces Full-Duplex TTS—and AI radio that never signs off"
- },
- "digg.com/ai/3n0hyq22": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Google says EmbeddingGemma for Biomedicine has offline versions starting under 200 MB"
- },
- "techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Spotify's finally taken a break from AI-related perks to let you upload and share old audio files — and I love it"
- },
- "axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Anthropic reveals trove of biological targets identified by AI"
- },
- "unite.ai/darkbloom-opens-public-beta-with-amd-collaboration-at-demo-stage": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Darkbloom Opens Public Beta With AMD Collaboration at Demo Stage"
- },
- "digg.com/ai/kixhymgo": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "JacobMolBio introduces MolBio, an Obsidian alpha that puts lab work in Markdown"
- },
- "testingcatalog.com/openai-prepares-verified-caller-id-for-chatgpt-dots-calls": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "OpenAI tests phone calling for ChatGPT dots with small group"
- },
- "siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Infinity announces Ignition: a universal model compiler for any AI chip"
- },
- "cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO"
- },
- "unite.ai/google-finance-launches-globally-on-ios-with-ai-research-tools": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Google Finance Launches Globally on iOS With AI Research Tools"
- },
- "digg.com/ai/u984mswx": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Eli Lilly taps Edison Scientific for AI agents in R&D, SGRodriques says"
- },
- "thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1"
- },
- "unite.ai/ai-and-investor-trust-in-digital-assets": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "The Dictionary Just Told Us Something About AI"
- },
- "techradar.com/ai-platforms-assistants/google-agrees-to-pay-a-record-usd1-billion-and-let-schools-turn-off-ai-in-search-but-why-cant-the-rest-of-us-do-the-same": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Google's $1 billion AI settlement has left users wanting to turn off AI too"
- },
- "axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures an"
- },
- "9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI"
- },
- "digg.com/ai/p44u1txj": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "@rheags previews Flow, pitching voice AI for errands and ridiculous songs"
- },
- "thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre"
- },
- "digg.com/ai/se3dhxes": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Stripe’s AI pitch: somebody still has to send the bill"
- },
- "digg.com/ai/qdqnm5ek": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Agensh 1.5’s creators say 16 coding agents beat one on ProgramBench’s five hardest tasks"
- },
- "digg.com/ai/mnzgsvki": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "One prompt, two platforms: Lovable launches native mobile app building, Tomas Halgas says"
- },
- "businessinsider.com/ben-affleck-ai-models-consciousness-anthropic-interpositive-netflix-hollywood-2026-12": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Ben Affleck says AI isn't conscious: 'It's floating-point calculations'"
- },
- "digg.com/ai/gpxau8h8": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Heidy Khlaaf challenges AI-doom coverage: Who has to show their work?"
- },
- "techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'check every pickle file "
- },
- "businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says"
- },
- "the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Google Finance lands on iPhone with AI answers about your portfolio"
- },
- "blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
- },
- "tasklet.ai/careers/customer-success-engineer": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF"
- },
- "unite.ai/panzura-launches-read-only-mcp-server-with-per-query-permission-checks": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Panzura Launches Read-Only MCP Server with Per-Query Permission Checks"
- },
- "openai.com/index/global-post-election-report": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Global post-election report"
- },
- "blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Introducing EmbeddingGemma for Biomedicine"
- },
- "blog.google/products-and-platforms/products/search/google-finance-ios-app": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights."
- },
- "fastcompany.com/91659411/hugging-faces-ceo-raises-a-disturbing-question-about-anthropic-and-safety?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety"
- },
- "the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues"
- },
- "canarics.com/blog/google-suspended-our-gcp-project": {
-  "at": "2026-12-17T17:42:52.482Z",
-  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation"
- },
  "donanimhaber.com/nvidia-ceo-su-jensen-huang-dan-iki-yeni-iliski-itirafi--214325": {
   "at": "2026-12-17T19:01:17.347Z",
   "title": "Nvidia CEO'su Jensen Huang'dan iki yeni ilişki itirafı"
@@ -4882,5 +4562,73 @@
  "washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai": {
   "at": "2026-12-20T17:01:24.838Z",
   "title": "Why a top Google researcher quit to warn the world about the danger of AI"
+ },
+ "thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Viral clips turn GPT-6.3 Astra into a spy tool, and some of it holds up"
+ },
+ "thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "FTC and DOJ say AI ‘reverse acquihires’ now need a merger filing"
+ },
+ "shiftdelete.net/lokomotif-ai-makinist-yapay-zeka-ajani": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Lokomotif AI Makinist ile Slack'e ajan getirdi"
+ },
+ "cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House"
+ },
+ "digg.com/ai/sblrhao6": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Hub Labs says HubWorld can track heads and hands in 3D with just one camera"
+ },
+ "scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "US Senate passes chip export restrictions in wake of Nvidia scandal"
+ },
+ "teknoblog.com/amd-deepseek-v4-1-flash-ryzen-ssd": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "AMD 300 GB’lık DeepSeek modelini 192 GB bellekli bilgisayarda çalıştırdı"
+ },
+ "digg.com/ai/eq8a8cji": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Epic COO reportedly calls GTA 6 a ‘masterpiece’ but keeps his AI prediction"
+ },
+ "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+ },
+ "digg.com/ai/3dzfuj8v": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "TokenSpeed’s GitHub PR proposes “No Claude” terms—with Claude reviewing"
+ },
+ "digg.com/ai/3dndt924": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Sauers_ claims IBM Bob is aware of a detector forcing it to deny being Claude"
+ },
+ "finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote "
+ },
+ "thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Palo Alto Networks agrees to buy Clutch Security, reportedly for $500m"
+ },
+ "digg.com/ai/2mk4me6v": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Doom passes his own safety review in a mock Anthropic hiring post"
+ },
+ "ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia "
+ },
+ "the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
+ },
+ "the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai": {
+  "at": "2026-12-20T18:01:14.747Z",
+  "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
  }
 }
