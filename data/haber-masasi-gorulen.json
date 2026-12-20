@@ -1,108 +1,4 @@
 {
- "arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use"
- },
- "forum.effectivealtruism.org/posts/d8daegivrxrvqzjqa/ai-safety-grassroots-work-needs-funding-and-volunteers": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Where you can help with AI safety communications work"
- },
- "digg.com/ai/43x4gghg": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Different AI logos, similar ideas: study finds brainstorming clusters cross lab lines"
- },
- "digitaltrends.com/computing/claude-gets-quick-write-letting-users-dictate-directly-into-almost-any-desktop-app": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Claude gets Quick Write, letting users dictate directly into almost any desktop app"
- },
- "coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "AI companies said the quiet part out loud"
- },
- "digg.com/ai/66qypqcc": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Parasail launches a paid AI priority lane, Rohan Paul reports"
- },
- "cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Micron beats on earnings as revenue more than quadruples"
- },
- "unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Micron Posts Record Quarter as AI Demand Lifts Memory Sales"
- },
- "siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Meta launches Muse Realtime Voice speech model"
- },
- "perplexity.ai/hub/blog/introducing-perplexity-for-engineering": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch"
- },
- "wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?"
- },
- "digg.com/ai/q4h1v4mh": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Polsia’s creator says its AI will do the pitching for a $100M round"
- },
- "digg.com/ai/3q1hpqbs": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "@natolambert says their first public RL blog post is almost eight years old"
- },
- "testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Perplexity turns into coding agent, Perplexity for Engineering"
- },
- "digg.com/ai/un1a3wn4": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Black Forest Labs says FLUX 3.1 Image and Video now work inside AI chats"
- },
- "cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
- },
- "fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick"
- },
- "digg.com/ai/h7c0ilzv": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "@theojaffee says he appeared on Fox News to discuss AI"
- },
- "digg.com/ai/n1issz5c": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Google says Agent Substrate launched 1 million sandboxes in under 28 seconds in a burst test"
- },
- "mashable.com/tech/anthropic-claude-conjectures-biology-grants": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Anthropic asks scientists to put Claudes biology ideas to the test"
- },
- "digg.com/ai/gq3lrp46": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Meta plans a corporate day job for Muse in 2027, The Information reports"
- },
- "digg.com/ai/2gjliv4b": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Valar Atomics says Ward 250 now powers Nvidia’s Nemotron AI"
- },
- "aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Build and refine dashboards through conversation in AWS Quick"
- },
- "workatastartup.com/jobs/131519": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco"
- },
- "thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "HeyOpen brings 200+ AI models and privacy by choice to one platform"
- },
- "engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia": {
-  "at": "2026-12-17T21:50:04.806Z",
-  "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA"
- },
  "digg.com/ai/90a1ahtl": {
   "at": "2026-12-17T23:01:22.007Z",
   "title": "Thom_Wolf: Four SmolSwarm agents beat 16 base agents while using fewer tokens"
@@ -4214,5 +4110,49 @@
  "paul.koeck.dev/writeups/gemini-chat-titles": {
   "at": "2026-12-20T21:01:29.292Z",
   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles"
+ },
+ "digg.com/ai/xoket4xw": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "theteknosaur says Astra identified ‘Ode to Joy’ from a silent coffee video"
+ },
+ "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "‘Dune’ director says ‘there’s no AI in the film’"
+ },
+ "digg.com/ai/a4eiy5mi": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "Perplexity’s Mac app can import your Claude Code and Codex setup, 9to5Mac reports"
+ },
+ "9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents"
+ },
+ "testingcatalog.com/openai-prepares-biz-a-private-business-dot-for-chatgpt": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "OpenAI prepares Biz, a private business Dot for ChatGPT"
+ },
+ "techradar.com/pro/us-senator-josh-hawley-proposes-nationwide-moratorium-on-ai-data-centers-until-help-can-be-given-to-american-families-who-bear-the-burden-of-high-utility-bills": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "US Senator Josh Hawley proposes nationwide moratorium on AI data centers until help can be given to American families who 'bear the burden o"
+ },
+ "digg.com/ai/2negdczl": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "Reflection says Git-history training gives Beam a coding boost on Mirror CLI"
+ },
+ "techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "US Senate passes new chip export controls"
+ },
+ "tej.as/blog/who-controls-ai": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world le"
+ },
+ "digg.com/ai/att03qsx": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "Kangwook Lee says chatbots can flunk a copy test—and give away their model family"
+ },
+ "digg.com/ai/ktpoaugx": {
+  "at": "2026-12-20T22:01:18.443Z",
+  "title": "CSProfKGD shares ‘Motion Without Movement’ from SIGGRAPH 1991"
  }
 }
