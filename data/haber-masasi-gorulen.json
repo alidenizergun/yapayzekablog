@@ -1,84 +1,4 @@
 {
- "webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği"
- },
- "thenextweb.com/news/musk-denies-spacex-broadcom-ai-chip-report": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Elon Musk denies report that SpaceX is developing an AI chip with Broadcom"
- },
- "unite.ai/french-culture-ministry-sets-ai-disclosure-framework-for-arts-funding": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "French Culture Ministry Sets AI Disclosure Framework for Arts Funding"
- },
- "thenextweb.com/news/huang-house-intelligence-foreign-encounters": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Nvidia’s Jensen Huang admitted more encounters with foreign women, NYT reports"
- },
- "technologyreview.com/2026/12/17/1153367/charts-ai-2026": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "These 10 charts show what changed in AI in 2026"
- },
- "digg.com/ai/lrhby4q5": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Strogatz's AI 'singularity in miniature' has a very long decimal"
- },
- "mashable.com/tech/meta-muse-image-videos": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Metas Muse can now generate videos"
- },
- "digg.com/ai/5vevgddg": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Meta puts Muse Video 2 and Image 2 on film duty as rollout begins"
- },
- "the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Meta launches Muse Video 2 and Muse Image 2 AI models"
- },
- "marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support"
- },
- "scmp.com/plus/tech/tech-trends/article/3378485/china-ai-investments-surge-amid-us-technology-race": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "China AI investments surge amid US technology race"
- },
- "unite.ai/cognizant-partners-with-vodafone-business-on-uk-enterprise-ai-services": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Cognizant Partners with Vodafone Business on UK Enterprise AI Services"
- },
- "donanimhaber.com/google-siber-saldirilara-karsi-egittigi-yapay-zekasini-tanitti--214309": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Google, siber saldırılara karşı geliştirdiği en güçlü yapay zekâsını tanıttı: Gemini Titanium"
- },
- "news.ycombinator.com/item?id=50933107": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
- },
- "log.com.tr/gpt-6-3-astra-bu-sefer-parcalanmis-belgeleri-yeniden-olusturdugu-ve-telefon-parolalarini-tespit-ettigi-videolarla-ses-getirdi": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "GPT-6.3 Astra, bu sefer parçalanmış belgeleri yeniden oluşturduğu ve telefon parolalarını tahmin ettiği videolarla ses getirdi"
- },
- "digg.com/ai/f1vo39cj": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Meta began laying off 8,000 people, @twistartups says, citing WSJ"
- },
- "teknoblog.com/yapay-zeka-davasi-abd-de-sekiz-sirketi-hedef-aliyor": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "ABD’de dört eyalet yapay zekâ devlerine karşı harekete geçti"
- },
- "digg.com/ai/7iiwkwzh": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Talos Engine wants AI agents making games, not waiting for the editor"
- },
- "businessinsider.com/bytedance-trying-make-ai-fication-movie-stars-legit-jet-li-2026-12": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "TikTok's Chinese owner is trying to turn the AI-fication of movie stars into a legit business"
- },
- "theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs": {
-  "at": "2026-12-17T10:01:19.052Z",
-  "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley"
- },
  "elevenlabs.io/blog/whats-new-in-flows": {
   "at": "2026-12-17T11:01:18.732Z",
   "title": "What’s new in Flows: Create and edit videos on one infinite canvas"
@@ -5366,5 +5286,29 @@
  "digg.com/ai/qb4evg3s": {
   "at": "2026-12-20T09:01:26.600Z",
   "title": "Skydive reached Platinum 5 in Hearthstone—with coaching, cloneofsimo says"
+ },
+ "donanimhaber.com/anthropic-claude-un-yapay-zek-gelistirmesini-engelleyecek--214437": {
+  "at": "2026-12-20T10:01:25.263Z",
+  "title": "Anthropic, Claude'un yapay zekâ geliştirmesini engelleyecek"
+ },
+ "log.com.tr/grok-build-ile-artik-mac-sahibi-olmadan-iphone-uygulamasi-gelistirilebiliyor": {
+  "at": "2026-12-20T10:01:25.263Z",
+  "title": "Grok Build ile artık Mac sahibi olmadan iPhone uygulaması geliştirilebiliyor"
+ },
+ "digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs": {
+  "at": "2026-12-20T10:01:25.263Z",
+  "title": "ChatGPT Skydive is watching your whole screen live, turning open tabs into a security trap"
+ },
+ "teknoblog.com/geforce-now-hdr10-gaming-samsung": {
+  "at": "2026-12-20T10:01:25.263Z",
+  "title": "Samsung ve Nvidia, GeForce NOW oyunlarında görüntüyü odanın ışığına göre ayarlayacak"
+ },
+ "log.com.tr/anthropic-claudeun-model-on-egitimi-arastirmalarina-yardim-etmesini-engelleyecek": {
+  "at": "2026-12-20T10:01:25.263Z",
+  "title": "Anthropic, Claude’un model ön eğitimi araştırmalarına yardım etmesini engelleyecek"
+ },
+ "theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams": {
+  "at": "2026-12-20T10:01:25.263Z",
+  "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams"
  }
 }
