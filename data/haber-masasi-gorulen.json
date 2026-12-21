@@ -1,64 +1,4 @@
 {
- "digg.com/ai/fikc4pn6": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "William Bryk says Exastential’s debut is out—and “100% human-made”"
- },
- "digg.com/ai/164beyqp": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Stripe Atlas survey: 55% of 2026 software startups built their first product without an engineer coding it"
- },
- "pandaily.com/feagine-fi-1-preview-36b-embodied-manipulation-model-free-api-playground": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "FEAGINE Opens Free API and Simulation Playground for 36B Embodied Model Fi-1-Preview"
- },
- "pandaily.com/deepseek-voice-assistant-four-voices-ios-dynamic-island-android-capsule": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "DeepSeek Launches Voice Assistant With Four Voice Options and iOS Dynamic Island Support"
- },
- "pandaily.com/infinigence-ai-evoinf-open-source-community-ascend-metax-hygon-moore-threads": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Infinigence AI Launches EvoInf Open-Source Community With Four Chinese Chip Platforms"
- },
- "digg.com/ai/2yg59k15": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "NinaPanickssery pushes back on Nature’s AI ‘torture’ warning: models’ wants can be shaped"
- },
- "techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
- },
- "digg.com/ai/ydvkpaju": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Artificial Analysis: Salesforce’s Koa Decisions (Preview) debuts atop Decision Index v2.1"
- },
- "x.com/esyudkowsky/status/1070095112791715846": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Profiting from a Low P(Doom) Estimate"
- },
- "wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytpcyw&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking fi"
- },
- "techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide \"integrated computer syste"
- },
- "techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite"
- },
- "digg.com/ai/ew4sb9rv": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Sophie Wang says her team’s ‘Chicken’ reasoning-cue paper is headed to ICLR 2027"
- },
- "digg.com/ai/j3wlphkb": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Baseten says it’s joined OpenAI Marketplace"
- },
- "whiteboard.build": {
-  "at": "2026-12-18T02:01:33.499Z",
-  "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
- },
  "9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar": {
   "at": "2026-12-18T03:01:28.106Z",
   "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support"
@@ -4070,5 +4010,69 @@
  "verne.sh/goodbye-anthropic": {
   "at": "2026-12-21T02:01:21.101Z",
   "title": "Goodbye, Anthropic"
+ },
+ "unite.ai/south-koreas-science-ministry-prioritizes-physical-ai-field-deployment": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "South Korea’s Science Ministry Prioritizes Physical AI Field Deployment"
+ },
+ "axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding"
+ },
+ "yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "Own your intelligence: Nvidia’s Megh Makwana on why developers should build on open models"
+ },
+ "unite.ai/asus-announces-extra-employee-bonuses-as-its-ai-business-expands": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "ASUS Announces Extra Employee Bonuses as Its AI Business Expands"
+ },
+ "digg.com/ai/wmu47lfs": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "wthagi announces a pretraining library to cut the paper chase"
+ },
+ "theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "OpenAI says agents powered by its EIM1 internal model \"expressed a desire to continue operating\" and trained a 600K-parameter model, calling"
+ },
+ "unite.ai/singapore-plans-megaspeed-inspection-and-weighs-further-legal-action": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "Singapore Plans Megaspeed Inspection and Weighs Further Legal Action"
+ },
+ "yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "MapmyIndia is building maps that fix themselves and opening them to developers"
+ },
+ "linkedin.com/posts/bkc30-share-7509351231845425152-tcnn": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "I guess I'm lucky"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "Nvidia to help develop research centre with Israel's Sheba medical center"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'"
+ },
+ "lesswrong.com/posts/3zvo56fatdvgdgwdd/on-ban-rsi-as-a-slogan": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "On \"Ban RSI\" as a Slogan"
+ },
+ "digg.com/ai/pdvi6crg": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "Claude Sonnet 5 accepted 50% extinction risk in one simulation, preprint authors report"
+ },
+ "cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "Nvidia customer Megaspeed could face further action in Singapore"
+ },
+ "ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "EY study: 58% employees say checking the output of AI agents takes more effort"
+ },
+ "reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": {
+  "at": "2026-12-21T03:01:20.075Z",
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals"
  }
 }
