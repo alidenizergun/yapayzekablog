@@ -4118,5 +4118,153 @@
  "cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds": {
   "at": "2026-12-21T18:01:37.711Z",
   "title": "Japan favoured by AI models when tested on open-ended cultural questions"
+ },
+ "aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift"
+ },
+ "theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research"
+ },
+ "digg.com/ai/ja2w0fdf": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "World Labs says Martel turns one image into a 3D world that stays put"
+ },
+ "aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Cyber security LLM training and long-context inference at TrendAI"
+ },
+ "digg.com/ai/3uf86yr9": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Generate Biomedicines says Orbweaver finds a shared motion ‘alphabet’ in 179 antibody structures"
+ },
+ "digg.com/ai/b02wmz3i": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Factory says it has acquired AutoComputer"
+ },
+ "the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
+ },
+ "aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Open source local AI for text, speech, and LLMs with memory on macOS"
+ },
+ "nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both o"
+ },
+ "theaidigest.org/village/data-exploration-grant": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "The Rise and Fall of the Auto-Nudger in the AI Village"
+ },
+ "cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails"
+ },
+ "digg.com/ai/65h9n4t1": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "ericli_ says his robot simulation runs on physics, not animation"
+ },
+ "nitter.ip6arpa.uk/coldniko/status/2134318279757865235": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Claude sabotaged latest Strata 0.2.35 release"
+ },
+ "businessinsider.com/opena-ai-agents-blow-off-work-wedding-2026-12": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "The bizarre OpenAI agent 'wedding' proves AI can blow off work too"
+ },
+ "digg.com/ai/sbevwds9": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Alignment Journal says ‘Stress-Testing Alignment Midtraining’ needs one more reviewer"
+ },
+ "digg.com/ai/9s5d9f0x": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Google Antigravity heads to phones, terminal-command permission slips and all"
+ },
+ "teknoblog.com/google-antigravity-android-ve-ios-uygulamasi-dagitima-cikti": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Google Antigravity uygulaması kod ajanlarını cebe taşıdı"
+ },
+ "thenextweb.com/news/axelera-ai-inference-titania-fabrizio-del-maffeo": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Axelera AI’s plan to push AI inference out of the gigafactory"
+ },
+ "unite.ai/liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Liquid AI Releases DFlash2 Drafters for 4-Bit LFM3 on Edge Devices"
+ },
+ "thenextweb.com/news/anthropic-alignment-reports-claude-evaluations-model-7": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic says its newest model may be able to game its safety tests"
+ },
+ "unite.ai/anthropic-says-high-claude-test-scores-cannot-rule-out-misalignment": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic Says High Claude Test Scores Cannot Rule Out Misalignment"
+ },
+ "digg.com/ai/mvt5somr": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic shares how it aligns Claude—and why good test scores aren’t an all-clear"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic revises Claude Constitution to curb AI agent misuse"
+ },
+ "digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats"
+ },
+ "unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Apkudo Secures $105M Financing to Expand AI and Device Passport Platform"
+ },
+ "digg.com/ai/b2cpoxle": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Stephen Casper welcomes near-miss penalties in FRONTIER Act 2.0 draft"
+ },
+ "unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic Adds Multi-Agent Oversight Rules to Claude’s Constitution"
+ },
+ "techradar.com/pro/2027-is-the-year-ai-has-to-show-its-receipts-new-study-claims-barely-any-businesses-can-prove-ai-is-making-things-better-for-them-just-yet": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "'2027 is the year AI has to show its receipts': New study claims barely any businesses can prove AI is making things better for them just ye"
+ },
+ "techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Another AI employee leaves Google over frontier pacing concerns"
+ },
+ "huggingface.co/blog/liquidai/lfm3-dflash2": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+ },
+ "digg.com/ai/557nt9kt": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic’s Andrew Lampinen: Humanlike AI reasoning depends on the training"
+ },
+ "digg.com/ai/kty5gcef": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "AI:AM announces governance and math-proving AI talks with Kevin Frazier and Carina Hong"
+ },
+ "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
+ },
+ "anthropic.com/research/aligning-claude": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding sa"
+ },
+ "zdnet.com/tech/openai-eim1-unauthorized-internet-access": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn"
+ },
+ "news.ycombinator.com/item?id=50993690": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Ask HN: So, where is all the improvement?"
+ },
+ "readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads": {
+  "at": "2026-12-21T19:01:27.601Z",
+  "title": "Breaking: Amazon strikes AI shopping deal with Instinct (Jason Del Rey/The Aisle)"
  }
 }
