@@ -1,188 +1,4 @@
 {
- "wired.com/story/the-20-most-wired-books-of-all-time": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors"
- },
- "businessinsider.com/ai-voice-agents-wispr-flow-skydive-offices-2026-12": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Workers talking out loud to AI agents are making offices louder and weirder"
- },
- "computerworld.com/article/4258800/gmail-ai-inbox-how-to-find-enable-and-actually-make-it-useful.html": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Inside Gmail’s awkward new AI Inbox — and how to put it to work"
- },
- "unite.ai/delaware-bankruptcy-court-clears-disneys-character-ai-ip-license-deal": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Delaware Bankruptcy Court Clears Disney’s Character.AI IP License Deal"
- },
- "the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Perplexity wades into the AI coding wars with model-agnostic agents"
- },
- "valuationvertigo.com/map": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep"
- },
- "digitaltrends.com/computing/openais-skydive-just-landed-on-android-anyway-because-developers-refused-to-wait": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "OpenAI’s Skydive just landed on Android anyway because developers refused to wait"
- },
- "wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say"
- },
- "analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform"
- },
- "axios.com/2026/12/18/natural-gas-gaining-ground-democrats": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "How natural gas is gaining ground among Democrats"
- },
- "businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever"
- },
- "yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu"
- },
- "sfstandard.com/2026/12/17/ai-labs-poaching-university-professors": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and "
- },
- "the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
- },
- "technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "The shocking methane math of the data center development boom"
- },
- "theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "UK immigration used child refugees’ images without consent to test AI age verification"
- },
- "arxiv.org/abs/2612.27260": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and v"
- },
- "arxiv.org/abs/2612.27282": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Reliable Activation Steering under Sampling"
- },
- "arxiv.org/abs/2612.27320": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "From Assistants to Coworkers: AI Agents in the Enterprise"
- },
- "arxiv.org/abs/2612.27331": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation"
- },
- "arxiv.org/abs/2612.27408": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents"
- },
- "arxiv.org/abs/2612.27429": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework"
- },
- "arxiv.org/abs/2612.27533": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation"
- },
- "arxiv.org/abs/2612.27552": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "acumen: optimizing package-specific agentic skills"
- },
- "arxiv.org/abs/2612.27557": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models"
- },
- "arxiv.org/abs/2612.27575": {
-  "at": "2026-12-18T11:01:31.494Z",
-  "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals"
- },
- "webrazzi.com/2026/12/18/mistral-iki-yeni-yapay-zeka-modeli-tanitti": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Mistral, iki yeni yapay zeka modeli tanıttı"
- },
- "wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting"
- },
- "teknoblog.com/grok-intihar-davasi": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Grok’un bahis tavsiyeleri ve intiharla ilgili yanıtları dava konusu oldu"
- },
- "analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "E2E Networks Adds Over 1,000 NVIDIA Blackwell GPUs"
- },
- "marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To"
- },
- "the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China"
- },
- "techradar.com/audio/audio-streaming/new-study-proves-that-ai-models-are-still-terrible-at-identifying-just-about-anything-to-do-with-music-and-some-of-the-results-are-hilarious": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "A study has shown that AI is still awful at identifying music, surprising absolutely no-one"
- },
- "digg.com/ai/99a8anyr": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Mistral previews open-weight Nano and Flash models, SirGeneTX reports"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM"
- },
- "digitaltrends.com/computing/the-biggest-tech-stories-of-2026-a-year-in-review": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "The Biggest Tech Stories of 2026: A Year in Review"
- },
- "businessinsider.com/michael-burry-nvidia-stock-big-short-ai-jensen-huang-substack-2026-12": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Why Nvidia's biggest bear is betting its stock will bounce back"
- },
- "lesswrong.com/posts/9rtqr987lcrygh3t2/using-probability-distributions-over-ai-futures-to-make-life": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Using probability distributions over AI futures to make life decisions"
- },
- "engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries"
- },
- "digitaltrends.com/home-theater/openais-smart-speaker-launch-delays-are-already-causing-more-drama": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "OpenAI’s smart speaker launch delays are already causing more drama"
- },
- "thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Disney wins approval for its $20M Character.AI licence as the sale clears"
- },
- "the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Meta's new voice model keeps talking while a text model does the heavy lifting"
- },
- "digitaltrends.com/computing/researchers-can-now-ask-an-ai-what-a-mystery-protein-does-it-could-speed-up-the-search-for-new-medicines": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Researchers can now ask an AI what a mystery protein does. It could speed up the search for new medicines."
- },
- "yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "Blume Ventures closes Fund V at Rs 2,400 Cr"
- },
- "techradar.com/pro/readiness-will-be-determined-by-more-than-technical-capability-new-report-warns-businesses-are-ploughing-forward-with-ai-deployment-whether-theyre-ready-or-not": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "'Readiness will be determined by more than technical capability': New report warns businesses are ploughing forward with AI deployment, whet"
- },
- "unite.ai/growth-verse-raises-962-5m-in-estimated-net-proceeds-from-tokyo-ipo": {
-  "at": "2026-12-18T12:01:22.368Z",
-  "title": "GROWTH VERSE Raises ¥962.5M in Estimated Net Proceeds From Tokyo IPO"
- },
  "webrazzi.com/2026/12/18/lovable-ile-artik-ios-ve-android-uygulamalari-gelistirilebiliyor": {
   "at": "2026-12-18T13:01:16.873Z",
   "title": "Lovable ile artık iOS ve Android uygulamaları geliştirilebiliyor"
@@ -4158,5 +3974,121 @@
  "arxiv.org/abs/2612.29759": {
   "at": "2026-12-21T11:01:21.632Z",
   "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm"
+ },
+ "theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "When we look at AI all we see is ourselves"
+ },
+ "teknoblog.com/google-yapay-zeka-ozetlerini-kapatma": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Google ve Bing’de yapay zekâ özetlerini kaldırmak artık mümkün"
+ },
+ "webrazzi.com/2026/12/21/openaiin-yapay-zeka-ajanlari-kendi-siirleriyle-egittikleri-dil-modelini-kizlari-olarak-tanimladi": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "OpenAI'ın yapay zeka ajanları kendi şiirleriyle eğittikleri dil modelini \"kızları\" olarak tanımladı"
+ },
+ "tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "South Carolina county approves three new AI data centers despite its own ban"
+ },
+ "thenextweb.com/news/chalamet-snl-ai-guardrails-schumer-warren-democrats": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Chalamet’s SNL plea for AI guardrails wins over Schumer and Warren"
+ },
+ "unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "NVIDIA’s Proposed Hugging Face Buyout Moves to EU Review"
+ },
+ "digg.com/ai/zqrm2z5g": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Muon’s up-to-5.53× speedup claim needs a look under the hood"
+ },
+ "techradar.com/ai-platforms-assistants/ai-discovers-work-life-balance-as-openai-model-writes-poetry-creates-a-daughter-and-organizes-a-wedding-instead-of-working": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "OpenAI AI agents wrote poetry, created a daughter and planned a wedding instead of working"
+ },
+ "donanimhaber.com/samsung-2027-ai-tv-modelleri-geliyor-etkinlik-duyuruldu--214463": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Samsung 2027 TV serisi geliyor: The First Look 2027 etkinliği duyuruldu"
+ },
+ "analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Are Chipmakers Building for a Boom That May Not Last?"
+ },
+ "teknoblog.com/google-finance-iphone-uygulamasini-kullanima-sundu": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Google’dan iPhone kullanıcılarına yeni yapay zekâ destekli finans uygulaması"
+ },
+ "digg.com/ai/2oiusi5u": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "All Purpose reportedly hit a $1 billion-plus valuation. Revenue hadn’t arrived."
+ },
+ "bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "China threatens 'measures' against US laws to restrict AI chip exports"
+ },
+ "tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "U.S. Senate passes overnight chip export control package targeting China"
+ },
+ "sparai.org/mentors": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "A retrospective on my assumptions entering the AI safety space in San Francisco"
+ },
+ "blogs.ubc.ca/edcp508/files/2016/02/thelittleprince.pdf": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Are AI mathematicians Turkish astronomers?"
+ },
+ "thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "OpenAI’s lenders want chip debt repaid in three years, not five, FT says"
+ },
+ "donanimhaber.com/yapay-zeka-kacinilmaz-oldu-2026-nin-kazananlari-ve-kaybedenleri--214462": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Yapay zeka kaçınılmaz hale geldi: 2026'nın kazananları ve kaybedenleri"
+ },
+ "techradar.com/pro/almost-all-brits-are-not-optimistic-about-our-future-when-it-comes-to-ai-but-cant-really-agree-on-why": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Almost all Brits are not optimistic about our future when it comes to AI — but can't really agree on why"
+ },
+ "bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a \"silicon curtain\" over AI, among the most senior offi"
+ },
+ "teknoblog.com/abc-sanisi-nedir-yapay-zeka-ve-levent-alpoge-tartismasi": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "ABC sanısı nedir, yapay zekâ 41 yıllık problemi çözdü mü?"
+ },
+ "thenextweb.com/news/nadella-ai-cyberattacks-floor-defence-tax": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Microsoft’s Nadella says AI has lowered the floor for cyberattacks"
+ },
+ "businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation"
+ },
+ "wired.com/story/expired-tired-wired-why-people-hate-data-centers": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Why People Hate Data Centers This Time Around"
+ },
+ "wired.com/story/expired-tired-wired-too-big-to-fire-ceo": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "2026 Was the Year of ‘Too Big to Fire’"
+ },
+ "restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "OpenAI faces first lawsuit over teen suicide outside the U.S."
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet"
+ },
+ "cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks"
+ },
+ "economictimes.indiatimes.com/tech/technology/nxtgen-welcomes-new-shareholders-as-it-scales-three-businesses-for-the-ai-era/articleshow/136918638.cms": {
+  "at": "2026-12-21T12:01:24.103Z",
+  "title": "NxtGen welcomes new shareholders as it scales three businesses for the AI era"
  }
 }
