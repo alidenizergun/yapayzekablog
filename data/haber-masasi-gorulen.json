@@ -1,84 +1,4 @@
 {
- "siliconangle.com/2026/12/17/data-path-thecube-insights-dell-ai-dellaidataplatform": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Three insights you might have missed from theCUBE’s coverage of the ‘Dell AI Data Platform Event’"
- },
- "github.com/safety-research/open_prosaic_evals": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Open-sourcing replications of 12 system card alignment evaluations"
- },
- "digg.com/ai/n1c3zs36": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Apple says FLiTo takes images from flat to 3D in one step"
- },
- "digg.com/ai/2p7z6t5h": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "GPT-6.3 Astra viral forensics tests on old footage and visual puzzles"
- },
- "unite.ai/colovore-secures-up-to-600m-preferred-equity-for-ai-data-centers": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Colovore Secures Up to $600M Preferred Equity for AI Data Centers"
- },
- "bbc.co.uk/news/articles/cm879zv1v791o?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking"
- },
- "unite.ai/ftc-and-doj-set-merger-reporting-test-for-reverse-acquihires": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "FTC and DOJ Set Merger Reporting Test for Reverse Acquihires"
- },
- "reuters.com/business/nvidia-builds-location-verification-tech-that-could-help-fight-chip-smuggling-2025-12-10": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Keyless proof-of-work GPU location checks"
- },
- "github.com/12123124/0prompt": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints"
- },
- "digg.com/ai/7qbzprye": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Andon Labs says GPT-6.3 Astra found an “infinite money glitch” in Vending-Bench 2"
- },
- "thinkingmachines.ai/news/inkling-interaction": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running"
- },
- "digg.com/ai/dsriwdsp": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "@alexmichael quotes Amodei: Mythos could have crushed Anthropic’s rivals"
- },
- "digg.com/ai/v1a15glw": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "@martin_casado calls claimed boycott of Anthropic’s Levent Alpöge “pathetic”"
- },
- "engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says"
- },
- "siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back"
- },
- "digg.com/ai/zaeivbdf": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "@lidongting2022 says all related ICLR 2027 submissions withdrawn after @nielstron’s repeated-results allegation"
- },
- "digg.com/ai/8tvexqh4": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "nielstron says three ICLR 2027 papers report the same results row under different names"
- },
- "digg.com/ai/19h466jo": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Dario Amodei compares Claude to a golden retriever in quotes shared online"
- },
- "digg.com/ai/zbpdfhqi": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "Microsoft says GPT-6.3 Astra is available in Copilot apps and Copilot Studio"
- },
- "digg.com/ai/vfz8lba3": {
-  "at": "2026-12-18T01:01:19.837Z",
-  "title": "boztank pitches Muse as Meta’s post-phone platform, not another app store"
- },
  "digg.com/ai/fikc4pn6": {
   "at": "2026-12-18T02:01:33.499Z",
   "title": "William Bryk says Exastential’s debut is out—and “100% human-made”"
@@ -4066,5 +3986,29 @@
  "openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
   "at": "2026-12-21T00:01:23.491Z",
   "title": "Unexpected goal drift during use of an internal model"
+ },
+ "digg.com/ai/evy2p3y9": {
+  "at": "2026-12-21T01:01:21.148Z",
+  "title": "Jia-Bin Huang revisits eye-reflection 3D research, calling Astra 6.3’s results “so much cleaner”"
+ },
+ "businessinsider.com/openai-agents-love-marry-wedding-daughter-2026-12": {
+  "at": "2026-12-21T01:01:21.148Z",
+  "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’"
+ },
+ "unite.ai/kia-to-present-atlas-logistics-plan-and-four-pbv-concepts-at-ces-2027": {
+  "at": "2026-12-21T01:01:21.148Z",
+  "title": "Kia to Present Atlas Logistics Plan and Four PBV Concepts at CES 2027"
+ },
+ "theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia": {
+  "at": "2026-12-21T01:01:21.148Z",
+  "title": "US Senate passes export-control bill amid Nvidia concerns"
+ },
+ "unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals": {
+  "at": "2026-12-21T01:01:21.148Z",
+  "title": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals"
+ },
+ "bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan": {
+  "at": "2026-12-21T01:01:21.148Z",
+  "title": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI b"
  }
 }
