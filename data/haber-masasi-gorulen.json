@@ -1,168 +1,4 @@
 {
- "log.com.tr/google-gemini-helium-yapay-zeka-modelini-kullanima-sundu": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Google, “Gemini Helium” yapay zeka modelini kullanıma sundu"
- },
- "businessinsider.com/how-hellofresh-is-using-ai-to-improve-meal-personalization-2026-12": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "HelloFresh is using AI to get up to speed on your cooking habits"
- },
- "research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
- },
- "nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back"
- },
- "thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Thinking Machines opens Inkling Interaction, its real-time AI, to US users"
- },
- "thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Savitar raises $45M to sell AI and field crews to energy utilities"
- },
- "github.com/angsten/terminal-score-seeking-evidence-weaker": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks"
- },
- "digg.com/ai/s8mm3z58": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "OpenAI says GPT-Live-1.2 can see, listen and talk—all at once"
- },
- "digg.com/ai/rh24w2pa": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "ComfyUI says Tatami turns one texture into five material maps"
- },
- "digg.com/ai/pomr9h10": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Google launches Gemini Helium, thexeyan says"
- },
- "thenextweb.com/news/gemini-helium-replaces-hydrogen-google": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks"
- },
- "unite.ai/n8n-adds-preview-guardrails-and-approval-controls-for-ai-agents": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "N8n Adds Preview Guardrails and Approval Controls for AI Agents"
- },
- "thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "OpenAI’s GPT-Live-1.2 lets ChatGPT see through your camera as it talks"
- },
- "zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027"
- },
- "arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
- },
- "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Gemini Helium"
- },
- "digg.com/ai/efcoj7n5": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Qwen4’s new pi adapter promises less token sprawl"
- },
- "thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, A"
- },
- "docs.cloud.google.com/gemini/platform/models/gemini/helium": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Gemini Helium"
- },
- "unite.ai/pathway-faster-matrix-multiplication-nvidia-amd-gpus": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Pathway Reports Faster Matrix Multiplication on Existing NVIDIA and AMD GPUs"
- },
- "unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Google Releases Gemini Helium for High-Volume AI Workloads"
- },
- "openai.com/index/introducing-gpt-live-1-2": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT an"
- },
- "unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video and API Access"
- },
- "github.com/lathomson/prism": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Prism Updated: Automated Controlled Experiments on Evals and Model Behaviour"
- },
- "tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run"
- },
- "digg.com/ai/8yb0whbl": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Tempo wants your coding agent to handle the stablecoin plumbing"
- },
- "cnbc.com/2026/12/18/google-gemini-helium-ai-model.html": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewe"
- },
- "unite.ai/how-physical-ai-is-revolutionizing-embedded-processors": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "How Physical AI Is Revolutionizing Embedded Processors"
- },
- "github.com/anthropics/rattle": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Anthropic's Rattle Language"
- },
- "donanimhaber.com/deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi--214391": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "DeepSeek, V4.1-Flash-1214 ile yeniden zirvede: Bilgisayarı kendi başına kontrol edebiliyor"
- },
- "9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch"
- },
- "unite.ai/open-webui-security-update-private-ai-chats": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Open WebUI Fixes Flaw That Put Private AI Chats at Risk"
- },
- "digg.com/ai/gils16xz": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Epic COO still thinks AI could make a GTA 6-tier game in months"
- },
- "engadget.com/2350512/chatgpts-voice-mode-can-see-now-too": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "ChatGPT's voice mode can see now too"
- },
- "digg.com/ai/1v6odp0j": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Nathan Lambert’s RL lecture tackles AI’s GPU waiting game"
- },
- "wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "A Kill Switch for AI Chips Is a Security Nightmare"
- },
- "techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "ChatGPT just got a new voice model that can see, listen, and speak"
- },
- "hotfemoid.substack.com/p/on-not-writing-about-ai-risk": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "On (not) writing about AI risk"
- },
- "wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny"
- },
- "siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical"
- },
- "elevenlabs.io/blog/dubbing-translation": {
-  "at": "2026-12-18T17:01:20.596Z",
-  "title": "How a dub knows how long each line has to be"
- },
  "latent.space/p/databricks-unity-ontology": {
   "at": "2026-12-18T18:01:21.804Z",
   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology"
@@ -4142,5 +3978,117 @@
  "elevenlabs.io/blog/elevenlabs-academy": {
   "at": "2026-12-21T16:01:29.930Z",
   "title": "ElevenLabs Academy is now open to everyone"
+ },
+ "analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps"
+ },
+ "engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography"
+ },
+ "siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Dalpha raises $35M to build AI that can predict human behavior"
+ },
+ "thenextweb.com/news/coreweave-physical-ai-richard-ahlfeld-robot-data-world-models": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "CoreWeave’s physical AI chief: factories and robot makers fight over data"
+ },
+ "teknoblog.com/copilot-sohbet-gecmisi-31-aralik": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Microsoft eski Copilot sohbetlerini taşımak için 31 Aralık’a kadar süre verdi"
+ },
+ "digg.com/ai/qkzn1rbk": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "SemiAnalysis: GPT-Ada squeezes 2.9–3.7× the throughput from GB300 versus public baselines"
+ },
+ "digg.com/ai/cnmlfpjd": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Manuel Bronstein: AI makes software easier to build—and product judgment more important"
+ },
+ "digg.com/ai/fzkvyfa0": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "jaltma shares Benchmark Breakfast with Brendan Foody and Yash Patil"
+ },
+ "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
+ },
+ "analyticsindiamag.com/enterprise-ai/precision-cooling-systems-for-enterprise-ai-deployments": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Precision Cooling Systems: Infrastructure Foundation for Enterprise AI Deployments"
+ },
+ "thenextweb.com/news/stagwell-mobian-agent-ads-ai-agents-media-machine": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Stagwell will let brands buy ads meant to be read by AI agents"
+ },
+ "claude.com/resources/articles/introducing-citations-api": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "No, Claude, GHR-KO 11C is not the longest-living mouse on record"
+ },
+ "businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "AI data seller Micro1 is buying the startup OpenHands for over $100 million"
+ },
+ "shiftdelete.net/nvidia-dlss-5-test-hogwarts-legacy-war-thunder": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Nvidia DLSS 5'i RTX 5090 laptopta test ettik"
+ },
+ "tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-spe"
+ },
+ "digg.com/ai/g1dwzxpy": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Gemini 4 Neon leads DistractionBench’s six-model test of side-quest resistance"
+ },
+ "digg.com/ai/gqx9qkg4": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "OpenAI adds a weapons-engineering safeguard to GPT-Ada—but cited safety tests ran without it"
+ },
+ "teknoblog.com/casper-excalibur-g920-300-hz-reflex-ve-oyun-gecikmesi": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Düşük oyun gecikmesi arayanlar için Casper Excalibur G920 ne sunuyor?"
+ },
+ "github.com/ai-verification-observatory/native-float-training-proof/tree/feat/training-verification": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Towards Verifying Frontier AI Training via Zero-knowledge Proof"
+ },
+ "unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference"
+ },
+ "digg.com/ai/d9ujhd6l": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Warren urges DOJ scrutiny of Nvidia’s proposed Hugging Face deal"
+ },
+ "thenextweb.com/news/poland-state-firms-cybersecurity-orlen-knf-fintechs": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Poland tells state firms to tighten cyber defences after Orlen attack"
+ },
+ "techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling dete"
+ },
+ "blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "These are the Copilot skills GitHub employees use every day"
+ },
+ "latent.space/p/yc-ai": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed"
+ },
+ "unite.ai/stagwell-adds-ai-agent-advertising-to-the-media-machine": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "Stagwell Adds AI-Agent Advertising to The Media Machine"
+ },
+ "openai.com/index/next-generation-game-development": {
+  "at": "2026-12-21T17:01:51.302Z",
+  "title": "The next generation of game development"
  }
 }
