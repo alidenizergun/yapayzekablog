@@ -1,28 +1,4 @@
 {
- "digg.com/ai/bl230y8r": {
-  "at": "2026-12-19T16:28:38.317Z",
-  "title": "FAA denies plans to replace air traffic controllers with AI. The job description still matters."
- },
- "teknoblog.com/google-cuzdan-kart-eklerken-gemini-a-acilabilir": {
-  "at": "2026-12-19T16:28:38.317Z",
-  "title": "Gemini, Google Cüzdan’a kart eklemeyi kolaylaştırabilir"
- },
- "thezvi.substack.com/i/229736934/being-against-recursive-self-improvement": {
-  "at": "2026-12-19T16:28:38.317Z",
-  "title": "Trying to Avoid RSI and Misalignment"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays": {
-  "at": "2026-12-19T16:28:38.317Z",
-  "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs"
- },
- "thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment": {
-  "at": "2026-12-19T16:28:38.317Z",
-  "title": "Trying to Avoid RSI and Misalignment"
- },
- "digg.com/ai/jmusyoso": {
-  "at": "2026-12-19T16:28:38.317Z",
-  "title": "David Baker’s lab flags “potential concerns” in three more papers, Borrell reports"
- },
  "9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps": {
   "at": "2026-12-19T17:01:26.591Z",
   "title": "Grok Build can now run Xcode on a virtual Mac"
@@ -4694,5 +4670,141 @@
  "theguardian.com/technology/2026/dec/21/ai-changes-work-jobs": {
   "at": "2026-12-22T16:01:25.211Z",
   "title": "AI changed work in 2026 – just not how most predicted"
+ },
+ "digg.com/ai/mp7056m7": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "YiTayML says Neon’s 2026 reflection letter was touching—with a side of teasing"
+ },
+ "digg.com/ai/q80i68bd": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Cognition says Devin is on iOS—and doesn't stop when you close your laptop"
+ },
+ "9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera"
+ },
+ "digg.com/ai/tmihmhho": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Figure says 400 robots are learning together on dish duty at The Loop"
+ },
+ "digg.com/ai/mrqasrvu": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Google DeepMind shares early results for its AI-agent security gatekeeper"
+ },
+ "unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Mistral AI Launches Discovery Team to Build Open AI for Science"
+ },
+ "engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI"
+ },
+ "shiftdelete.net/yapay-zeka-gundemi-chatgpt-skydive-siri-ai-sdntv": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI"
+ },
+ "digg.com/ai/jby1ce5h": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Ashlee Vance says Musk opened Neuralink’s doors after three years of silence"
+ },
+ "aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore"
+ },
+ "digg.com/ai/49l438nn": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Capy promises free agent swarms. Bring your own computer."
+ },
+ "thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "AI agents now make more calls to Slite docs than people make views"
+ },
+ "businessinsider.com/software-singularity-boris-cherny-anthropic-2026-12": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Claude Code creator says we’re entering 'the software singularity'"
+ },
+ "thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Intel wins China AI chip commitments as Nvidia stalls, Reuters reports"
+ },
+ "tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs"
+ },
+ "siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work"
+ },
+ "techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad"
+ },
+ "politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful"
+ },
+ "digg.com/ai/65lipgqm": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "AI’s favorite research methods are catching on, Manuel Tonneau says"
+ },
+ "digg.com/ai/pwjzoflb": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "xQc gives Opus 5.6 and Astra 6.3 a cheese-wheel challenge, SEASONAL_FANN says"
+ },
+ "unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Figure Opens 400-Robot Lab for Real-World Reinforcement Learning"
+ },
+ "thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "DeepSeek tops a hacking benchmark where OpenAI and Anthropic models refused"
+ },
+ "donanimhaber.com/intel-cin-den-rekor-miktarda-yapay-zeka-cipi-siparisi-aldi--214529": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Nvidia sayesinde Intel’e gün doğdu: Çin’den rekor yapay zeka çipi siparişi"
+ },
+ "unite.ai/google-details-embedding-free-topic-discovery-for-shopping-insights": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Google Details Embedding-Free Topic Discovery for Shopping Insights"
+ },
+ "unite.ai/gm-begins-phased-rollout-of-onstar-ai-assistant-in-2027-cadillac-lyriq": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "GM Begins Phased Rollout of OnStar AI Assistant in 2027 Cadillac LYRIQ"
+ },
+ "digg.com/ai/e36xmba4": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Tuhin Chakrabarty alleges The Rumpus published AI-generated articles"
+ },
+ "bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"h"
+ },
+ "unite.ai/the-ongoing-pirating-of-marvel-movies-vfx-via-new-ai-research": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "The Ongoing Pirating of Marvel Movies’ VFX via New AI Research"
+ },
+ "digg.com/ai/l77j62or": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Posts say Kaiser Permanente nurses strike over AI deployment in care, amid AI search traffic debate"
+ },
+ "thenextweb.com/news/anthropic-claude-projects-message-each-other-beta": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Claude projects can now message each other in a new beta"
+ },
+ "blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "What if your data analytics agent can learn in between requests?"
+ },
+ "9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac"
+ },
+ "washingtonpost.com/technology/2026/12/22/huang-tells-deep-regret-end-of-year-letter-nvidia-employees": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Huang tells of deep regret in end-of-year letter to Nvidia employees"
+ },
+ "mistral.ai/news/mistral-discovery": {
+  "at": "2026-12-22T17:01:25.118Z",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists"
  }
 }
