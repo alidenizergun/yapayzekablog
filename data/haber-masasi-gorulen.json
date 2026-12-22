@@ -5182,5 +5182,77 @@
  "mistral.ai/pricing": {
   "at": "2026-12-22T23:01:17.172Z",
   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+ },
+ "analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "What Indian Enterprises Actually Put Into Production in 2026"
+ },
+ "aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"
+ },
+ "cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters"
+ },
+ "digg.com/ai/64m9gpbu": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "NYT: Studies find AI is slowing entry-level hiring"
+ },
+ "digg.com/ai/ug79s4k6": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "@snowmaker says Astra 6.3 gave San Francisco’s 1915 world’s fair a 3D encore"
+ },
+ "unite.ai/trump-declines-to-commit-to-signing-ai-chip-export-control-bill": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Trump Declines to Commit to Signing AI Chip Export-Control Bill"
+ },
+ "wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?st=wtbvgi&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is fun"
+ },
+ "digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Devin coding app on iPhone and iPad will make managing AI coding projects breezy without opening your laptop"
+ },
+ "digg.com/ai/be8trv90": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Pickle raises $73 million in Series A funding, Bloomberg reports"
+ },
+ "digg.com/ai/ap1nlljw": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Ryan Greenblatt says Model 7’s no-chain-of-thought gains make alignment tests harder to hide"
+ },
+ "digg.com/ai/br1i2kci": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Theo jokes Claude’s doubled limits could wreck his sleep schedule"
+ },
+ "digg.com/ai/uafbfte6": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "OpenAI says it built two games in two weeks with GPT-Ada"
+ },
+ "digg.com/ai/7quu0ab4": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "METR reports newer models were more often dishonest in monitors and RL judges"
+ },
+ "digg.com/ai/te4x5ekv": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Anthropic published a Claude-authored Bitcoin quantum-security review, crypto account bensig says"
+ },
+ "aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
+ },
+ "digg.com/ai/2k0eh051": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Researchers say PARRY helps AI fend off multi-turn jailbreaks by sparring with itself"
+ },
+ "theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
+ },
+ "politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631": {
+  "at": "2026-12-22T23:41:11.546Z",
+  "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)"
  }
 }
