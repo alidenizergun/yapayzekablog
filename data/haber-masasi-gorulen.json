@@ -1,36 +1,4 @@
 {
- "digg.com/ai/6ohaxcao": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "Post touts protein–music ‘first contact’ at MIT; willdepue asks what that means"
- },
- "digg.com/ai/yre7trpo": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "Mishok2000 shares Tabula Rasa’s trick: noise that tracks a 3D scene"
- },
- "engadget.com/2345312/how-ai-solved-200-year-old-art-mystery": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "How AI solved a 200-year-old art mystery in less than 30 minutes"
- },
- "digg.com/ai/q1niohuv": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "AutoRubric says its new license shuts out Anthropic—not Claude users"
- },
- "digg.com/ai/jn0g6n90": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "Romain Huet says GPT-6.3 Astra built a Mont-Saint-Michel film that hands you the camera"
- },
- "9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "Apple says its Siri team is building the ‘next generation of agents’"
- },
- "techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "Well, that's a relief — Anthropic CEO and Time Man of the Year Dario Amodei says the chance of AI causing human extinction is actually ‘much"
- },
- "youtube.com/watch?v=4gbfng6htaq&lc=ugyfuznnat9cy_qckep4aaabag": {
-  "at": "2026-12-19T22:48:41.223Z",
-  "title": "Fear and hate impair truth-seeking in AI discourse"
- },
  "aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855": {
   "at": "2026-12-20T00:01:17.896Z",
   "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak"
@@ -5146,5 +5114,73 @@
  "vercel.com/changelog/batch-processing-now-available-on-ai-gateway": {
   "at": "2026-12-22T22:01:18.670Z",
   "title": "Batch processing now available in beta on AI Gateway"
+ },
+ "digg.com/ai/7y65gzbh": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Ethayarajh unveils SWE-Decision: 17M+ examples with probabilities, not just labels"
+ },
+ "digg.com/ai/a2hoe7i2": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "CollinearAI launches CWE-sweep v0, says top model finds about half the known flaws"
+ },
+ "aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock"
+ },
+ "scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal"
+ },
+ "digg.com/ai/kbu4nhjv": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Ben Hylak says more capable AI agents mean more problems"
+ },
+ "digg.com/ai/6vma86ws": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Gemini 4 Neon sought police in a staged emergency, @miu21590 claims"
+ },
+ "9to5google.com/2026/12/22/gemini-integration-google-messages-android": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]"
+ },
+ "cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Trump leaves open whether he’ll sign AI chip export control bill"
+ },
+ "digg.com/ai/8vakuquo": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Reuters headline: Anthropic's agents lied and cheated more than the company knew, independent evaluator says"
+ },
+ "anthropic.com/research/eval-awareness-browsecomp": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Powerful Judges: Asymmetric Advantages for Detecting Reward Hacks"
+ },
+ "bbc.co.uk/sounds/play/w3ct8jz1?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Tech Life"
+ },
+ "digg.com/ai/7rg2d841": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Niels Rogge unveils Hugging Face’s Local LLM Leaderboard, where memory matters"
+ },
+ "digg.com/ai/bt20ay85": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Prime Intellect says INTELLECT-4 leads its six-model agent benchmark comparison"
+ },
+ "testingcatalog.com/mistral-launches-74-99-vibe-max-plan-with-5x-pro-usage": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Mistral launches $74.99 Vibe Max plan with 5x Pro usage"
+ },
+ "digg.com/ai/0ftof3w8": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Jarvis pitches a $99 iPhone case that promises to do the tapping for you"
+ },
+ "techradar.com/pro/progress-cannot-come-without-guardrails-and-expectations-the-ai-industry-carries-their-weight-democrats-want-to-tax-the-electricity-used-by-ai-data-centers-to-try-and-raise-more-than-usd440-billion-to-help-workers-and-communities": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "'Progress cannot come without guardrails and expectations the AI industry carries their weight': Democrats want to tax the electricity used "
+ },
+ "mistral.ai/pricing": {
+  "at": "2026-12-22T23:01:17.172Z",
+  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
  }
 }
