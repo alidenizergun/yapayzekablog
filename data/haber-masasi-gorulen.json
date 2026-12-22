@@ -1,88 +1,4 @@
 {
- "teknoblog.com/gemini-android-de-eski-mesajlari-tariyor": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "Gemini artık Android’de eski mesajlardan adres ve saat bulabiliyor"
- },
- "digg.com/ai/p8ok7eiw": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "Andon Labs names GPT-6.3 Astra its Vending-Bench 3 champ"
- },
- "log.com.tr/openai-pazarlama-sureclerine-yonelik-chatgpt-for-marketing-eklentisini-duyurdu": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "OpenAI, pazarlama süreçlerine yönelik “ChatGPT for Marketing” eklentisini duyurdu"
- },
- "digg.com/ai/8kcai457": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "Triketora says explaining what AI may bring in 2027 makes you sound “insane”"
- },
- "unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "X-Humanoid Launches TianYi 3.0 at Global Ecosystem Conference"
- },
- "ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries"
- },
- "aa.com.tr/tr/bilim-teknoloji/google-muhendisi-yapay-zeka-guvenligi-konusundaki-endiseler-nedeniyle-istifa-etti/4164394": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "Google mühendisi, yapay zeka güvenliği konusundaki endişeler nedeniyle istifa etti"
- },
- "log.com.tr/openai-skydivei-chatgptnin-windows-uygulamasina-da-getirdi": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "OpenAI, Skydive’ı ChatGPT’nin Windows uygulamasına da getirdi"
- },
- "digg.com/ai/4tufoq1y": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "Joe Benton says leaving Anthropic for METR boosted his impact"
- },
- "economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms": {
-  "at": "2026-12-19T08:01:35.009Z",
-  "title": "Microsoft sued over technology used in AI processing chips"
- },
- "mashable.com/tech/dec-19-askanymodel-ai-pro-plan-lifetime-subscription": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20"
- },
- "log.com.tr/meta-muse-ile-yapilan-gorusmeleri-kisisellestirilmis-facebook-ve-instagram-reklamlari-icin-kullanmak-istiyor": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Meta, Muse ile yapılan görüşmeleri kişiselleştirilmiş Facebook ve Instagram reklamları için kullanmak istiyor"
- },
- "the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation"
- },
- "donanimhaber.com/geforce-rtx-3070-ti-tekrar-satisa-cikti-3080-ti-gpu-su-ve-dahasi--214399": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "GeForce RTX 3070 Ti tekrar satışa çıktı: 3080 Ti GPU'su ve dahası"
- },
- "digg.com/ai/rczbrsp3": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Stella Biderman’s AI audit warning: access isn’t authority"
- },
- "teknoblog.com/chatgpt-iphone-da-kendi-alarmlarini-kuruyor": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "ChatGPT iPhone’da alarm kuruyor ama bu alarmlar Saat’te görünmüyor"
- },
- "shiftdelete.net/thinking-machines-inkling-interaction-gercek-zamanli-model": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Thinking Machines Inkling Interaction'ı açtı"
- },
- "aa.com.tr/tr/bilim-teknoloji/yandex-turkiyedeki-buyumesini-kurumsal-yapay-zeka-cozumleriyle-hizlandiracak/4164441": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Yandex Türkiye'deki büyümesini kurumsal yapay zeka çözümleriyle hızlandıracak"
- },
- "log.com.tr/googledan-ayrilan-guvenlik-arastirmacisi-yapay-zeka-cernobili-uyarisinda-bulundu": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Google’dan ayrılan güvenlik araştırmacısı “yapay zeka Çernobili” uyarısında bulundu"
- },
- "aa.com.tr/tr/bilim-teknoloji/calisanlara-yonelik-yan-hak-cozumlerinin-2027-yatirim-gundemi-yapay-zeka-olacak/4164439": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Çalışanlara yönelik yan hak çözümlerinin 2027 yatırım gündemi yapay zeka olacak"
- },
- "digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram": {
-  "at": "2026-12-19T09:01:19.980Z",
-  "title": "Meta’s Muse will soon share what it knows about you with Facebook and Instagram"
- },
  "the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory": {
   "at": "2026-12-19T10:01:17.744Z",
   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory"
@@ -4346,5 +4262,81 @@
  "comentr.com/aiml/01mae52zvhw781p059b8jc3b27": {
   "at": "2026-12-22T08:01:21.576Z",
   "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\""
+ },
+ "digitaltrends.com/computing/anthropic-self-improving-ai-2027-speed-limit": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Anthropic expects AI that can improve itself by next summer, and its CEO wants a speed limit"
+ },
+ "analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally"
+ },
+ "unite.ai/jfrog-details-skills-sh-campaign-delivering-a-windows-infostealer": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "JFrog Details Skills.sh Campaign Delivering a Windows Infostealer"
+ },
+ "scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters"
+ },
+ "webtekno.com/meta-yapay-zeka-korsan-kitap-detaylari-h230983.html": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Neler Dönmüş Neler: Meta’nın Yapay Zekâ Eğitimi İçin Kullandığı Korsan Kitapların Detayları Ortaya Çıktı"
+ },
+ "cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "ASML shares fall 3% after House passes bill tightening AI export controls"
+ },
+ "testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Google launches native Antigravity app on Android and iOS"
+ },
+ "the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Around 9,100 malicious skills trick AI agents into installing malware"
+ },
+ "teknoblog.com/abd-cip-ihracati-nvidia-kisitlama": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Nvidia hakkındaki iddiaların ardından ABD’den çip ihracatına üç yeni kısıtlama"
+ },
+ "testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context"
+ },
+ "the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans"
+ },
+ "unite.ai/sap-enters-exclusive-talks-to-acquire-ai-planning-company-pigment": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "SAP Enters Exclusive Talks to Acquire AI Planning Company Pigment"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kullaniminin-artisiyla-enerji-sektorunde-verimlilik-ve-tuketim-dengesi-one-cikiyor/4166933": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Yapay zeka kullanımının artışıyla enerji sektöründe verimlilik ve tüketim dengesi öne çıkıyor"
+ },
+ "digitaltrends.com/computing/congress-just-voted-331-0-to-track-exported-ai-chips": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Congress just voted 331-0 to track exported AI chips after weeks of Nvidia drama"
+ },
+ "yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Scaler to invest Rs 3,000 Cr over 30 years in AI education, research"
+ },
+ "analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Cognizant Launches Oracle Finance Service With OpenAI Models"
+ },
+ "unite.ai/korea-southern-power-demonstrates-autonomous-plant-ai-and-robot-inspections": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Korea Southern Power Demonstrates Autonomous Plant AI and Robot Inspections"
+ },
+ "analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Anthropic Puts a 14-Day Speed Bump on AI Self-Improvement"
+ },
+ "9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted": {
+  "at": "2026-12-22T09:01:21.445Z",
+  "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it"
  }
 }
