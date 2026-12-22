@@ -2,7 +2,7 @@
 // Her rakam raporun resmi sayfasından veya basın bülteninden alınmıştır; kaynak bağlantısı her kayıtta.
 // Yeni rapor eklerken: tarih (YYYY-MM-DD), resmi adres, yöntem (örneklem) ve 3-4 doğrulanmış bulgu.
 
-export const REPORTS_CHECKED = '2026-12-16';
+export const REPORTS_CHECKED = '2026-12-22';
 
 /** Konular (süzgeç) */
 export const REPORT_TOPICS = [
@@ -706,6 +706,26 @@ export const REPORTS = [
       { value: '9/10', tr: 'Yapay zeka konuşmalarından iş dışında geçenlerin oranı', en: 'Share of AI conversations that happen outside work' },
       { value: '26 kat - 7 kat', valueEn: '26x vs 7x', tr: 'En yüksek ve en düşük kullanımlı ülke gruplarının farkı: tüm yetişkinlerde ve etkin internet kullanıcılarında', en: 'Adoption gap between top and bottom fifth of countries: all adults vs. active internet users' },
       { value: '%17', valueEn: '17%', tr: 'Yetişkinlerin yapay zeka etkileşimlerinde öğrenmenin payı; işten fazla', en: 'Learning’s share of adult AI interactions, more than work' },
+    ],
+  },
+  {
+    slug: 'ey-work-reimagined-2026',
+    publisher: 'EY',
+    title: 'EY 2026 Work Reimagined study',
+    titleTr: 'EY 2026 Çalışma Hayatının Yeniden Tasarımı Araştırması',
+    date: '2026-12-09',
+    topics: ['is-gucu'],
+    url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned',
+    method: { tr: '70’ten fazla ülke ve 19 sektörden 21.500 tam zamanlı çalışan; saha çalışması Ağustos - Eylül 2026', en: '21,500 full-time employees in more than 70 countries and 19 industry sectors; fieldwork August - September 2026' },
+    summary: {
+      tr: 'EY’nin araştırması, yapay zeka kullanımının işyerinde neredeyse herkese yayıldığını ama işin yapay zekayla birlikte yeniden tasarlanmadığı yerde değerin kaybolduğunu söylüyor. Çalışanların yalnızca üçte biri kadarı iş akışlarının yeniden tasarlandığını görmüş.',
+      en: 'EY’s study finds AI use is now nearly universal at work, but value is lost where work has not been redesigned alongside it. Only about a third of employees have seen their workflows redesigned.',
+    },
+    findings: [
+      { value: '%75 → %95', valueEn: '75% → 95%', tr: 'İşyerinde yapay zeka kullanan çalışanlar (2024 - 2026)', en: 'Employees using AI in the workplace (2024 to 2026)' },
+      { value: '%23 → %68', valueEn: '23% → 68%', tr: 'Yapay zekayı her gün kullanan çalışanlar (2024 - 2026)', en: 'Employees using AI daily (2024 to 2026)' },
+      { value: '%35', valueEn: '35%', tr: 'İş akışlarının yapay zekayla birlikte yeniden tasarlandığını görenler', en: 'Have seen workflows redesigned alongside AI' },
+      { value: '%58', valueEn: '58%', tr: 'Yapay zeka ajanlarının işini kontrol etmenin daha fazla çaba gerektireceğine inananlar', en: 'Believe checking the work of AI agents will take more effort' },
     ],
   },
 ];
