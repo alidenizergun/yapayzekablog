@@ -1,100 +1,4 @@
 {
- "digg.com/ai/4lmg9s7m": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "AI judges gave model bias better cover in tests, Owain Evans reports"
- },
- "digg.com/ai/mpt51m0y": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "Researchers say AI helped prove key Signal security properties at the machine-code level"
- },
- "digg.com/ai/s45xhbvj": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "MATS says Summer 2027 AI fellowship applications are open"
- },
- "digg.com/ai/230fgx20": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "Prime Intellect reports higher chip-design AI accuracy—and a smaller bill"
- },
- "siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "Foundation Friday: Google, OpenAI and Meta release new AI models"
- },
- "unite.ai/grok-bot-adds-apple-carplay-support-for-voice-task-delegation": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "Grok Bot Adds Apple CarPlay Support for Voice Task Delegation"
- },
- "unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "OpenAI Brings Skydive to Windows with Temporary Free Access"
- },
- "digg.com/ai/3naa2sxg": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "Chamath pitches $750K–$2M+ a year in cash for 8090 sales hires"
- },
- "digitaltrends.com/computing/chatgpt-can-now-see-what-you-see-while-talking-to-you-and-that-changes-everything": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "ChatGPT can now see what you see while talking to you, and that changes everything"
- },
- "nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called th"
- },
- "digg.com/ai/mejy69rv": {
-  "at": "2026-12-19T01:01:21.936Z",
-  "title": "WIRED: US weighs an AI-chip kill switch, and Nvidia isn't a fan"
- },
- "scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned"
- },
- "forum.effectivealtruism.org/posts/cpplp9qiwk8fwkqrh/a-big-living-list-of-mental-health-resources-for-ea-and-ai": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Mental health resiliency 101 for people experiencing shorter timelines"
- },
- "9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit"
- },
- "digg.com/ai/vdlk1hj7": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Inferact reports Kimi on TPU v7 gets 1.9–2.6× GB200’s tokens per dollar on AgentX at equal interactivity"
- },
- "digg.com/ai/xcs1pwkn": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Tarasha Khurana spots a familiar keyframe trick in Atlas’s technical report"
- },
- "digg.com/ai/wmy6tx1q": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Vercel says LangChain’s Raven-1 is now on AI Gateway, free through December 31, 2026"
- },
- "openai.com/index/faster-inference-with-etched": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its p"
- },
- "marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute"
- },
- "digg.com/ai/icjhlq2a": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "METR says its open-source Hawk platform can test AI agents for days"
- },
- "digg.com/ai/beg0y92h": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Nvidia unveils Nemotron Cascade 3, saying it uses about 3B active parameters per token"
- },
- "fastcompany.com/91659959/skydive-chatgpt-openai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "ChatGPT’s Skydive is amazing in ways I didn’t expect"
- },
- "digg.com/ai/tnxhwh9c": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "David Duvenaud announces Post-AGI Workshop for April 17–18, 2027"
- },
- "digg.com/ai/p22yhpl5": {
-  "at": "2026-12-19T02:01:20.212Z",
-  "title": "Perplexity says Gemini Helium is now live in Search and Computer"
- },
  "lesswrong.com/posts/xeyhqidscnfcsmjdz/curating-the-library-of-babel-human-connection-in-a-world-of": {
   "at": "2026-12-19T03:01:20.888Z",
   "title": "Curating the Library of Babel: Human Connection in a World of Infinite Content"
@@ -4262,5 +4166,53 @@
  "iacr.org/policy/ai_statement.html": {
   "at": "2026-12-22T01:01:19.748Z",
   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research"
+ },
+ "siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Agent harness developer Earendil raises $25M in seed funding"
+ },
+ "digg.com/ai/zbiuxeep": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Google says its AI year included Gemini launches—and TPUs in space"
+ },
+ "siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals"
+ },
+ "digg.com/ai/xambo3wr": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Joe Gebbia announces online Social Security name changes after marriage, John Arnold says"
+ },
+ "digg.com/ai/crul0f2s": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "SpaceX says Starship is orbiting Earth; Shaun Maguire sees a sci-fi dream"
+ },
+ "techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs — cutting power draw and heat ahead of a possible 2030 launch"
+ },
+ "digg.com/ai/hns0s2ww": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Dharmesh unveils AgentFirst; @jasonlk isn’t buying its AI-buyer premise"
+ },
+ "computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding"
+ },
+ "hardwired-pause.ai/paper": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "\"Shut it all down\" is currently the best option for an international AI treaty"
+ },
+ "digg.com/ai/pv7b0k07": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Elicit’s new grantmaking engine maps 2,411 AI safety groups, its team says"
+ },
+ "digg.com/ai/frj1eg52": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "X post: House passes Export Controls Modernization Act 331–0 after Senate unanimous consent"
+ },
+ "theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+  "at": "2026-12-22T02:01:24.306Z",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports"
  }
 }
