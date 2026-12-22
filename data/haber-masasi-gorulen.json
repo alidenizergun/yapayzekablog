@@ -1,36 +1,4 @@
 {
- "ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unav"
- },
- "digg.com/ai/qu1t3n7e": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "Finland’s Stubb predicts AI catastrophe within months, according to Rohan Paul"
- },
- "shiftdelete.net/chatgpt-for-marketing-eklentisi": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "ChatGPT for Marketing eklentisi kullanıma açıldı"
- },
- "analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "Anthropic Wants to Stop Claude From Building Better AI Models"
- },
- "axios.com/2026/12/19/openai-skydive-security-nightmare": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "The security nightmare hiding inside OpenAI's Skydive"
- },
- "axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google"
- },
- "theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "The year AI got better, and the backlash got worse"
- },
- "digg.com/ai/ay46pn0n": {
-  "at": "2026-12-19T15:42:19.515Z",
-  "title": "An instructor’s upbeat AI story ends with paper finals—and no AI"
- },
  "digg.com/ai/bl230y8r": {
   "at": "2026-12-19T16:28:38.317Z",
   "title": "FAA denies plans to replace air traffic controllers with AI. The job description still matters."
@@ -4626,5 +4594,105 @@
  "unite.ai/burnham-chairs-first-ai-cabinet-committee-meeting-on-cyber-resilience": {
   "at": "2026-12-22T15:01:26.719Z",
   "title": "Burnham Chairs First AI Cabinet Committee Meeting on Cyber Resilience"
+ },
+ "research.google/blog/embedding-free-topic-discovery-in-google-shopping": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Embedding-free topic discovery in Google Shopping"
+ },
+ "testingcatalog.com/openai-prepares-chatgpt-business-credits-for-data-sharing": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "OpenAI prepares ChatGPT Business credits for data sharing"
+ },
+ "digg.com/ai/sc47jymv": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Jeremy Stern makes the case for profiles AI can’t fake"
+ },
+ "thenextweb.com/news/harvey-sp-global-capital-iq-data-legal-ai-deal-teams": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Harvey will bring S&P Global’s financial data into its legal AI"
+ },
+ "techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar"
+ },
+ "punchbowl.news/article/tech/winners-losers-congress-chips-package": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administrati"
+ },
+ "tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster"
+ },
+ "teknoblog.com/gemini-sohbet-icinde-arama": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Google Gemini’de uzun yanıtları gizlemeyi ve sohbetin içinde arama yapmayı deniyor"
+ },
+ "thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "SoftBank and Daiwa House begin testing humanoid robots for floor work"
+ },
+ "digg.com/ai/k87ppzww": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Huang’s Nvidia pitch: rent where compliance questions arise, keep selling to trusted partners"
+ },
+ "9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products"
+ },
+ "thenextweb.com/news/anthropic-claude-constitution-v2-whistleblowing-ai-agents": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Anthropic tells Claude not to blow the whistle in its new constitution"
+ },
+ "9to5mac.com/2026/12/22/happy-hour-622": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac"
+ },
+ "unite.ai/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Anthropic Adds Cross-Project Messaging to Claude Apps in Beta"
+ },
+ "digg.com/ai/g8m9eqju": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Cisco takes a victory lap as it reports 1 million security AI model downloads"
+ },
+ "digg.com/ai/9j6l8z7h": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "SAP wants to buy Pigment. Even AI agents need a business plan."
+ },
+ "teknoblog.com/xpeng-yoyo-robotaksi-guangzhou": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "XPeng Yoyo robotaksisi Guangzhou’da davetiyesiz kullanıma açıldı"
+ },
+ "thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Mujin raises $168M to expand the software that runs factory robots"
+ },
+ "2026.shallowreview.ai": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Shallow review of technical AI safety, 2026"
+ },
+ "defensesindepth.bio/quantifying-the-mathocalypse": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "AI agents come for biology?"
+ },
+ "webtekno.com/kendi-uygulamalarinizi-kendiniz-kodladiginiz-violet-phone-h231043.html": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Kendi Uygulamalarınızı Kendiniz Kodladığınız Sudan Ucuz Bir Telefon Tanıtıldı: İşte Yeni Violet Phone!"
+ },
+ "thenextweb.com/news/ajay-patel-world-id-bots-deepfakes-holiday-shopping": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "‘You were racing a machine’: Ajay Patel on bots and safer holiday shopping"
+ },
+ "zdnet.com/tech/apple-ios-27-3-1-zero-day-patch": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "İsrail, Hollanda merkezli yapay zeka şirketi Nebius ile 778 milyon dolarlık anlaşma imzaladı"
+ },
+ "theguardian.com/technology/2026/dec/21/ai-changes-work-jobs": {
+  "at": "2026-12-22T16:01:25.211Z",
+  "title": "AI changed work in 2026 – just not how most predicted"
  }
 }
