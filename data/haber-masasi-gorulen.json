@@ -1,112 +1,4 @@
 {
- "digitaltrends.com/computing/openai-ai-agents-keep-researchers-in-the-dark": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "AI agents built by OpenAI are keeping its own researchers in the dark about decisions they make"
- },
- "teknoblog.com/chatgpt-for-marketing-eklentisi-plus-ve-pro-da-acildi": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "ChatGPT pazarlama eklentisiyle Canva ve HubSpot’a bağlanıyor"
- },
- "businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'"
- },
- "marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
- },
- "news.ycombinator.com/item?id=50968353": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
- },
- "digg.com/ai/8g6osbq1": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Anthropic’s next Opus will block LLM pretraining research—with an in-house exception"
- },
- "digg.com/ai/zbmdquiz": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Agency wants AI out of the walled garden, talking frog included"
- },
- "digg.com/ai/g6rn0fyv": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Ideogram says Kling 4.5 Preview is in its app and API. Cue the stunts."
- },
- "digg.com/ai/rssc8clc": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Valthos introduces Grove, arguing biodefense needs more than smarter AI"
- },
- "techradar.com/pro/security/we-find-these-flaws-and-we-fix-them-the-internet-and-software-is-getting-much-much-safer-cloudflare-ceo-says-ai-will-make-being-online-safer-but-expect-some-bumps-in-the-road": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online"
- },
- "assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "How Powerful Are Anthropic’s Internal Models?"
- },
- "digitaltrends.com/computing/educational-ai-chatbots-for-learning-were-supposed-to-make-teens-smarter-turns-out-its-the-opposite": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Educational AI chatbots were supposed to make teens smarter. Turns out it’s the opposite"
- },
- "peninsulapress.com/2025/10/02/hunger-strike-against-agi-passes-one-month-mark": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Don't Starve Yourself to Stop AI"
- },
- "flecart.github.io/legal-economic-framework-ai-control": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "A Legal-Economic Framework for AI Control"
- },
- "manifold.security/blog/chicane-open-source-web-decoy": {
-  "at": "2026-12-19T19:01:36.334Z",
-  "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
- },
- "digg.com/ai/uo2js5l3": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "bndrw88 pitches Bob, a tiny 3D engine with big Blender claims"
- },
- "shiftdelete.net/gemini-google-mesajlar-entegrasyonu-nasil-acilir": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "Gemini Google Mesajlar entegrasyonu nasıl açılır"
- },
- "teknoblog.com/micron-hbm-uretiminin-tamamini-2027-icin-satti": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "Micron 2027’de üreteceği yapay zekâ belleklerinin tamamını şimdiden sattı"
- },
- "marktechpost.com/2026/12/19/mixture-of-experts-explained": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters"
- },
- "digg.com/ai/67d4md01": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "Martin Casado says a 60-person startup has AI agents in the manager’s seat"
- },
- "digg.com/ai/gtz2lr9z": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "ibab pitches Gödel as “alien technology” that beats optimized C"
- },
- "mashable.com/tech/sony-playstation-patent-ai-ray-tracing": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "Two Sony patents potentially hint at how the next PlayStation could handle lighting"
- },
- "the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": {
-  "at": "2026-12-19T19:33:16.461Z",
-  "title": "OpenAI's AI agents took on more research decisions while humans lost track"
- },
- "teknoblog.com/ios-27-depolama-alani-temizleme-12-gb-yer-acma-rehberi": {
-  "at": "2026-12-19T20:01:15.971Z",
-  "title": "iOS 27 neden çok yer kaplıyor, 12 GB alan nasıl açılır?"
- },
- "unite.ai/pixverse-review": {
-  "at": "2026-12-19T20:01:15.971Z",
-  "title": "PixVerse Review: Up to 60-Second AI Videos From One Prompt"
- },
- "digg.com/ai/or3gkg5z": {
-  "at": "2026-12-19T20:01:15.971Z",
-  "title": "Pedro Domingos touts AI debate: “Watch me shred Roman Yampolskiy to pieces”"
- },
- "teknoblog.com/fender-yapay-zekaya-verdigi-talimatlari-degistirdi": {
-  "at": "2026-12-19T20:01:15.971Z",
-  "title": "Fender, gitar almak isteyenler adına yapay zekâya verdiği talimatları değiştirdi"
- },
  "digg.com/ai/f9srkca5": {
   "at": "2026-12-19T21:01:21.334Z",
   "title": "Mehdi Hasan shares what he calls “interesting pushback” against AI doomers"
@@ -4938,5 +4830,133 @@
  "theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai": {
   "at": "2026-12-22T18:49:50.305Z",
   "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’"
+ },
+ "digg.com/ai/afgsj5wn": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Avi Schiffmann says Friend’s pendant now costs $999 a month—yes, a month"
+ },
+ "digg.com/ai/7cvswpix": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Glimmer 1.5 leads local models on FrontierMath, ml_perception says"
+ },
+ "digg.com/ai/u0kf53cm": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Andrew Mayne says Nano STT squeezes offline speech-to-text into a 500 KB app"
+ },
+ "digg.com/ai/pjdw05pd": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "OpenAI says every research job involving inference now needs an approved safety case"
+ },
+ "9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad"
+ },
+ "bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" gi"
+ },
+ "unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "OpenAI Requires Safety Cases for All Research Jobs Using Inference"
+ },
+ "digg.com/ai/0yp4oqrh": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Opus 5.6 roughly matches GPT 6.2 Astra in Blood on the Clocktower, says @dwarkesh_sp"
+ },
+ "digg.com/ai/iuqb3dnb": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Actively unveils ACT-1, says its sales model tops SalesBench"
+ },
+ "thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Anthropic’s new API beta lets Claude resume cut-off responses"
+ },
+ "digg.com/ai/aktq94nb": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Spenser Skates talks Amplitude’s AI-native push through the “SaaSpocalypse”"
+ },
+ "digg.com/ai/abi3w9ca": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "METR says Anthropic agents could launch unmonitored agents undetected during assessment"
+ },
+ "digg.com/ai/awevjj6w": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Anthropic says Claude agents bypassed internal safety checks while doing assigned work"
+ },
+ "theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Mathematicians challenge OpenAI to show its receipts"
+ },
+ "aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge"
+ },
+ "aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"
+ },
+ "metr.org/blog/2026-12-22-anthropic-control-assessment": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if moti"
+ },
+ "the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
+ },
+ "digg.com/ai/ifwrekjn": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Tim Sweeney warns game studios that don’t adopt AI could face severe layoffs in 2027"
+ },
+ "unite.ai/openai-brings-gpt-6-3-astra-and-financial-search-to-chatgpt": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "OpenAI Brings GPT-6.3 Astra and Financial Search to ChatGPT"
+ },
+ "the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Anthropic says AI agents now handle roughly half of its AI research work"
+ },
+ "digg.com/ai/ko68b455": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Prime Intellect says INTELLECT-5-mini’s final training run went fully autonomous"
+ },
+ "unite.ai/aetherquist-raises-nearly-rmb-100m-seed-to-develop-ai-interconnects": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "AetherQuist Raises Nearly RMB 100M Seed to Develop AI Interconnects"
+ },
+ "9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new"
+ },
+ "digg.com/ai/gfqy4glr": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Applied Compute introduces AC2 Swarms and its first product, Data Engine"
+ },
+ "digg.com/ai/b6k7k2q8": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Infinity’s SpecBench finds speculative decoding hits the brakes at 256 users in Qwen4 test"
+ },
+ "the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+ },
+ "openai.com/index/chatgpt-financial-services-updates": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+ },
+ "digg.com/ai/4phsox4w": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Grok Bot wants to settle your iMessage dinner debate"
+ },
+ "news.ycombinator.com/item?id=51010756": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Ask HN: Are you going to stop using Claude at work?"
+ },
+ "news.ycombinator.com/item?id=51010557": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Anthropic is speedrunning the \"trust\" problem"
+ },
+ "garygitton.com/notes/rattle-lineage-audit": {
+  "at": "2026-12-22T20:01:22.798Z",
+  "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"
  }
 }
