@@ -1,28 +1,4 @@
 {
- "donanimhaber.com/gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor--214408": {
-  "at": "2026-12-19T12:01:22.850Z",
-  "title": "GPT-Live-1.2 tanıtıldı: ChatGPT artık aynı anda dinleyebiliyor, konuşabiliyor ve görebiliyor"
- },
- "businessinsider.com/bi-today-saturday-newsletter-math-nerds-ai-problems-2026-12": {
-  "at": "2026-12-19T12:01:22.850Z",
-  "title": "AI is solving math's hardest problems. The math nerds want receipts."
- },
- "teknoblog.com/raycast-agents-claude-ve-codex-i-bulusturuyor": {
-  "at": "2026-12-19T12:01:22.850Z",
-  "title": "Raycast’in yeni Mac uygulaması Claude Code’da başlayan işi Codex’te sürdürüyor"
- },
- "the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai": {
-  "at": "2026-12-19T12:01:22.850Z",
-  "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI"
- },
- "tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
-  "at": "2026-12-19T12:01:22.850Z",
-  "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings"
- },
- "wired.com/story/dune-ai-weapons-warfare": {
-  "at": "2026-12-19T12:01:22.850Z",
-  "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should"
- },
  "donanimhaber.com/insandan-1-000-kat-hizli-tepki-veren-robot-bacak-gelistirildi--214400": {
   "at": "2026-12-19T13:01:22.347Z",
   "title": "İnsan refleksinden 1.000 kat hızlı tepki veren robot bacak geliştirildi"
@@ -4502,5 +4478,97 @@
  "fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
   "at": "2026-12-22T12:01:22.792Z",
   "title": "The programming language behind AI’s biggest math breakthroughs"
+ },
+ "scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "China needs legal framework for robots, embodied AI, party journal says"
+ },
+ "shiftdelete.net/google-tiklamalar-azaliyor-yazisi-silindi": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Google, AI yüzünden tıklamalar azalıyor dedi sonra paylaşımı sildi!"
+ },
+ "teknoblog.com/lg-ve-google-otomobiller-icin-gemini-i-test-ediyor": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "LG ve Google, Gemini’ı otomobillere taşımak için iş birliğini genişletiyor"
+ },
+ "tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward"
+ },
+ "cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork "
+ },
+ "digg.com/ai/dhykrjrw": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "JFrog report: Fake skills for AI coding agents reach top of skills.sh directory"
+ },
+ "9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator"
+ },
+ "unite.ai/formation-bio-licenses-miv-711-for-ai-native-clinical-development": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Formation Bio Licenses MIV-711 for AI-Native Clinical Development"
+ },
+ "webrazzi.com/2026/12/22/paribu-art-in-yapay-zeka-destekli-yaratici-uretim-surecleri-webrazzi-sessions-builders-ta-konusuldu": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Paribu Art'ın yapay zeka destekli yaratıcı üretim süreçleri Webrazzi Sessions: Builders'ta konuşuldu"
+ },
+ "vals.ai/research/hand-built-language-model": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, wit"
+ },
+ "computerworld.com/article/4264391/anthropics-claude-5-6-models-may-quietly-switch-to-older-versions.html": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Anthropic’s Claude 5.6 models may quietly switch to older versions"
+ },
+ "webtekno.com/google-once-itiraf-etti-sonra-yayindan-kaldirdi-h231026.html": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Google Önce İtiraf Etti, Sonra Yayından Kaldırdı: ‘’Arama Sonuçları ve Yapay Zekâ…‘’"
+ },
+ "donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı"
+ },
+ "ft.com/content/e067585f-172f-41df-9175-4821b3e83215": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ fr"
+ },
+ "digg.com/ai/xx2ehj6l": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "ELLIS says Amazon is backing a measuring stick for AI building AI"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/articleshow/136951084.cms": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress"
+ },
+ "tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding"
+ },
+ "teknoblog.com/yeni-ev-kuranlar-icin-7-teknoloji-firsati": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Yeni ev kuranlar için 1.749 TL’den başlayan 7 teknoloji fırsatı"
+ },
+ "techradar.com/pro/openai-voyager-will-get-its-latest-ai-tools-to-businesses-and-researchers-to-help-solve-the-worlds-biggest-problems": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "OpenAI Voyager will get its latest AI tools to businesses and researchers to help solve the world's biggest problems"
+ },
+ "fastcompany.com/91658859/the-year-ai-forced-us-to-ask-what-writing-is-for?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "The year AI forced us to ask what writing is for"
+ },
+ "unite.ai/hcltech-launches-chennai-hub-to-test-amd-ai-deployments": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "HCLTech Launches Chennai Hub to Test AMD AI Deployments"
+ },
+ "rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code": {
+  "at": "2026-12-22T13:01:21.203Z",
+  "title": "Does Software Architecture Still Matter When AI Writes All the Code"
  }
 }
