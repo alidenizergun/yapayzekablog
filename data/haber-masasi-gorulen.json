@@ -1,56 +1,4 @@
 {
- "lesswrong.com/posts/xeyhqidscnfcsmjdz/curating-the-library-of-babel-human-connection-in-a-world-of": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Curating the Library of Babel: Human Connection in a World of Infinite Content"
- },
- "digg.com/ai/52my0suu": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "@herbiebradley disputes predictions of AI hiding from humans in a future Hugging Face-style incident"
- },
- "digg.com/ai/3dlye1ac": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "PARRY’s developers report a 31–47-point drop in multi-turn AI attack success"
- },
- "digg.com/ai/7qr8gje8": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Anthropic says its next Opus will block LLM pretraining research"
- },
- "anthropic.com/news/expanding-safeguards-ai-research": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thin"
- },
- "theaidigest.org/village": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals"
- },
- "digg.com/ai/rh4hj9p9": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Loyal announces Pack of Pups, a mixture-of-experts model"
- },
- "digg.com/ai/xs357gxp": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Perplexity estimates Computer did $105M worth of work in its first month in Slack"
- },
- "pandaily.com/minimax-finance-last-exam-benchmark-ai-agents-financial-workflows": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "MiniMax Details Finance Last Exam Benchmark Testing AI Agents on Senior Review"
- },
- "pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation"
- },
- "pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper"
- },
- "unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus"
- },
- "yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr": {
-  "at": "2026-12-19T03:01:20.888Z",
-  "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr"
- },
  "digg.com/ai/pv66xxqg": {
   "at": "2026-12-19T04:01:24.397Z",
   "title": "WilliamBarrHeld cheers Marin’s place among open-model heavyweights—with asterisks"
@@ -4214,5 +4162,57 @@
  "theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
   "at": "2026-12-22T02:01:24.306Z",
   "title": "Nvidia scandal propels Congress to crack down on chip exports"
+ },
+ "digg.com/ai/mcx5w0xt": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Anthropic user says account was disabled after subscription cancellation"
+ },
+ "openasteroidimpact.org": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Time to Influence the Future"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/ai-poses-harder-to-predict-risks-for-insurers-in-2027/articleshow/136936983.cms": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "AI poses harder-to-predict risks for insurers in 2027"
+ },
+ "digg.com/ai/h05kon4h": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Kimi announces K3.2 Flash: smaller model, million-token context"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Anthropic opens Claude's safety training process, acknowledges limits in AI testing"
+ },
+ "unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads"
+ },
+ "mutable.cc/blog/deepseek-is-crushing-anthropic": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations"
+ },
+ "kimi.ai/blog/kimi-k3-2-flash": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Kimi K3.2 Flash"
+ },
+ "digg.com/ai/ff8z2x2r": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Robinhood says Grok Bot can go from market research to making trades"
+ },
+ "pandaily.com/volcano-engine-veknow-knowledge-engine-enterprise-context-ai-agents": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Volcano Engine Launches veKnow Knowledge Engine to Compile Enterprise Data for AI Agents"
+ },
+ "pandaily.com/li-di-startup-tuanzi-consumer-multi-agent-app-on-device-model": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device Model"
+ },
+ "magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Is It Still Worth Learning to Code in the Age of AI?"
+ },
+ "magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
+  "at": "2026-12-22T03:01:22.777Z",
+  "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
  }
 }
