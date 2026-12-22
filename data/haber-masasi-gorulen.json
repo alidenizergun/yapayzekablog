@@ -1,56 +1,4 @@
 {
- "digg.com/ai/pv66xxqg": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "WilliamBarrHeld cheers Marin’s place among open-model heavyweights—with asterisks"
- },
- "economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind"
- },
- "yourstory.com/2026/12/deepwork-times-ai": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Why deep work is becoming more important in the age of AI"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/articleshow/136867818.cms": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Chuck Schumer says putting guardrails on AI will top Democrats' agenda in new Congress"
- },
- "digg.com/ai/oedt4gnx": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Researchers say Weight-Space Sampling gives LLMs variety at temperature zero"
- },
- "unite.ai/metas-muse-interests-connector-will-share-preference-summaries": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Meta’s Muse Interests Connector Will Share Preference Summaries"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices"
- },
- "digg.com/ai/96vq5j1y": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "@avt_im announces NeurIPS paper “Thompson Sampling using Prior-fitted Diffusion Transformers”"
- },
- "digg.com/ai/9hvoxii8": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Bloomberg: University of Toronto’s cyberattack backup plan includes paper"
- },
- "digg.com/ai/ybdiynro": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Noats co-creator @hnshah says local AI finally caught up with his meeting-notes app"
- },
- "news.ycombinator.com/item?id=50960937": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Ask HN: How can one help improve open models?"
- },
- "openai.com/index/human-oversight-of-ai-research": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent di"
- },
- "dev.meta.ai/models/muse-video": {
-  "at": "2026-12-19T04:01:24.397Z",
-  "title": "Muse Video 2"
- },
  "digg.com/ai/lue4xp0h": {
   "at": "2026-12-19T05:01:31.322Z",
   "title": "OpenAI releases its first public benefit report; Miles Brundage calls it “weak”"
@@ -4222,5 +4170,29 @@
  "magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
   "at": "2026-12-22T03:09:43.955Z",
   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
+ },
+ "digg.com/ai/yum45h4y": {
+  "at": "2026-12-22T04:01:32.855Z",
+  "title": "Klein’s DeepMind–NHS story: the fix wasn’t AI, it was better alerts"
+ },
+ "digg.com/ai/nndy408i": {
+  "at": "2026-12-22T04:01:32.855Z",
+  "title": "Opus makes “human typos or brain farts,” teortaxesTex says"
+ },
+ "analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm": {
+  "at": "2026-12-22T04:01:32.855Z",
+  "title": "Meet PRATHAM, the Indian Army’s Homegrown 10-Billion-Parameter LLM"
+ },
+ "scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026": {
+  "at": "2026-12-22T04:01:32.855Z",
+  "title": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026"
+ },
+ "latent.space/p/ainews-claude-opus-sonnet-5-6": {
+  "at": "2026-12-22T04:01:32.855Z",
+  "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy"
+ },
+ "economictimes.indiatimes.com/tech/technology/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal/articleshow/136937374.cms": {
+  "at": "2026-12-22T04:01:32.855Z",
+  "title": "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal"
  }
 }
