@@ -1,60 +1,4 @@
 {
- "digitaltrends.com/cars/grok-bot-on-carplay-lets-you-call-your-ai-agent-without-grabbing-your-phone": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Grok Bot just landed on CarPlay to handle your work chores from the dashboard"
- },
- "ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were s"
- },
- "digg.com/ai/1k092vsg": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Vals says it now accepts community-built AI benchmarks"
- },
- "pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models"
- },
- "pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model"
- },
- "donanimhaber.com/ekran-karti-fiyatlari-satislari-vurdu-gpu-krizi-derinlesiyor--214398": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Ekran kartı fiyatları, satışları vurdu: Çin'de GPU krizi derinleşiyor"
- },
- "teknoblog.com/meta-muse-sohbetlerini-reklamlarda-kullanacak": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Meta, Muse sohbetlerine göre Instagram ve Facebook’ta reklam gösterecek"
- },
- "digg.com/ai/q42arc6q": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Organizers plan ‘Freeze the Frontier’ AI rally in New York"
- },
- "latent.space/p/ainews-gpt-live-1-2": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod"
- },
- "yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform"
- },
- "digitaltrends.com/computing/metas-muse-glimmer-1-5-brings-agent-level-ai-to-your-own-hardware": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Meta’s Muse Glimmer 1.5 brings agent-level AI to your own hardware"
- },
- "digg.com/ai/xza1zwk7": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "“Merry GPT-6.3 Astra”: @thsottiaux says a reset is coming"
- },
- "ft.com/content/c089cba1-d02f-4198-b13a-80534995808b": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and"
- },
- "digg.com/ai/oep84cbh": {
-  "at": "2026-12-19T07:01:18.514Z",
-  "title": "MIT Press announces Minds, Machines, and Brains, now accepting submissions"
- },
  "teknoblog.com/gemini-android-de-eski-mesajlari-tariyor": {
   "at": "2026-12-19T08:01:35.009Z",
   "title": "Gemini artık Android’de eski mesajlardan adres ve saat bulabiliyor"
@@ -4226,5 +4170,77 @@
  "sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026": {
   "at": "2026-12-22T06:01:46.831Z",
   "title": "The most active robotics investors in Europe in 2026"
+ },
+ "teknoblog.com/tesla-robotaksi-orlando-merkez": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Tesla, Orlando’da Universal’a üç kilometre mesafedeki depoyu robotaksi merkezine dönüştürüyor"
+ },
+ "technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Tencent opens Hy4.1 Flash beta, claiming better performance at one-twelfth the cost of Hy4"
+ },
+ "technode.com/2026/12/22/xpeng-opens-l4-robotaxi-service-to-the-public-in-guangzhou": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Xpeng opens L4 robotaxi service to the public in Guangzhou"
+ },
+ "technode.com/2026/12/22/dreame-reportedly-in-funding-talks-with-jd-com-as-robot-vacuum-shipments-plunge": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge"
+ },
+ "webtekno.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-h230974.html": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Claude Opus 5.6 ve Sonnet 5.6 Modelleri Tanıtıldı"
+ },
+ "technode.com/2026/12/22/deepseek-reportedly-plans-to-charge-consumers-for-the-first-time": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "DeepSeek reportedly plans to charge consumers for the first time"
+ },
+ "technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips"
+ },
+ "teknoblog.com/samsung-bespoke-ai-combo-2027": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Samsung’un yeni kurutmalı çamaşır makinesi montların su itici kaplamasını yenileyebiliyor"
+ },
+ "webtekno.com/claude-yilbasi-hediyesi-kullanim-limitleri-2-katina-cikiyor-h230971.html": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Claude Kullanıcılarına Yılbaşı Hediyesi: Kullanım Limitleri 2 Katına Çıkıyor"
+ },
+ "log.com.tr/meta-kullanicilarin-olusturdugu-muselarin-karsilikli-iletisim-kurmasini-saglayan-muse-networku-duyurdu": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Meta, kullanıcıların oluşturduğu Muse’ların karşılıklı iletişim kurmasını sağlayan Muse Network’ü duyurdu"
+ },
+ "analyticsindiamag.com/ai-news/triton-investment-advisors-closes-second-vc-fund-at-275-crore-exceeds-target-1": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Triton Investment Advisors Closes Second VC Fund at ₹275 Crore, Exceeds Target"
+ },
+ "shiftdelete.net/claude-kullanim-limiti-2-kat-limit-sifirlama": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Claude kullanım limitleri 2 katına çıktı"
+ },
+ "bart.gov/news/articles/2024/news20240611": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "A dialogue on AGI timelines"
+ },
+ "digg.com/ai/yxwyqlqq": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Yann LeCun says LLMs aren’t the road to human-level AI"
+ },
+ "analyticsindiamag.com/ai-news/anthropic-releases-opus-56-and-sonnet-56-tightens-ai-research-restrictions": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions"
+ },
+ "x.com/artificialanlys": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in ag"
+ },
+ "technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "China Mobile places $3.9 billion order for 52,000 AI chips, all from Huawei’s Ascend ecosystem"
+ },
+ "unite.ai/kyoto-ai-firm-joins-freee-to-expand-tailored-smb-automation": {
+  "at": "2026-12-22T07:01:19.204Z",
+  "title": "Kyoto AI Firm Joins Freee to Expand Tailored SMB Automation"
  }
 }
