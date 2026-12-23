@@ -1,64 +1,4 @@
 {
- "donanimhaber.com/anthropic-claude-un-yapay-zek-gelistirmesini-engelleyecek--214437": {
-  "at": "2026-12-20T10:01:25.263Z",
-  "title": "Anthropic, Claude'un yapay zekâ geliştirmesini engelleyecek"
- },
- "log.com.tr/grok-build-ile-artik-mac-sahibi-olmadan-iphone-uygulamasi-gelistirilebiliyor": {
-  "at": "2026-12-20T10:01:25.263Z",
-  "title": "Grok Build ile artık Mac sahibi olmadan iPhone uygulaması geliştirilebiliyor"
- },
- "digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs": {
-  "at": "2026-12-20T10:01:25.263Z",
-  "title": "ChatGPT Skydive is watching your whole screen live, turning open tabs into a security trap"
- },
- "teknoblog.com/geforce-now-hdr10-gaming-samsung": {
-  "at": "2026-12-20T10:01:25.263Z",
-  "title": "Samsung ve Nvidia, GeForce NOW oyunlarında görüntüyü odanın ışığına göre ayarlayacak"
- },
- "log.com.tr/anthropic-claudeun-model-on-egitimi-arastirmalarina-yardim-etmesini-engelleyecek": {
-  "at": "2026-12-20T10:01:25.263Z",
-  "title": "Anthropic, Claude’un model ön eğitimi araştırmalarına yardım etmesini engelleyecek"
- },
- "theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams": {
-  "at": "2026-12-20T10:01:25.263Z",
-  "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams"
- },
- "donanimhaber.com/cinli-insansi-robottan-dunyada-bir-ilk-oldugu-yerde-uc-takla-att--214441": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "Robotikte dengeleri sarsan hamle: Çinli insansı robot olduğu yerde üç takla attı"
- },
- "digg.com/ai/27md4rsh": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "x0_lua credits ChatGPT with pushing for care before father’s Guillain-Barré diagnosis"
- },
- "unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "A Clinical Psychiatrist’s Take on AI ‘Brain Fry’"
- },
- "shiftdelete.net/anthropic-rattle-programlama-dili": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "Anthropic, Rattle programlama dilini tanıttı"
- },
- "the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai"
- },
- "wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
- },
- "shiftdelete.net/newsweek-openai-davasi-telif-toplu-dava": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "Newsweek, OpenAI'a telif davası açtı"
- },
- "the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs"
- },
- "fastcompany.com/91660994/why-ebays-ceo-thinks-ai-will-be-a-boon-for-secondhand-shopping?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-20T11:01:18.952Z",
-  "title": "Why eBay’s CEO believes AI will be a boon for secondhand shopping"
- },
  "theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
   "at": "2026-12-20T12:01:27.015Z",
   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
@@ -5690,5 +5630,121 @@
  "news.ycombinator.com/item?id=51019938": {
   "at": "2026-12-23T10:01:16.269Z",
   "title": "Tell HN: Claude Is Stopping My Everything"
+ },
+ "webtekno.com/openai-yapay-zeka-ajanlari-guvenlik-onlemi-h231074.html": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "OpenAI’den Kontrolden Çıkabilecek Yapay Zekâ Ajanlarına Acil Fren: 30 Dakikada Fişi Çekiliyor!"
+ },
+ "shiftdelete.net/geforce-experience-kalkti-mi-nvidia-app": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "GeForce Experience Kalktı mı? NVIDIA App'e Geçiş"
+ },
+ "nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$25"
+ },
+ "theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "This $99 phone has a vibe-codable OS"
+ },
+ "mashable.com/tech/claude-passwords-logins": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Claude can now save your passwords and sign in automatically. Be very careful about allowing that."
+ },
+ "digg.com/ai/mcvx48xs": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Google’s Cloud blog said AI answers mean fewer clicks. Then Google deleted it."
+ },
+ "yourstory.com/2026/12/bengaluru-tech-summit-2026-karnataka-next-phase-of-technology": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Bengaluru Tech Summit 2026: Karnataka outlines its next phase of technology-led growth"
+ },
+ "cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’"
+ },
+ "unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "FRONTia Secures ¥857.7 Billion in Japan’s Fiscal 2027 Development Budget"
+ },
+ "businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Using AI to teach AI: Simulations are the Big Four's hot tool for training employees"
+ },
+ "analyticsindiamag.com/ai-news/scaler-leases-wipros-20-acre-bengaluru-campus-for-1700-crore": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Scaler Leases Wipro’s 20-Acre Bengaluru Campus for ₹1,700 Cr: Report"
+ },
+ "webrazzi.com/2026/12/23/mistral-ai-bilimsel-arastirmalara-odaklanan-yeni-ekibi-mistral-discoveryyi-duyurdu": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Mistral AI, bilimsel araştırmalara odaklanan yeni ekibi Mistral Discovery'yi duyurdu"
+ },
+ "wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point"
+ },
+ "simonwillison.net/2026/dec/23/boris-cherny": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Quoting Boris Cherny"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anthropic-guncellenen-guvenlik-kurallariyla-claudeun-insan-denetimi-disinda-calismasini-onlemeyi-hedefliyor/4168425": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Anthropic, güncellenen güvenlik kurallarıyla Claude'un insan denetimi dışında çalışmasını önlemeyi hedefliyor"
+ },
+ "axios.com/2026/12/23/ai-encryption-survival-clock": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Scoop: New AI breakthroughs cut encryption's survival clock"
+ },
+ "economictimes.indiatimes.com/tech/tech-and-gadgets/why-upgrad-is-betting-on-healthcare-ai-upgrads-chirag-samdaria-lymph-ais-deepak-singh/videoshow/136979039.cms": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Why upGrad Is Betting on Healthcare AI | upGrad’s Chirag Samdaria & Lymph AI’s Deepak Singh"
+ },
+ "analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters"
+ },
+ "axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord"
+ },
+ "businessinsider.com/amazon-ai-reset-career-ladder-software-engineers-2026-12": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Inside Amazon's Great Coding Reset"
+ },
+ "unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Nvidia Invests at Least $70B in 2026 Across 148 Funding Rounds"
+ },
+ "theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says"
+ },
+ "nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Are We Starting to Talk Like Chatbots?"
+ },
+ "nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Season’s Greetings! With an Assist From A.I."
+ },
+ "fastcompany.com/91659185/anthropics-mythos-ushered-in-a-new-era-of-cybersecurity-are-businesses-any-safer?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Anthropic’s Mythos ushered in a new era of cybersecurity. Are businesses any safer?"
+ },
+ "sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "AI companies are raising billions for products few want"
+ },
+ "businessinsider.com/nvidia-salaries-reveal-how-much-engineers-researchers-get-paid-2026-12": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "Nvidia salaries revealed: How much the chip giant pays engineers, researchers, and VPs as H-1B applications surge"
+ },
+ "mashable.com/tech/google-intelligent-eyewear-review-smart-glasses-warby-parker-gentle-monster": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face."
+ },
+ "digg.com/ai/44pemr3a": {
+  "at": "2026-12-23T11:01:25.649Z",
+  "title": "MinoicAI says it let Skydive drive a machine. Its post text skips the how."
  }
 }
