@@ -1,60 +1,4 @@
 {
- "donanimhaber.com/microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor--214444": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Microsoft, kuantum sonrası şifrelemeye geçişini hızlandırıyor"
- },
- "the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Tech companies are using terms of service to block independent AI tests"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension"
- },
- "thenextweb.com/news/india-data-centres-water-backlash-amazon-thane": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "India’s data centre boom meets a backlash over water, FT reports"
- },
- "axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself"
- },
- "donanimhaber.com/2026-da-yapay-zeka-dunyasinda-neler-oldu-one-cikan-13-gelisme--214436": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "2026'da yapay zeka dünyasında neler oldu? Öne çıkan 13 gelişme"
- },
- "marktechpost.com/2026/12/20/best-ai-agent-frameworks": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra"
- },
- "thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Experts warn AI could shrink Europe’s tax revenues, FT reports"
- },
- "thenextweb.com/news/anthropic-rattle-programming-language-formal-verification": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Anthropic releases Rattle, a language for proving code down to the bytes"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second"
- },
- "businessinsider.com/mom-ai-generated-grandchildren-photo-pregnancy-pressure-2026-12": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "My mom showed me what my future babies might look like using AI. I didn't expect to like seeing them."
- },
- "ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if mor"
- },
- "mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails"
- },
- "thenextweb.com/news/music-labels-openai-india-copyright-ani-appeal": {
-  "at": "2026-12-20T16:01:17.635Z",
-  "title": "Sony, Warner, Universal and T-Series join fight over OpenAI’s India ruling"
- },
  "donanimhaber.com/apple-siri-icin-yeni-nesil-yapay-zeka-ajanlari-gelistiriyor--214445": {
   "at": "2026-12-20T17:01:24.838Z",
   "title": "Apple, Siri için yeni nesil yapay zeka ajanları geliştiriyor"
@@ -5950,5 +5894,77 @@
  "thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai": {
   "at": "2026-12-23T15:01:22.333Z",
   "title": "Nvidia put $70bn into other companies in 2026, mostly AI, CNBC reports"
+ },
+ "siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research"
+ },
+ "digg.com/ai/tloqeu5x": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Google’s Japan AI roundup goes from Square Enix to paintings that won’t sit still"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw — RSS headlines and calendar invites can execute malicious "
+ },
+ "semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI la"
+ },
+ "the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
+ },
+ "digg.com/ai/xysfvzj3": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Gemini’s research-visuals pitch: code the charts, generate the cutaways"
+ },
+ "digg.com/ai/ogplj7bh": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Anthropic’s Model 7 can skip the written scratchpad, researcher says—and that worries him"
+ },
+ "cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows"
+ },
+ "techradar.com/pro/security/vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-windows-credentials": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Vercel pulls over 9,000 malicious 'top rated' AI skills it found stealing Windows credentials"
+ },
+ "donanimhaber.com/turk-matematikci-sam-altman-i-sikistirdi-kanitlari-gosterin--214563": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Türk matematikçi Sam Altman’a meydan okudu: “Kanıtları gösterin”"
+ },
+ "research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Transforming raw NMR spectra into precise molecular structures"
+ },
+ "theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Claude is refusing to do a ton of math now"
+ },
+ "shiftdelete.net/yapay-zeka-ile-video-olusturma-rehberi": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Yapay zeka ile video oluşturma rehberi: Hangi araç kime uygun?"
+ },
+ "digg.com/ai/o78milph": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Nvidia chips found in Iranian drones used against U.S. forces, New York Times reports"
+ },
+ "the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Coding agents can pause their own work to rewrite the software that runs them"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silic"
+ },
+ "huggingface.co/zai-org/glm-5.4": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "GLM-5.4 Weights Released"
+ },
+ "ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?sharetype=gift&token=60e0f2f3-bd0f-45a1-86df-1a692b0ccd46&syn-25a6b1a6=1": {
+  "at": "2026-12-23T16:01:25.020Z",
+  "title": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.A"
  }
 }
