@@ -1,68 +1,4 @@
 {
- "tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter": {
-  "at": "2026-12-20T13:01:29.474Z",
-  "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip"
- },
- "tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai": {
-  "at": "2026-12-20T13:01:29.474Z",
-  "title": "Students use a robotic arm controlling a mouse to play an aim trainer"
- },
- "shiftdelete.net/gemini-ekran-okuma-gizlilik-testi": {
-  "at": "2026-12-20T13:01:29.474Z",
-  "title": "Gemini telefondaki özel ekranları okuyabiliyor"
- },
- "tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus": {
-  "at": "2026-12-20T13:01:29.474Z",
-  "title": "Flipper Zero used as a live GPU monitor for Linux users"
- },
- "the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done": {
-  "at": "2026-12-20T13:01:29.474Z",
-  "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done"
- },
- "the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics": {
-  "at": "2026-12-20T13:01:29.474Z",
-  "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
- },
- "the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "OpenAI shows the AI self-optimization potential Anthropic warned about"
- },
- "shiftdelete.net/grok-build-sanal-mac-xcode-ios-uygulama": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Grok Build artık sanal Mac'te Xcode çalıştırıyor"
- },
- "thezvi.substack.com/i/229523373/a-response-is-requested": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment"
- },
- "thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment"
- },
- "the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
- },
- "the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Maybe your AI setup doesn't need a whole team of agents after all"
- },
- "teknoblog.com/github-codex-claude-code-sahte-cozum": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "GitHub’da Codex ve Claude Code hatalarına gelen sahte çözümler zararlı yazılım yüklüyor"
- },
- "digg.com/ai/chun7ax3": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Meta rolls out Muse Glimmer 1.5 open-weight model, per wesjh_’s roundup"
- },
- "digg.com/ai/jmxp3wej": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Yann LeCun says AI self-improvement needs a reality check"
- },
- "github.com/lexuge/robotic": {
-  "at": "2026-12-20T14:01:16.665Z",
-  "title": "Block Anthropic traffic from your websites"
- },
  "tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry": {
   "at": "2026-12-20T15:01:16.829Z",
   "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints"
@@ -5894,5 +5830,93 @@
  "theguardian.com/film/2026/dec/23/sam-altman-artificial-movie": {
   "at": "2026-12-23T13:01:15.171Z",
   "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?"
+ },
+ "digitaltrends.com/computing/policeai-added-more-work-for-uk-police-instead-of-redusing-it": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "UK police tried AI to speed up chores, and ended up spending more time proofreading"
+ },
+ "webtekno.com/motorola-boyna-takilan-yapay-zeka-cihazi-moto-ai-pin-h231097.html": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Motorola, Boyna Kolye Gibi Takılabilen Yapay Zekâ Cihazı Geliştiriyor"
+ },
+ "webtekno.com/samsung-ces-2027-yapay-zeka-destekli-ev-aletleri-h231103.html": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Samsung, CES 2027'de Yapay Zekâ Destekli Yeni Ev Aletlerini Tanıtacak"
+ },
+ "thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Anthropic shares lose 11% in two days, their worst run since the IPO"
+ },
+ "yourstory.com/2026/12/agent-demos-building-aws-stands-and-agentcore": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "From agent demos to production: Building with AWS Stands and AgentCore"
+ },
+ "github.com/erfanzar/inferrex": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+ },
+ "thenextweb.com/news/pwc-jensen-huang-whiskey-griggs-nvidia-auditor": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "PwC’s US boss drank whiskey on stage with Jensen Huang, FT reports"
+ },
+ "webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor"
+ },
+ "tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting to"
+ },
+ "unite.ai/cftc-selects-filevines-lois-ai-to-centralize-legal-case-management": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "CFTC Selects Filevine’s LOIS AI to Centralize Legal Case Management"
+ },
+ "arxiv.org/abs/2309.00941": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Othello-GPT is already (kinda) clean"
+ },
+ "unite.ai/bionit-labs-raises-6-7m-series-a-safe-to-develop-robotic-hands": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "BionIT Labs Raises €6.7M Series A SAFE to Develop Robotic Hands"
+ },
+ "notebookcheck.net/anthropic-announces-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.1485918.0.html": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
+ },
+ "tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process"
+ },
+ "teknoblog.com/mistral-discovery-nedir-mistral-ai-acik-bilim-ekibi": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Mistral AI, açık bilim odaklı Mistral Discovery araştırma ekibini kurdu"
+ },
+ "digg.com/ai/bznx7ywt": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "@nicolasvelezb argues for reinforcement learning in image models—even with perfect training data"
+ },
+ "yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Sarvam AI’s FY26 growth comes with a steep compute bill"
+ },
+ "technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "The Download: Science’s existential AI crisis and the right to know"
+ },
+ "teknoblog.com/motorola-moto-ai-pin-sizintisi-4k-kamera-ve-qira-asistani": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Motorola Moto AI Pin, 16 MP kamera ve gizlilik kapağıyla gelebilir"
+ },
+ "businessinsider.com/why-ai-ads-demos-ikea-design-marketing-openai-anthropic-2026-12": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Why AI ads and product demos look like they were filmed in an IKEA"
+ },
+ "engadget.com/2354734/tech-biggest-winners-of-2026": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Tech's biggest winners of 2026"
+ },
+ "symbolic.software/blog/2026-12-23-anthropic-crypto-dump": {
+  "at": "2026-12-23T14:01:25.625Z",
+  "title": "Making sense of Anthropic's crypto dump"
  }
 }
