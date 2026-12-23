@@ -1,32 +1,4 @@
 {
- "digg.com/ai/bey122r0": {
-  "at": "2026-12-20T21:01:29.292Z",
-  "title": "Bill Gurley says AI hype skips the messy business of reality"
- },
- "digg.com/ai/erfpgf16": {
-  "at": "2026-12-20T21:01:29.292Z",
-  "title": "frederickjames credits ChatGPT with saving his wife’s life"
- },
- "digg.com/ai/zx2rpswv": {
-  "at": "2026-12-20T21:01:29.292Z",
-  "title": "Researchers say an AI training backdoor can hide behind a simple “hey”"
- },
- "unite.ai/semianalysis-estimates-inner-mongolias-34-gw-data-center-pipeline": {
-  "at": "2026-12-20T21:01:29.292Z",
-  "title": "SemiAnalysis Estimates Inner Mongolia’s 34 GW Data Center Pipeline"
- },
- "digg.com/ai/4na8o51k": {
-  "at": "2026-12-20T21:01:29.292Z",
-  "title": "Harj says his fix for task overload is a Civilization-style game"
- },
- "techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing": {
-  "at": "2026-12-20T21:01:29.292Z",
-  "title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing"
- },
- "paul.koeck.dev/writeups/gemini-chat-titles": {
-  "at": "2026-12-20T21:01:29.292Z",
-  "title": "I Got a Live Feed of Everyone's Gemini Chat Titles"
- },
  "digg.com/ai/xoket4xw": {
   "at": "2026-12-20T22:01:18.443Z",
   "title": "theteknosaur says Astra identified ‘Ode to Joy’ from a silent coffee video"
@@ -6122,5 +6094,73 @@
  "e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
   "at": "2026-12-23T21:01:14.677Z",
   "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
+ },
+ "theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it "
+ },
+ "aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
+ },
+ "compassionml.com": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "A Pledge for Cooperative Alignment"
+ },
+ "digg.com/ai/jpeu66ty": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPapers reports"
+ },
+ "cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+ },
+ "digg.com/ai/40s98bwu": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Factory says it has acquired computer-use agent builder Composite"
+ },
+ "unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Sam Altman Proposes Federal AI Agency With Capability Limits"
+ },
+ "digg.com/ai/o6vtwrnp": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Researchers say Embedding Skip Connections match baseline quality with about 11% fewer training FLOPs"
+ },
+ "x.com/sama": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be rel"
+ },
+ "digg.com/ai/qow77y65": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "OpenAI wants a 2027 IPO as compute bills pile up, says The Information’s @validapau"
+ },
+ "digg.com/ai/4zm696ae": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "SpaceX reports full Starship recovery, and Musk awards Team Human a point"
+ },
+ "unite.ai/freedom-holding-plans-432-nvidia-b300-servers-for-kazakhstan-ai-hub": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub"
+ },
+ "digg.com/ai/0pz6x8ml": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Perplexity says its Cryptography Engineer can tackle the post-quantum to-do list"
+ },
+ "digg.com/ai/0z63fxcu": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Relace reports $40M revenue run rate, annualizing its last two weeks"
+ },
+ "digg.com/ai/mr6v2e4b": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Odyssey introduces Atlas, a world model that puts memory on the map"
+ },
+ "unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean"
+ },
+ "digg.com/ai/7foa5i5c": {
+  "at": "2026-12-23T22:01:15.323Z",
+  "title": "Teknium’s Slop Sans Chrome extension puts ‘game changer’ on notice"
  }
 }
