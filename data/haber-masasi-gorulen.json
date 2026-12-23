@@ -1,44 +1,4 @@
 {
- "analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained": {
-  "at": "2026-12-20T05:01:20.937Z",
-  "title": "The Top 10 Biggest Tech Acquisitions of 2026 Explained"
- },
- "ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive militar"
- },
- "teknoblog.com/openai-yapay-zeka-ajanlari-insan-denetimini-zorlastiriyor": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "OpenAI’ın Codex ajanları kritik deney kararlarını gizliyor"
- },
- "teknoblog.com/anthropic-rattle-nedir-rust-benzeri-dogrulama-dili": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "Anthropic’in Rattle dili kodu matematiksel olarak doğrulamayı hedefliyor"
- },
- "teknoblog.com/microsoft-a-azure-ve-copilot-icin-gpu-patent-davasi": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "Microsoft’a Azure ve Copilot’un yapay zekâ altyapısı için patent davası açıldı"
- },
- "shiftdelete.net/grok-bot-carplay-destegi": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "Grok Bot artık CarPlay'de kullanılabiliyor"
- },
- "teknoblog.com/claude-opus-yapay-zeka-on-egitimine-sinir-koyacak": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "Claude’un sonraki Opus modeli yapay zekâ ön eğitimine sınır koyacak"
- },
- "digg.com/ai/4u7z8qos": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "xQc hands FL Studio’s controls to ‘Skydive,’ drahirt says"
- },
- "shiftdelete.net/github-sahte-cozum-yorumu-zararli-yazilim-codex-claude-code": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "GitHub'da sahte çözüm yorumu virüs bulaştırıyor"
- },
- "digg.com/ai/oqte1rqp": {
-  "at": "2026-12-20T06:01:17.970Z",
-  "title": "DBahdanau frames ICML 2027 as a hunt for ‘compute multipliers’"
- },
  "digg.com/ai/vv26f9nc": {
   "at": "2026-12-20T07:01:17.465Z",
   "title": "Nvidia: “Trying to restrict research confuses us”"
@@ -5454,5 +5414,45 @@
  "plicara.ai/essays/bitter-lesson-still-upon-us": {
   "at": "2026-12-23T04:58:09.866Z",
   "title": "The bitter lesson is still upon us"
+ },
+ "analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns"
+ },
+ "teknoblog.com/friend-yapay-zeka-kolyesi-ayda-999-dolar-olacak": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "Friend yapay zekâ arkadaşını asistana dönüştürüyor, abonelik ücreti dikkat çekiyor"
+ },
+ "digg.com/ai/2icpkbp9": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "GPU MODE microgrants start with $250–$500 in credits, @marksaroufim announces"
+ },
+ "analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "Over 45% of Anthropic AI Agents’ Instructions Now Come From Other Agents"
+ },
+ "digg.com/ai/oi9ojwzs": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "Word games, no judges: @lumpenspace announces AI theory-of-mind benchmark"
+ },
+ "shiftdelete.net/lg-google-otomotiv-yazilim-is-birligi-ces-2027": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "LG Google otomotiv iş birliğini büyütüyor"
+ },
+ "anthropic.com/research/oss-scanner-dec-2026": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patc"
+ },
+ "digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "The AI race is so unhinged that executives are literally calling in witches"
+ },
+ "sifted.eu/articles/fastest-growing-sectors-2026": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked"
+ },
+ "digg.com/ai/7b6lk8yq": {
+  "at": "2026-12-23T06:01:21.148Z",
+  "title": "Evals for AI Engineers is out, @aiwithaish says"
  }
 }
