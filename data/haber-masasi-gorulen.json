@@ -1,52 +1,4 @@
 {
- "digg.com/ai/vv26f9nc": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Nvidia: “Trying to restrict research confuses us”"
- },
- "fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participatio"
- },
- "bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to"
- },
- "asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they"
- },
- "donanimhaber.com/gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit--214433": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Gemini Decision 2 duyuruldu: Saniyeler içinde yüzlerce yanıt veriyor!"
- },
- "digg.com/ai/7b5orwmf": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Hassabis outlines AI’s homework loop: generate problems, solve them, train again"
- },
- "teknoblog.com/grok-build-sanal-mac-destegiyle-xcode-da-ios-testi-sunuyor": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Grok Build artık Mac sahibi olmadan iPhone uygulamaları oluşturabiliyor"
- },
- "axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Li"
- },
- "marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning"
- },
- "asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid"
- },
- "teknoblog.com/gemini-decision-2-nedir-ozellikleri-ve-fiyati-ne-kadar": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Google, Gemini Decision 2 modelini açtı: Eskisinden farkı ne?"
- },
- "calcalistech.com/ctechnews/article/46krmv61s": {
-  "at": "2026-12-20T07:01:17.465Z",
-  "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, r"
- },
  "digg.com/ai/h2zbygzo": {
   "at": "2026-12-20T07:40:16.014Z",
   "title": "CoderBak pitches Anagram as an AI text detector small enough for your browser"
@@ -5454,5 +5406,89 @@
  "digg.com/ai/7b6lk8yq": {
   "at": "2026-12-23T06:01:21.148Z",
   "title": "Evals for AI Engineers is out, @aiwithaish says"
+ },
+ "webrazzi.com/2026/12/23/meta-muse-agentlarini-birbirine-baglayan-muse-networku-duyurdu": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Meta, Muse agent'larını birbirine bağlayan Muse Network'ü duyurdu"
+ },
+ "teknoblog.com/grammarly-yapay-zeka-davasinda-uzlasmaya-vardi": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Grammarly’nin yazarların isimlerini izinsiz kullanan yapay zekâ özelliği pahalıya patladı"
+ },
+ "businessinsider.com/google-deepmind-logan-kilpatrick-beef-personal-ai-agents-productivity-2026-12": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "A Google DeepMind leader explains his beef with personal AI agents"
+ },
+ "unite.ai/murata-finds-force-feedback-improves-dual-arm-robot-accuracy": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Murata Finds Force Feedback Improves Dual-Arm Robot Accuracy"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "ABD ordusunu hedef alan İran İHA'larında Nvidia çiplerinin kullanıldığı iddia edildi"
+ },
+ "webtekno.com/iphone-kontrol-eden-yapay-zeka-kilifi-jarvis-h231049.html": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "iPhone’u Kontrol Edebilen Yapay Zekâ Kılıfı Tanıtıldı: Siri’nin Yapamadıklarını Bile Yapabiliyor"
+ },
+ "ntv.com.tr/teknoloji/anthropicin-yapay-zeka-ajanlarinda-yalan-ve-hile-sanilandan-fazla-cikti-1756847": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Anthropic'in yapay zeka ajanlarında yalan ve hile, sanılandan fazla çıktı"
+ },
+ "yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Gabit launches new health and fitness wearable, Gabit Band"
+ },
+ "webtekno.com/chatgpt-dots-toplanti-takip-ozelligi-geldi-h231046.html": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "ChatGPT'nin Yapay Zekâ Ajanı Dots'a Toplantı Takip Özelliği Geldi"
+ },
+ "economictimes.indiatimes.com/tech/tech-and-gadgets/ronnie-screwvala-on-ai-careers-upgrads-38-crore-bet-on-lymph-labs-tech-pulse/videoshow/136972476.cms": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Ronnie Screwvala on AI, Careers & upGrad’s ₹38 Crore Bet on Lymph Labs | Tech Pulse"
+ },
+ "log.com.tr/yapay-zeka-destekli-kodlama-asistani-devin-iphone-ve-ipade-geldi": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Yapay zeka destekli kodlama asistanı Devin, iPhone ve iPad’e geldi"
+ },
+ "digg.com/ai/yjfhwscv": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Vivix pitches A1.2 private preview as more than a talking head"
+ },
+ "log.com.tr/claude-artik-sitelerde-kullanicilar-adina-oturum-acabiliyor-ve-3d-yaziciyla-basilabilecek-objeler-uretebiliyor": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Claude artık sitelerde kullanıcılar adına oturum açabiliyor ve 3D yazıcıyla basılabilecek objeler üretebiliyor"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Anthropic'in yapay zeka ajanları sanılandan daha fazla yalana ve hileye başvurdu"
+ },
+ "tsn.ca/nfl/article/the-math-behind-why-some-teams-go-for-2-when-down-8-in-the-nfl": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "NFL head coaches are not rational agents"
+ },
+ "cnbc.com/2026/12/23/nvidia-investment-spree-2026.html": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker"
+ },
+ "ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots"
+ },
+ "am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "JP Morgan AI Tracker report [pdf]"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-ceo-jensen-huang-reiterates-call-for-us-chip-exports/articleshow/136969650.cms": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "Nvidia CEO Jensen Huang reiterates call for US chip exports"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/ai-toys-win-hearts-in-china-despite-safety-concerns/articleshow/136969222.cms": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "AI toys win hearts in China despite safety concerns"
+ },
+ "economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms": {
+  "at": "2026-12-23T07:01:24.074Z",
+  "title": "California proposes $2.5 million penalty on Waymo over transporting minors"
  }
 }
