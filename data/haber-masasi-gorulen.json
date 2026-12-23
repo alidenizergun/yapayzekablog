@@ -1,60 +1,4 @@
 {
- "thenewstack.io/bun-javascript-aot-compiler": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU u"
- },
- "digg.com/ai/i2vkddqc": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Matt Shumer announces Aftershock II with a million-player victory lap"
- },
- "businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Satya Nadella has an idea for lowering the cost of fighting AI cyberattacks"
- },
- "digg.com/ai/ym6phqlk": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Dan Jeffries predicts a 2028 do-over for AI warning attributed to Max Tegmark"
- },
- "digg.com/ai/rxdbga3j": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "A nanoGPT record bid claims 2,265 steps—and promises the receipts"
- },
- "theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as u"
- },
- "github.com/deepseek-ai/3fs": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "3FS: High Performance Distributed Filesystem"
- },
- "cnbc.com/2026/12/20/anthropic-ai-claude.html": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Anthropic to block Claude from being used to pretrain new AI models"
- },
- "thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "US Senate passes AI chip export curbs, and the House may vote Monday"
- },
- "unite.ai/senate-passes-ai-chip-export-control-package-sending-it-to-house": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Senate Passes AI Chip Export-Control Package, Sending It to House"
- },
- "businessinsider.com/openai-math-millennium-problem-2026-12": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "OpenAI claims another million-dollar math problem"
- },
- "thenextweb.com/news/meta-muse-glimmer-1-5-open-weight-coding-model-single-gpu": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Meta releases Muse Glimmer 1.5, a free coding model for one consumer"
- },
- "thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Anthropic tops $2tn on the eve of its Nasdaq 100 entry"
- },
- "twitter.com/indiegamejoe/status/2134655237818294442": {
-  "at": "2026-12-20T19:01:22.727Z",
-  "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game"
- },
  "digg.com/ai/5my674sy": {
   "at": "2026-12-20T20:01:23.955Z",
   "title": "Stanford’s AI agents coursework is public—and students had to explain their homework"
@@ -6050,5 +5994,53 @@
  "adriankrebs.ch/hn-lab-sentiment": {
   "at": "2026-12-23T19:01:22.251Z",
   "title": "Show HN: Tracking HN sentiment on AI labs and their models"
+ },
+ "calcalistech.com/ctechnews/article/cn64e4wv6": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; T"
+ },
+ "donanimhaber.com/google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor--214573": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "Google'dan yapay zeka saldırılarını önleyen yeni güvenlik teknolojisi"
+ },
+ "thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "AI agent spots banned Nvidia chips in Alibaba’s code, researcher says"
+ },
+ "theaidigest.org/village": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "To help, or not to help: when do agents help each other in the AI Village?"
+ },
+ "thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "The engineer who wants to forecast fires like we forecast the weather"
+ },
+ "techradar.com/pro/major-study-finds-the-pushback-against-ai-generated-slop-content-has-truly-begun-with-gen-z-leading-the-fight": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "'Don't lie': Major study finds the pushback against AI-generated slop content has truly begun — with Gen Z leading the fight"
+ },
+ "economictimes.indiatimes.com/tech/technology/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions/articleshow/136994990.cms": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions"
+ },
+ "theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation/articleshow/136994931.cms": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation"
+ },
+ "x.com/aaronscher/status/2135810587682853025": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us."
+ },
+ "cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
+ },
+ "vercel.com/changelog/mcp-observability-now-shows-response-sizes": {
+  "at": "2026-12-23T19:28:40.128Z",
+  "title": "MCP Observability now shows response sizes"
  }
 }
