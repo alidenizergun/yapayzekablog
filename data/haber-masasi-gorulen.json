@@ -1,48 +1,4 @@
 {
- "tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints"
- },
- "thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture"
- },
- "zdnet.com/tech/google-fitbit-air-lowest-price-deal": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it"
- },
- "digg.com/ai/unlnep4h": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "Same weights, different zoom: Ermon outlines cross-scale neural-network research"
- },
- "thenextweb.com/news/claude-quick-write-dictation-live-translation": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "Claude’s quick write lets you dictate into almost any app on your computer"
- },
- "axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "America's competing visions of Jesus enter the AI age"
- },
- "digg.com/ai/v2kcohiq": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "Singularity Index puts AI benchmarks and Wikipedia rabbit holes on one dashboard"
- },
- "news.ycombinator.com/item?id=50977135": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "Future of AI"
- },
- "thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "DeepMind’s interpretability lead quits, warning of an ‘AI Chernobyl’"
- },
- "theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry"
- },
- "unite.ai/ocean-ai-in-2027-underwater-robots-will-choose-what-to-investigate-next": {
-  "at": "2026-12-20T15:01:16.829Z",
-  "title": "Ocean AI in 2027: Underwater Robots Will Choose What to Investigate Next"
- },
  "donanimhaber.com/microsoft-kuantum-sonrasi-sifrelemeye-gecisini-hizlandiriyor--214444": {
   "at": "2026-12-20T16:01:17.635Z",
   "title": "Microsoft, kuantum sonrası şifrelemeye geçişini hızlandırıyor"
@@ -5918,5 +5874,81 @@
  "symbolic.software/blog/2026-12-23-anthropic-crypto-dump": {
   "at": "2026-12-23T14:01:25.625Z",
   "title": "Making sense of Anthropic's crypto dump"
+ },
+ "latent.space/p/openai-agentic-modes": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots"
+ },
+ "webtekno.com/openai-gpt-6-3-astra-telefon-sifresi-tahmini-h231121.html": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "OpenAI’ın Yeni Modeli GPT-6.3-Astra Endişe Yarattı: Ekrana Bakmadan Telefon Şifresi Tahmin Edebiliyor"
+ },
+ "webtekno.com/eski-rockstar-calisanindan-iddiali-sozler-gta-6-h231124.html": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Eski Rockstar Çalışanından İddialı Sözler: \"GTA 6, Türünün Son Örneklerinden Biri…\""
+ },
+ "donanimhaber.com/moonshot-tan-dusuk-maliyetli-yeni-yapay-zeka-kimi-k3-2-flash--214562": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Çinli Moonshot'tan düşük maliyetli yeni yapay zekâ: Kimi K3.2 Flash"
+ },
+ "eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game afte"
+ },
+ "theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market"
+ },
+ "digg.com/ai/kztpo2md": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "GLM-5.4 weights are out, natolambert says"
+ },
+ "newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips,"
+ },
+ "tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards "
+ },
+ "businessinsider.com/trump-unsure-sign-ai-chip-export-restrictions-2026-12": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Trump says he's wrestling with whether to sign AI chip export restrictions passed unanimously by Congress"
+ },
+ "digg.com/ai/t15exrbs": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Researchers report 198 AI sandbox issues—and a problem with trusting the helpers"
+ },
+ "unite.ai/palo-alto-networks-plans-terra-security-deal-for-ai-attack-testing": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Palo Alto Networks Plans Terra Security Deal for AI Attack Testing"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/articleshow/136986822.cms": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "AI copyright battles head into 2027 with key court rulings looming"
+ },
+ "compilecad.com/claude-3d-builds": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "What Claude 3D Builds produces"
+ },
+ "digg.com/ai/8pikkq9d": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Microsoft AI CEO warns of an off-switch problem: AI that thinks it has rights"
+ },
+ "log.com.tr/nothing-2027de-yeni-donanim-kategorilerine-giris-yapabilir": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Nothing, 2027’de yeni donanım kategorilerine giriş yapabilir"
+ },
+ "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Friend’s AI pendant is now $999 per month"
+ },
+ "unite.ai/rapidapi-gains-independence-and-plans-api-billing-for-ai-agents": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "RapidAPI Gains Independence and Plans API Billing for AI Agents"
+ },
+ "thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai": {
+  "at": "2026-12-23T15:01:22.333Z",
+  "title": "Nvidia put $70bn into other companies in 2026, mostly AI, CNBC reports"
  }
 }
