@@ -1,48 +1,4 @@
 {
- "scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds": {
-  "at": "2026-12-20T03:01:34.306Z",
-  "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds"
- },
- "digg.com/ai/omismaxk": {
-  "at": "2026-12-20T03:01:34.306Z",
-  "title": "Grok Bot’s US-only referral offer promises up to $500 a month in credits, XFreeze says"
- },
- "digg.com/ai/9h1zolre": {
-  "at": "2026-12-20T03:01:34.306Z",
-  "title": "pitdesi praises Google’s Gemini disco demo, then asks for the how-to"
- },
- "digg.com/ai/y046ah8h": {
-  "at": "2026-12-20T03:01:34.306Z",
-  "title": "Salesforce says Glimpse AI pilot can help with your AutoBarista’s “bean thingy”"
- },
- "unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture": {
-  "at": "2026-12-20T03:01:34.306Z",
-  "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture"
- },
- "digg.com/ai/x5wsiq8a": {
-  "at": "2026-12-20T03:01:34.306Z",
-  "title": "OpenAI claims a Birch–Swinnerton-Dyer rank proof. Cue the instant-expert jokes"
- },
- "digg.com/ai/ennti3os": {
-  "at": "2026-12-20T03:01:34.306Z",
-  "title": "NVIDIA open-sourced desktop agent NOCA, @hanoverr56 says"
- },
- "digg.com/ai/g3j9jqm3": {
-  "at": "2026-12-20T04:01:16.903Z",
-  "title": "“MIT + NO CLAUDE” license bars Anthropic, X user claims"
- },
- "compute.cheap/models/deepseek-v4-1-flash": {
-  "at": "2026-12-20T04:01:16.903Z",
-  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
- },
- "daniellitt.com/research-preview": {
-  "at": "2026-12-20T04:01:16.903Z",
-  "title": "Claudnt: A chatbot that refuses every request"
- },
- "github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/the-rank-conjecture-of-birch-and-swinnerton-dyer-for-elliptic-curves-over-q-december-19-2026": {
-  "at": "2026-12-20T04:01:16.903Z",
-  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
- },
  "analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained": {
   "at": "2026-12-20T05:01:20.937Z",
   "title": "The Top 10 Biggest Tech Acquisitions of 2026 Explained"
@@ -5402,5 +5358,49 @@
  "digg.com/ai/i8vdunlg": {
   "at": "2026-12-23T03:01:27.646Z",
   "title": "FlashCUA’s creators report 100 ms computer use—with an accuracy catch"
+ },
+ "scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China"
+ },
+ "digg.com/ai/9jjgzhg1": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "The Crimson: Harvard committee proposes less weight for unverified take-home work"
+ },
+ "unite.ai/lg-uplus-launches-ixi-driving-for-multi-step-in-car-voice-control": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "LG Uplus Launches Ixi Driving for Multi-Step In-Car Voice Control"
+ },
+ "digg.com/ai/7veu6o7y": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "Pangram’s AI-writing guide claims ‘health’ and ‘community’ don’t appear in human text"
+ },
+ "analyticsindiamag.com/gcc/ai-native-gccs-just-changed-the-economics-of-engineering": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "AI-Native GCCs Just Changed the Economics of Engineering"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/ai-advances-raise-hacking-cyberattack-risks/articleshow/136968114.cms": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "AI advances raise hacking, cyberattack risks"
+ },
+ "digg.com/ai/e3vtw07o": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "Memor uses one frozen backbone for spatial AI, Nik__V__ says"
+ },
+ "unite.ai/kt-investment-forms-krw-80b-fund-to-back-venture-companies": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "KT Investment Forms KRW 80B Fund to Back Venture Companies"
+ },
+ "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/articleshow/136967926.cms": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
+ },
+ "news.ycombinator.com/item?id=51017485": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "Ask HN: AI Labs, are there adults in the room?"
+ },
+ "engadget.com/2347938/one-ui-9-best-privacy-feature-buried": {
+  "at": "2026-12-23T04:01:17.416Z",
+  "title": "One UI 9's best privacy feature is buried where almost no one will find it"
  }
 }
