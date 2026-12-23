@@ -1,32 +1,4 @@
 {
- "digg.com/ai/5my674sy": {
-  "at": "2026-12-20T20:01:23.955Z",
-  "title": "Stanford’s AI agents coursework is public—and students had to explain their homework"
- },
- "engadget.com/2345350/cool-ai-features-for-apple-watch": {
-  "at": "2026-12-20T20:01:23.955Z",
-  "title": "3 cool AI features you can try on your Apple Watch"
- },
- "digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy": {
-  "at": "2026-12-20T20:01:23.955Z",
-  "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy"
- },
- "digg.com/ai/9ks98ruv": {
-  "at": "2026-12-20T20:01:23.955Z",
-  "title": "Brin reportedly fought to get Gemini off Google’s own coding-tools ‘no’ list"
- },
- "shiftdelete.net/apple-siri-yapay-zeka-ajanlari-cihaz-ustu": {
-  "at": "2026-12-20T20:01:23.955Z",
-  "title": "Siri ajanları iPhone'un kendisinde çalışabilir"
- },
- "techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space": {
-  "at": "2026-12-20T20:01:23.955Z",
-  "title": "One AI data center belonging to SpaceX produced enough pollution to be seen from space"
- },
- "washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy": {
-  "at": "2026-12-20T20:01:23.955Z",
-  "title": "Senate passes chip export control bill in wake of Nvidia controversy"
- },
  "digg.com/ai/bey122r0": {
   "at": "2026-12-20T21:01:29.292Z",
   "title": "Bill Gurley says AI hype skips the messy business of reality"
@@ -6066,5 +6038,89 @@
  "x.com/saprmarks/status/2135505059924656192": {
   "at": "2026-12-23T20:01:22.645Z",
   "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its "
+ },
+ "digg.com/ai/0wzuyuuy": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Arena says Mistral 5 Flash has joined its API lineup"
+ },
+ "digg.com/ai/a6k5z9mf": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Fireworks says it’s growing in London—and bringing Forge along"
+ },
+ "digg.com/ai/fvqtxsan": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Ideogram pitches Canvas as an assembly line for AI media"
+ },
+ "digg.com/ai/4cdo0bbv": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Factory’s agent-to-employee ratio? Roughly 200 to one, EnoReyes says"
+ },
+ "unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Nature Paper Estimates Over 100,000 Hallucinated Citations"
+ },
+ "digg.com/ai/5nuyumjy": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "miu21590 says only Gemini called police in a staged AI hostage test"
+ },
+ "digg.com/ai/5x243vth": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Palo Alto Networks agrees to buy Terra Security for about $550M, CTech reports"
+ },
+ "digg.com/ai/kiirixnu": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Cognition offers ChatGPT users a free, 30-day Devin boost"
+ },
+ "digg.com/ai/viksq88u": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Arena puts Claude Opus 5.6 (High) at No. 2 in its Coding Index"
+ },
+ "digg.com/ai/jiqj3932": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Suhail announces TraceBench, an inference benchmark with 5,000 coding episodes"
+ },
+ "shiftdelete.net/fark-labs-ces-2027-16-girisim": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Fark Labs CES 2027'ye 16 girişimle gidiyor"
+ },
+ "digg.com/ai/7ym5rmqh": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Google DeepMind says Antigravity became more useful for science in 2026"
+ },
+ "thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "California nurses end a two-day strike over AI without a deal"
+ },
+ "donanimhaber.com/figure-ai-400-insansi-robotu-ayni-merkezde-egitmeye-basladi--214578": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Figure AI, 400 insansı robotu aynı merkezde eğitmeye başladı"
+ },
+ "the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
+ },
+ "unite.ai/hii-validates-ai-powered-robotic-blasting-at-ingalls-shipyard": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "HII Validates AI-Powered Robotic Blasting at Ingalls Shipyard"
+ },
+ "nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks."
+ },
+ "digg.com/ai/pserher9": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Arav Srinivas says Perplexity’s two-minute Voyager 1 film skips the game engine"
+ },
+ "thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Nvidia lists pay of up to $661,250 in visa filings, Business Insider finds"
+ },
+ "digg.com/ai/mtmpo744": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Looped ConvNeXt beats looped transformers on vision tasks, @liuzhuang1234 says"
+ },
+ "e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
+  "at": "2026-12-23T21:01:14.677Z",
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
  }
 }
