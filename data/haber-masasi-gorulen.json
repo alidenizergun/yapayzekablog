@@ -5362,5 +5362,45 @@
  "web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai": {
   "at": "2026-12-23T02:01:22.639Z",
   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+ },
+ "digg.com/ai/lou6j28i": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "SlotWorld author reports an air hockey training shortcut: 29 seconds versus 15.6 GPU hours"
+ },
+ "digg.com/ai/3spzkouw": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "@cis_female defends AI comic but questions leaving it unlabeled"
+ },
+ "digg.com/ai/4f2qrn3h": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "simonfl says Qwen3.5-9B went from 0/55 to 55/55 on his homemade SantaBench"
+ },
+ "analyticsindiamag.com/gcc/gcc-summit-2026-what-gcc-heads-debated": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa"
+ },
+ "digg.com/ai/qnzb9e57": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "@ShashwatGoel7 introduces Decision Assistants, models meant to predict the consequences of actions"
+ },
+ "computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "Your AI coding agent’s next skill could be a malware delivery system"
+ },
+ "siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "OpenAI makes safety cases mandatory for all frontier AI research projects"
+ },
+ "yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "Acko files IPO draft papers; Why women must be active agents of development"
+ },
+ "digg.com/ai/qjd39qs0": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "SGLang says Amazon-FAR Ora gets native support—no external patches"
+ },
+ "digg.com/ai/i8vdunlg": {
+  "at": "2026-12-23T03:01:27.646Z",
+  "title": "FlashCUA’s creators report 100 ms computer use—with an accuracy catch"
  }
 }
