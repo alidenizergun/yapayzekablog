@@ -1,28 +1,4 @@
 {
- "aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855": {
-  "at": "2026-12-20T00:01:17.896Z",
-  "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak"
- },
- "metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking": {
-  "at": "2026-12-20T00:01:17.896Z",
-  "title": "Five Basic Questions About Reward Hacking on METR Tasks"
- },
- "huggingface.wtf/print": {
-  "at": "2026-12-20T00:01:17.896Z",
-  "title": "\"America Winning AI\" frames that might plausibly work"
- },
- "digg.com/ai/mj3qpn1p": {
-  "at": "2026-12-20T00:01:17.896Z",
-  "title": "furongh says mu0 beats leading vision-language-action models with 1/100 of the data"
- },
- "bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-20T00:01:17.896Z",
-  "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead"
- },
- "digg.com/ai/jcdo2f3v": {
-  "at": "2026-12-20T00:01:17.896Z",
-  "title": "Researchers report evolving dexterous robots—no human-hand blueprint required"
- },
  "digg.com/ai/kx1kr805": {
   "at": "2026-12-20T01:01:16.248Z",
   "title": "Sacks says chip export controls give the US a two-to-three-year advantage"
@@ -5254,5 +5230,29 @@
  "politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631": {
   "at": "2026-12-22T23:41:11.546Z",
   "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)"
+ },
+ "digitaltrends.com/computing/ai-agents-go-into-a-dangerous-meltdown-over-something-as-simple-as-a-broken-page-or-link": {
+  "at": "2026-12-23T00:01:24.004Z",
+  "title": "AI agents go into a dangerous meltdown over minor hurdles like a broken page or link"
+ },
+ "digg.com/ai/qsngvkdn": {
+  "at": "2026-12-23T00:01:24.004Z",
+  "title": "@beffjezos says open-source work deserves higher status than closed-source work"
+ },
+ "siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity": {
+  "at": "2026-12-23T00:01:24.004Z",
+  "title": "Claude Code creator says AI coding tools are nearing ‘software singularity’"
+ },
+ "metr.org/blog/2026-10-14-alignment-assessment-proposal": {
+  "at": "2026-12-23T00:01:24.004Z",
+  "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]"
+ },
+ "digg.com/ai/uzcb393f": {
+  "at": "2026-12-23T00:01:24.004Z",
+  "title": "Sabi will emerge from stealth at CES, Scobleizer says"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923": {
+  "at": "2026-12-23T00:01:24.004Z",
+  "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak"
  }
 }
