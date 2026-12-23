@@ -1,12 +1,4 @@
 {
- "digitaltrends.com/computing/shoppers-are-buying-clothes-modelled-by-people-who-do-not-exist-as-online-retailers-run-to-cut-production-costs": {
-  "at": "2026-12-20T01:43:20.580Z",
-  "title": "Remember that fashion website model you were crushing on? They do not exist."
- },
- "digg.com/ai/tba99yij": {
-  "at": "2026-12-20T01:43:20.580Z",
-  "title": "Elad Gil acceleration essay drives AI discussion, per The X Daily Brief"
- },
  "scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds": {
   "at": "2026-12-20T03:01:34.306Z",
   "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds"
@@ -5314,5 +5306,61 @@
  "cia.gov/legacy/museum/artifact/insectothopter": {
   "at": "2026-12-23T01:01:29.597Z",
   "title": "Insectothopter, a tiny robot from the 70s by the CIA"
+ },
+ "digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Claude can now remember your website passwords and log in for you, but there’s a catch"
+ },
+ "digg.com/ai/dau67i6t": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Chuang Gan announces PRIME, a robot model that writes its moves in Python"
+ },
+ "digg.com/ai/q2fyqa5s": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "GenDisc organizers announce ICLR 2027 workshop on generative AI for scientific discovery"
+ },
+ "digg.com/ai/gu6dkf6c": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Replit announces DC summit to ask: Can banks trust their AI agents?"
+ },
+ "analyticsindiamag.com/ai-features/best-firm-2026-what-certified-firms-for-data-talent-had-in-common": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "What India's Certified Best Firms for Data Talent Had in Common in 2026"
+ },
+ "digg.com/ai/iq1pjmsn": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Anthropic filed patent applications covering eight Claude biology conjectures, @choblin29 says"
+ },
+ "digg.com/ai/as0gwq4o": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "@eliebakouch backs Uncheatable Eval for code perplexity, but calls it “not perfect”"
+ },
+ "siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Google reportedly testing new advertising features in AI search results"
+ },
+ "digg.com/ai/npd1q0xb": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "SubQ Savant 1.5 tops SWE-Atlas-QnA-AA at 74%, says Artificial Analysis"
+ },
+ "businessinsider.com/epic-ceo-tim-sweeney-christmas-break-vibe-math-ai-2026-12": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Epic CEO Tim Sweeney is spending his Christmas break diving into AI math"
+ },
+ "techradar.com/pro/spacex-is-reportedly-working-on-its-own-ai-chip-with-broadcom-but-elon-musk-says-its-not-true-at-least-for-now": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "SpaceX is reportedly working on its own AI chip with Broadcom — but Elon Musk says it's 'not true', at least for now"
+ },
+ "digg.com/ai/jze9o13o": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "SmokeAwayyy claims Claude safety triggers mean “they get your IP”"
+ },
+ "unite.ai/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash"
+ },
+ "web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai": {
+  "at": "2026-12-23T02:01:22.639Z",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
  }
 }
