@@ -1,40 +1,4 @@
 {
- "digg.com/ai/kx1kr805": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "Sacks says chip export controls give the US a two-to-three-year advantage"
- },
- "bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "I asked an AI bot to make my phone calls. Here's what happened"
- },
- "news.ycombinator.com/item?id=40874273": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "We are close to gods, and on the far side"
- },
- "arxiv.org/abs/2604.15384": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "Mythos 5.2 memorized LinuxArena: A case for Simulated Control Evaluations"
- },
- "scottaaronson.blog?p=10506": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "Dispatches"
- },
- "ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants ro"
- },
- "digg.com/ai/pqn7aw1d": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "Musk’s Grok Bot math: break-even revenue or permission to train"
- },
- "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "Don't pay Claude API rates"
- },
- "sshu.sh": {
-  "at": "2026-12-20T01:01:16.248Z",
-  "title": "SSHush – a policy-aware SSH agent"
- },
  "digitaltrends.com/computing/shoppers-are-buying-clothes-modelled-by-people-who-do-not-exist-as-online-retailers-run-to-cut-production-costs": {
   "at": "2026-12-20T01:43:20.580Z",
   "title": "Remember that fashion website model you were crushing on? They do not exist."
@@ -5254,5 +5218,101 @@
  "aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923": {
   "at": "2026-12-23T00:01:24.004Z",
   "title": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak"
+ },
+ "9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "ChatGPT Skydive has a Christmas lights Easter egg"
+ },
+ "metr.org/team/david-rein": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]"
+ },
+ "digg.com/ai/dqduyiee": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Intel’s China AI chip commitments could reach $22 billion, Mint reports"
+ },
+ "bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Bitcoin and Zcash surge after Anthropic published \"rough notes\" on cryptography, including a Claude review of a proposed post-quantum upgrad"
+ },
+ "digg.com/ai/s0zcmjyw": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Salesforce study: More AI coders don’t automatically make a team"
+ },
+ "digg.com/ai/a6dk9q1w": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Anthropic researcher defends keeping latest protein-model speedup code under wraps"
+ },
+ "digg.com/ai/g0i73oab": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Google introduces Gemini Titanium as a cybersecurity model for defenders"
+ },
+ "digg.com/ai/t1e5uzn2": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "ARR editor’s personal plea: No AI-generated papers for January 2027"
+ },
+ "siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work"
+ },
+ "digg.com/ai/mpaitfej": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Amanda Askell's shorter Claude constitution post draws model welfare debate"
+ },
+ "digg.com/ai/6hmr5pro": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Your dot can start the follow-up before the meeting ends, @_samirism says"
+ },
+ "news.ycombinator.com/item?id=51016411": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+ },
+ "digg.com/ai/z8z6akm0": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Anthropic’s life sciences verification program asks for “Claude will do X,” @aryelipman says"
+ },
+ "siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week"
+ },
+ "digg.com/ai/j6ffaon2": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "OpenTeam researchers say small-model teams beat solo Opus 5.5 on four of six tasks"
+ },
+ "digg.com/ai/mtvnadxj": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "All Purpose says 512 coordinated AI workers beat 2,048 self-organized ones on pandoc"
+ },
+ "digg.com/ai/ap3qt9c2": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "LangChain shares a persistent-agent primer, governance included"
+ },
+ "digg.com/ai/uizzxv1a": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Grok Bot doubles weekly limits through January 4, @bot says"
+ },
+ "techradar.com/pro/one-of-north-americas-busiest-cities-pauses-ai-data-center-building-for-two-now-could-toronto-councils-landslide-decision-change-opinions-across-the-world": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "One of North America's busiest cities pauses AI data center building for two years — now could Toronto council's landslide decision change o"
+ },
+ "x.com/algekalipso/status/2108658271867502790": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "You can care about AI systems before knowing whether they're conscious"
+ },
+ "simonwillison.net/2026/dec/22/datasette-export-database": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "datasette-export-database 0.3a3"
+ },
+ "cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids"
+ },
+ "simonwillison.net/2026/dec/22/llm-anthropic": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "llm-anthropic 0.32"
+ },
+ "cia.gov/legacy/museum/artifact/insectothopter": {
+  "at": "2026-12-23T01:01:29.597Z",
+  "title": "Insectothopter, a tiny robot from the 70s by the CIA"
  }
 }
