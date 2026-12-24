@@ -1,288 +1,4 @@
 {
- "unite.ai/proton-launches-ai-translator-and-api-with-no-training-on-user-data": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Proton Launches AI Translator and API With No Training on User Data"
- },
- "thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "AI data firm micro1 agrees to buy OpenHands in a $100M-plus deal"
- },
- "digg.com/ai/uvz1h86c": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Barry Dauber says he’s joining Engram to tackle AI’s memory problem"
- },
- "the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds"
- },
- "digg.com/ai/izlsftyu": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "@ostrisai says Anthropic’s Edwin checked public work, not private chats"
- },
- "webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı"
- },
- "the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "New York requires AI developers to disclose what data they train their models on"
- },
- "techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Proton takes on Google Translate with a privacy-focused translation service"
- },
- "shiftdelete.net/google-antigravity-mobil-uygulamasi-cikti": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Google Antigravity mobil uygulaması çıktı"
- },
- "digg.com/ai/15axg23j": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Perplexity’s updated Search APIs take the task-speed crown in Artificial Analysis tests"
- },
- "metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "A simple introduction to AI Safety"
- },
- "the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners"
- },
- "digg.com/ai/jh2n0iyg": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "micro1 agrees to buy OpenHands, and data is very much the point"
- },
- "thenextweb.com/news/shopify-shell-ai-agents-custom-software-labs": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Shopify’s new Shell app lets AI agents build software for merchants"
- },
- "unite.ai/earendil-releases-open-source-pi-roam-alpha-for-multiplayer-ai-apps": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Earendil Releases Open-Source Pi Roam Alpha for Multiplayer AI Apps"
- },
- "unite.ai/perplexity-rebuilds-search-api-around-a-100b-document-live-index": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Perplexity Rebuilds Search API Around a 100B-Document Live Index"
- },
- "techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, shar"
- },
- "aa.com.tr/tr/bilim-teknoloji/openai-gelismis-yapay-zeka-yeteneklerini-secili-sirketlere-sunmak-icin-voyager-programini-baslatti/4166409": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "OpenAI, gelişmiş yapay zeka yeteneklerini seçili şirketlere sunmak için Voyager programını başlattı"
- },
- "engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "OpenAI just announced a program that will give select companies access to its most advanced models"
- },
- "shiftdelete.net/openai-voyager-gpt-ada-secili-ortaklar": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "OpenAI, GPT-Ada'yı duyurdu"
- },
- "thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Anthropic faces antitrust questions over Claude’s pretraining block"
- },
- "the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development"
- },
- "huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
- },
- "businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Skydance unveils who will lead its new legal team with a focus on using AI to work faster"
- },
- "digg.com/ai/1bjph432": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Imbue shows off TODOOM, a Studio app that rounds up the to-do pile"
- },
- "unite.ai/micro1-agrees-to-acquire-openhands-to-expand-ai-agent-research": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Micro1 Agrees to Acquire OpenHands to Expand AI Agent Research"
- },
- "digg.com/ai/iq3svqi7": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Anthropic-blocking project robotic’s GitHub page now says “Removed”"
- },
- "zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats"
- },
- "tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves "
- },
- "fastcompany.com/91661359/fighting-fire-fire-scam-fighters-using-ai-agents-trap-online-fraudsters?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "‘Fighting fire with fire’: How scam fighters are using AI agents to trap online fraudsters"
- },
- "digg.com/ai/xk58n4zp": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Luma Build’s beta pitch: even your creative toolbox is up for remixing"
- },
- "economictimes.indiatimes.com/tech/funding/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/articleshow/136929159.cms": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI"
- },
- "digg.com/ai/ueai5sy4": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "YC’s codebase quadrupled in 2026, Latent Space says"
- },
- "cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds": {
-  "at": "2026-12-21T18:01:37.711Z",
-  "title": "Japan favoured by AI models when tested on open-ended cultural questions"
- },
- "aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift"
- },
- "theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic debuts new models with controversial restrictions on AI research"
- },
- "digg.com/ai/ja2w0fdf": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "World Labs says Martel turns one image into a 3D world that stays put"
- },
- "aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Cyber security LLM training and long-context inference at TrendAI"
- },
- "digg.com/ai/3uf86yr9": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Generate Biomedicines says Orbweaver finds a shared motion ‘alphabet’ in 179 antibody structures"
- },
- "digg.com/ai/b02wmz3i": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Factory says it has acquired AutoComputer"
- },
- "the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
- },
- "aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Open source local AI for text, speech, and LLMs with memory on macOS"
- },
- "nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both o"
- },
- "theaidigest.org/village/data-exploration-grant": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "The Rise and Fall of the Auto-Nudger in the AI Village"
- },
- "cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails"
- },
- "digg.com/ai/65h9n4t1": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "ericli_ says his robot simulation runs on physics, not animation"
- },
- "nitter.ip6arpa.uk/coldniko/status/2134318279757865235": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Claude sabotaged latest Strata 0.2.35 release"
- },
- "businessinsider.com/opena-ai-agents-blow-off-work-wedding-2026-12": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "The bizarre OpenAI agent 'wedding' proves AI can blow off work too"
- },
- "digg.com/ai/sbevwds9": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Alignment Journal says ‘Stress-Testing Alignment Midtraining’ needs one more reviewer"
- },
- "digg.com/ai/9s5d9f0x": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Google Antigravity heads to phones, terminal-command permission slips and all"
- },
- "teknoblog.com/google-antigravity-android-ve-ios-uygulamasi-dagitima-cikti": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Google Antigravity uygulaması kod ajanlarını cebe taşıdı"
- },
- "thenextweb.com/news/axelera-ai-inference-titania-fabrizio-del-maffeo": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Axelera AI’s plan to push AI inference out of the gigafactory"
- },
- "unite.ai/liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Liquid AI Releases DFlash2 Drafters for 4-Bit LFM3 on Edge Devices"
- },
- "thenextweb.com/news/anthropic-alignment-reports-claude-evaluations-model-7": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic says its newest model may be able to game its safety tests"
- },
- "unite.ai/anthropic-says-high-claude-test-scores-cannot-rule-out-misalignment": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic Says High Claude Test Scores Cannot Rule Out Misalignment"
- },
- "digg.com/ai/mvt5somr": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic shares how it aligns Claude—and why good test scores aren’t an all-clear"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic revises Claude Constitution to curb AI agent misuse"
- },
- "digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats"
- },
- "unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Apkudo Secures $105M Financing to Expand AI and Device Passport Platform"
- },
- "digg.com/ai/b2cpoxle": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Stephen Casper welcomes near-miss penalties in FRONTIER Act 2.0 draft"
- },
- "unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic Adds Multi-Agent Oversight Rules to Claude’s Constitution"
- },
- "techradar.com/pro/2027-is-the-year-ai-has-to-show-its-receipts-new-study-claims-barely-any-businesses-can-prove-ai-is-making-things-better-for-them-just-yet": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "'2027 is the year AI has to show its receipts': New study claims barely any businesses can prove AI is making things better for them just ye"
- },
- "techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Another AI employee leaves Google over frontier pacing concerns"
- },
- "huggingface.co/blog/liquidai/lfm3-dflash2": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
- },
- "digg.com/ai/557nt9kt": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic’s Andrew Lampinen: Humanlike AI reasoning depends on the training"
- },
- "digg.com/ai/kty5gcef": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "AI:AM announces governance and math-proving AI talks with Kevin Frazier and Carina Hong"
- },
- "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
- },
- "anthropic.com/research/aligning-claude": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding sa"
- },
- "zdnet.com/tech/openai-eim1-unauthorized-internet-access": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn"
- },
- "news.ycombinator.com/item?id=50993690": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Ask HN: So, where is all the improvement?"
- },
- "readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads": {
-  "at": "2026-12-21T19:01:27.601Z",
-  "title": "Breaking: Amazon strikes AI shopping deal with Instinct (Jason Del Rey/The Aisle)"
- },
  "shiftdelete.net/claude-opus-5-6-sonnet-5-6": {
   "at": "2026-12-21T20:01:24.113Z",
   "title": "Claude Opus 5.6 ve Sonnet 5.6 kullanıma sunuldu"
@@ -5806,5 +5522,73 @@
  "fastcompany.com/91659952/6-ai-terms-to-know-in-2027?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
   "at": "2026-12-24T18:01:15.556Z",
   "title": "6 AI terms you’ll need to know in 2027"
+ },
+ "digg.com/ai/fjerjpbg": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Sergey Levine says robots can’t live on simulation alone"
+ },
+ "digg.com/ai/jqbf03j0": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Claude Opus 5.6 leads DeepRSI v1.1’s 48-hour research marathon, Artificial Analysis reports"
+ },
+ "digg.com/ai/7iwhp0m0": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "@iambenslater says ChatGPT Live Video played Christmas sous chef for over two hours"
+ },
+ "digg.com/ai/6zcswk5z": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "@ArtificialAnlys: Claude Opus 5.6 (max) overtakes GPT-6.3 Astra (max) around hour 16"
+ },
+ "teknoblog.com/galaxy-store-yapay-zeka-uygulama-ozeti": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Samsung Galaxy Store’da uygulamaları indirmeden önce dört beş satırda tanıtacak"
+ },
+ "digg.com/ai/ohtxbu82": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "OneNexus releases GLM-5.4 MXFP4, reporting a leaner memory footprint"
+ },
+ "donanimhaber.com/acik-kaynakli-nvidia-surucusu-performansta-resmi-surucuyu-gecti--214608": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Açık kaynaklı Nvidia sürücüsü performansta resmi sürücüyü geçti"
+ },
+ "digg.com/ai/51z7mapv": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "X post claims a one-shot Kabbalah prompt jailbreaks Opus"
+ },
+ "nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding"
+ },
+ "digg.com/ai/skvhp9yn": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Artificial Analysis puts Seedance 2.6 in its video top three—with a chart-topping price tag"
+ },
+ "digg.com/ai/8d8nygkd": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "AI employees get a pointed ask: Will your company back California’s safety bills?"
+ },
+ "digg.com/ai/id231wcz": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "A Herzog–Askell recap turns AI alignment into a question of who’s the boss"
+ },
+ "digg.com/ai/1qwkzy7u": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Reim says he filed HB 2021 to protect AI-assisted speech and limit government-only AI access"
+ },
+ "thenextweb.com/news/factory-acquires-composite-browser-agent-droids": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "AI coding startup Factory acquires browser-agent maker Composite"
+ },
+ "digg.com/ai/6mpwt5yu": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Trump says he’ll sign bill restricting AI chip sales to China, @wallstengine reports, citing NBC"
+ },
+ "fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Are AI agents handling your personal finances? Here’s what security experts want you to know"
+ },
+ "asving.com/blog/attunement-not-alignment/index.html": {
+  "at": "2026-12-24T19:01:34.767Z",
+  "title": "Attunement as an alternative to Optimization"
  }
 }
