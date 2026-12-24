@@ -1,84 +1,4 @@
 {
- "latent.space/p/how_y_combinator_reinvented_itself_for_ai_jared_friedman_forward_deployed": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed"
- },
- "digg.com/ai/62zzt0q0": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "@paulomouraj announces RACINE, LinkUp’s open encoder family"
- },
- "nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity"
- },
- "research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
- },
- "digg.com/ai/msewberv": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Shopify previews Shell, pitching business software that bends to fit"
- },
- "bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day r"
- },
- "unite.ai/longsys-launches-pluggable-lpddr5-5x-memory-for-edge-ai-devices": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Longsys Launches Pluggable LPDDR5/5X Memory for Edge AI Devices"
- },
- "unite.ai/newer-ai-models-still-invent-fake-software-for-criminals-to-exploit": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Newer AI Models Still Invent Fake Software for Criminals to Exploit"
- },
- "fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plura"
- },
- "log.com.tr/openai-voyager-programini-ve-yeni-gpt-ada-yapay-zeka-modelini-duyurdu": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "OpenAI, Voyager programını ve yeni GPT-Ada yapay zeka modelini duyurdu"
- },
- "unite.ai/ncua-makes-credit-union-ai-projects-eligible-for-federal-grants": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "NCUA Makes Credit Union AI Projects Eligible for Federal Grants"
- },
- "mashable.com/tech/nvidia-stock-2026": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Nvidia stock was once the tech worlds darling. Now it might do something it has never done."
- },
- "unite.ai/shopifys-experimental-shell-gives-merchants-agents-to-run-store-software": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Shopify’s Experimental Shell Gives Merchants Agents to Run Store Software"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes"
- },
- "unite.ai/vurvey-labs-to-weight-simulated-consumer-audiences-with-yougov-data": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Vurvey Labs to Weight Simulated Consumer Audiences with YouGov Data"
- },
- "geohot.github.io": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US busine"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD"
- },
- "sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "The Psychological Operation of Sentient Artificial Intelligence"
- },
- "simmsreeve.com/blog/lucky": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "Anthropic Wants to End Humanity's Good Fortunes"
- },
- "elevenlabs.io/blog/elevenlabs-academy": {
-  "at": "2026-12-21T16:01:29.930Z",
-  "title": "ElevenLabs Academy is now open to everyone"
- },
  "analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps": {
   "at": "2026-12-21T17:01:51.302Z",
   "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps"
@@ -5890,5 +5810,73 @@
  "yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore": {
   "at": "2026-12-24T16:01:15.905Z",
   "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore"
+ },
+ "donanimhaber.com/sam-altman-yapay-zeka-icin-devlet-denetimi-talep-etti--214617": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Sam Altman, yapay zeka için devlet denetimi talep etti"
+ },
+ "teknoblog.com/cadillac-lyriq-gemini-onstar": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Cadillac Lyriq sürücüleri otomobillerinin ne kadar elektrik harcadığını Gemini’ye sorabilecek"
+ },
+ "businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "OpenAI job post reveals it's building an AI 'transformation academy'"
+ },
+ "thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Renesas will develop humanoid robot chips with Japanese startup Atom"
+ },
+ "analyticsindiamag.com/ai-news/cloudflare-blocks-385-bn-malicious-requests-across-131-countries-this-year": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year"
+ },
+ "digg.com/ai/zdg1z8tg": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Spatial Intelligence Handbook brings 17 chapters of AI homework"
+ },
+ "cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann"
+ },
+ "teknoblog.com/samsung-smartthings-chatgpt-ev-kontrolu": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Samsung’un ChatGPT bağlantısı kapının kilitli olup olmadığını söylüyor ama kapıyı açmıyor"
+ },
+ "thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Primax and Foxconn Technology plan a Taiwan-made restaurant robot for Japan"
+ },
+ "engadget.com/2356265/singapore-plans-charges-against-megaspeed": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Singapore plans charges against Megaspeed"
+ },
+ "timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including i"
+ },
+ "digg.com/ai/obk26yjd": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Dirtyness Racing’s AI-coded NES pitch gets a Nokia 3310 encore"
+ },
+ "businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government"
+ },
+ "digitaltrends.com/computing/young-americans-reject-ai-generated-content": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Over half of young Americans want nothing to do with AI-generated content, says report"
+ },
+ "techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Why tech made us feel insane this year"
+ },
+ "news.ycombinator.com/item?id=51039208": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
+ },
+ "jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu": {
+  "at": "2026-12-24T17:01:20.642Z",
+  "title": "The Hackintosh Is Back"
  }
 }
