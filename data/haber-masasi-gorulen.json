@@ -1,156 +1,4 @@
 {
- "theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI"
- },
- "testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "OpenAI launches Voyager program with new GPT-Ada model"
- },
- "cnbc.com/2026/12/21/amazon-instinct-ai-agent.html": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
- },
- "digg.com/ai/2fgnaeq5": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "GPT-6.3 Astra demand is taking off, @thsottiaux says"
- },
- "techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
- },
- "thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Arctic Wolf to buy RAD Security to control how staff use AI agents"
- },
- "digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "GPT-Ada can build chips, robots and games. OpenAI just won’t let you near it."
- },
- "unite.ai/revir-completes-phase-1-dosing-for-ai-enabled-cmt-candidate-rtx-117": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "ReviR Completes Phase 1 Dosing for AI-Enabled CMT Candidate RTX-117"
- },
- "unite.ai/arctic-wolfs-planned-rad-security-purchase-would-add-ai-usage-controls": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Arctic Wolf’s Planned RAD Security Purchase Would Add AI Usage Controls"
- },
- "tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs — a forum user found the looping bug in a test "
- },
- "cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies"
- },
- "thenextweb.com/news/deepseek-charge-chatbot-users-pay-as-you-go-latepost": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "DeepSeek reportedly picks pay-as-you-go over subscriptions for its chatbot"
- },
- "analyticsindiamag.com/deep-tech/move-over-foxconn-8-deals-that-powered-indias-chip-push-in-2026": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Move Over, Foxconn: 8 Deals That Powered India’s Chip Push in 2026"
- },
- "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots"
- },
- "unite.ai/qia-invests-in-tractians-130m-series-d-at-1-4b-valuation": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "QIA Invests in Tractian’s $130M Series D at $1.4B Valuation"
- },
- "unite.ai/amazon-brings-shopping-recommendations-to-instincts-us-users": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Amazon Brings Shopping Recommendations to Instinct’s US Users"
- },
- "webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor"
- },
- "9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Amazon shopping comes to Apple’s iMessage"
- },
- "9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "How to use Claude to check for redundant Mac apps and login items"
- },
- "unite.ai/gpt-ada-helps-physicists-model-cosmic-expansion-and-particle-forces": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "GPT-Ada Helps Physicists Model Cosmic Expansion and Particle Forces"
- },
- "businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Google said AI had broken a 25-year-old contract with the web. Then the post disappeared."
- },
- "thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Amazon lets Instinct’s AI agent recommend its products, but not buy them"
- },
- "unite.ai/openai-launches-voyager-for-select-access-to-unreleased-models": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "OpenAI Launches Voyager for Select Access to Unreleased Models"
- },
- "digg.com/ai/8p91y6h0": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "OpenAI’s GPT-Ada gets an invite-only debut through Voyager, Bloomberg reports"
- },
- "aialignmentfoundation.org/hackathons/brazil-alignment-2026": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Plato's Cave: a universal monitoring hub"
- },
- "futurism.com/artificial-intelligence/ai-doomer-mass-casualty": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Contra \"All I want for Christmas is a Mass Casualty AI Incident\""
- },
- "tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance"
- },
- "scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "DeepSeek plans to charge website and mobile app users for the first time: report"
- },
- "thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager"
- },
- "aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS"
- },
- "unite.ai/sovereign-ai-enterprise-buyers-guide": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Your Guide to Sovereign AI and Maintaining Control of Your Data"
- },
- "theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Instinct is the first AI agent given access to Amazon listings"
- },
- "openai.com/index/voyager": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Introducing OpenAI Voyager"
- },
- "unite.ai/tbc-mischief-2-ai-video-generation-h100": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "TBC Cuts AI Video Generation Time on H100 GPUs"
- },
- "unite.ai/defense-ai-in-2027-procurement-will-shift-from-demonstrations-to-field-sustainment": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Defense AI in 2027: Procurement Will Shift From Demonstrations to Field Sustainment"
- },
- "unite.ai/seeed-studio-launches-recomputer-j6015-edge-ai-computer-for-robotics": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "Seeed Studio Launches reComputer J6015 Edge AI Computer for Robotics"
- },
- "openai.com/index/gpt-ada-physics": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "GPT‑Ada helps physicists make progress on decades-old problems"
- },
- "terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics": {
-  "at": "2026-12-21T15:01:28.927Z",
-  "title": "I am not afraid for the future of mathematics"
- },
  "latent.space/p/how_y_combinator_reinvented_itself_for_ai_jared_friedman_forward_deployed": {
   "at": "2026-12-21T16:01:29.930Z",
   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed"
@@ -6010,5 +5858,37 @@
  "donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621": {
   "at": "2026-12-24T15:01:19.469Z",
   "title": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor"
+ },
+ "tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks — investors turn to offline"
+ },
+ "digg.com/ai/9ku1fbfw": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "IsaacKing314 says Anthropic agent report was closed in 24 minutes. He's not buying the explanation"
+ },
+ "thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "Google tests new ads in AI answers as fewer people click, WSJ reports"
+ },
+ "thenextweb.com/news/waymo-california-fine-minors-2-5-million-cpuc": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "Waymo faces a proposed $2.5m fine in California over rides by minors"
+ },
+ "the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool"
+ },
+ "techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude"
+ },
+ "businessinsider.com/silicon-valley-ai-uncertainty-witches-psychics-2026-12": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "It's Christmas Eve, and Silicon Valley is still calling the witches"
+ },
+ "yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore": {
+  "at": "2026-12-24T16:01:15.905Z",
+  "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore"
  }
 }
