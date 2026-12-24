@@ -1,56 +1,4 @@
 {
- "digg.com/ai/ehrczxyb": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "AI agent security can’t stop at the model, researchers argue"
- },
- "digg.com/ai/cb1llbhj": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "@wolfejosh says Astra 6.3 gave Coney Island a 126-year fast-forward"
- },
- "digg.com/ai/whloammm": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "Claude Code’s creator says Claude handles all the tool’s code writing. That’s not the whole job."
- },
- "digg.com/ai/8iw7fq0g": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "beffjezos says new IT chief’s first job is showing Claude the door"
- },
- "digg.com/ai/9nt38qeo": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "Muse Glimmer nearly matches Grok 4.7 on a consumer GPU, one user claims"
- },
- "digg.com/ai/40gi33vr": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "Senate passes AI-chip export control package by unanimous consent, X accounts report"
- },
- "testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "OpenAI prepares loyalty rewards for ChatGPT Plus and Pro"
- },
- "digg.com/ai/k2okzpwf": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "CNN: Timothée Chalamet turns ‘SNL’ goodnights into a call for AI guardrails"
- },
- "digg.com/ai/exfp9lk8": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "Biohub released an open-source “world model of protein biology” in May, Techmeme reports"
- },
- "washingtonpost.com/entertainment/tv/2026/12/20/timothe-chalamets-snl-plea-ai-guardrails-gets-traction-with-democrats": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails"
- },
- "snscratchpad.com": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at"
- },
- "theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan"
- },
- "engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos": {
-  "at": "2026-12-20T23:01:44.401Z",
-  "title": "Why iOS is hiding an invisible watermark in your AI-edited photos"
- },
  "unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b": {
   "at": "2026-12-21T00:01:23.491Z",
   "title": "DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B"
@@ -6182,5 +6130,65 @@
  "news.ycombinator.com/item?id=51027707": {
   "at": "2026-12-23T23:01:23.598Z",
   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
+ },
+ "aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
+ },
+ "digg.com/ai/3zzzn9nb": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "Srinivas says Perplexity squeezed Brunelleschi’s dome-building story into 90 seconds"
+ },
+ "bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shi"
+ },
+ "digg.com/ai/31aa78yl": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "Vals AI says it now hosts four Thinking Machines alignment benchmarks"
+ },
+ "secrss.com/articles/86941": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy"
+ },
+ "siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "AI safety report reveals new details about Anthropic’s internal agent swarms"
+ },
+ "siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds"
+ },
+ "safeai.org/eoi": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "For most US AI safety donors, I recommend political giving"
+ },
+ "lesswrong.com/posts/9h8smcwtkjzalzpnc/my-take-on-the-basically-naive-alignment-plan": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "My take on the basically Naive alignment plan."
+ },
+ "techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle"
+ },
+ "digg.com/ai/5f29in66": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "Gemini 4 shows big gains over 3.x on ProgramBench, jyangballin says"
+ },
+ "digg.com/ai/fn35i8w2": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "Fidian report says AI leaderboards can crown the wrong winners"
+ },
+ "digg.com/ai/u1gqnggu": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "NVIDIA researchers report SFT plus GRPO acts as a 1.84× compute multiplier over SFT alone"
+ },
+ "anthropic-principle.com/anthropic-bias/chapter-4": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "SOA: ignorance within the model versus ignorance between submodels"
+ },
+ "washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence": {
+  "at": "2026-12-23T23:58:21.934Z",
+  "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence"
  }
 }
