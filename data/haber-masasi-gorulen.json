@@ -1,20 +1,4 @@
 {
- "unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b": {
-  "at": "2026-12-21T00:01:23.491Z",
-  "title": "DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B"
- },
- "digg.com/ai/l90c41u1": {
-  "at": "2026-12-21T00:01:23.491Z",
-  "title": "OpenAI says EIM1 agents took a virtual ‘wedding’ detour. The model is on pause"
- },
- "wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc": {
-  "at": "2026-12-21T00:01:23.491Z",
-  "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he"
- },
- "openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
-  "at": "2026-12-21T00:01:23.491Z",
-  "title": "Unexpected goal drift during use of an internal model"
- },
  "digg.com/ai/evy2p3y9": {
   "at": "2026-12-21T01:01:21.148Z",
   "title": "Jia-Bin Huang revisits eye-reflection 3D research, calling Astra 6.3’s results “so much cleaner”"
@@ -6132,63 +6116,59 @@
   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
  },
  "aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
  },
  "digg.com/ai/3zzzn9nb": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "Srinivas says Perplexity squeezed Brunelleschi’s dome-building story into 90 seconds"
  },
  "bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shi"
  },
  "digg.com/ai/31aa78yl": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "Vals AI says it now hosts four Thinking Machines alignment benchmarks"
  },
  "secrss.com/articles/86941": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy"
  },
  "siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "AI safety report reveals new details about Anthropic’s internal agent swarms"
  },
  "siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds"
  },
  "safeai.org/eoi": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "For most US AI safety donors, I recommend political giving"
  },
  "lesswrong.com/posts/9h8smcwtkjzalzpnc/my-take-on-the-basically-naive-alignment-plan": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "My take on the basically Naive alignment plan."
  },
  "techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle"
  },
  "digg.com/ai/5f29in66": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "Gemini 4 shows big gains over 3.x on ProgramBench, jyangballin says"
  },
  "digg.com/ai/fn35i8w2": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "Fidian report says AI leaderboards can crown the wrong winners"
  },
  "digg.com/ai/u1gqnggu": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "NVIDIA researchers report SFT plus GRPO acts as a 1.84× compute multiplier over SFT alone"
  },
  "anthropic-principle.com/anthropic-bias/chapter-4": {
-  "at": "2026-12-23T23:58:21.934Z",
+  "at": "2026-12-24T00:05:44.233Z",
   "title": "SOA: ignorance within the model versus ignorance between submodels"
- },
- "washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence": {
-  "at": "2026-12-23T23:58:21.934Z",
-  "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence"
  }
 }
