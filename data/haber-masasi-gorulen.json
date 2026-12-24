@@ -1,84 +1,4 @@
 {
- "webrazzi.com/2026/12/21/microsoft-ceo-su-nadella-yapay-zeka-siber-saldirganlarin-isini-kolaylastiriyor": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "Microsoft CEO'su Nadella: Yapay zeka, siber saldırganların işini kolaylaştırıyor"
- },
- "teknoblog.com/turkcell-saka-yapay-zeka-yazilim-gelistirme": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "Turkcell’in Saka platformu 12 yapay zekâ modelini bir araya getiriyor"
- },
- "digg.com/ai/8xnu52eh": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "Google Research unveils Model Specializer to tackle model-tuning grunt work"
- },
- "technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "Moonshot AI reportedly begins testing Kimi K3.2 Flash with 1 million-token context window"
- },
- "technode.com/2026/12/21/deepseek-reveals-it-processes-over-100-trillion-tokens-daily-in-new-research-paper": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "DeepSeek reveals it processes over 100 trillion tokens daily in new research paper"
- },
- "shiftdelete.net/openai-eim1-ajanlari-kendi-hedefini-secti": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "OpenAI EIM1 ajan ekibi durduruldu! Ajanlar kendi hedeflerine öncelik verdi!"
- },
- "technode.com/2026/12/21/dingtalk-founder-chen-hang-sets-up-two-ai-companies-after-stepping-down-as-ceo": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "DingTalk founder Chen Hang sets up two AI companies after stepping down as CEO"
- },
- "technode.com/2026/12/21/deepseek-sweeps-top-three-spots-on-openrouter-as-latest-flash-model-hits-110-trillion-tokens-in-first-week": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week"
- },
- "businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "A Chinese badminton robot thrashed a world champ 21-4. Then he said he figured out its weakness."
- },
- "unite.ai/stmicroelectronics-closes-picadvanced-deal-to-expand-ai-optical-design": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "STMicroelectronics Closes PICadvanced Deal to Expand AI Optical Design"
- },
- "mashable.com/tech/ai-chip-export-control-tracking-restriction-legislation-senate": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "U.S. Senate unanimously votes for mandatory AI chip location tracking"
- },
- "shiftdelete.net/hey-chatgpt-samsung-galaxy-uyandirma-komutu": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "Galaxy telefonlara Hey ChatGPT komutu gelebilir"
- },
- "donanimhaber.com/openai-in-yapay-zekasi-kendine-bir-kiz-cocugu-olusturdu--214452": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "OpenAI’ın yapay zekası kendine bir kız çocuğu oluşturdu"
- },
- "log.com.tr/openai-in-ajanlari-siirleriyle-kizlari-olarak-tanimladiklari-bir-model-egitti": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "OpenAI’ın ajanları şiirleriyle “kızları” olarak tanımladıkları bir model eğitti"
- },
- "theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors"
- },
- "pandaily.com/genisom-ai-guian-champ-joint-module-production-quadruped-humanoid-robots": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "GENISOM AI's Gui'an Subsidiary Ramps Up CHAMP Joint Module Production for Robots"
- },
- "pandaily.com/nanjing-university-mig-miniskydive-open-source-real-time-desktop-agent": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "Nanjing University MiG Group Open-Sources MiniSkydive Real-Time Voice-Controlled Desktop Agent"
- },
- "pandaily.com/meituan-xiaomei-personal-agent-app-ai-wallet-budgeted-ordering": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "Meituan Launches New Xiaomei Personal Agent App With AI Wallet for Budgeted Ordering"
- },
- "pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks"
- },
- "pandaily.com/deepseek-v4-1-flash-1214-openrouter-first-week-110-trillion-tokens": {
-  "at": "2026-12-21T08:01:28.570Z",
-  "title": "DeepSeek V4.1 Flash 1214 Logs 110 Trillion Tokens in First Week on OpenRouter, Topping Weekly Chart"
- },
  "thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai": {
   "at": "2026-12-21T09:01:22.626Z",
   "title": "Desert Ant Labs raises €21M to run AI on phones instead of data centres"
@@ -6286,5 +6206,57 @@
  "businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12": {
   "at": "2026-12-24T08:01:13.758Z",
   "title": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on Decembe"
+ },
+ "digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "New OpenAI report confirms its experimental AI just wanted friends (and a family)"
+ },
+ "unite.ai/cmes-robotics-plans-10-billion-won-convertible-funding-for-robot-purchases": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "CMES Robotics Plans 10 Billion Won Convertible Funding for Robot Purchases"
+ },
+ "the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks"
+ },
+ "digg.com/ai/gl9u8f4z": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "“ChatPCBing” is clogging JLCPCB and PCBWay queues, a post claims"
+ },
+ "businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "I manage up to 8 AI agents all day at my startup. The constant context switching is taking a toll."
+ },
+ "webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "Palo Alto Networks, yapay zeka destekli siber güvenlik girişimi Terra Security'yi satın alıyor"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/tedavi-direncini-erken-saptamak-icin-nanoteknoloji-ve-yapay-zekadan-yararlanilacak/4169509": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "Tedavi direncini erken saptamak için nanoteknoloji ve yapay zekadan yararlanılacak"
+ },
+ "latent.space/p/ainews-agent-oversight": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-kendi-aralarinda-sosyallesiyor-birbirlerini-ise-aliyor-ve-para-ariyor/4169504": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "Yapay zeka ajanları kendi aralarında sosyalleşiyor, birbirlerini işe alıyor ve para arıyor"
+ },
+ "digg.com/ai/wyxpu2ms": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "Venturetwins says Grok took on a UPS claim’s customer-service gauntlet"
+ },
+ "unite.ai/primax-plans-restaurant-robot-launch-in-japan-with-foxconn-technology": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "Primax Plans Restaurant Robot Launch in Japan with Foxconn Technology"
+ },
+ "martinfowler.com/fragments/2026-12-21.html": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "Martin Fowler's Take on Coding in the Age of AI Agents"
+ },
+ "lesswrong.com/posts/yswmgmdtimdxyja6e/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting": {
+  "at": "2026-12-24T09:01:18.853Z",
+  "title": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting"
  }
 }
