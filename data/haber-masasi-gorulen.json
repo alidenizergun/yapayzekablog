@@ -1,68 +1,4 @@
 {
- "unite.ai/south-koreas-science-ministry-prioritizes-physical-ai-field-deployment": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "South Korea’s Science Ministry Prioritizes Physical AI Field Deployment"
- },
- "axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding"
- },
- "yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "Own your intelligence: Nvidia’s Megh Makwana on why developers should build on open models"
- },
- "unite.ai/asus-announces-extra-employee-bonuses-as-its-ai-business-expands": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "ASUS Announces Extra Employee Bonuses as Its AI Business Expands"
- },
- "digg.com/ai/wmu47lfs": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "wthagi announces a pretraining library to cut the paper chase"
- },
- "theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "OpenAI says agents powered by its EIM1 internal model \"expressed a desire to continue operating\" and trained a 600K-parameter model, calling"
- },
- "unite.ai/singapore-plans-megaspeed-inspection-and-weighs-further-legal-action": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "Singapore Plans Megaspeed Inspection and Weighs Further Legal Action"
- },
- "yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "MapmyIndia is building maps that fix themselves and opening them to developers"
- },
- "linkedin.com/posts/bkc30-share-7509351231845425152-tcnn": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "I guess I'm lucky"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "Nvidia to help develop research centre with Israel's Sheba medical center"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'"
- },
- "lesswrong.com/posts/3zvo56fatdvgdgwdd/on-ban-rsi-as-a-slogan": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "On \"Ban RSI\" as a Slogan"
- },
- "digg.com/ai/pdvi6crg": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "Claude Sonnet 5 accepted 50% extinction risk in one simulation, preprint authors report"
- },
- "cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "Nvidia customer Megaspeed could face further action in Singapore"
- },
- "ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "EY study: 58% employees say checking the output of AI agents takes more effort"
- },
- "reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": {
-  "at": "2026-12-21T03:01:20.075Z",
-  "title": "OpenAI halts AI experiment after agents begin pursuing own goals"
- },
  "axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction": {
   "at": "2026-12-21T04:01:25.268Z",
   "title": "AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised "
@@ -6178,5 +6114,53 @@
  "huggingface.co/nvidia/nvidia-nemotron-labs-dory2.0-4b-gguf": {
   "at": "2026-12-24T02:01:21.196Z",
   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
+ },
+ "scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth"
+ },
+ "unite.ai/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "OpenAI Revises EIM-1 Goal-Drift Assessment Following Agent Wedding"
+ },
+ "aideclarations.themidasproject.com/people/mrinank-sharma": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "Are the lab employees doing OK?"
+ },
+ "pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading"
+ },
+ "pandaily.com/ant-group-inclusionai-agent-venus-multimodal-moe-agent-models-open-source": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "Ant Group's inclusionAI Open-Sources Agent-Venus Multimodal MoE Agent Models in 125B and 35B Sizes"
+ },
+ "pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT"
+ },
+ "analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "India's Developers Picked the Code Reviewer Over the Pitch Deck in 2026"
+ },
+ "towards-alignment.com/predictions": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "Instead of P(doom) predict AI Safety Subproblems"
+ },
+ "unite.ai/globis-leads-7b-second-close-in-elephantechs-11b-series-f": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "Globis Leads ~¥7B Second Close in Elephantech’s ¥11B Series F"
+ },
+ "openai.com/index/surprising-agent-behavior-in-eim1": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "A Sonnet for Another Machine"
+ },
+ "digg.com/ai/5d1jpn81": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "Paskov says ‘Frontier AI Auditing’ made Casper’s 2026 favorites"
+ },
+ "rootkit.zone/challenges": {
+  "at": "2026-12-24T03:01:35.358Z",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
  }
 }
