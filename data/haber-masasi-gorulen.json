@@ -1,116 +1,4 @@
 {
- "analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps"
- },
- "engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography"
- },
- "siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Dalpha raises $35M to build AI that can predict human behavior"
- },
- "thenextweb.com/news/coreweave-physical-ai-richard-ahlfeld-robot-data-world-models": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "CoreWeave’s physical AI chief: factories and robot makers fight over data"
- },
- "teknoblog.com/copilot-sohbet-gecmisi-31-aralik": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Microsoft eski Copilot sohbetlerini taşımak için 31 Aralık’a kadar süre verdi"
- },
- "digg.com/ai/qkzn1rbk": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "SemiAnalysis: GPT-Ada squeezes 2.9–3.7× the throughput from GB300 versus public baselines"
- },
- "digg.com/ai/cnmlfpjd": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Manuel Bronstein: AI makes software easier to build—and product judgment more important"
- },
- "digg.com/ai/fzkvyfa0": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "jaltma shares Benchmark Breakfast with Brendan Foody and Yash Patil"
- },
- "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
- },
- "analyticsindiamag.com/enterprise-ai/precision-cooling-systems-for-enterprise-ai-deployments": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Precision Cooling Systems: Infrastructure Foundation for Enterprise AI Deployments"
- },
- "thenextweb.com/news/stagwell-mobian-agent-ads-ai-agents-media-machine": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Stagwell will let brands buy ads meant to be read by AI agents"
- },
- "claude.com/resources/articles/introducing-citations-api": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "No, Claude, GHR-KO 11C is not the longest-living mouse on record"
- },
- "businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "AI data seller Micro1 is buying the startup OpenHands for over $100 million"
- },
- "shiftdelete.net/nvidia-dlss-5-test-hogwarts-legacy-war-thunder": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Nvidia DLSS 5'i RTX 5090 laptopta test ettik"
- },
- "tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-spe"
- },
- "digg.com/ai/g1dwzxpy": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Gemini 4 Neon leads DistractionBench’s six-model test of side-quest resistance"
- },
- "digg.com/ai/gqx9qkg4": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "OpenAI adds a weapons-engineering safeguard to GPT-Ada—but cited safety tests ran without it"
- },
- "teknoblog.com/casper-excalibur-g920-300-hz-reflex-ve-oyun-gecikmesi": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Düşük oyun gecikmesi arayanlar için Casper Excalibur G920 ne sunuyor?"
- },
- "github.com/ai-verification-observatory/native-float-training-proof/tree/feat/training-verification": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Towards Verifying Frontier AI Training via Zero-knowledge Proof"
- },
- "unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference"
- },
- "digg.com/ai/d9ujhd6l": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Warren urges DOJ scrutiny of Nvidia’s proposed Hugging Face deal"
- },
- "thenextweb.com/news/poland-state-firms-cybersecurity-orlen-knf-fintechs": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Poland tells state firms to tighten cyber defences after Orlen attack"
- },
- "techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling dete"
- },
- "blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "These are the Copilot skills GitHub employees use every day"
- },
- "latent.space/p/yc-ai": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed"
- },
- "unite.ai/stagwell-adds-ai-agent-advertising-to-the-media-machine": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "Stagwell Adds AI-Agent Advertising to The Media Machine"
- },
- "openai.com/index/next-generation-game-development": {
-  "at": "2026-12-21T17:01:51.302Z",
-  "title": "The next generation of game development"
- },
  "unite.ai/proton-launches-ai-translator-and-api-with-no-training-on-user-data": {
   "at": "2026-12-21T18:01:37.711Z",
   "title": "Proton Launches AI Translator and API With No Training on User Data"
@@ -5878,5 +5766,45 @@
  "jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu": {
   "at": "2026-12-24T17:01:20.642Z",
   "title": "The Hackintosh Is Back"
+ },
+ "theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+ },
+ "digg.com/ai/cab1j2bn": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "AI beats Mario in under 90 seconds, @mmitchell_ai says. Cue the “cheating” debate."
+ },
+ "teknoblog.com/nvidia-app-galeri-ssd-yazma": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "Nvidia App’in 5,3 MB’lık galeri dosyası bir oyuncunun bilgisayarında 30 bin kez yazıldı"
+ },
+ "openai.com/index/hugging-face-incident-and-the-road-ahead": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "I don't give my Claudes rules, and they behave better for it"
+ },
+ "businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "Read the conversations between hackers and AI agents as they execute cyberattacks"
+ },
+ "siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models"
+ },
+ "thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "ChatGPT can now generate sound effects for your videos and games"
+ },
+ "digg.com/ai/bxdnq8du": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "Drex Max v2.5 ties for Artificial Analysis’ decision-model crown—and trims the bill"
+ },
+ "theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind"
+ },
+ "fastcompany.com/91659952/6-ai-terms-to-know-in-2027?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-24T18:01:15.556Z",
+  "title": "6 AI terms you’ll need to know in 2027"
  }
 }
