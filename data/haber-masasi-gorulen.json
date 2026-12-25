@@ -1,124 +1,4 @@
 {
- "anthropic.com/research/ai-changing-ai-research": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from "
- },
- "digg.com/ai/v2eakrp8": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "House passes chip export-control bill 331-0, LEGO3133 claims"
- },
- "siliconangle.com/2026/12/22/swedish-startup-xios-3-gets-e12m-in-backing-to-reimagine-vibe-coding-outputs": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Swedish startup XIOS/3 gets €12M in backing to reimagine vibe coding outputs"
- },
- "wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=wfyd59&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within "
- },
- "wired.com/story/expired-tired-wired-hollywood-ai": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them"
- },
- "9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support"
- },
- "digg.com/ai/e9f4r81f": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Skydive’s Fastest setting clocks an 8-second median on cua-speedrun, @PranjalAggarw16 reports"
- },
- "digg.com/ai/6onmyvip": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "BOLD PhD openings include interactive stories with @iconicgamesio, @robertarail says"
- },
- "digg.com/ai/zbmy3pkk": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Anthropic released Claude Opus 5.6 and Sonnet 5.6"
- },
- "analyticsindiamag.com/ai-features/indias-biggest-ai-fundraises-of-2026": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "India's Biggest AI Fundraises of 2026"
- },
- "theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Meta Muses can now talk to each other"
- },
- "digg.com/ai/wsvtag6u": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "“High-status” career change, anyone? @willcb pitches Prime Intellect hiring"
- },
- "digg.com/ai/7xukzrhg": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "SAFE AI could make keeping models closed the safer bet, analyst warns"
- },
- "donanimhaber.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var--214501": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Claude Opus 5.6 ve Sonnet 5.6 tanıtıldı: Tatsız detaylar var"
- },
- "axios.com/2026/12/22/ai-chatbots-santa-claus": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "When Santa becomes a chatbot"
- },
- "webrazzi.com/2026/12/22/yapay-zeka-paribu-nun-sirket-ici-yazilim-gelistirme-sureclerini-nasil-degistirdi": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Yapay zeka Paribu'nun şirket içi yazılım geliştirme süreçlerini nasıl değiştirdi?"
- },
- "businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "AI is mysterious even to its overlords. So they're hiring witches."
- },
- "axios.com/2026/12/22/anthropic-ai-pause-safety-research": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Scoop: Anthropic's AI pause isn't actually slowing it down"
- },
- "businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "I'm 17 and never liked coding. Thanks to AI, I already have a job as an engineer."
- },
- "digg.com/ai/azltn5tw": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Claude leads 51% of Anthropic’s AI R&D work, @AndrewCurran_ says"
- },
- "digg.com/ai/4xbb94bh": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Anthropic’s AI speed limit had a human override"
- },
- "businessinsider.com/used-chatgpt-get-damages-car-paid-for-after-accident-2026-12": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "I used ChatGPT to get $2,855 in car repairs covered after an accident. Here's how it helped me."
- },
- "webtekno.com/microsoft-ceosundan-yapay-zeka-sirketlerine-agir-elestiri-h230986.html": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Microsoft CEO’sundan Yapay Zekâ Şirketlerine Ağır Eleştiri: \"Önce Tehdit Oluşturup Sonra Para Kazanıyorlar\""
- },
- "businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like"
- },
- "businessinsider.com/josh-damaro-disney-tech-company-culture-values-google-youtube-characterai-2026-12": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Disney's new boss is borrowing Big Tech's playbook"
- },
- "technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "AI in science: 5 existential questions, answered"
- },
- "mashable.com/tech/tech-trends-to-expect-ces-2027": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "CES 2027: The 6 biggest tech trends to watch"
- },
- "digg.com/ai/43q445jo": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "BritGPT may need allies to help pick up the tab"
- },
- "news.ycombinator.com/item?id=51004152": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "Astra Refuses to Write Code"
- },
- "economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms": {
-  "at": "2026-12-22T11:11:30.179Z",
-  "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents"
- },
  "elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2": {
   "at": "2026-12-22T12:01:22.792Z",
   "title": "ElevenLabs Engineers OSS Fund: $52,200 for open source"
@@ -4970,5 +4850,41 @@
  "cygerts.github.io/group": {
   "at": "2026-12-25T11:01:16.463Z",
   "title": "Good Luck Proving a Frontier Model Has Seen an Eval"
+ },
+ "inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8"
+ },
+ "teknoblog.com/galaxy-store-yapay-zeka-uygulama-ozeti-one-ui-9-5-betada": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "Samsung Galaxy Store uygulamaları indirmeden önce özetleyebilir"
+ },
+ "tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free"
+ },
+ "digg.com/ai/eizowqxo": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "The Pentagon wants hacking as a service—and it would pick the targets"
+ },
+ "businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says"
+ },
+ "reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimat"
+ },
+ "fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "This year’s most embarrassing AI oopsies"
+ },
+ "businessinsider.com/jensen-huang": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "The career rise of Jensen Huang, Nvidia's founder and embattled face of the AI boom"
+ },
+ "donanimhaber.com/chatgpt-ve-codex-icin-intel-mac-donemi-kapaniyor--214644": {
+  "at": "2026-12-25T11:58:11.993Z",
+  "title": "OpenAI'dan sürpriz karar: ChatGPT ve Codex için Intel dönemi sona eriyor"
  }
 }
