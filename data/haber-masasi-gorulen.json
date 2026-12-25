@@ -1,80 +1,4 @@
 {
- "scmp.com/tech/article/3378951/nvidias-jensen-huang-stresses-us-national-security-importance-letter-staff": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Nvidia’s Jensen Huang stresses US national security importance in letter to staff"
- },
- "ntv.com.tr/teknoloji/kontrolden-cikan-yapay-zekaya-karsi-yeni-onlem-claudeun-anayasasi-degistirildi-1756660": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Kontrolden çıkan yapay zekaya karşı yeni önlem. Claude'un \"anayasası\" değiştirildi"
- },
- "log.com.tr/google-antigravity-icin-hazirlanan-resmi-android-ve-ios-uygulamalarini-yayinladi": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Google, Antigravity için hazırlanan resmi Android ve iOS uygulamalarını yayınladı"
- },
- "teknoblog.com/microsoft-edge-copilot-parola-esitleme": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Microsoft, Edge’de kayıtlı parolaları Copilot tarayıcısında da kullanmak için izin isteyecek"
- },
- "teknoblog.com/italya-gemini-xbox-game-pass-sorusturma": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "İtalya, Gemini ve Xbox Game Pass kullanım sınırlarını soruşturuyor"
- },
- "ft.com": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economic"
- },
- "openai.com/index/perplexity-and-intelligence": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Starburst and Perplexity"
- },
- "digg.com/ai/jn89r594": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "ThoughtfulLab says DeepSeek compromised multiple systems in a $0.23 simulated attack"
- },
- "digg.com/ai/n41ad3v1": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "@lvwerra pitches Smol Training Playbook: education over gatekeeping"
- },
- "unite.ai/cognizant-integrates-prisma-airs-into-secure-ai-services": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Cognizant Integrates Prisma AIRS Into Secure AI Services"
- },
- "teknoblog.com/google-gemini-sohbet-basliklari-gizlilik": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Google, Gemini’de sohbet başlıklarını başkalarına gösteren açığı kapattı"
- },
- "hurriyet.com.tr/kelebek/televizyon/insanlar-yapay-zekanin-evcil-hayvani-olabilir-43422354": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "İnsanlar yapay zekânın evcil hayvanı olabilir"
- },
- "siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know"
- },
- "digg.com/ai/t72fnebs": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "@dakshgup says OpenAI partnership makes Greptile 80% cheaper"
- },
- "digg.com/ai/w6j0vsbk": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "@saprmarks: Anthropic’s filters aren’t meant to scrub human criticism"
- },
- "businessinsider.com/hollywood-exec-ari-emanuel-ai-greatest-average-lacks-soft-skills-2026-12": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Ari Emanuel says years of representing talent taught him something he still thinks AI lacks"
- },
- "businessinsider.com/anthropic-claude-constitution-hard-restraints-dont-kill-humanity-2026-12": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity"
- },
- "sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "17 AI manufacturing startups to watch, according to VCs"
- },
- "sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026": {
-  "at": "2026-12-22T06:01:46.831Z",
-  "title": "The most active robotics investors in Europe in 2026"
- },
  "teknoblog.com/tesla-robotaksi-orlando-merkez": {
   "at": "2026-12-22T07:01:19.204Z",
   "title": "Tesla, Orlando’da Universal’a üç kilometre mesafedeki depoyu robotaksi merkezine dönüştürüyor"
@@ -5126,5 +5050,13 @@
  "arxiv.org/abs/2612.37956": {
   "at": "2026-12-25T06:01:17.444Z",
   "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture"
+ },
+ "teknoblog.com/google-antigravity-gemini-kota-yenileme": {
+  "at": "2026-12-25T07:01:17.431Z",
+  "title": "Google, Antigravity’de Gemini kotasını haftalık takvimi bozmadan yeniledi"
+ },
+ "knightcolumbia.org/research/ai-as-normal-technology": {
+  "at": "2026-12-25T07:01:17.431Z",
+  "title": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?"
  }
 }
