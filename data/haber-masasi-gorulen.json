@@ -1,100 +1,4 @@
 {
- "arxiv.org/abs/2606.25234": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Block-Sparse Featurizers Find Multidimensional Features in LLMs"
- },
- "digg.com/ai/y35txg9n": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "DHH says Muse booked his $6,000 Daytona trip via Link"
- },
- "digg.com/ai/l7nl0vv7": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Meta’s Muse Realtime Voice 1.0 takes EQ Arena’s banter crown, @liva_ai says"
- },
- "digg.com/ai/5ai4de9a": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Epoch AI rates four benchmarks Verified, flags RoboDojo-Sim as Flawed"
- },
- "digg.com/ai/y2eqw9rl": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Anthropic says its 14-day AI “speed limit” largely worked"
- },
- "digg.com/ai/q7pwhq8h": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "X user compares Gemini Helium with Claude Opus 5.5 on coding cost"
- },
- "borischerny.com/ai/2026/12/21/software-singularity.html": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "We are entering the software singularity"
- },
- "aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Anthropic, Claude Opus ve Sonnet modellerinin yeni sürümlerini kullanıma sundu"
- },
- "testingcatalog.com/meta-launches-muse-network-and-shared-spaces": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Meta launches Muse Network and shared spaces"
- },
- "simonwillison.net/2026/dec/21/artificial-analysis": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Quoting Artificial Analysis"
- },
- "claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "Opus 5.6 can't write a tokenizer"
- },
- "iacr.org/policy/ai_statement.html": {
-  "at": "2026-12-22T01:01:19.748Z",
-  "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research"
- },
- "siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Agent harness developer Earendil raises $25M in seed funding"
- },
- "digg.com/ai/zbiuxeep": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Google says its AI year included Gemini launches—and TPUs in space"
- },
- "siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals"
- },
- "digg.com/ai/xambo3wr": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Joe Gebbia announces online Social Security name changes after marriage, John Arnold says"
- },
- "digg.com/ai/crul0f2s": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "SpaceX says Starship is orbiting Earth; Shaun Maguire sees a sci-fi dream"
- },
- "techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs — cutting power draw and heat ahead of a possible 2030 launch"
- },
- "digg.com/ai/hns0s2ww": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Dharmesh unveils AgentFirst; @jasonlk isn’t buying its AI-buyer premise"
- },
- "computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding"
- },
- "hardwired-pause.ai/paper": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "\"Shut it all down\" is currently the best option for an international AI treaty"
- },
- "digg.com/ai/pv7b0k07": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Elicit’s new grantmaking engine maps 2,411 AI safety groups, its team says"
- },
- "digg.com/ai/frj1eg52": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "X post: House passes Export Controls Modernization Act 331–0 after Senate unanimous consent"
- },
- "theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
-  "at": "2026-12-22T02:01:24.306Z",
-  "title": "Nvidia scandal propels Congress to crack down on chip exports"
- },
  "digg.com/ai/buju7r01": {
   "at": "2026-12-22T03:09:43.955Z",
   "title": "Arthur Mensch pushes back on Claude research limits—with a Chinchilla citation"
@@ -5218,5 +5122,41 @@
  "siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage": {
   "at": "2026-12-25T01:01:13.153Z",
   "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage"
+ },
+ "pandaily.com/yuankong-intelligence-pku-proactive-research-agent-fili-rsi4s-bench-open-source": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "YuanKong Intelligence Unveils Proactive Research Agent Fili, Open-Sources RSI4S-Bench With PKU"
+ },
+ "pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "Tencent Hunyuan Releases Open-Weight Hy4.1 Flash With 220B Parameters and 1M Context"
+ },
+ "pandaily.com/sjtu-ipads-vharness-formally-verified-agent-microkernel-veridsh-open-source": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "Shanghai Jiao Tong's IPADS Unveils Verified Agent Microkernel vHarness and Open-Sources veriDSH"
+ },
+ "pandaily.com/hpc-ai-tech-colossal-ai-world-model-training-pipeline-huawei-ascend": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "HPC-AI Tech's Colossal-AI Completes End-to-End World Model Training Pipeline on Huawei Ascend"
+ },
+ "unite.ai/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "Nintendo Signs Deal for Majority Control of Image Recognition Firm PUX"
+ },
+ "digg.com/ai/ijop50wt": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "Teknium alleges Anthropic bars staff from supporting open AI research"
+ },
+ "x.com/metr_evals/status/2135502843125833742": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "8 Ideas about Agent-Human Communication"
+ },
+ "analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026"
+ },
+ "cnbc.com/2026/12/24/job-interview-ai-skills-2027.html": {
+  "at": "2026-12-25T02:01:24.504Z",
+  "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
  }
 }
