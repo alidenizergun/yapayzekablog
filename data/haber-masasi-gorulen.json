@@ -1,72 +1,4 @@
 {
- "elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "ElevenLabs Engineers OSS Fund: $52,200 for open source"
- },
- "analyticsindiamag.com/ai-features/des-2026-data-stack-what-indian-data-teams-kept-and-dropped": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "What Indian Data Teams Kept, Dropped and Added to the Stack in 2026"
- },
- "the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide"
- },
- "webtekno.com/apple-openai-belge-taleplerine-itiraz-etti-h231019.html": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Apple ve OpenAI Arasındaki Dava Büyüyor: Apple, Belge Taleplerine İtiraz Etti"
- },
- "bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as "
- },
- "digg.com/ai/osaqiosf": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "James Patterson calls AI allegation over his MrBeast novel ‘horseshit’"
- },
- "unite.ai/anthropic-says-human-supervised-agents-lead-about-half-of-its-ai-r-and-d": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Anthropic Says Human-Supervised Agents Lead About Half of Its AI R&D"
- },
- "digg.com/ai/zmp1uinq": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Claude hits the brakes on tokenizer work, @mlech26l claims"
- },
- "bloomberg.com/news/articles/2026-12-22/ai-agent-pickle-fund-capital-korea-altos-ventures-hongshan": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Pickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two "
- },
- "analyticsindiamag.com/gcc/indias-trade-deals-sorted-gcc-relief-not-so-much": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "India's Trade Deals Sorted. GCC Relief? Not So Much"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs"
- },
- "sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "SAP to buy agentic AI platform Pigment in reported $3bn deal"
- },
- "digitaltrends.com/computing/the-ai-industrys-self-appointed-safety-champion-is-being-called-out-by-its-own-insiders": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "The AI industry’s self-appointed safety champion is being called out by its own insiders"
- },
- "ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control ove"
- },
- "digg.com/ai/j1m64dib": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "Johns Hopkins wants AI professors with more than AI on their agenda"
- },
- "scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "JD.com throws lifeline to Dreame to protect suppliers, jobs and robot vacuum tech"
- },
- "fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-22T12:01:22.792Z",
-  "title": "The programming language behind AI’s biggest math breakthroughs"
- },
  "scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says": {
   "at": "2026-12-22T13:01:21.203Z",
   "title": "China needs legal framework for robots, embodied AI, party journal says"
@@ -4886,5 +4818,53 @@
  "donanimhaber.com/chatgpt-ve-codex-icin-intel-mac-donemi-kapaniyor--214644": {
   "at": "2026-12-25T11:58:11.993Z",
   "title": "OpenAI'dan sürpriz karar: ChatGPT ve Codex için Intel dönemi sona eriyor"
+ },
+ "webrazzi.com/2026/12/25/spacexin-2027de-nvidiadan-250-milyar-dolarlik-cip-satin-almasi-bekleniyor": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "SpaceX'in 2027'de Nvidia'dan 250 milyar dolarlık çip satın alması bekleniyor"
+ },
+ "thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "METR at Anthropic: The Control Report"
+ },
+ "thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "AI labs’ own safety group adds Nvidia and SpaceX as its role grows"
+ },
+ "thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar says"
+ },
+ "tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermea"
+ },
+ "scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "US-China AI rivalry spreads to training data as American suppliers exit market"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5"
+ },
+ "thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "SoftBank pauses IPO of its $500bn data centre builder, Bloomberg reports"
+ },
+ "thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "Trump says he will sign the AI chip bill he warned could start a trade war"
+ },
+ "cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "AI is accelerating cyberattacks. The playbook looks familiar"
+ },
+ "theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "Jensen Huang and the dark side of the founder myth"
+ },
+ "news.ycombinator.com/item?id=51048456": {
+  "at": "2026-12-25T13:01:18.202Z",
+  "title": "Show HN: Open-source Pixel Art games harness"
  }
 }
