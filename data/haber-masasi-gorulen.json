@@ -1,76 +1,4 @@
 {
- "digg.com/ai/92e0jmgp": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "FDA says it picked nine partnerships to test faster starts for first-in-human trials"
- },
- "thenextweb.com/news/antigravity-mobile-app-android-ios-europe": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland "
- },
- "engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Meta launches Muse Network, letting users' personal AI agents work together"
- },
- "simonwillison.net/2026/dec/21/claude-5-6": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
- },
- "digg.com/ai/7dk177fb": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Jensen Huang’s No Priors conversation arrives December 22, @saranormous says"
- },
- "siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Micro1 acquires AI agent startup OpenHands for $100M+"
- },
- "digg.com/ai/y21eo83x": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Pedagogical RL researchers say an LLM can tutor itself—with an answer key"
- },
- "digg.com/ai/z6eyr3r9": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Researchers say ‘Acoustic Video’ helps robots see what cameras miss"
- },
- "digg.com/ai/179pallx": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Perplexity’s pplx fast takes Vals’ top two web-search spots, ValsAI says"
- },
- "digg.com/ai/y6zwe9ce": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Perplexity says Claude Opus 5.6 and Sonnet 5.6 are now available"
- },
- "digg.com/ai/9f741l68": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "@ajaymehta introduces a Tolan mini-doc featuring Kate Arends"
- },
- "unite.ai/trane-technologies-agrees-to-buy-baltimore-aircoil-for-ai-cooling": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Trane Technologies Agrees to Buy Baltimore Aircoil for AI Cooling"
- },
- "artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Opus 5.6 tops Artificial Analysis's Intelligence Index, with (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; agentic knowledge wo"
- },
- "zdnet.com/home-and-office/samsung-2027-ces-home-theater-news": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new"
- },
- "techradar.com/pro/ever-wondered-how-to-pronounce-nvidia-its-just-released-a-handy-guide-just-in-case-you-need-to-tell-your-family-about-jensen-huang-this-christmas": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Ever wondered how to pronounce Nvidia? It's just released a handy guide, just in case you need to tell your family about Jensen Huang this C"
- },
- "businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Claude broke the rules and then lied about it to save its own memory during a stress test"
- },
- "vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Vercel CI now supports Grok Origin repositories"
- },
- "fastcompany.com/91661935/abu-dhabi-has-oil-wealth-now-it-wants-intelligence-wealth?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-22T00:01:20.576Z",
-  "title": "Abu Dhabi has oil wealth. Now it wants intelligence wealth"
- },
  "arxiv.org/abs/2606.25234": {
   "at": "2026-12-22T01:01:19.748Z",
   "title": "Block-Sparse Featurizers Find Multidimensional Features in LLMs"
@@ -5266,5 +5194,29 @@
  "theaipn.org": {
   "at": "2026-12-24T23:56:11.622Z",
   "title": "Non-political AI safety donation recommendations"
+ },
+ "techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada": {
+  "at": "2026-12-25T01:01:13.153Z",
+  "title": "More AI data center pollution concerns — report warns 130 American gas plants could rival entire 2024 emissions from Canada"
+ },
+ "analyticsindiamag.com/ai-highlights/mlds-2026-agents-vs-rag-vs-fine-tuning-what-indian-teams-presented": {
+  "at": "2026-12-25T01:01:13.153Z",
+  "title": "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG"
+ },
+ "digitaltrends.com/computing/nvidias-app-has-a-bizarre-screenshot-bug-and-your-ssd-might-be-paying-for-it": {
+  "at": "2026-12-25T01:01:13.153Z",
+  "title": "Nvidia’s app has a bizarre screenshot bug, and your SSD might be paying for it"
+ },
+ "9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset": {
+  "at": "2026-12-25T01:01:13.153Z",
+  "title": "Google Antigravity resets Gemini quota as holiday surprise"
+ },
+ "digg.com/ai/28nukqj8": {
+  "at": "2026-12-25T01:01:13.153Z",
+  "title": "Politico: Congress lines up tougher chip curbs despite possible Trump veto"
+ },
+ "siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage": {
+  "at": "2026-12-25T01:01:13.153Z",
+  "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage"
  }
 }
