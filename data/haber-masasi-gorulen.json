@@ -1,88 +1,4 @@
 {
- "digg.com/ai/buju7r01": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Arthur Mensch pushes back on Claude research limits—with a Chinchilla citation"
- },
- "digg.com/ai/tlxnlyij": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "@pentestduck announces Dreamscale partnership program for early access to physical AI models"
- },
- "digg.com/ai/mcx5w0xt": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Anthropic user says account was disabled after subscription cancellation"
- },
- "openasteroidimpact.org": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Time to Influence the Future"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/ai-poses-harder-to-predict-risks-for-insurers-in-2027/articleshow/136936983.cms": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "AI poses harder-to-predict risks for insurers in 2027"
- },
- "digg.com/ai/h05kon4h": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Kimi announces K3.2 Flash: smaller model, million-token context"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Anthropic opens Claude's safety training process, acknowledges limits in AI testing"
- },
- "unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads"
- },
- "mutable.cc/blog/deepseek-is-crushing-anthropic": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "DeepSeek prices may be causing Anthropic to influence government regulations"
- },
- "kimi.ai/blog/kimi-k3-2-flash": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Kimi K3.2 Flash"
- },
- "digg.com/ai/ff8z2x2r": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Robinhood says Grok Bot can go from market research to making trades"
- },
- "pandaily.com/volcano-engine-veknow-knowledge-engine-enterprise-context-ai-agents": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Volcano Engine Launches veKnow Knowledge Engine to Compile Enterprise Data for AI Agents"
- },
- "pandaily.com/li-di-startup-tuanzi-consumer-multi-agent-app-on-device-model": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device Model"
- },
- "magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Is It Still Worth Learning to Code in the Age of AI?"
- },
- "magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
-  "at": "2026-12-22T03:09:43.955Z",
-  "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
- },
- "digg.com/ai/yum45h4y": {
-  "at": "2026-12-22T04:01:32.855Z",
-  "title": "Klein’s DeepMind–NHS story: the fix wasn’t AI, it was better alerts"
- },
- "digg.com/ai/nndy408i": {
-  "at": "2026-12-22T04:01:32.855Z",
-  "title": "Opus makes “human typos or brain farts,” teortaxesTex says"
- },
- "analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm": {
-  "at": "2026-12-22T04:01:32.855Z",
-  "title": "Meet PRATHAM, the Indian Army’s Homegrown 10-Billion-Parameter LLM"
- },
- "scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026": {
-  "at": "2026-12-22T04:01:32.855Z",
-  "title": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026"
- },
- "latent.space/p/ainews-claude-opus-sonnet-5-6": {
-  "at": "2026-12-22T04:01:32.855Z",
-  "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy"
- },
- "economictimes.indiatimes.com/tech/technology/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal/articleshow/136937374.cms": {
-  "at": "2026-12-22T04:01:32.855Z",
-  "title": "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal"
- },
  "analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other": {
   "at": "2026-12-22T05:01:41.163Z",
   "title": "Meta Launches Muse Network to Let AI Agents Talk to Each Other"
@@ -5170,5 +5086,29 @@
  "digg.com/ai/hapfsyuj": {
   "at": "2026-12-25T03:01:14.338Z",
   "title": "The New York Times makes a puzzle-game case for AI’s 2026 leap"
+ },
+ "teknoblog.com/openai-chatgpt-search-siralama-olcutlerini-acikladi": {
+  "at": "2026-12-25T04:01:35.802Z",
+  "title": "ChatGPT Search web sonuçlarını bellek ve üç ölçütle sıralıyor"
+ },
+ "teknoblog.com/meta-yapay-zeka-davasinda-carpici-calisan-yazismalari": {
+  "at": "2026-12-25T04:01:35.802Z",
+  "title": "Meta çalışanları yapay zekânın trafiği kestiğini biliyordu"
+ },
+ "ntv.com.tr/teknoloji/video-ne-direksiyonu-ne-pedali-var-sahibine-kendi-kendine-gitti-1757139": {
+  "at": "2026-12-25T04:01:35.802Z",
+  "title": "Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti"
+ },
+ "digg.com/ai/i8h31p0p": {
+  "at": "2026-12-25T04:01:35.802Z",
+  "title": "Team says it open-sourced the code-to-video harness behind its OpenAI rally remake"
+ },
+ "scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026": {
+  "at": "2026-12-25T04:01:35.802Z",
+  "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026"
+ },
+ "siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design": {
+  "at": "2026-12-25T04:01:35.802Z",
+  "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design"
  }
 }
