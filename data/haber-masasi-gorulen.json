@@ -2914,5 +2914,17 @@
  "digg.com/ai/83y79ifd": {
   "at": "2026-12-26T22:01:18.595Z",
   "title": "Mancelle-3B team says pretraining can make AI alignment harder to break"
+ },
+ "github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": {
+  "at": "2026-12-26T23:01:18.731Z",
+  "title": "The virtues in Claude’s new Constitution"
+ },
+ "github.com/selviarora/knows-vs-denies": {
+  "at": "2026-12-26T23:01:18.731Z",
+  "title": "A model denied knowing the answer, but its activations seem to disagree."
+ },
+ "digg.com/ai/qfmzyeqb": {
+  "at": "2026-12-26T23:01:18.731Z",
+  "title": "Same DeepSeek model, different bills: J0_mart reports a 9.2x cost gap"
  }
 }
