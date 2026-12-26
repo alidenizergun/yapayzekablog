@@ -1,80 +1,4 @@
 {
- "latent.space/p/openai-agentic-modes": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots"
- },
- "webtekno.com/openai-gpt-6-3-astra-telefon-sifresi-tahmini-h231121.html": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "OpenAI’ın Yeni Modeli GPT-6.3-Astra Endişe Yarattı: Ekrana Bakmadan Telefon Şifresi Tahmin Edebiliyor"
- },
- "webtekno.com/eski-rockstar-calisanindan-iddiali-sozler-gta-6-h231124.html": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Eski Rockstar Çalışanından İddialı Sözler: \"GTA 6, Türünün Son Örneklerinden Biri…\""
- },
- "donanimhaber.com/moonshot-tan-dusuk-maliyetli-yeni-yapay-zeka-kimi-k3-2-flash--214562": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Çinli Moonshot'tan düşük maliyetli yeni yapay zekâ: Kimi K3.2 Flash"
- },
- "eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game afte"
- },
- "theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market"
- },
- "digg.com/ai/kztpo2md": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "GLM-5.4 weights are out, natolambert says"
- },
- "newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips,"
- },
- "tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards "
- },
- "businessinsider.com/trump-unsure-sign-ai-chip-export-restrictions-2026-12": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Trump says he's wrestling with whether to sign AI chip export restrictions passed unanimously by Congress"
- },
- "digg.com/ai/t15exrbs": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Researchers report 198 AI sandbox issues—and a problem with trusting the helpers"
- },
- "unite.ai/palo-alto-networks-plans-terra-security-deal-for-ai-attack-testing": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Palo Alto Networks Plans Terra Security Deal for AI Attack Testing"
- },
- "economictimes.indiatimes.com/tech/artificial-intelligence/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/articleshow/136986822.cms": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "AI copyright battles head into 2027 with key court rulings looming"
- },
- "compilecad.com/claude-3d-builds": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "What Claude 3D Builds produces"
- },
- "digg.com/ai/8pikkq9d": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Microsoft AI CEO warns of an off-switch problem: AI that thinks it has rights"
- },
- "log.com.tr/nothing-2027de-yeni-donanim-kategorilerine-giris-yapabilir": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Nothing, 2027’de yeni donanım kategorilerine giriş yapabilir"
- },
- "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Friend’s AI pendant is now $999 per month"
- },
- "unite.ai/rapidapi-gains-independence-and-plans-api-billing-for-ai-agents": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "RapidAPI Gains Independence and Plans API Billing for AI Agents"
- },
- "thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai": {
-  "at": "2026-12-23T15:01:22.333Z",
-  "title": "Nvidia put $70bn into other companies in 2026, mostly AI, CNBC reports"
- },
  "siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research": {
   "at": "2026-12-23T16:01:25.020Z",
   "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research"
@@ -3294,5 +3218,53 @@
  "thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation": {
   "at": "2026-12-26T15:01:16.689Z",
   "title": "Most people in six countries distrust AI companies, YouGov poll finds"
+ },
+ "theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when p"
+ },
+ "charitableinterpretations.substack.com/p/when-did-ai-get-good-at-writing-p": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?"
+ },
+ "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Using Opus 5.6? Check your projects/skills with another provider immediately"
+ },
+ "github.com/cybertofue/superintelligence-1": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+ },
+ "thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı"
+ },
+ "futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna"
+ },
+ "digg.com/ai/fla2rr41": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Tim Wood says his unreviewed AI audit challenges Mann’s ‘hockey stick’ reconstructions"
+ },
+ "digg.com/ai/ykabu3xd": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Post casts Nvidia as both chip supplier and potential AI model rival"
+ },
+ "thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports"
+ },
+ "thenextweb.com/news/china-ai-training-data-rules-draft": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "China speeds up AI data rules that could spare models built on flawed data"
+ },
+ "thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera": {
+  "at": "2026-12-26T16:01:21.330Z",
+  "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra"
  }
 }
