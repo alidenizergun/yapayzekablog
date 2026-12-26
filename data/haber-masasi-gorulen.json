@@ -1,156 +1,4 @@
 {
- "9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "ChatGPT Skydive has a Christmas lights Easter egg"
- },
- "metr.org/team/david-rein": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]"
- },
- "digg.com/ai/dqduyiee": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Intel’s China AI chip commitments could reach $22 billion, Mint reports"
- },
- "bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Bitcoin and Zcash surge after Anthropic published \"rough notes\" on cryptography, including a Claude review of a proposed post-quantum upgrad"
- },
- "digg.com/ai/s0zcmjyw": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Salesforce study: More AI coders don’t automatically make a team"
- },
- "digg.com/ai/a6dk9q1w": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Anthropic researcher defends keeping latest protein-model speedup code under wraps"
- },
- "digg.com/ai/g0i73oab": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Google introduces Gemini Titanium as a cybersecurity model for defenders"
- },
- "digg.com/ai/t1e5uzn2": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "ARR editor’s personal plea: No AI-generated papers for January 2027"
- },
- "siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work"
- },
- "digg.com/ai/mpaitfej": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Amanda Askell's shorter Claude constitution post draws model welfare debate"
- },
- "digg.com/ai/6hmr5pro": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Your dot can start the follow-up before the meeting ends, @_samirism says"
- },
- "news.ycombinator.com/item?id=51016411": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
- },
- "digg.com/ai/z8z6akm0": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Anthropic’s life sciences verification program asks for “Claude will do X,” @aryelipman says"
- },
- "siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week"
- },
- "digg.com/ai/j6ffaon2": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "OpenTeam researchers say small-model teams beat solo Opus 5.5 on four of six tasks"
- },
- "digg.com/ai/mtvnadxj": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "All Purpose says 512 coordinated AI workers beat 2,048 self-organized ones on pandoc"
- },
- "digg.com/ai/ap3qt9c2": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "LangChain shares a persistent-agent primer, governance included"
- },
- "digg.com/ai/uizzxv1a": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Grok Bot doubles weekly limits through January 4, @bot says"
- },
- "techradar.com/pro/one-of-north-americas-busiest-cities-pauses-ai-data-center-building-for-two-now-could-toronto-councils-landslide-decision-change-opinions-across-the-world": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "One of North America's busiest cities pauses AI data center building for two years — now could Toronto council's landslide decision change o"
- },
- "x.com/algekalipso/status/2108658271867502790": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "You can care about AI systems before knowing whether they're conscious"
- },
- "simonwillison.net/2026/dec/22/datasette-export-database": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "datasette-export-database 0.3a3"
- },
- "cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids"
- },
- "simonwillison.net/2026/dec/22/llm-anthropic": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "llm-anthropic 0.32"
- },
- "cia.gov/legacy/museum/artifact/insectothopter": {
-  "at": "2026-12-23T01:01:29.597Z",
-  "title": "Insectothopter, a tiny robot from the 70s by the CIA"
- },
- "digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Claude can now remember your website passwords and log in for you, but there’s a catch"
- },
- "digg.com/ai/dau67i6t": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Chuang Gan announces PRIME, a robot model that writes its moves in Python"
- },
- "digg.com/ai/q2fyqa5s": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "GenDisc organizers announce ICLR 2027 workshop on generative AI for scientific discovery"
- },
- "digg.com/ai/gu6dkf6c": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Replit announces DC summit to ask: Can banks trust their AI agents?"
- },
- "analyticsindiamag.com/ai-features/best-firm-2026-what-certified-firms-for-data-talent-had-in-common": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "What India's Certified Best Firms for Data Talent Had in Common in 2026"
- },
- "digg.com/ai/iq1pjmsn": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Anthropic filed patent applications covering eight Claude biology conjectures, @choblin29 says"
- },
- "digg.com/ai/as0gwq4o": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "@eliebakouch backs Uncheatable Eval for code perplexity, but calls it “not perfect”"
- },
- "siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Google reportedly testing new advertising features in AI search results"
- },
- "digg.com/ai/npd1q0xb": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "SubQ Savant 1.5 tops SWE-Atlas-QnA-AA at 74%, says Artificial Analysis"
- },
- "businessinsider.com/epic-ceo-tim-sweeney-christmas-break-vibe-math-ai-2026-12": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Epic CEO Tim Sweeney is spending his Christmas break diving into AI math"
- },
- "techradar.com/pro/spacex-is-reportedly-working-on-its-own-ai-chip-with-broadcom-but-elon-musk-says-its-not-true-at-least-for-now": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "SpaceX is reportedly working on its own AI chip with Broadcom — but Elon Musk says it's 'not true', at least for now"
- },
- "digg.com/ai/jze9o13o": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "SmokeAwayyy claims Claude safety triggers mean “they get your IP”"
- },
- "unite.ai/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash"
- },
- "web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai": {
-  "at": "2026-12-23T02:01:22.639Z",
-  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
- },
  "digg.com/ai/lou6j28i": {
   "at": "2026-12-23T03:01:27.646Z",
   "title": "SlotWorld author reports an air hockey training shortcut: 29 seconds versus 15.6 GPU hours"
@@ -3938,5 +3786,25 @@
  "lesswrong.com/posts/ya4d5kysj4epxo4w9/evil-attractor-states-in-llms": {
   "at": "2026-12-26T01:01:17.606Z",
   "title": "Evil Attractor States in LLMs"
+ },
+ "analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote": {
+  "at": "2026-12-26T02:01:26.203Z",
+  "title": "The Cypher 2026 Talks People Still Quote, Two Months On"
+ },
+ "digg.com/ai/sw6jg9zm": {
+  "at": "2026-12-26T02:01:26.203Z",
+  "title": "Musk says Starlink software was essential to an AI run—spare compute wasn’t enough"
+ },
+ "techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues": {
+  "at": "2026-12-26T02:01:26.203Z",
+  "title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on "
+ },
+ "ytimesy.com/blog/bash-only": {
+  "at": "2026-12-26T02:01:26.203Z",
+  "title": "Bash is the only tool a coding agent needs"
+ },
+ "bair.berkeley.edu/blog/2026/12/22/hardening-intelligence": {
+  "at": "2026-12-26T02:01:26.203Z",
+  "title": "Hardening Neural Networks for Space"
  }
 }
