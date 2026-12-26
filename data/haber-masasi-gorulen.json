@@ -1,72 +1,4 @@
 {
- "theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it "
- },
- "aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
- },
- "compassionml.com": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "A Pledge for Cooperative Alignment"
- },
- "digg.com/ai/jpeu66ty": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPapers reports"
- },
- "cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
- },
- "digg.com/ai/40s98bwu": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Factory says it has acquired computer-use agent builder Composite"
- },
- "unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Sam Altman Proposes Federal AI Agency With Capability Limits"
- },
- "digg.com/ai/o6vtwrnp": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Researchers say Embedding Skip Connections match baseline quality with about 11% fewer training FLOPs"
- },
- "x.com/sama": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be rel"
- },
- "digg.com/ai/qow77y65": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "OpenAI wants a 2027 IPO as compute bills pile up, says The Information’s @validapau"
- },
- "digg.com/ai/4zm696ae": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "SpaceX reports full Starship recovery, and Musk awards Team Human a point"
- },
- "unite.ai/freedom-holding-plans-432-nvidia-b300-servers-for-kazakhstan-ai-hub": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub"
- },
- "digg.com/ai/0pz6x8ml": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Perplexity says its Cryptography Engineer can tackle the post-quantum to-do list"
- },
- "digg.com/ai/0z63fxcu": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Relace reports $40M revenue run rate, annualizing its last two weeks"
- },
- "digg.com/ai/mr6v2e4b": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Odyssey introduces Atlas, a world model that puts memory on the map"
- },
- "unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean"
- },
- "digg.com/ai/7foa5i5c": {
-  "at": "2026-12-23T22:01:15.323Z",
-  "title": "Teknium’s Slop Sans Chrome extension puts ‘game changer’ on notice"
- },
  "digg.com/ai/ozcs7nek": {
   "at": "2026-12-23T23:01:23.598Z",
   "title": "Camosy announces Magnifica Humanitas Institute focused on AI and human dignity"
@@ -2966,5 +2898,21 @@
  "techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back": {
   "at": "2026-12-26T21:27:04.615Z",
   "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheape"
+ },
+ "digg.com/ai/s5iug8xi": {
+  "at": "2026-12-26T22:01:18.595Z",
+  "title": "teortaxesTex defends Pangram flagging text lazy_grad says they wrote without AI"
+ },
+ "lesswrong.com/posts/sexzybnl4adii5erq/a-clearer-explanation-as-to-why-football-coaches-should-go": {
+  "at": "2026-12-26T22:01:18.595Z",
+  "title": "A clearer explanation as to why football coaches should go for it on 4th and 1 from everywhere"
+ },
+ "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
+  "at": "2026-12-26T22:01:18.595Z",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+ },
+ "digg.com/ai/83y79ifd": {
+  "at": "2026-12-26T22:01:18.595Z",
+  "title": "Mancelle-3B team says pretraining can make AI alignment harder to break"
  }
 }
