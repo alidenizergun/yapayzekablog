@@ -1,112 +1,4 @@
 {
- "clearerthinking.org/post/understanding-the-morality-of-the-most-powerful-ais": {
-  "at": "2026-12-23T20:01:22.645Z",
-  "title": "Analyzing the Moral Judgments of ChatGPT, Claude, and other common AIs"
- },
- "thenextweb.com/news/palo-alto-networks-terra-security-acquisition-550m": {
-  "at": "2026-12-23T20:01:22.645Z",
-  "title": "Palo Alto Networks to buy Terra Security, reportedly for $550m"
- },
- "digg.com/ai/4eaeb3og": {
-  "at": "2026-12-23T20:01:22.645Z",
-  "title": "Meta’s Muse Video 2 is now on Runway, the platform says"
- },
- "digg.com/ai/109om5gb": {
-  "at": "2026-12-23T20:01:22.645Z",
-  "title": "JamieAA_Again alleges rotated-image reuse in two cancer papers"
- },
- "gpumart.com/listings": {
-  "at": "2026-12-23T20:01:22.645Z",
-  "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?"
- },
- "x.com/saprmarks/status/2135505059924656192": {
-  "at": "2026-12-23T20:01:22.645Z",
-  "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its "
- },
- "digg.com/ai/0wzuyuuy": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Arena says Mistral 5 Flash has joined its API lineup"
- },
- "digg.com/ai/a6k5z9mf": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Fireworks says it’s growing in London—and bringing Forge along"
- },
- "digg.com/ai/fvqtxsan": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Ideogram pitches Canvas as an assembly line for AI media"
- },
- "digg.com/ai/4cdo0bbv": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Factory’s agent-to-employee ratio? Roughly 200 to one, EnoReyes says"
- },
- "unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Nature Paper Estimates Over 100,000 Hallucinated Citations"
- },
- "digg.com/ai/5nuyumjy": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "miu21590 says only Gemini called police in a staged AI hostage test"
- },
- "digg.com/ai/5x243vth": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Palo Alto Networks agrees to buy Terra Security for about $550M, CTech reports"
- },
- "digg.com/ai/kiirixnu": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Cognition offers ChatGPT users a free, 30-day Devin boost"
- },
- "digg.com/ai/viksq88u": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Arena puts Claude Opus 5.6 (High) at No. 2 in its Coding Index"
- },
- "digg.com/ai/jiqj3932": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Suhail announces TraceBench, an inference benchmark with 5,000 coding episodes"
- },
- "shiftdelete.net/fark-labs-ces-2027-16-girisim": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Fark Labs CES 2027'ye 16 girişimle gidiyor"
- },
- "digg.com/ai/7ym5rmqh": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Google DeepMind says Antigravity became more useful for science in 2026"
- },
- "thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "California nurses end a two-day strike over AI without a deal"
- },
- "donanimhaber.com/figure-ai-400-insansi-robotu-ayni-merkezde-egitmeye-basladi--214578": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Figure AI, 400 insansı robotu aynı merkezde eğitmeye başladı"
- },
- "the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
- },
- "unite.ai/hii-validates-ai-powered-robotic-blasting-at-ingalls-shipyard": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "HII Validates AI-Powered Robotic Blasting at Ingalls Shipyard"
- },
- "nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks."
- },
- "digg.com/ai/pserher9": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Arav Srinivas says Perplexity’s two-minute Voyager 1 film skips the game engine"
- },
- "thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Nvidia lists pay of up to $661,250 in visa filings, Business Insider finds"
- },
- "digg.com/ai/mtmpo744": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Looped ConvNeXt beats looped transformers on vision tasks, @liuzhuang1234 says"
- },
- "e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
-  "at": "2026-12-23T21:01:14.677Z",
-  "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
- },
  "theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand": {
   "at": "2026-12-23T22:01:15.323Z",
   "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it "
@@ -3042,5 +2934,33 @@
  "thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials": {
   "at": "2026-12-26T20:01:14.294Z",
   "title": "Outgoing US officials approve AI data centres before new governors arrive"
+ },
+ "digg.com/ai/qkm7k4vr": {
+  "at": "2026-12-26T21:01:21.354Z",
+  "title": "John Rush says Claude helped cut his monthly hosting bill from $1,100 to $47"
+ },
+ "digg.com/ai/7hj6p5h8": {
+  "at": "2026-12-26T21:01:21.354Z",
+  "title": "pthangeda_ says a NIST-board-solving robot policy took just two hours to train"
+ },
+ "engadget.com/2352725/ios-27-coolest-new-features-released-in-2026": {
+  "at": "2026-12-26T21:01:21.354Z",
+  "title": "The 5 coolest new iOS 27 features that came out in 2026"
+ },
+ "digg.com/ai/s82jdz9n": {
+  "at": "2026-12-26T21:01:21.354Z",
+  "title": "Arav Srinivas says AI agents built a honeybee’s world without a game engine"
+ },
+ "digg.com/ai/nwv1b725": {
+  "at": "2026-12-26T21:01:21.354Z",
+  "title": "@willdepue says Singularity Index v2 adds a score to its chart avalanche"
+ },
+ "highcaffeinecontent.com/blog/20261224-end-of-an-era": {
+  "at": "2026-12-26T21:01:21.354Z",
+  "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of t"
+ },
+ "digg.com/ai/9sxce7d1": {
+  "at": "2026-12-26T21:01:21.354Z",
+  "title": "Arena’s API pitch: switch models, not billing accounts"
  }
 }
