@@ -1,44 +1,4 @@
 {
- "analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns"
- },
- "teknoblog.com/friend-yapay-zeka-kolyesi-ayda-999-dolar-olacak": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "Friend yapay zekâ arkadaşını asistana dönüştürüyor, abonelik ücreti dikkat çekiyor"
- },
- "digg.com/ai/2icpkbp9": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "GPU MODE microgrants start with $250–$500 in credits, @marksaroufim announces"
- },
- "analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "Over 45% of Anthropic AI Agents’ Instructions Now Come From Other Agents"
- },
- "digg.com/ai/oi9ojwzs": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "Word games, no judges: @lumpenspace announces AI theory-of-mind benchmark"
- },
- "shiftdelete.net/lg-google-otomotiv-yazilim-is-birligi-ces-2027": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "LG Google otomotiv iş birliğini büyütüyor"
- },
- "anthropic.com/research/oss-scanner-dec-2026": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patc"
- },
- "digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "The AI race is so unhinged that executives are literally calling in witches"
- },
- "sifted.eu/articles/fastest-growing-sectors-2026": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked"
- },
- "digg.com/ai/7b6lk8yq": {
-  "at": "2026-12-23T06:01:21.148Z",
-  "title": "Evals for AI Engineers is out, @aiwithaish says"
- },
  "webrazzi.com/2026/12/23/meta-muse-agentlarini-birbirine-baglayan-muse-networku-duyurdu": {
   "at": "2026-12-23T07:01:24.074Z",
   "title": "Meta, Muse agent'larını birbirine bağlayan Muse Network'ü duyurdu"
@@ -3750,5 +3710,33 @@
  "arxiv.org/abs/2612.39937": {
   "at": "2026-12-26T06:01:12.650Z",
   "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models"
+ },
+ "scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global": {
+  "at": "2026-12-26T07:01:17.916Z",
+  "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global"
+ },
+ "digg.com/ai/lb0wbzng": {
+  "at": "2026-12-26T07:01:17.916Z",
+  "title": "Snorkel AI schedules Binary-gated GRPO deep dive for January 26"
+ },
+ "digg.com/ai/y59a129o": {
+  "at": "2026-12-26T07:01:17.916Z",
+  "title": "APompliano calls JD Ross’s family-tree watch design “one of the coolest uses of AI”"
+ },
+ "analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds": {
+  "at": "2026-12-26T07:01:17.916Z",
+  "title": "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds"
+ },
+ "bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports": {
+  "at": "2026-12-26T07:01:17.916Z",
+  "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI train"
+ },
+ "digg.com/ai/mqvl7n28": {
+  "at": "2026-12-26T07:01:17.916Z",
+  "title": "@emberclips_ai says they turned the Bible into a 3.5-hour AI anime"
+ },
+ "arxiv.org/abs/2610.30884": {
+  "at": "2026-12-26T07:01:17.916Z",
+  "title": "End Discontinuity & Never Look Back"
  }
 }
