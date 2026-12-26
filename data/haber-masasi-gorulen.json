@@ -1,44 +1,4 @@
 {
- "digg.com/ai/lou6j28i": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "SlotWorld author reports an air hockey training shortcut: 29 seconds versus 15.6 GPU hours"
- },
- "digg.com/ai/3spzkouw": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "@cis_female defends AI comic but questions leaving it unlabeled"
- },
- "digg.com/ai/4f2qrn3h": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "simonfl says Qwen3.5-9B went from 0/55 to 55/55 on his homemade SantaBench"
- },
- "analyticsindiamag.com/gcc/gcc-summit-2026-what-gcc-heads-debated": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa"
- },
- "digg.com/ai/qnzb9e57": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "@ShashwatGoel7 introduces Decision Assistants, models meant to predict the consequences of actions"
- },
- "computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "Your AI coding agent’s next skill could be a malware delivery system"
- },
- "siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "OpenAI makes safety cases mandatory for all frontier AI research projects"
- },
- "yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "Acko files IPO draft papers; Why women must be active agents of development"
- },
- "digg.com/ai/qjd39qs0": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "SGLang says Amazon-FAR Ora gets native support—no external patches"
- },
- "digg.com/ai/i8vdunlg": {
-  "at": "2026-12-23T03:01:27.646Z",
-  "title": "FlashCUA’s creators report 100 ms computer use—with an accuracy catch"
- },
  "scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china": {
   "at": "2026-12-23T04:01:17.416Z",
   "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China"
@@ -3822,5 +3782,21 @@
  "forum.effectivealtruism.org/posts/viqjaohrpjxwkjgxq/we-neglected-safety-first-agents-and-now-have-danger-first": {
   "at": "2026-12-26T03:01:16.700Z",
   "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI"
+ },
+ "digg.com/ai/0sxm3osn": {
+  "at": "2026-12-26T04:01:16.479Z",
+  "title": "MiniMax H3 Fast lands in Moodio, Nunchux AI says"
+ },
+ "scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026": {
+  "at": "2026-12-26T04:01:16.479Z",
+  "title": "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026"
+ },
+ "forum.effectivealtruism.org/posts/hg8dhsdggwnjbdtmd/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1": {
+  "at": "2026-12-26T04:01:16.479Z",
+  "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI"
+ },
+ "artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
+  "at": "2026-12-26T04:01:16.479Z",
+  "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
  }
 }
