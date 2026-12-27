@@ -1,132 +1,4 @@
 {
- "thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the?r=67wny": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "AI #200: Inside the OODA Loop"
- },
- "marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost"
- },
- "thezvi.wordpress.com/2026/12/24/ai-200-inside-the-ooda-loop": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "AI #200: Inside the OODA Loop"
- },
- "tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations — pending AI"
- },
- "digg.com/ai/jcdvr1nj": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Skyfall can control a Mac in as little as 82ms, its creator says"
- },
- "digg.com/ai/8vz5xt2t": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Jack Dorsey’s AI pitch: fund shared computing power, skip the slowdown"
- },
- "loyal.ai/puli1.5": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Loyal Puli 1.5"
- },
- "theinformation.com/articles/bytedances-former-ai-head-leave-company": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head "
- },
- "thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "SEC asked Anthropic to say ‘super intelligence’ in its IPO filing"
- },
- "tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model "
- },
- "thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Sam Altman wants a US agency to limit how smart AI can be"
- },
- "log.com.tr/microsoft-windows-11deki-fotograflar-uygulamasinin-galeri-bolumunu-buyuk-olcude-yapay-zekaya-yazdirmis": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Microsoft, Windows 11’deki Fotoğraflar uygulamasının “Galeri” bölümünü büyük ölçüde yapay zekaya yazdırmış"
- },
- "theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027"
- },
- "reddit.com/r/codex/s/tgrc4tzo4a": {
-  "at": "2026-12-24T14:01:25.680Z",
-  "title": "OpenAI has banned composing music in Codex"
- },
- "thenextweb.com/news/openai-capability-index-22-points-2026-altman-slowed": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "OpenAI’s index says its AI improved over twice as fast in 2026 as in 2025"
- },
- "digg.com/ai/t1k6077i": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "ValthosTech introduces Cypress-1, a biological language model for biodefense"
- },
- "teknoblog.com/openai-eim1-ajanlarinin-yaptigi-dugun-oyunundan-goruntuler": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "OpenAI ajanlarının beş saatte yaptığı düğün oyunundan kareler çıktı"
- },
- "thenextweb.com/news/claude-cryptography-notes-review-symbolic-software": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Some of Claude’s 222 cryptography notes overstate their claims, review says"
- },
- "webtekno.com/amazon-tam-12-tane-nukleer-reaktor-kuracak-h231193.html": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi"
- },
- "webtekno.com/openai-fiziksel-magaza-maas-h231211.html": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "OpenAI, Kendi Fiziksel Mağazalarını Açmaya Hazırlanıyor: Maaşlar Dudak Uçuklattı…"
- },
- "digg.com/ai/ne974bl3": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Altman recalls OpenAI’s early grind: scarce resources, no customer compass"
- },
- "thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Meta staff warned its AI could cost publishers traffic, filing says"
- },
- "unite.ai/human-as-mahogany-ai-as-particle-board": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "‘Human’ as Mahogany, ‘AI’ as Particle Board?"
- },
- "open.kattis.com/problems/selfsimilarstrings": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "My year 2026"
- },
- "webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı"
- },
- "thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "OpenAI faces a $90B compute bill in 2027, The Information reports"
- },
- "businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding"
- },
- "teknoblog.com/openai-skydive-nedir-kota-ve-guvenlik-sorunlari-neler": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "OpenAI Skydive ilk kullanıcı testlerinde kota ve güvenlik tartışması yarattı"
- },
- "tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod — unlocks Static Control, though "
- },
- "hurriyet.com.tr/teknoloji/arastirma-sonucu-turkiyede-yapay-zeka-kullanim-verilerini-ortaya-koydu-43425743": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Araştırma sonucu Türkiye’de yapay zeka kullanım verilerini ortaya koydu"
- },
- "donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621": {
-  "at": "2026-12-24T15:01:19.469Z",
-  "title": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor"
- },
  "tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges": {
   "at": "2026-12-24T16:01:15.905Z",
   "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks — investors turn to offline"
@@ -2474,5 +2346,53 @@
  "tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99": {
   "at": "2026-12-27T14:01:09.644Z",
   "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99"
+ },
+ "digg.com/ai/4gb54nd8": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "James Douma calls Tesla FSD V15 “more or less perfect” after 4,590 miles"
+ },
+ "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Dedicated cryptanalysis safeguards for Gemini"
+ },
+ "ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Containment isn't a Moat"
+ },
+ "digg.com/ai/bmlhi7n5": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "SoftBank reportedly pauses IPO for Ohio AI campus, per Shaughnessy citing Bloomberg; Kalshi says SK Hynix starts memory mass production"
+ },
+ "tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060"
+ },
+ "the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts"
+ },
+ "shiftdelete.net/kuzey-koreli-hackerlar-chatgpt-gemini-claude-facestealer": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Kuzey Koreli hackerlar ChatGPT'den yardım aldı"
+ },
+ "news.ycombinator.com/item?id=51073954": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Ask HN: What software is made by humans?"
+ },
+ "theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness"
+ },
+ "engadget.com/2353314/claude-chatgpt-why-you-should-use-both": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Claude Or ChatGPT? Here's why you should actually use both"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurri"
+ },
+ "thenextweb.com/news/emma-ai-avatar-actress-courtney-goffney-licence": {
+  "at": "2026-12-27T15:01:22.986Z",
+  "title": "Actress behind AI avatar Emma says she licensed her face, not sold it"
  }
 }
