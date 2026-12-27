@@ -1,52 +1,4 @@
 {
- "scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth"
- },
- "unite.ai/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "OpenAI Revises EIM-1 Goal-Drift Assessment Following Agent Wedding"
- },
- "aideclarations.themidasproject.com/people/mrinank-sharma": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "Are the lab employees doing OK?"
- },
- "pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading"
- },
- "pandaily.com/ant-group-inclusionai-agent-venus-multimodal-moe-agent-models-open-source": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "Ant Group's inclusionAI Open-Sources Agent-Venus Multimodal MoE Agent Models in 125B and 35B Sizes"
- },
- "pandaily.com/autokernel-deepseek-v4-1-flash-inference-huawei-ascend-950dt-open-source": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT"
- },
- "analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "India's Developers Picked the Code Reviewer Over the Pitch Deck in 2026"
- },
- "towards-alignment.com/predictions": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "Instead of P(doom) predict AI Safety Subproblems"
- },
- "unite.ai/globis-leads-7b-second-close-in-elephantechs-11b-series-f": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "Globis Leads ~¥7B Second Close in Elephantech’s ¥11B Series F"
- },
- "openai.com/index/surprising-agent-behavior-in-eim1": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "A Sonnet for Another Machine"
- },
- "digg.com/ai/5d1jpn81": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "Paskov says ‘Frontier AI Auditing’ made Casper’s 2026 favorites"
- },
- "rootkit.zone/challenges": {
-  "at": "2026-12-24T03:01:35.358Z",
-  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
- },
  "digg.com/ai/pu6baa22": {
   "at": "2026-12-24T04:01:17.502Z",
   "title": "@hwchase17 shares a deployable template for LangChain’s most-used AI teammate"
@@ -2790,5 +2742,17 @@
  "aisafetyorgpl.substack.com/p/ai-safety-poland-end-of-2026-updates": {
   "at": "2026-12-27T03:01:29.629Z",
   "title": "AI Safety Poland End of 2026 Updates"
+ },
+ "digg.com/ai/7ymws3qs": {
+  "at": "2026-12-27T04:01:11.819Z",
+  "title": "Frontier model access split: _xmazu contrasts invite-only GPT-Ada with public Opus 5.6"
+ },
+ "news.ycombinator.com/item?id=51069669": {
+  "at": "2026-12-27T04:01:11.819Z",
+  "title": "Ask HN: How Would AI Smell?"
+ },
+ "github.com/pinchloaf/compute-on-demand-mainnet": {
+  "at": "2026-12-27T04:01:11.819Z",
+  "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base"
  }
 }
