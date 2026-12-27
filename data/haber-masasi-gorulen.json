@@ -1,108 +1,4 @@
 {
- "digg.com/ai/fjerjpbg": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Sergey Levine says robots can’t live on simulation alone"
- },
- "digg.com/ai/jqbf03j0": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Claude Opus 5.6 leads DeepRSI v1.1’s 48-hour research marathon, Artificial Analysis reports"
- },
- "digg.com/ai/7iwhp0m0": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "@iambenslater says ChatGPT Live Video played Christmas sous chef for over two hours"
- },
- "digg.com/ai/6zcswk5z": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "@ArtificialAnlys: Claude Opus 5.6 (max) overtakes GPT-6.3 Astra (max) around hour 16"
- },
- "teknoblog.com/galaxy-store-yapay-zeka-uygulama-ozeti": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Samsung Galaxy Store’da uygulamaları indirmeden önce dört beş satırda tanıtacak"
- },
- "digg.com/ai/ohtxbu82": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "OneNexus releases GLM-5.4 MXFP4, reporting a leaner memory footprint"
- },
- "donanimhaber.com/acik-kaynakli-nvidia-surucusu-performansta-resmi-surucuyu-gecti--214608": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Açık kaynaklı Nvidia sürücüsü performansta resmi sürücüyü geçti"
- },
- "digg.com/ai/51z7mapv": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "X post claims a one-shot Kabbalah prompt jailbreaks Opus"
- },
- "nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding"
- },
- "digg.com/ai/skvhp9yn": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Artificial Analysis puts Seedance 2.6 in its video top three—with a chart-topping price tag"
- },
- "digg.com/ai/8d8nygkd": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "AI employees get a pointed ask: Will your company back California’s safety bills?"
- },
- "digg.com/ai/id231wcz": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "A Herzog–Askell recap turns AI alignment into a question of who’s the boss"
- },
- "digg.com/ai/1qwkzy7u": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Reim says he filed HB 2021 to protect AI-assisted speech and limit government-only AI access"
- },
- "thenextweb.com/news/factory-acquires-composite-browser-agent-droids": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "AI coding startup Factory acquires browser-agent maker Composite"
- },
- "digg.com/ai/6mpwt5yu": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Trump says he’ll sign bill restricting AI chip sales to China, @wallstengine reports, citing NBC"
- },
- "fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Are AI agents handling your personal finances? Here’s what security experts want you to know"
- },
- "asving.com/blog/attunement-not-alignment/index.html": {
-  "at": "2026-12-24T19:01:34.767Z",
-  "title": "Attunement as an alternative to Optimization"
- },
- "donanimhaber.com/anthropic-rekor-seviyelere-ulasti--214632": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "Anthropic pazar değerinde SpaceX’i geçti"
- },
- "teknoblog.com/samsung-cam-alt-tabaka-broadcom-testi": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "Samsung’un cam tabakası üzerine yerleştirilen yapay zekâ çipi ilk testi geçti"
- },
- "digg.com/ai/ef9w28uh": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "Mistral announces a new Vibe harness and coding-score gains"
- },
- "teknoblog.com/xpeng-turing-cip-yatirimci": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "Xpeng otomobillerinde ve insansı robotunda kullandığı çipe ortak arayabilir"
- },
- "latent.space/p/greptile": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta"
- },
- "shiftdelete.net/nokia-tehdit-raporu-2026-yapay-zeka-siber-saldiri": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "Nokia tehdit raporu: Siber saldırılar hızlandı"
- },
- "techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires"
- },
- "vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass"
- },
- "theguardian.com/technology/2026/dec/24/openai-sam-altman-ai": {
-  "at": "2026-12-24T19:48:28.591Z",
-  "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight"
- },
  "tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": {
   "at": "2026-12-24T21:01:16.192Z",
   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also "
@@ -2422,5 +2318,45 @@
  "mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe": {
   "at": "2026-12-27T19:01:21.569Z",
   "title": "New poll finds U.S., Europe are pessimistic about AI"
+ },
+ "digg.com/ai/nyrl9ilx": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Teknium teases a computer-use upgrade for Hermes Agent’s next release"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor"
+ },
+ "businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI"
+ },
+ "techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+ },
+ "businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year"
+ },
+ "ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "AI debt insurance cost surges to record level"
+ },
+ "arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Things AI won't do in 2027"
+ },
+ "digg.com/ai/jhn9gq50": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Musk’s pitch to exceptional junior engineers: Help build a “K3 civilization”"
+ },
+ "digg.com/ai/6zuo8zb3": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "MetascienceObs reports Harvard Dataverse outage"
+ },
+ "thenextweb.com/news/small-business-ai-ads-canva-survey-consumers": {
+  "at": "2026-12-27T20:01:34.433Z",
+  "title": "Small firms make ads with AI, but 74% lose interest if it looks AI-made"
  }
 }
