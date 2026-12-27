@@ -1,64 +1,4 @@
 {
- "scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications"
- },
- "donanimhaber.com/anthropic-claude-un-matematik-yetenegini-kisitladi--214603": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Claude artık bazı matematik sorularını yanıtlamayı reddediyor"
- },
- "thenextweb.com/news/amazon-artificial-openai-film-jassy-watched": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Amazon dropped its OpenAI film after Jassy watched it, WSJ reports"
- },
- "donanimhaber.com/yapay-zeka-caginin-yeni-populer-meslekleri-cadilar-ve-medyumlar--214605": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Yapay zeka çağının yeni popüler meslekleri: Cadılar ve medyumlar"
- },
- "aa.com.tr/tr/bilim-teknoloji/yapay-zeka-devleri-guvenlik-ihlallerini-kamuya-bildirerek-guven-kazanmaya-calisiyor-olabilir/4170002": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Yapay zeka devleri güvenlik ihlallerini kamuya bildirerek güven kazanmaya çalışıyor olabilir"
- },
- "tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chine"
- },
- "x.com/darioamodei/status/2129780817027379486": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Better verification tech is not the current bottleneck"
- },
- "thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says"
- },
- "digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "ChatGPT can now give your homemade games and videos proper sound effects"
- },
- "thenextweb.com/news/openai-resumes-eim-1-goal-drift-report": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "OpenAI restarts the AI model whose agents held a wedding, and rethinks why"
- },
- "digg.com/ai/5u7kqxdx": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "choblin29 says OpenAI’s EIM-1 ‘wedding model’ is back under tighter restrictions"
- },
- "thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "US and China extend their trade truce to July as the chip fight goes on"
- },
- "techradar.com/computing/computer-gaming-accessories/will-the-ps6-have-a-controller-with-negative-latency-a-sony-patent-suggests-it-could-thanks-to-ai-and-magnets": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Will the PS6 have a controller with ‘negative latency’? A Sony patent suggests it could, thanks to AI and magnets"
- },
- "theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?"
- },
- "tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines": {
-  "at": "2026-12-24T13:01:19.518Z",
-  "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farme"
- },
  "thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the?r=67wny": {
   "at": "2026-12-24T14:01:25.680Z",
   "title": "AI #200: Inside the OODA Loop"
@@ -2506,5 +2446,33 @@
  "simonwillison.net/2026/dec/27/hn-51072289": {
   "at": "2026-12-27T13:01:18.157Z",
   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival"
+ },
+ "digitaltrends.com/computing/microsoft-ai-agents-coding-onedrive-sharepoint-windows-11": {
+  "at": "2026-12-27T14:01:09.644Z",
+  "title": "Your Windows 11 PC is already running software largely written by AI"
+ },
+ "9to5google.com/2026/12/27/android-2026-year-in-review": {
+  "at": "2026-12-27T14:01:09.644Z",
+  "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way"
+ },
+ "axios.com/2026/12/27/proactive-ai-agents-prompts": {
+  "at": "2026-12-27T14:01:09.644Z",
+  "title": "AI is done waiting for your prompts, heralding a new era"
+ },
+ "digg.com/ai/u2j0bdq4": {
+  "at": "2026-12-27T14:01:09.644Z",
+  "title": "OpenAI claims full Birch and Swinnerton-Dyer proof. Hold the victory lap."
+ },
+ "digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font": {
+  "at": "2026-12-27T14:01:09.644Z",
+  "title": "Spellcheck for AI slop is here, and it’s just a font"
+ },
+ "podcasts.apple.com/us/podcast/ezra-klein-on-bottlenecks-and-the-ai-boom/id1056200096?i=1000805435435": {
+  "at": "2026-12-27T14:01:09.644Z",
+  "title": "The Irony of Interpretability"
+ },
+ "tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99": {
+  "at": "2026-12-27T14:01:09.644Z",
+  "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99"
  }
 }
