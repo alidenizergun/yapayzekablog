@@ -1,56 +1,4 @@
 {
- "digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "New OpenAI report confirms its experimental AI just wanted friends (and a family)"
- },
- "unite.ai/cmes-robotics-plans-10-billion-won-convertible-funding-for-robot-purchases": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "CMES Robotics Plans 10 Billion Won Convertible Funding for Robot Purchases"
- },
- "the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks"
- },
- "digg.com/ai/gl9u8f4z": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "“ChatPCBing” is clogging JLCPCB and PCBWay queues, a post claims"
- },
- "businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "I manage up to 8 AI agents all day at my startup. The constant context switching is taking a toll."
- },
- "webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "Palo Alto Networks, yapay zeka destekli siber güvenlik girişimi Terra Security'yi satın alıyor"
- },
- "aa.com.tr/tr/bilim-teknoloji/tedavi-direncini-erken-saptamak-icin-nanoteknoloji-ve-yapay-zekadan-yararlanilacak/4169509": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "Tedavi direncini erken saptamak için nanoteknoloji ve yapay zekadan yararlanılacak"
- },
- "latent.space/p/ainews-agent-oversight": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines"
- },
- "aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-kendi-aralarinda-sosyallesiyor-birbirlerini-ise-aliyor-ve-para-ariyor/4169504": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "Yapay zeka ajanları kendi aralarında sosyalleşiyor, birbirlerini işe alıyor ve para arıyor"
- },
- "digg.com/ai/wyxpu2ms": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "Venturetwins says Grok took on a UPS claim’s customer-service gauntlet"
- },
- "unite.ai/primax-plans-restaurant-robot-launch-in-japan-with-foxconn-technology": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "Primax Plans Restaurant Robot Launch in Japan with Foxconn Technology"
- },
- "martinfowler.com/fragments/2026-12-21.html": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "Martin Fowler's Take on Coding in the Age of AI Agents"
- },
- "lesswrong.com/posts/yswmgmdtimdxyja6e/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting": {
-  "at": "2026-12-24T09:01:18.853Z",
-  "title": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting"
- },
  "the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": {
   "at": "2026-12-24T10:01:33.801Z",
   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI"
@@ -2570,5 +2518,33 @@
  "digg.com/ai/3ywuougi": {
   "at": "2026-12-27T08:01:16.967Z",
   "title": "User says Claude 3D Builds designed a whole Switch flight stick from one prompt"
+ },
+ "scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": {
+  "at": "2026-12-27T09:01:20.129Z",
+  "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/girisim-ekosisteminde-2027nin-yatirim-rotasi-yapay-zeka-olacak/4172300": {
+  "at": "2026-12-27T09:01:20.129Z",
+  "title": "Girişim ekosisteminde 2027'nin yatırım rotası yapay zeka olacak"
+ },
+ "testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch": {
+  "at": "2026-12-27T09:01:20.129Z",
+  "title": "Grok 4.8 Artificial Analysis scores revealed before launch"
+ },
+ "donanimhaber.com/moore-threads-yeni-ekran-kartini-tanitiyor-50-kat-daha-hizli-rt--214702": {
+  "at": "2026-12-27T09:01:20.129Z",
+  "title": "Moore Threads yeni ekran kartını tanıtıyor: 50 kat daha hızlı RT"
+ },
+ "yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026": {
+  "at": "2026-12-27T09:01:20.129Z",
+  "title": "AI-driven cyberattacks cut across sectors in 2026"
+ },
+ "github.com/openai/math/blob/main/contents.md": {
+  "at": "2026-12-27T09:01:20.129Z",
+  "title": "OpenAI proves the non-rank part of BSD as well"
+ },
+ "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
+  "at": "2026-12-27T09:01:20.129Z",
+  "title": "Intel GPU D270: Software Ready for Evolving AI Models"
  }
 }
