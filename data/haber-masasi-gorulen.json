@@ -1,48 +1,4 @@
 {
- "tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also "
- },
- "teknoblog.com/biwin-m350a-ssd-ces-2027": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "Biwin’in yapay zekâ modelleri için geliştirdiği SSD saniyede 7400 MB okuyor"
- },
- "unite.ai/sk-hynix-plans-10b-contribution-to-external-ai-and-chip-fund": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "SK Hynix Plans $10B Contribution to External AI and Chip Fund"
- },
- "cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three "
- },
- "unite.ai/hochul-signs-law-requiring-hyperscale-data-center-community-payments": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "Hochul Signs Law Requiring Hyperscale Data Center Community Payments"
- },
- "digg.com/ai/z5mzz57x": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "Which DeepSeek? A benchmark critique runs into conflicting version labels"
- },
- "digg.com/ai/fgioqtu5": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "Greptile customers gave AI the merge button before Greptile did, Latent Space reports"
- },
- "lesswrong.com/posts/putlxlqygh6fuqfrf/soa-order-of-observations-ultra-simplified": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "SOA, order of observations, ultra-simplified"
- },
- "digg.com/ai/xf4vvuha": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "Geometric Deep Learning authors offer free draft chapters—with lectures on the side"
- },
- "digg.com/ai/xrd9oknq": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "The Information: White House turns to Frontier Model Forum for AI safety standards"
- },
- "digg.com/ai/n3yhcq82": {
-  "at": "2026-12-24T21:01:16.192Z",
-  "title": "SRSchmidgall shares Gemini 4 medical evaluation spanning six partner studies"
- },
  "digg.com/ai/bsly5s8w": {
   "at": "2026-12-24T22:01:14.732Z",
   "title": "@justinsunyt says Capy’s internal setup ran 37,223 agents in 30 days"
@@ -2382,5 +2338,13 @@
  "mashable.com/tech/elon-musk-x-articles-all-users-ai-generated-content-problem": {
   "at": "2026-12-27T20:24:33.124Z",
   "title": "Elon Musks X may soon fill your feed with AI-generated articles thanks to this platform change"
+ },
+ "mashable.com/tech/gyurareru-japan-word-of-the-year-2026": {
+  "at": "2026-12-27T21:01:19.241Z",
+  "title": "A slang term meaning AI took my job is word of the year in Japan"
+ },
+ "matthewsanabria.com/posts/you-had-no-taste-before-ai": {
+  "at": "2026-12-27T21:01:19.241Z",
+  "title": "You Had No Taste Before AI"
  }
 }
