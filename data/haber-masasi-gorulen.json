@@ -1,68 +1,4 @@
 {
- "digg.com/ai/ozcs7nek": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Camosy announces Magnifica Humanitas Institute focused on AI and human dignity"
- },
- "digg.com/ai/7pjda36f": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Reuters: China weighs rare earth export ban over US chip legislation"
- },
- "digg.com/ai/fpksd1ph": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation"
- },
- "digg.com/ai/ckdrgcyi": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "@adamscochran disputes GPT power-grid claim about Epstein jail footage"
- },
- "digg.com/ai/lfdp9led": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Roni Sengupta says UNC’s SPIN Lab is hiring a computer vision and generative modeling postdoc"
- },
- "digitaltrends.com/computing/claude-just-saved-you-the-trouble-of-playing-messenger-between-projects": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Claude now saves you the trouble of playing messenger between projects"
- },
- "9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month"
- },
- "techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
- },
- "digg.com/ai/vfxt7q59": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Exa announces $1.2M for open source—mostly API credits, not cash"
- },
- "thezvi.wordpress.com/2026/12/23/how-not-to-torture-minds": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "How Not To Torture Minds"
- },
- "digg.com/ai/4v5dma50": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Learning Machine reports faster sliding-window attention by ditching the ring"
- },
- "digg.com/ai/g5qevber": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Nous Research says Hermes Agent 1.1.0 can edit videos and juggle multiple computers"
- },
- "digg.com/ai/jiox2fa2": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Sam Altman wants a federal referee for AI’s biggest brains"
- },
- "vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Vercel Drives are now accessible without a Sandbox"
- },
- "perplexity.ai/hub/blog/introducing-perplexity-for-engineering": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Perplexity for Engineering"
- },
- "news.ycombinator.com/item?id=51027707": {
-  "at": "2026-12-23T23:01:23.598Z",
-  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
- },
  "aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": {
   "at": "2026-12-24T00:05:44.233Z",
   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
@@ -2926,5 +2862,29 @@
  "digg.com/ai/qfmzyeqb": {
   "at": "2026-12-26T23:01:18.731Z",
   "title": "Same DeepSeek model, different bills: J0_mart reports a 9.2x cost gap"
+ },
+ "digg.com/ai/ewihmgf6": {
+  "at": "2026-12-27T00:01:20.008Z",
+  "title": "chimcis says Inkling 2 Mini went 1,500–0 against Smash Ultimate’s Level 9 CPUs"
+ },
+ "digg.com/ai/9y3jhiiy": {
+  "at": "2026-12-27T00:01:20.008Z",
+  "title": "Ben Mildenhall says Codex’s 3D remake stumbled over hands, faces and camera angles"
+ },
+ "latent.space/p/goodfire-2": {
+  "at": "2026-12-27T00:01:20.008Z",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
+ },
+ "digg.com/ai/fcambh6r": {
+  "at": "2026-12-27T00:01:20.008Z",
+  "title": "ESPA researchers say a laptop can run a 1.6T-parameter model—without cramming it all into VRAM"
+ },
+ "analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists": {
+  "at": "2026-12-27T00:01:20.008Z",
+  "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026"
+ },
+ "news.ycombinator.com/item?id=51067585": {
+  "at": "2026-12-27T00:01:20.008Z",
+  "title": "Ask HN: Is your 3D printer worth the time and money for you?"
  }
 }
