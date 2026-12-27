@@ -1,32 +1,4 @@
 {
- "analyticsindiamag.com/ai-features/most-read-aim-stories-of-2026": {
-  "at": "2026-12-24T02:01:21.196Z",
-  "title": "AIM’s 25 Most-Read AI Stories of 2026 Reveal What Readers Actually Cared About"
- },
- "unite.ai/grail-paper-urges-europe-to-scale-frontier-robotics-beyond-pilots": {
-  "at": "2026-12-24T02:01:21.196Z",
-  "title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots"
- },
- "mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation": {
-  "at": "2026-12-24T02:01:21.196Z",
-  "title": "Altman says AI models now smarter than people in important ways, calls for regulation"
- },
- "aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": {
-  "at": "2026-12-24T02:01:21.196Z",
-  "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
- },
- "digg.com/ai/30atxt3k": {
-  "at": "2026-12-24T02:01:21.196Z",
-  "title": "@kchonyc recommends Jiatao Gu’s interview on normalizing flows"
- },
- "digg.com/ai/kv6afaby": {
-  "at": "2026-12-24T02:01:21.196Z",
-  "title": "UC Irvine team says ExoDyn catches balls and parries lightsabers—without teleoperated demos"
- },
- "huggingface.co/nvidia/nvidia-nemotron-labs-dory2.0-4b-gguf": {
-  "at": "2026-12-24T02:01:21.196Z",
-  "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
- },
  "scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth": {
   "at": "2026-12-24T03:01:35.358Z",
   "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth"
@@ -2790,5 +2762,21 @@
  "testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast": {
   "at": "2026-12-27T01:01:19.553Z",
   "title": "Google prepares new Gemini 4 Neon models and Hydrogen Fast"
+ },
+ "digg.com/ai/87w7jzwg": {
+  "at": "2026-12-27T02:01:26.445Z",
+  "title": "X user accuses John Wentworth of rape"
+ },
+ "analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built": {
+  "at": "2026-12-27T02:01:26.445Z",
+  "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps"
+ },
+ "digg.com/ai/36x7gh8u": {
+  "at": "2026-12-27T02:01:26.445Z",
+  "title": "Harvey’s shared spaces pass 45,000, @gabepereyra says"
+ },
+ "vercel.com/changelog/auto-routing-now-available-on-ai-gateway": {
+  "at": "2026-12-27T02:01:26.445Z",
+  "title": "Auto Routing is now available on AI Gateway"
  }
 }
