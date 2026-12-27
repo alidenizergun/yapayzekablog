@@ -2338,5 +2338,89 @@
  "chunkofcoal.com/posts/gpu-json": {
   "at": "2026-12-27T18:01:31.415Z",
   "title": "JSON Huang: an algorithm for parsing JSON on GPUs"
+ },
+ "9to5google.com/2026/12/27/gemini-neon-carbon-safeguards": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon"
+ },
+ "digg.com/ai/ly7kossi": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Google says Gemini’s new cryptanalysis guardrails can misfire"
+ },
+ "the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption"
+ },
+ "bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to "
+ },
+ "digg.com/ai/ngtmlw60": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Microsoft says OneDrive and SharePoint have AI coding coworkers"
+ },
+ "digg.com/ai/90buxcyz": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "OpenAI claims a proof of the Birch and Swinnerton-Dyer conjecture, a post reports"
+ },
+ "digg.com/ai/wgqp7h1d": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Geoffrey Hinton warns 2027 could bring AI’s Chernobyl moment"
+ },
+ "digg.com/ai/ysnsybmv": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Developer alleges extensive Claude Desktop checks. Don’t panic-install LiteLoaderCC."
+ },
+ "digg.com/ai/vrktd7nh": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Waymo faces a proposed $2.5 million penalty—and has notes on California’s teen-rides rule"
+ },
+ "tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy"
+ },
+ "openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Ode to a Wedding"
+ },
+ "digg.com/ai/m7653a2d": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "This robot can ollie without seeing the board. The kickflip needs work"
+ },
+ "digg.com/ai/f1hiz387": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Bring your own coding agent: @OfficialLoganK teases free Google AI Studio deploys"
+ },
+ "digg.com/ai/ebi8tf5k": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Safety culture versus open-weights debate continues as @ml_perception challenges @mgrczyk’s selection-bias claim"
+ },
+ "engadget.com/2354318/important-chatgpt-security-settings-should-be-using": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "The important ChatGPT security settings you should be using"
+ },
+ "thezvi.wordpress.com/2026/12/27/ode-to-a-wedding": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Ode to a Wedding"
+ },
+ "ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''"
+ },
+ "metr.org/blog/2026-12-22-anthropic-alignment-assessment": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "What reward hacking looks like"
+ },
+ "digg.com/ai/wi5rvyf3": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Satya Nadella's essay on AI adoption, progress measurement, and human control circulates on X"
+ },
+ "digg.com/ai/pqod165q": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "Posts: AI data centers spark water and local-community concerns in India"
+ },
+ "mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe": {
+  "at": "2026-12-27T19:01:21.569Z",
+  "title": "New poll finds U.S., Europe are pessimistic about AI"
  }
 }
