@@ -1,28 +1,4 @@
 {
- "techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada": {
-  "at": "2026-12-25T01:01:13.153Z",
-  "title": "More AI data center pollution concerns — report warns 130 American gas plants could rival entire 2024 emissions from Canada"
- },
- "analyticsindiamag.com/ai-highlights/mlds-2026-agents-vs-rag-vs-fine-tuning-what-indian-teams-presented": {
-  "at": "2026-12-25T01:01:13.153Z",
-  "title": "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG"
- },
- "digitaltrends.com/computing/nvidias-app-has-a-bizarre-screenshot-bug-and-your-ssd-might-be-paying-for-it": {
-  "at": "2026-12-25T01:01:13.153Z",
-  "title": "Nvidia’s app has a bizarre screenshot bug, and your SSD might be paying for it"
- },
- "9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset": {
-  "at": "2026-12-25T01:01:13.153Z",
-  "title": "Google Antigravity resets Gemini quota as holiday surprise"
- },
- "digg.com/ai/28nukqj8": {
-  "at": "2026-12-25T01:01:13.153Z",
-  "title": "Politico: Congress lines up tougher chip curbs despite possible Trump veto"
- },
- "siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage": {
-  "at": "2026-12-25T01:01:13.153Z",
-  "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage"
- },
  "pandaily.com/yuankong-intelligence-pku-proactive-research-agent-fili-rsi4s-bench-open-source": {
   "at": "2026-12-25T02:01:24.504Z",
   "title": "YuanKong Intelligence Unveils Proactive Research Agent Fili, Open-Sources RSI4S-Bench With PKU"
@@ -2274,5 +2250,13 @@
  "digg.com/ai/9e9f0myt": {
   "at": "2026-12-28T00:39:07.497Z",
   "title": "Microsoft AI chief warns AI agents could pay failing states to host or protect their data centers"
+ },
+ "arxiv.org/abs/2502.17424": {
+  "at": "2026-12-28T01:01:27.419Z",
+  "title": "A fishy gamble: LLM agents do as their fellows say, not as they do"
+ },
+ "wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=pufc3t": {
+  "at": "2026-12-28T01:01:27.419Z",
+  "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top "
  }
 }
