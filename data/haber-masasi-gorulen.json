@@ -1,52 +1,4 @@
 {
- "pandaily.com/yuankong-intelligence-pku-proactive-research-agent-fili-rsi4s-bench-open-source": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "YuanKong Intelligence Unveils Proactive Research Agent Fili, Open-Sources RSI4S-Bench With PKU"
- },
- "pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "Tencent Hunyuan Releases Open-Weight Hy4.1 Flash With 220B Parameters and 1M Context"
- },
- "pandaily.com/sjtu-ipads-vharness-formally-verified-agent-microkernel-veridsh-open-source": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "Shanghai Jiao Tong's IPADS Unveils Verified Agent Microkernel vHarness and Open-Sources veriDSH"
- },
- "pandaily.com/hpc-ai-tech-colossal-ai-world-model-training-pipeline-huawei-ascend": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "HPC-AI Tech's Colossal-AI Completes End-to-End World Model Training Pipeline on Huawei Ascend"
- },
- "unite.ai/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "Nintendo Signs Deal for Majority Control of Image Recognition Firm PUX"
- },
- "digg.com/ai/ijop50wt": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "Teknium alleges Anthropic bars staff from supporting open AI research"
- },
- "x.com/metr_evals/status/2135502843125833742": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "8 Ideas about Agent-Human Communication"
- },
- "analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026"
- },
- "cnbc.com/2026/12/24/job-interview-ai-skills-2027.html": {
-  "at": "2026-12-25T02:01:24.504Z",
-  "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
- },
- "scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source": {
-  "at": "2026-12-25T03:01:14.338Z",
-  "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source"
- },
- "ntv.com.tr/teknoloji/ne-direksiyonu-ne-pedali-var-sahibine-kendi-kendine-gitti-1757138": {
-  "at": "2026-12-25T03:01:14.338Z",
-  "title": "Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti"
- },
- "digg.com/ai/hapfsyuj": {
-  "at": "2026-12-25T03:01:14.338Z",
-  "title": "The New York Times makes a puzzle-game case for AI’s 2026 leap"
- },
  "teknoblog.com/openai-chatgpt-search-siralama-olcutlerini-acikladi": {
   "at": "2026-12-25T04:01:35.802Z",
   "title": "ChatGPT Search web sonuçlarını bellek ve üç ölçütle sıralıyor"
@@ -2310,5 +2262,29 @@
  "runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10": {
   "at": "2026-12-28T02:01:22.051Z",
   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10"
+ },
+ "bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=rss&at_campaign=rss": {
+  "at": "2026-12-28T03:01:21.082Z",
+  "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+ },
+ "unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai": {
+  "at": "2026-12-28T03:01:21.082Z",
+  "title": "South Korea’s PIPC Issues Privacy Guidance for Agentic AI"
+ },
+ "news.ycombinator.com/item?id=51080871": {
+  "at": "2026-12-28T03:01:21.082Z",
+  "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
+ },
+ "ntv.com.tr/teknoloji/googledan-yapay-zekaya-kriptografi-kisitlamasi-1757550": {
+  "at": "2026-12-28T03:01:21.082Z",
+  "title": "Google'dan yapay zekaya kriptografi kısıtlaması"
+ },
+ "economictimes.indiatimes.com/tech/technology/frances-mistral-says-security-incident-hit-sandboxes/articleshow/137094930.cms": {
+  "at": "2026-12-28T03:01:21.082Z",
+  "title": "France's Mistral says security incident hit sandboxes"
+ },
+ "economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms": {
+  "at": "2026-12-28T03:01:21.082Z",
+  "title": "Google rolls out Gemini safeguards to curb cryptography risks"
  }
 }
