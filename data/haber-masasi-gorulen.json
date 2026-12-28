@@ -1,76 +1,4 @@
 {
- "digg.com/ai/oxohajuw": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "South Korea suspects AI in customs breach affecting an estimated 860,000 people"
- },
- "webtekno.com/samsung-galaxy-store-yapay-zeka-geliyor-h231238.html": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "Samsung Galaxy Store’a Yapay Zekâ Geliyor: Peki Ne İşe Yarayacak?"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI c"
- },
- "thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "AI chatbots drop safe medical advice when patients argue, study finds"
- },
- "engadget.com/2356414/apple-accessibility-features-updated-with-ios-27": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "5 ways Apple's accessibility features have updated with iOS 27"
- },
- "theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to fo"
- },
- "digitaltrends.com/computing/korea-customs-service-hacked-by-ai": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers’ customs data"
- },
- "thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "Suspected AI hack of South Korea customs site may expose 860,000 travellers"
- },
- "anthropic.com/news/an-update-on-independent-evaluators": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "METR at Anthropic: The Control Report"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download requ"
- },
- "unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "Sakana AI Selected for NEDO’s Physical AI Model Development Project"
- },
- "perplexity.ai/hub/blog/how-perplexity-made-sessions-faster": {
-  "at": "2026-12-25T14:01:18.048Z",
-  "title": "How Perplexity made sessions faster"
- },
- "donanimhaber.com/casper-excalibur-g915-oyun-performansi--214639": {
-  "at": "2026-12-25T15:01:12.784Z",
-  "title": "Mobil RTX 5060 vs RTX 5070 | Casper Excalibur G915 Oyun Performansı"
- },
- "the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": {
-  "at": "2026-12-25T15:01:12.784Z",
-  "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately"
- },
- "the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": {
-  "at": "2026-12-25T15:01:12.784Z",
-  "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web"
- },
- "webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi": {
-  "at": "2026-12-25T15:01:12.784Z",
-  "title": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı"
- },
- "donanimhaber.com/nvidia-nin-ciplerinin-cin-e-nasil-kacirildigi-ortaya-cikti--214648": {
-  "at": "2026-12-25T15:01:12.784Z",
-  "title": "Nvidia’nın yapay zeka çipleri \"hurda\" olarak gösterilip Çin'e sokuldu"
- },
- "news.ycombinator.com/item?id=51049676": {
-  "at": "2026-12-25T15:01:12.784Z",
-  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload"
- },
  "donanimhaber.com/casper-excalibur-g915-inceleme--214671": {
   "at": "2026-12-25T16:01:21.513Z",
   "title": "Intel® Core™ 7 240H ve RTX 5070 İkilisi | Casper Excalibur G915 İnceleme"
@@ -2422,5 +2350,49 @@
  "thenextweb.com/news/kawasaki-ceo-humanoids-mass-production-almost-meaningless": {
   "at": "2026-12-28T14:01:14.415Z",
   "title": "Kawasaki CEO tells FT humanoids are ‘almost meaningless’ in mass production"
+ },
+ "latent.space/p/ai-media-2026": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds"
+ },
+ "wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitr"
+ },
+ "thenextweb.com/news/otter-ceo-sam-liang-always-on-ai-work-recording-privacy-lawsuit": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "Otter CEO expects always-on AI at work while his firm faces a privacy suit"
+ },
+ "webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor"
+ },
+ "thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "AI scribes linked to higher billing as some US patients get surprise bills"
+ },
+ "unite.ai/made-in-china-com-brings-chat-based-product-discovery-to-b2b-buyers": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "Made-In-China.com Brings Chat-Based Product Discovery to B2B Buyers"
+ },
+ "donanimhaber.com/tesla-fsd-15-2-yayinlandi-araclar-artik-sesle-kontrol-ediliyor--214753": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "Tesla FSD 15.2 yayınlandı: Araçlar artık sesle kontrol edilebiliyor"
+ },
+ "unite.ai/desilo-researchers-help-shape-new-iso-iec-standard-for-fhe": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "DESILO Researchers Help Shape New ISO/IEC Standard for FHE"
+ },
+ "ai-2040.com": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "Asking AI How to Align AI"
+ },
+ "computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "12 times attackers exploited critical AI-discovered bugs in 2026"
+ },
+ "techradar.com/pro/ai-is-now-a-big-part-of-layoffs-these-were-the-countries-hit-hardest-by-tech-layoffs-in-2026": {
+  "at": "2026-12-28T15:01:17.229Z",
+  "title": "‘AI is now a big part of layoffs': These were the countries hit hardest by tech layoffs in 2026"
  }
 }
