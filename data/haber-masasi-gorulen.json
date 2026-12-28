@@ -1,64 +1,4 @@
 {
- "teknoblog.com/gemini-model-secimi-otomatik-degisiyor": {
-  "at": "2026-12-25T19:01:30.592Z",
-  "title": "Gemini bazı abonelerin seçtiği modeli soru sorar sormaz değiştiriyor"
- },
- "digg.com/ai/y32bs4mr": {
-  "at": "2026-12-25T19:01:30.592Z",
-  "title": "Signal’s Meredith Whittaker warns OS-level AI agents could threaten private messaging"
- },
- "digg.com/ai/ew4yb9ly": {
-  "at": "2026-12-25T19:01:30.592Z",
-  "title": "cosmorxn cites Achebe’s “100% human” result to challenge a theory about Pangram"
- },
- "developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": {
-  "at": "2026-12-25T19:01:30.592Z",
-  "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP"
- },
- "anthropic.com/legal/privacy": {
-  "at": "2026-12-25T19:01:30.592Z",
-  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
- },
- "digg.com/ai/tyhe7hl8": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "@snowmaker announces ‘12 Days of Astra’ with $8.5K in OpenAI credits"
- },
- "thenextweb.com/news/plaud-china-exit-denial-73m-series-a-ai-recorder": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "Plaud denies it has fully left China, days after revealing a $73M round"
- },
- "shiftdelete.net/yazili-pusulasi-denemeyi-yapay-zekayla-puanliyor": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "Yazılı Pusulası denemeyi yapay zekayla puanlıyor"
- },
- "the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use"
- },
- "thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo"
- },
- "thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "METR’s AI risk warning is about Anthropic, not the industry, Sacks says"
- },
- "digitaltrends.com/computing/netflix-removed-ai-glitches-in-david-fincher-movie": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "Netflix quietly removed a widely mocked AI scene from David Fincher’s new film"
- },
- "digg.com/ai/ja9qskex": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "Neushade’s creator claims 60fps with tiny neural networks on shading duty"
- },
- "teknoblog.com/windows-11-fotograflar-galeri-claude-code": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "Microsoft Windows 11’in yeni fotoğraf galerisini nasıl yazdığını anlattı"
- },
- "the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes": {
-  "at": "2026-12-25T20:01:15.472Z",
-  "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes"
- },
  "businessinsider.com/king-charles-ai-christmas-speech-2026-12": {
   "at": "2026-12-25T21:01:26.218Z",
   "title": "King Charles says AI shouldn't eclipse humanity in Christmas address"
@@ -2502,5 +2442,57 @@
  "tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority": {
   "at": "2026-12-28T19:01:17.741Z",
   "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will p"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed s"
+ },
+ "thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "Higgsfield adds Meta’s Muse Video 2, which makes 30-second clips"
+ },
+ "donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor"
+ },
+ "9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "Apple wins document order against OpenAI, but must narrow its searches"
+ },
+ "news.ycombinator.com/item?id=51092820": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "I am still not convinced"
+ },
+ "digg.com/ai/ebade7th": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "@vatniksoup claims an OpenAI ban stopped Russian bots; a critic questions the evidence"
+ },
+ "thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "Researchers tricked Amazon’s Health AI into listing its own flaws"
+ },
+ "shiftdelete.net/gemini-kullanim-kurallari-degisiyor": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "Gemini kullanım kuralları 5 Ocak'ta değişiyor"
+ },
+ "digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "ChatGPT now lets you build iPhone apps right on your trusty phone"
+ },
+ "youtube.com/watch?v=qv_rolhjvvs": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "My takeaways from the METR embedded assessments of Anthropic"
+ },
+ "digg.com/ai/kzqlz60u": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "Senior SWE-bench won’t let AI coding agents stop at ‘it runs’"
+ },
+ "anthropic.com/institute/measuring-pace-of-ai-development": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "Thoughts on Anthropic's Waiting Period Pilot"
+ },
+ "digg.com/ai/diuk96id": {
+  "at": "2026-12-28T20:01:16.624Z",
+  "title": "OpenAI says your iPhone has a new side gig: building iPhone apps"
  }
 }
