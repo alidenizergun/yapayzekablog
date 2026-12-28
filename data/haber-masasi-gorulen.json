@@ -1,44 +1,4 @@
 {
- "businessinsider.com/king-charles-ai-christmas-speech-2026-12": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "King Charles says AI shouldn't eclipse humanity in Christmas address"
- },
- "thenextweb.com/news/sergey-levine-robots-ikea-furniture-dwarkesh-podcast": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "Robots could assemble IKEA furniture within a year, Sergey Levine says"
- },
- "digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”"
- },
- "thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "Open-source AI backers plan Washington push against ID checks for models"
- },
- "thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "UK judge publishes AI prompts after chatbot-written claims slow tribunals"
- },
- "thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests"
- },
- "twitter.com/_sholtodouglas/status/2136543791209455758": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
- },
- "mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "Pope Leo XIV issues a Christmas Day wake-up call on AI"
- },
- "typesafe.ai/blog/jev-1-16": {
-  "at": "2026-12-25T21:01:26.218Z",
-  "title": "Jev 1.16"
- },
- "digitaltrends.com/computing/pope-leo-ai-warning-in-christmas-speech": {
-  "at": "2026-12-25T22:01:13.618Z",
-  "title": "AI warnings even made it into Pope Leo XIV’s Christmas sermon this year"
- },
  "digg.com/ai/ksd7zmxg": {
   "at": "2026-12-25T23:01:35.237Z",
   "title": "AI’s made-up citations distort the scientific record, @yian_yin says"
@@ -2558,5 +2518,45 @@
  "aa.com.tr/tr/bilim-teknoloji/yapay-zeka-modeli-claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi/4174006": {
   "at": "2026-12-28T21:01:14.166Z",
   "title": "Yapay zeka modeli Claude'un masaüstü uygulamasında bilgisayarları inceleyen \"yerleşik modül\" bulunduğu iddiası"
+ },
+ "marktechpost.com/2026/12/28/what-is-a-token-factory": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "What Is a Token Factory? How It Works, Costs and Limits"
+ },
+ "ntv.com.tr/teknoloji/galeri-bir-milyon-makaleyi-incelediler-yapay-zekada-2027-icin-dort-carpici-ongoru-1757690": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü"
+ },
+ "teknoblog.com/codex-cloud-ile-xcode-olmadan-iphone-uygulamasi-gelistirme": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "OpenAI Codex Cloud Xcode kurmadan canlı iPhone önizlemesi açtı"
+ },
+ "testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "SpaceXSI testing built-in presentation editor for Grok Bot"
+ },
+ "techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "Can a word-guessing game keep AI under control?"
+ },
+ "mp.weixin.qq.com/s/uusyj64mh4kpv96ereuuwg": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint"
+ },
+ "testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud"
+ },
+ "businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "Read Travis Kalanick's proposed AI Bill of Rights that's 'designed to protect us against the major AI labs'"
+ },
+ "businessinsider.com/openai-artificial-movie-sam-altman-andrew-garfield-invites-employees-screening-2026-12": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "OpenAI employees are being invited to watch a roasting of their boss"
+ },
+ "thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode": {
+  "at": "2026-12-28T22:01:23.127Z",
+  "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed"
  }
 }
