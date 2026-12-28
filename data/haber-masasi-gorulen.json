@@ -1,56 +1,4 @@
 {
- "thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai": {
-  "at": "2026-12-25T18:01:17.573Z",
-  "title": "Japan picks Sakana AI to build self-improving AI for robots and drones"
- },
- "thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog": {
-  "at": "2026-12-25T18:01:17.573Z",
-  "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says"
- },
- "thenextweb.com/news/openai-retail-spaces-hardware-job-listings": {
-  "at": "2026-12-25T18:01:17.573Z",
-  "title": "OpenAI plans its own retail spaces for its devices, job listings show"
- },
- "ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4": {
-  "at": "2026-12-25T18:01:17.573Z",
-  "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the "
- },
- "businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12": {
-  "at": "2026-12-25T18:01:17.573Z",
-  "title": "Pope Leo says the AI era requires an 'awakening of our consciences' during Christmas speech"
- },
- "thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl": {
-  "at": "2026-12-25T18:01:17.573Z",
-  "title": "Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed"
- },
- "mashable.com/tech/openai-ai-agents-wedding-photos": {
-  "at": "2026-12-25T18:01:17.573Z",
-  "title": "Inside the bizarre virtual wedding of 17 OpenAI agents"
- },
- "digg.com/ai/ylzvjuvv": {
-  "at": "2026-12-25T18:31:51.624Z",
-  "title": "Amsterdam court orders Meta to halt sales of Ray-Ban and Oakley smart glasses in the Netherlands"
- },
- "shiftdelete.net/claude-sifre-kaydetme-otomatik-giris": {
-  "at": "2026-12-25T18:31:51.624Z",
-  "title": "Claude şifre kaydetme özelliği beta olarak geldi"
- },
- "thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause": {
-  "at": "2026-12-25T18:31:51.624Z",
-  "title": "BBVA will bar customers from giving AI agents their bank passwords"
- },
- "thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic": {
-  "at": "2026-12-25T18:31:51.624Z",
-  "title": "Claude can now store your passwords and sign in to websites for you"
- },
- "teknoblog.com/apple-intelligence-fotograf-yapay-zeka-kontrolu": {
-  "at": "2026-12-25T18:31:51.624Z",
-  "title": "Apple iPhone’da yapay zekâyla düzenlenen fotoğrafların kontrolünü kolaylaştırdı"
- },
- "szymkowiak.fr/blog/synthwave-c64-threejs_en": {
-  "at": "2026-12-25T18:31:51.624Z",
-  "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE"
- },
  "teknoblog.com/gemini-model-secimi-otomatik-degisiyor": {
   "at": "2026-12-25T19:01:30.592Z",
   "title": "Gemini bazı abonelerin seçtiği modeli soru sorar sormaz değiştiriyor"
@@ -2454,5 +2402,77 @@
  "zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging": {
   "at": "2026-12-28T18:01:17.531Z",
   "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it"
+ },
+ "thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "AWS details its Codex-powered OpenAI agents, free during preview"
+ },
+ "digg.com/ai/ubjrt4ur": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "CogInterp organizers announce a second workshop at ICLR 2027"
+ },
+ "digg.com/ai/rhumrmgw": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "NEON invites AI workers to Artificial—with a special shout-out to OpenAI"
+ },
+ "digg.com/ai/7f6cipts": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "@enjalot announces a billion-row interactive map of the internet"
+ },
+ "digg.com/ai/zkpai25f": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Grok Bot now looks for work—but asks before acting, XFreeze says"
+ },
+ "digg.com/ai/bc7mvmjv": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Matic pitches an Eight Sleep night shift: you sleep, the robot mops"
+ },
+ "digg.com/ai/exmd0n74": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Napoleon’s Waterloo view gets an AI reconstruction, @emollick says"
+ },
+ "thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Meta gets a legal warning in Germany over its Muse AI agent’s terms"
+ },
+ "digg.com/ai/a6f8t4fp": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Pocket processed 1.2 trillion AI tokens in its first year, Akshay Narisetti says"
+ },
+ "unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace"
+ },
+ "digg.com/ai/vkxi6t3d": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Google DeepMind India’s 2027 pre-doc applications are open, @shagunsodhani says"
+ },
+ "digg.com/ai/34nrmau0": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Ash Cole’s photo, bio and most reviews of his top book are AI-generated, @omooretweets claims"
+ },
+ "thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Shenzhen’s RYSEN Robotics will show a new dexterous robot hand at CES"
+ },
+ "shiftdelete.net/nvidia-2-trilyon-parametreli-nemotron": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "2 trilyon parametreli Nemotron geliştiriliyor"
+ },
+ "michaelnielsenupdates.substack.com/p/why-i-took-down-my-neural-networks": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Don’t Lock Down the Textbooks"
+ },
+ "bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "Mistral AI discloses breach, asks users to rotate credentials"
+ },
+ "aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore"
+ },
+ "techradar.com/pro/pausing-ai-doesnt-stop-employees-using-it-new-report-finds-workers-are-increasingly-trying-to-hide-how-much-they-use-ai-at-work": {
+  "at": "2026-12-28T18:39:12.521Z",
+  "title": "‘Pausing AI doesn’t stop employees using it': New report finds workers are increasingly trying to hide how much they use AI at work"
  }
 }
