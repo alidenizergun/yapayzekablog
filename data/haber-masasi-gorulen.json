@@ -1,68 +1,4 @@
 {
- "thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money"
- },
- "digg.com/ai/8ic5b3s0": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Anthropic lists $500K–$850K annual salary for pretraining research role"
- },
- "thenextweb.com/news/wu-yonghui-leaves-bytedance-seed-ai-google-deepmind": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "ByteDance’s former AI chief leaves weeks after the CEO took over his lab"
- },
- "digg.com/ai/k1b3u2dd": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Inferact says Agent V matches or clears GPT-Ada’s ceiling in preliminary MI355X tests"
- },
- "digg.com/ai/3wcvli2s": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Greptile v6 claims the bugs-per-dollar crown—with a benchmark of its own"
- },
- "thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "PaperCut says AI-built attacks are hitting print servers, with no fix yet"
- },
- "donanimhaber.com/yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda--214665": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Yapay zeka modeli QR koduna sığdırıldı: Sadece 2,8 KB boyutunda"
- },
- "technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Geely to showcase robotic EV charging and AI agents at CES 2027"
- },
- "digg.com/ai/ndq8lqiu": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "ByteDance hired Wu Yonghui to lead Seed. Now he’s leaving, Caixin reports"
- },
- "technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "AI recorder maker Plaud denies China exit amid reports of sweeping layoffs"
- },
- "technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-products": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Tencent restructures pioneering AI research lab Youtu to bring research closer to products"
- },
- "technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Alibaba’s new AI music model can mimic singing styles and generate 10-minute tracks"
- },
- "technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "DeepSeek opens image search API to developers at the same price as text search"
- },
- "technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Former ByteDance AI chief Wu Yonghui reportedly set to leave company"
- },
- "digitaltrends.com/computing/biggest-tech-disappointments-2026": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "The tech that deserves coal for Christmas in 2026"
- },
- "docs.inference.coop": {
-  "at": "2026-12-25T17:01:24.519Z",
-  "title": "Inference Cooperative is AI under users' control"
- },
  "thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai": {
   "at": "2026-12-25T18:01:17.573Z",
   "title": "Japan picks Sakana AI to build self-improving AI for robots and drones"
@@ -2394,5 +2330,61 @@
  "twitter.com/centendwiz/status/2137249654743941211": {
   "at": "2026-12-28T16:01:25.918Z",
   "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts"
+ },
+ "forecastingresearch.org/research/recursive-self-improvement": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "The State of Corrigibility at the End of 2026 (and Prizes!)"
+ },
+ "businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Anthropic's push to catch Claude resellers sparks a privacy backlash"
+ },
+ "marktechpost.com/2026/12/28/what-is-mcp": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "What Is MCP? How It Works, What It Costs and Where It Fails"
+ },
+ "juliawise.substack.com/p/a-research-community-under-pressure": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "A research community under pressure: the Bletchley Park parallel"
+ },
+ "unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Pluto Security Details Exploited Command-Execution Flaw in UI-TARS"
+ },
+ "donanimhaber.com/singapur-nvidia-ciplerini-cin-e-kaciran-megaspeed-e-dava-acti--214768": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Singapur, Nvidia çiplerini Çin’e kaçıran Megaspeed'e dava açtı"
+ },
+ "aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances' — compares lethal AI autonomy to police, military, and cong"
+ },
+ "techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "'We cannot confirm precisely what data was present': Mistral reveals security incident hit AI 'vibe' sandboxes"
+ },
+ "donanimhaber.com/meizu-ai-cube-geliyor-4-inc-ekranli-yapay-zeka-cihazi--214770": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Meizu AI Cube ortaya çıktı: Akıllı telefona alternatif yapay zeka cihazı"
+ },
+ "shiftdelete.net/grok-4-8-sali-cikabilir": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Grok 4.8 salı günü kullanıma sunulabilir"
+ },
+ "thenextweb.com/news/run-finance-agentic-finance-platform-commerce-brands": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Run Finance unveils an agentic finance platform that lets commerce brands prepare for the agentic commerce era without replacing their ERP"
+ },
+ "blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "6 ways to stick to your 2027 resolutions with Search"
+ },
+ "tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review": {
+  "at": "2026-12-28T17:01:28.395Z",
+  "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced"
  }
 }
