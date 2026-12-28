@@ -1,12 +1,4 @@
 {
- "digg.com/ai/ksd7zmxg": {
-  "at": "2026-12-25T23:01:35.237Z",
-  "title": "AI’s made-up citations distort the scientific record, @yian_yin says"
- },
- "news.ycombinator.com/item?id=51054032": {
-  "at": "2026-12-25T23:01:35.237Z",
-  "title": "Show HN: Zr – Ruby compiler written in Ruby"
- },
  "digg.com/ai/jsnl8f99": {
   "at": "2026-12-26T00:01:26.849Z",
   "title": "Ant Ling announces Ling-3.3-flash with a 1M-token context window"
@@ -2558,5 +2550,69 @@
  "thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode": {
   "at": "2026-12-28T22:01:23.127Z",
   "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed"
+ },
+ "digg.com/ai/x3l23ev2": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Humane’s fourth employee says Ai Pin’s palm-touch controls were cut months before launch"
+ },
+ "unite.ai/axe-compute-commits-to-pay-down-deferred-gpuaas-purchase-price": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Axe Compute Commits to Pay Down Deferred GPUaaS Purchase Price"
+ },
+ "neuralnetworksanddeeplearning.com": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "[Linkpost] Michael Nielsen took his book down"
+ },
+ "digg.com/ai/lt2i0d85": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Robocurve says Astra’s 18,880 recorded bottle flips had one problem: none counted"
+ },
+ "digg.com/ai/rhbrf5zt": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "JvNixon announces Sheela Zemlin hire at @infinity_ai_ and teases CES plans"
+ },
+ "digitaltrends.com/computing/ai-generated-cake-designs-frustrate-bakers": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "AI is not stealing bakers’ jobs, but it sure is making them lose their minds over absurd requests"
+ },
+ "techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch"
+ },
+ "digg.com/ai/3nuthkze": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Bernhard Schölkopf’s AI utopia comes with a tax bill"
+ },
+ "arxiv.org/abs/2405.07987": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "The Claude-onic Representation Hypothesis"
+ },
+ "unite.ai/emotiv-plans-brain-controlled-humanoid-demonstration-at-ces": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Emotiv Plans Brain-Controlled Humanoid Demonstration at CES"
+ },
+ "digg.com/ai/8br95bny": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Light at 4 m/s? Martin Bauer has notes on an Opus user's universe"
+ },
+ "edison-land.github.io/fraude?lang=en": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Fraude – Anthropic Wall of Shame"
+ },
+ "github.com/layoutxml/umber-finch-check": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Check if Claude's trojan ran on your device"
+ },
+ "de-claude.net": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "Time to DeClaude"
+ },
+ "github.com/aligned-institute/owasp-llm-procurement-checklist": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI"
+ },
+ "fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": {
+  "at": "2026-12-28T23:01:36.187Z",
+  "title": "The Mind of a DeepSeek Engineer"
  }
 }
