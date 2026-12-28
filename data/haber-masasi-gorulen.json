@@ -1,48 +1,4 @@
 {
- "donanimhaber.com/casper-excalibur-g915-inceleme--214671": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Intel® Core™ 7 240H ve RTX 5070 İkilisi | Casper Excalibur G915 İnceleme"
- },
- "simonwillison.net/2026/dec/25/pelican-brass-band": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Pelican brass band Christmas carols"
- },
- "thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Put people before machines, King Charles and Pope Leo say at Christmas"
- },
- "ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?segmentid=e95a9ae7-622c-6235-5f87-51e412b47e97&sharetype=enterprise&shareid=9ec235e8-e9c9-43bf-830c-8c8e768ef367": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it c"
- },
- "news.ycombinator.com/item?id=51050528": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
- },
- "digg.com/ai/kzffpsbq": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Pope Leo’s Christmas AI warning: Efficiency doesn’t get the final word"
- },
- "businessinsider.com/actors-who-played-startup-founders-tech-ceos": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "See how 17 actors transformed into real-life tech CEOs and founders, from Sam Altman to Steve Jobs"
- },
- "digitaltrends.com/computing/amazon-smart-glasses-for-delivery-agents-are-here": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Amazon is putting AI smart glasses on delivery drivers—and customers can’t opt out yet"
- },
- "theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’"
- },
- "thenextweb.com/news/anthropic-backed-ai-consultancy-resonance-20m-uk-filings": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "Anthropic-backed AI consultancy raises £20.2M, UK filings show"
- },
- "blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": {
-  "at": "2026-12-25T16:01:21.513Z",
-  "title": "The Grug Brained AI-Developer: An LLM Appendix"
- },
  "thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus": {
   "at": "2026-12-25T17:01:24.519Z",
   "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money"
@@ -2394,5 +2350,49 @@
  "techradar.com/pro/ai-is-now-a-big-part-of-layoffs-these-were-the-countries-hit-hardest-by-tech-layoffs-in-2026": {
   "at": "2026-12-28T15:01:17.229Z",
   "title": "‘AI is now a big part of layoffs': These were the countries hit hardest by tech layoffs in 2026"
+ },
+ "thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "EleutherAI expects to swap Claude for Gemini, The Information reports"
+ },
+ "the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Anthropic faces criticism over hidden data collection in Claude apps"
+ },
+ "shiftdelete.net/super-mario-bros-yeni-acik-jenerik-isinlanma": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Super Mario Bros'ta 40 yıl sonra yeni açık çıktı"
+ },
+ "thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Claude Opus 5.6 invents rules that nobody asked for, users say"
+ },
+ "nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing"
+ },
+ "the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Users could be liable for what AI agents do, even when they have little control over them"
+ },
+ "theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypre"
+ },
+ "webtekno.com/google-gemini-sifre-kirmasini-onleyecek-guvenlik-kalkani-h231325.html": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Google, Gemini Modellerinin Şifre Kırmasını Önleyecek Güvenlik Kalkanını Duyurdu"
+ },
+ "somebodygpt.com": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "SomebodyGPT – Humans Replace AI"
+ },
+ "twitter.com/centendwiz/status/2137249654743941211": {
+  "at": "2026-12-28T16:01:25.918Z",
+  "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts"
  }
 }
