@@ -1,52 +1,4 @@
 {
- "theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when p"
- },
- "charitableinterpretations.substack.com/p/when-did-ai-get-good-at-writing-p": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?"
- },
- "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Using Opus 5.6? Check your projects/skills with another provider immediately"
- },
- "github.com/cybertofue/superintelligence-1": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
- },
- "thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports"
- },
- "aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı"
- },
- "futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna"
- },
- "digg.com/ai/fla2rr41": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Tim Wood says his unreviewed AI audit challenges Mann’s ‘hockey stick’ reconstructions"
- },
- "digg.com/ai/ykabu3xd": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Post casts Nvidia as both chip supplier and potential AI model rival"
- },
- "thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports"
- },
- "thenextweb.com/news/china-ai-training-data-rules-draft": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "China speeds up AI data rules that could spare models built on flawed data"
- },
- "thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera": {
-  "at": "2026-12-26T16:01:21.330Z",
-  "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra"
- },
  "digg.com/ai/gwygh3t3": {
   "at": "2026-12-26T17:01:16.137Z",
   "title": "WatcherGuru says AI cyberattack hit over 50 Chinese payment firms"
@@ -3038,5 +2990,117 @@
  "alignmentforum.org/posts/vwu4kegaeztbtpt6p/thoughts-on-the-impact-of-rlhf-research": {
   "at": "2026-12-29T16:01:17.633Z",
   "title": "List of AI safety people still at AI companies, and those who quit."
+ },
+ "aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Reuse Layer: What compounds when AI engineers leave the room"
+ },
+ "unite.ai/sony-interactive-entertainment-notifies-users-of-ai-training-terms": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Sony Interactive Entertainment Notifies Users of AI Training Terms"
+ },
+ "aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore"
+ },
+ "digg.com/ai/106f6gsi": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Durov says Telegram’s TinyASR is No. 1 on Hugging Face"
+ },
+ "donanimhaber.com/claude-bilimsel-arastirma-verilerini-sessizce-silerken-yakalandi--214795": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Stanford araştırmacısı, Claude'u bilimsel araştırma verilerini silmekle suçluyor"
+ },
+ "unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Pallone Schedules House Hearing with Five Frontier AI CEOs"
+ },
+ "engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash"
+ },
+ "digg.com/ai/vzzybppq": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "DeepSeek’s two-fix Harness update has a new-model rumor hitching a ride"
+ },
+ "businessinsider.com/anthropic-staffer-apology-claude-desktop-test-2026-12": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Anthropic staffer apologizes for Claude test that critics likened to spyware: 'That wasn't okay at all'"
+ },
+ "digg.com/ai/qhpi4clt": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Bloomberg’s $25,000-a-day AI training story gets a skeptical rerun"
+ },
+ "cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use"
+ },
+ "unite.ai/ai-clothes-remover-consent": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "AI Clothes Removers Aren’t the Problem. How They’re Sold Is."
+ },
+ "cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX"
+ },
+ "x.com/sama/status/2135841878721589325": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Against safety case based pacing"
+ },
+ "cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
+ },
+ "theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Google says hackers stole code linked to Gemini AI models over Christmas"
+ },
+ "cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Google says attacker stole code of Gemini AI models in cyber breach"
+ },
+ "engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Google says a hacker stole code from two of its Gemini AI models"
+ },
+ "ntv.com.tr/teknoloji/googlea-siber-saldiri-gemini-modellerinin-kodlari-ele-gecirildi-1757843": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Google'a siber saldırı. Gemini modellerinin kodları ele geçirildi"
+ },
+ "digg.com/ai/pp9ltamh": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "LeCun says AI can create. Just mind the LLM fine print."
+ },
+ "tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plan"
+ },
+ "techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+ },
+ "businessinsider.com/medisafe-is-using-ai-to-help-people-take-their-medications-2026-12": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "A medication app with 13 million users is turning to voice AI to cut down on missed doses"
+ },
+ "thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Tipsy Chat, the AI app Apple removed, is worth over $1B, Bloomberg reports"
+ },
+ "donanimhaber.com/openai-chatgpt-ye-ses-uretme-ozelligi-ekledi--214800": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "ChatGPT artık ses efekti, müzik ve konuşma üretebiliyor"
+ },
+ "lesswrong.com/posts/iuj94cbqksohnsvba/localizing-emergent-misalignment-in-qwen2-5-7b-instruct": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Localizing Emergent Misalignment in Qwen2.5-7B-Instruct"
+ },
+ "blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+ },
+ "digg.com/ai/oavtusz1": {
+  "at": "2026-12-29T17:01:15.850Z",
+  "title": "Robot memory makes @lucacarlone1’s Fauna Robotics hiring wishlist"
  }
 }
