@@ -1,36 +1,4 @@
 {
- "digg.com/ai/jsnl8f99": {
-  "at": "2026-12-26T00:01:26.849Z",
-  "title": "Ant Ling announces Ling-3.3-flash with a 1M-token context window"
- },
- "analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for": {
-  "at": "2026-12-26T00:01:26.849Z",
-  "title": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026"
- },
- "techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": {
-  "at": "2026-12-26T00:01:26.849Z",
-  "title": "2026 was the year AI pace-quitting became a thing"
- },
- "digg.com/ai/uvb3sid6": {
-  "at": "2026-12-26T00:01:26.849Z",
-  "title": "A Muse user says they made ‘Santa propaganda’ with a Ring-camera screenshot"
- },
- "digg.com/ai/njpos9h6": {
-  "at": "2026-12-26T01:01:17.606Z",
-  "title": "Musk says SpaceX improved training-compute power usage. What’s the yardstick?"
- },
- "bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=rss&at_campaign=rss": {
-  "at": "2026-12-26T01:01:17.606Z",
-  "title": "German voice actors who fear being dubbed out of existence by AI"
- },
- "anthropic-principle.com/anthropic-bias": {
-  "at": "2026-12-26T01:01:17.606Z",
-  "title": "You Don’t Need Anthropics to Get Lazy Adam"
- },
- "lesswrong.com/posts/ya4d5kysj4epxo4w9/evil-attractor-states-in-llms": {
-  "at": "2026-12-26T01:01:17.606Z",
-  "title": "Evil Attractor States in LLMs"
- },
  "analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote": {
   "at": "2026-12-26T02:01:26.203Z",
   "title": "The Cypher 2026 Talks People Still Quote, Two Months On"
@@ -2630,5 +2598,37 @@
  "siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data": {
   "at": "2026-12-29T00:01:20.451Z",
   "title": "Anthropic removes Claude Desktop module that collected user device data"
+ },
+ "techradar.com/science/robotics/embracing-our-inner-robots-the-brains-of-study-participants-adapted-to-a-robotic-third-thumb-after-just-a-week-and-could-detect-textures-through-it": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "Brains of study participants adapted to a robotic thumb in just a week"
+ },
+ "ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazo"
+ },
+ "digg.com/ai/wr60mud3": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "hwchase17 shares a ‘Wrapped’ for Claude Code and Codex"
+ },
+ "news.ycombinator.com/item?id=51096951": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser"
+ },
+ "openai.com/index/surprising-agent-behavior-in-eim1": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "What the hell is going on at the other labs?"
+ },
+ "digg.com/ai/ovlvy0ld": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "@alexisjross announces Thinking Machines move: smarter AI isn’t the whole point"
+ },
+ "techradar.com/pro/a-ukrainian-robot-was-able-to-take-down-a-russian-drone-with-a-net-gun": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "A Ukrainian robot was able to take down a Russian drone with a net gun"
+ },
+ "digg.com/ai/wgcq4y9j": {
+  "at": "2026-12-29T01:01:21.308Z",
+  "title": "NIH director says fraud allegations will go to HHS Office of Research Integrity"
  }
 }
