@@ -1,56 +1,4 @@
 {
- "digg.com/ai/4b26rkjq": {
-  "at": "2026-12-26T12:01:14.801Z",
-  "title": "A researcher calls @Zefan_Cai’s ‘completely solved’ KV-cache claim ‘hype’"
- },
- "the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half": {
-  "at": "2026-12-26T12:01:14.801Z",
-  "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half"
- },
- "axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility": {
-  "at": "2026-12-26T12:01:14.801Z",
-  "title": "Workers don't want to be AI's fall guy"
- },
- "donanimhaber.com/hanvon-m10-max-tanitildi-iste-ozellikleri-ve-fiyati--214690": {
-  "at": "2026-12-26T12:01:14.801Z",
-  "title": "E-ink tabletler çağ atlıyor: Yüksek hassasiyetli kalem, çevrim dışı yapay zekâ"
- },
- "digg.com/ai/1btfrhit": {
-  "at": "2026-12-26T12:01:14.801Z",
-  "title": "AI does 97% of the talking in Anthropic’s public internal Slack channels, post citing BI says"
- },
- "digg.com/ai/23fi49fp": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "Theo says his prompt cut one project’s CI time from 14 minutes to 2.5"
- },
- "digg.com/ai/zowodlpw": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "North Korean hackers reportedly used major chatbots in a large crypto theft"
- },
- "defensesindepth.bio/mathocalypse-tracker": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "O(my god)"
- },
- "bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' "
- },
- "techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "OpenAI shares bizarre images of its AI agent wedding so you can catch up"
- },
- "tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Ope"
- },
- "axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "How AI is \"dramatically\" redefining the way Congress does its work"
- },
- "washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral": {
-  "at": "2026-12-26T13:01:13.041Z",
-  "title": "She sold her likeness to an AI firm — then watched her bot go viral"
- },
  "teknoblog.com/figure-the-loop-arastirma-merkezinde-400-robot-egitiyor": {
   "at": "2026-12-26T14:01:15.165Z",
   "title": "Figure’ın yeni tesisinde 400 robot beş dakikada bir öğreniyor"
@@ -2898,5 +2846,77 @@
  "teknoblog.com/yapay-zeka-cipi-ihracatinda-donald-trump-geri-adim-atti": {
   "at": "2026-12-29T12:01:13.393Z",
   "title": "Trump, Çin’e çip ihracatı tasarısının imzası olmadan yasalaşmasına izin verecek"
+ },
+ "theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Claude’s office suite is a logical step toward workplace slopification"
+ },
+ "theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "A guide to Congress’ big plans for Big Tech"
+ },
+ "webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı"
+ },
+ "tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 l"
+ },
+ "thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Moore Threads unveils AI chip as CEO says US leads 7 to 1 in computing"
+ },
+ "bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Israel unveils a robotics force as the IDF's fourth branch to \"drench the battlefield\" with autonomous ground and naval vehicles, plus 1M dr"
+ },
+ "digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Days after getting caught, Anthropic pulls the plug on Claude’s secret system checks"
+ },
+ "pandaily.com/why-lynook-put-a-small-town-on-your-desk": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Why LYNOOK Put a Small Town on Your Desk"
+ },
+ "thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Ant Group’s Robbyant raises 6B yuan to build one AI brain for robots"
+ },
+ "x.com/davidskrueger/status/2095164191497998730": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "The Seven Deadly Sins of AI Policy"
+ },
+ "teknoblog.com/mova-v50-ultra-complete-40-499-tl-robot-supurge-firsati": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "MOVA V50 Ultra Complete robot süpürge 40.499 TL’ye indi"
+ },
+ "scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?"
+ },
+ "teknoblog.com/megaspeed-e-singapur-da-nvidia-cipleriyle-ilgili-dava": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Nvidia skandalının merkezindeki Megaspeed’e Singapur’da dava açıldı"
+ },
+ "tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/"
+ },
+ "businessinsider.com/companies-defined-this-year-2026-12": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "The 10 companies that defined 2026"
+ },
+ "donanimhaber.com/anthropic-claude-un-mobil-uygulamalarinda-gizlice-veri-topladi--214789": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "Anthropic, Claude'un mobil uygulamalarında da gizlice veri topladı"
+ },
+ "fastcompany.com/91662532/the-best-new-app-of-2026-is-the-one-you-made-for-yourself?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "The best new app of 2026 is the one you made for yourself"
+ },
+ "tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers": {
+  "at": "2026-12-29T13:01:16.284Z",
+  "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market"
  }
 }
