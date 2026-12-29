@@ -1,52 +1,4 @@
 {
- "donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı"
- },
- "tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake "
- },
- "digg.com/ai/s4obdvow": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "Shonuudle says Qwen4-35B shed up to 99.5% of its MoE neurons"
- },
- "wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use"
- },
- "donanimhaber.com/chuwi-unibox-ai495-pro-tanitildi-iste-ozellikleri-ve-fiyati--214689": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "Chuwi yapay zekâ bilgisayarları satmaya başlıyor"
- },
- "businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "Meet the coders searching for AI-proof careers in unexpected places"
- },
- "wired.com/story/youll-need-to-update-your-phone-more-often-now": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "You’ll Need to Update Your Phone More Often Now"
- },
- "mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription": {
-  "at": "2026-12-26T11:01:28.124Z",
-  "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97"
- },
- "marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026": {
-  "at": "2026-12-26T11:28:32.215Z",
-  "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026"
- },
- "theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley": {
-  "at": "2026-12-26T11:28:32.215Z",
-  "title": "Cash for cachet: tech bros are buying their way into fashion and film"
- },
- "the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all": {
-  "at": "2026-12-26T11:28:32.215Z",
-  "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all"
- },
- "levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en": {
-  "at": "2026-12-26T11:28:32.215Z",
-  "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs"
- },
  "digg.com/ai/4b26rkjq": {
   "at": "2026-12-26T12:01:14.801Z",
   "title": "A researcher calls @Zefan_Cai’s ‘completely solved’ KV-cache claim ‘hype’"
@@ -2862,5 +2814,89 @@
  "webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi": {
   "at": "2026-12-29T11:01:15.965Z",
   "title": "Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı"
+ },
+ "donanimhaber.com/rtx-40-ekran-kartlarinda-gizli-cuda-cekirdekleri-acildi--214793": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "RTX 40 ekran kartlarında gizli CUDA çekirdekleri açıldı"
+ },
+ "thenextweb.com/news/adam-mosseri-openai-ipo-ai-race-wrong-predictions": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Instagram head Mosseri says he got OpenAI’s IPO and the AI race wrong"
+ },
+ "webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede"
+ },
+ "analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI"
+ },
+ "webtekno.com/anthropic-claude-umber-finch-yeni-aciklama-h231352.html": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Anthropic’ten Tartışmalı Claude Modülü Umber Finch Hakkında Yeni Açıklama"
+ },
+ "scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Moore Threads targets US-China computing gap with new 256-chip AI system"
+ },
+ "techradar.com/science/robotics/researchers-have-developed-system-for-robots-to-determine-their-location-just-by-looking-around-no-gps-needed": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Researchers develop a robot system to find locations without GPS"
+ },
+ "shiftdelete.net/chatgpt-kullanim-limitleri-yeniden-sifirlaniyor-codex": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "ChatGPT limitleri yeniden sıfırlanıyor"
+ },
+ "techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Nearly half of workers have been forced to take on former colleagues’ duties after AI-linked layoffs"
+ },
+ "digitaltrends.com/computing/ai-is-devouring-jobs-in-one-of-the-worlds-biggest-economies-and-the-outlook-is-utterly-bleak": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "AI is ‘devouring’ jobs in one of the world’s biggest economies, and the outlook is utterly bleak"
+ },
+ "analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Who Actually Ran AI in 2026? Meet the Year’s Biggest Power Players"
+ },
+ "webtekno.com/hem-renkli-hem-bilgisayar-gibi-tablet-huawei-matepad-air-z-neler-sunuyor-h231247.html": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "HUAWEI MatePad Air Z Özellikleri ve Fiyatı"
+ },
+ "businessinsider.com/marc-benioff-unfollow-everyone-on-x-elon-musk-2026-12": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Marc Benioff says he got an AI agent to purge his X feed and keep following just one person — Elon Musk"
+ },
+ "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Anthropic removes Claude feature that silently scanned your devices"
+ },
+ "unite.ai/frore-systems-customizes-liquidjet-cooling-for-broadcom-ai-xpus": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Frore Systems Customizes LiquidJet Cooling for Broadcom AI XPUs"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi/4174512": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Microsoft Üst Yöneticisi Nadella, yapay zekanın gelişiminde insan refahı ve güvenliğin öncelenmesini istedi"
+ },
+ "shiftdelete.net/netflix-2026-en-cok-izlenen-diziler": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Netflix 2026 en çok izlenen diziler belli oldu"
+ },
+ "wired.com/story/expired-tired-wired-brain-computer-interfaces-ai": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Get Ready for AI in Your Brain"
+ },
+ "fastcompany.com/91655039/the-year-ai-denialism-finally-died?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "The year AI denialism finally died"
+ },
+ "washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "The year that AI broke mathematics"
+ },
+ "teknoblog.com/yapay-zeka-cipi-ihracatinda-donald-trump-geri-adim-atti": {
+  "at": "2026-12-29T12:01:13.393Z",
+  "title": "Trump, Çin’e çip ihracatı tasarısının imzası olmadan yasalaşmasına izin verecek"
  }
 }
