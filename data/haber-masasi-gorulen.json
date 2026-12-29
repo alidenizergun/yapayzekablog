@@ -1,32 +1,4 @@
 {
- "the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": {
-  "at": "2026-12-26T10:01:17.655Z",
-  "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less"
- },
- "the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": {
-  "at": "2026-12-26T10:01:17.655Z",
-  "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data"
- },
- "the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update": {
-  "at": "2026-12-26T10:01:17.655Z",
-  "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update"
- },
- "businessinsider.com/how-to-use-claude-explainer-tips-boris-cherny-2026-12": {
-  "at": "2026-12-26T10:01:17.655Z",
-  "title": "The Creator of Claude gave a crash course on how he uses Claude. Here are 6 tips."
- },
- "aa.com.tr/tr/bilim-teknoloji/firma-bilgilerinin-yapay-zekaya-kontrolsuz-aktarimi-ticari-sirlari-riske-atiyor/4171602": {
-  "at": "2026-12-26T10:01:17.655Z",
-  "title": "Firma bilgilerinin yapay zekaya kontrolsüz aktarımı ticari sırları riske atıyor"
- },
- "fastcompany.com/91662768/top-10-ai-tech-books-of-2026?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-26T10:01:17.655Z",
-  "title": "Top 10 AI & tech books of 2026"
- },
- "lesswrong.com/posts/afhcfmxl42q9jxxsm/transformer-mlps-are-not-black-boxes": {
-  "at": "2026-12-26T10:01:17.655Z",
-  "title": "Transformer MLPs Are Not Black Boxes"
- },
  "donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681": {
   "at": "2026-12-26T11:01:28.124Z",
   "title": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı"
@@ -2794,5 +2766,69 @@
  "analyticsindiamag.com/ai-news/ai-infrastructure-boom-pushes-us-trade-deficit-to-an-all-time-high": {
   "at": "2026-12-29T10:01:14.122Z",
   "title": "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High"
+ },
+ "donanimhaber.com/deepseek-ve-qwen-i-gecen-ling-3-3-flash-ucretsiz-indirmeye-acildi--214787": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "DeepSeek ve Qwen'i sollayan Ling-3.3-Flash ücretsiz yayınlandı: 560 milyar parametreye sahip"
+ },
+ "analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts"
+ },
+ "the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest"
+ },
+ "analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO"
+ },
+ "axios.com/2026/12/29/stocks-5-key-questions-2027": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Five key questions the market faces in 2027"
+ },
+ "axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool"
+ },
+ "theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed"
+ },
+ "engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Google finally pledges to stop Gemini breaking widely used cryptography"
+ },
+ "digg.com/ai/e40gzmab": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Michael Burry says the AI bubble has burst. AI stocks may miss the memo"
+ },
+ "the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Amazon's Health AI points out potential security flaws in its own code"
+ },
+ "nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "How Megaspeed Became a Conduit for Nvidia Chips to China"
+ },
+ "businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "The robot industry has a $100 billion question: Who's going to buy bots?"
+ },
+ "wired.com/story/the-worst-hacks-of-2026": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "The Worst Hacks of 2026"
+ },
+ "mashable.com/tech/ces-2027-car-trends-to-expect": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "CES 2027: Car trends on the horizon"
+ },
+ "mashable.com/tech/dec-29-microsoft-visual-studio-professional-2026": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "Take some of the detective work out of coding for just $19.97"
+ },
+ "wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4achr&reflink=desktopwebshare_permalink": {
+  "at": "2026-12-29T10:29:47.729Z",
+  "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar fo"
  }
 }
