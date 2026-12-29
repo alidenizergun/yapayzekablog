@@ -2614,5 +2614,21 @@
  "fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": {
   "at": "2026-12-28T23:01:36.187Z",
   "title": "The Mind of a DeepSeek Engineer"
+ },
+ "digg.com/ai/g3gahjsi": {
+  "at": "2026-12-29T00:01:20.451Z",
+  "title": "BethMayBarnes says Claude balked at multi-sentence quotes from Anthropic’s own system cards"
+ },
+ "digg.com/ai/2pbxtmq7": {
+  "at": "2026-12-29T00:01:20.451Z",
+  "title": "MARINER takes on training-data reruns, claiming less compute at equal loss"
+ },
+ "digg.com/ai/78gduhd7": {
+  "at": "2026-12-29T00:01:20.451Z",
+  "title": "Chris Albon’s new AI project asks what happens when models get power"
+ },
+ "siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data": {
+  "at": "2026-12-29T00:01:20.451Z",
+  "title": "Anthropic removes Claude Desktop module that collected user device data"
  }
 }
