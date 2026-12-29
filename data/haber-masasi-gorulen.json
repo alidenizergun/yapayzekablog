@@ -1,52 +1,4 @@
 {
- "digg.com/ai/067bmprt": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "SGLang team reports preliminary throughput lead over GPT-Ada preview on AMD MI355X"
- },
- "simonwillison.net/2026/dec/26/sholto-douglas": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "Quoting Sholto Douglas, Anthropic"
- },
- "arxiv.org/abs/2612.39780": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models"
- },
- "arxiv.org/abs/2612.39815": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "Safe Automated Research"
- },
- "arxiv.org/abs/2612.39824": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "Design and Analysis of Nano Medical Foundation Models"
- },
- "arxiv.org/abs/2612.39826": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels"
- },
- "arxiv.org/abs/2612.39836": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves"
- },
- "arxiv.org/abs/2612.39837": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites"
- },
- "arxiv.org/abs/2612.39856": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)"
- },
- "arxiv.org/abs/2612.39857": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation"
- },
- "arxiv.org/abs/2612.39907": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning"
- },
- "arxiv.org/abs/2612.39937": {
-  "at": "2026-12-26T06:01:12.650Z",
-  "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models"
- },
  "scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global": {
   "at": "2026-12-26T07:01:17.916Z",
   "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global"
@@ -2726,5 +2678,57 @@
  "commons.wikimedia.org/wiki/file:palace_of_westminster_and_big_ben_viewed_from_westminster_bridge.jpg": {
   "at": "2026-12-29T05:01:24.505Z",
   "title": "A Point about Google Deepmind’s London Talent"
+ },
+ "analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn"
+ },
+ "digg.com/ai/5q4uq7fg": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Creator says they made a 103-minute Demon Slayer fan film in five days with AI"
+ },
+ "digg.com/ai/tjpwc5p4": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Attacker's AI agent refused one hack, then approved another, Group-IB reportedly found"
+ },
+ "teknoblog.com/mistral-vibe-guvenlik-olayi-hangi-kullanicilar-etkilendi": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Mistral Vibe güvenlik olayı sonrası bazı kullanıcılarını erişim anahtarlarını yenilemeye çağırdı"
+ },
+ "yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired"
+ },
+ "digg.com/ai/dc05su5g": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "arshamg_ claims Astra 6.3 found fabricated data in a biology paper"
+ },
+ "digg.com/ai/07lqj3s9": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Alex Imas says copyable AI changes comparative advantage; @ALashkaripour says look beyond the paycheck"
+ },
+ "analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports"
+ },
+ "astralcodexten.com/p/every-debate-on-pausing-ai": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Unilateral Pause/Slowdown Is Fine, Actually"
+ },
+ "scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round"
+ },
+ "businessinsider.com/adam-mosseri-ai-2026-predictions-what-he-got-wrong-2026-2026-12": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Instagram boss reveals what he got wrong about AI in 2026"
+ },
+ "businessinsider.com/forget-microdramas-ai-generated-variety-shows-china-reality-tv-2026-12": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "AI-generated variety shows are catching on in China"
+ },
+ "emeraldbook.org/news/dec-2526-2": {
+  "at": "2026-12-29T06:01:15.940Z",
+  "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue"
  }
 }
