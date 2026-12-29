@@ -1,40 +1,4 @@
 {
- "analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote": {
-  "at": "2026-12-26T02:01:26.203Z",
-  "title": "The Cypher 2026 Talks People Still Quote, Two Months On"
- },
- "digg.com/ai/sw6jg9zm": {
-  "at": "2026-12-26T02:01:26.203Z",
-  "title": "Musk says Starlink software was essential to an AI run—spare compute wasn’t enough"
- },
- "techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues": {
-  "at": "2026-12-26T02:01:26.203Z",
-  "title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on "
- },
- "ytimesy.com/blog/bash-only": {
-  "at": "2026-12-26T02:01:26.203Z",
-  "title": "Bash is the only tool a coding agent needs"
- },
- "bair.berkeley.edu/blog/2026/12/22/hardening-intelligence": {
-  "at": "2026-12-26T02:01:26.203Z",
-  "title": "Hardening Neural Networks for Space"
- },
- "wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6szteh&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-26T03:01:16.700Z",
-  "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware"
- },
- "digg.com/ai/y7emusnm": {
-  "at": "2026-12-26T03:01:16.700Z",
-  "title": "Chad Hurley’s Christmas pitch for mSee: give your AI its own Mac"
- },
- "digg.com/ai/j0b2db03": {
-  "at": "2026-12-26T03:01:16.700Z",
-  "title": "Together says its Qwen student copied the teacher’s shortcut: 18 e’s instead of SQL"
- },
- "forum.effectivealtruism.org/posts/viqjaohrpjxwkjgxq/we-neglected-safety-first-agents-and-now-have-danger-first": {
-  "at": "2026-12-26T03:01:16.700Z",
-  "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI"
- },
  "digg.com/ai/0sxm3osn": {
   "at": "2026-12-26T04:01:16.479Z",
   "title": "MiniMax H3 Fast lands in Moodio, Nunchux AI says"
@@ -2682,5 +2646,33 @@
  "digg.com/ai/fqo7uwn5": {
   "at": "2026-12-29T02:01:23.699Z",
   "title": "AshRust says he uninstalled Anthropic software over what he calls a “spyware experiment”"
+ },
+ "businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12": {
+  "at": "2026-12-29T03:01:18.273Z",
+  "title": "Anthropic broke down how much device data it collected in its controversial test"
+ },
+ "digg.com/ai/xehrz24f": {
+  "at": "2026-12-29T03:01:18.273Z",
+  "title": "Fireworks taps Armadin for continuous AI red teaming, lqiao says"
+ },
+ "unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models": {
+  "at": "2026-12-29T03:01:18.273Z",
+  "title": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models"
+ },
+ "digg.com/ai/553tl0gl": {
+  "at": "2026-12-29T03:01:18.273Z",
+  "title": "Chinese AI labs adopt “No Claude” licenses, says a post quoted by beffjezos"
+ },
+ "digg.com/ai/au12r5hs": {
+  "at": "2026-12-29T03:01:18.273Z",
+  "title": "Open-source AI advocates line up against TRACE Act, Reclaim The Net reports"
+ },
+ "techradar.com/pro/ai-is-now-helping-spot-fraud-created-by-ai-including-research-from-the-lab-of-a-nobel-prize-winner": {
+  "at": "2026-12-29T03:01:18.273Z",
+  "title": "AI is now helping spot fraud created by AI — including research from the lab of a Nobel Prize winner"
+ },
+ "yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai": {
+  "at": "2026-12-29T03:01:18.273Z",
+  "title": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI"
  }
 }
