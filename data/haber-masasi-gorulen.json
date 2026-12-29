@@ -1,32 +1,4 @@
 {
- "scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global": {
-  "at": "2026-12-26T07:01:17.916Z",
-  "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global"
- },
- "digg.com/ai/lb0wbzng": {
-  "at": "2026-12-26T07:01:17.916Z",
-  "title": "Snorkel AI schedules Binary-gated GRPO deep dive for January 26"
- },
- "digg.com/ai/y59a129o": {
-  "at": "2026-12-26T07:01:17.916Z",
-  "title": "APompliano calls JD Ross’s family-tree watch design “one of the coolest uses of AI”"
- },
- "analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds": {
-  "at": "2026-12-26T07:01:17.916Z",
-  "title": "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds"
- },
- "bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports": {
-  "at": "2026-12-26T07:01:17.916Z",
-  "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI train"
- },
- "digg.com/ai/mqvl7n28": {
-  "at": "2026-12-26T07:01:17.916Z",
-  "title": "@emberclips_ai says they turned the Bible into a 3.5-hour AI anime"
- },
- "arxiv.org/abs/2610.30884": {
-  "at": "2026-12-26T07:01:17.916Z",
-  "title": "End Discontinuity & Never Look Back"
- },
  "the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact": {
   "at": "2026-12-26T08:01:20.075Z",
   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact"
@@ -2730,5 +2702,69 @@
  "emeraldbook.org/news/dec-2526-2": {
   "at": "2026-12-29T06:01:15.940Z",
   "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue"
+ },
+ "digg.com/ai/wczquj82": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Arena ranks DeepSeek-V4.1-Flash-20261214 No. 2 among open-weight models"
+ },
+ "digg.com/ai/0esopvhv": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "White House science office says it’s hiring policy advisers for superintelligence and more"
+ },
+ "digg.com/ai/cmk7xyuc": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "AWS opens preview of Bedrock Managed Agents for OpenAI, RaghuModupalli says"
+ },
+ "latent.space/p/ainews-declaude": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion"
+ },
+ "analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study"
+ },
+ "log.com.tr/openai-codex-cloud-kapsaminda-iphone-uygulamalarinin-dogrudan-iphone-uzerinde-gelistirilmesine-imkan-tanimaya-basladi": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "OpenAI, Codex Cloud kapsamında iPhone uygulamalarının doğrudan iPhone üzerinde geliştirilmesine imkan tanımaya başladı"
+ },
+ "technode.com/2026/12/29/alibabas-qwen-to-showcase-new-ai-wearables-at-ces-2027": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Alibaba’s Qwen to showcase new AI wearables at CES 2027"
+ },
+ "technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking"
+ },
+ "technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding"
+ },
+ "technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster"
+ },
+ "technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Tencent adapts Claude Code and Codex frameworks to control robots"
+ },
+ "technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Moonshot AI opens Kimi K3.2 Flash API with output pricing of $1.20 per million tokens"
+ },
+ "technode.com/2026/12/29/deepseek-accounts-for-more-than-half-of-all-ai-token-usage-on-openrouter": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "DeepSeek accounts for more than half of all AI token usage on OpenRouter"
+ },
+ "digg.com/ai/7l6fvrab": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Mindmorphic says neutok crosses brain-data formats and species without retraining"
+ },
+ "log.com.tr/anthropic-tepki-ceken-claude-modulu-umber-finch-icin-yeni-aciklama-yapti": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "Anthropic, tepki çeken Claude modülü “Umber Finch” için yeni açıklama paylaştı"
+ },
+ "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
+  "at": "2026-12-29T07:01:18.283Z",
+  "title": "AI Is Making Everything Sound the Same"
  }
 }
