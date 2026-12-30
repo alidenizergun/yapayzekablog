@@ -1,244 +1,4 @@
 {
- "metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation": {
-  "at": "2026-12-27T15:53:52.241Z",
-  "title": "One in a Trillion: we need a social contract for agents"
- },
- "donanimhaber.com/yapay-zekadaki-bir-sonraki-devrim-bu-eskimis-fikir-olabilir--214708": {
-  "at": "2026-12-27T15:53:52.241Z",
-  "title": "Yapay zekadaki bir sonraki devrim bu eskimiş fikir olabilir: Tekrarlayan sinir ağları"
- },
- "shiftdelete.net/nvidia-rtx-3060-gizli-sinir-gpu-unlock": {
-  "at": "2026-12-27T15:53:52.241Z",
-  "title": "Nvidia RTX 3060'ın gizli sınırı kaldırıldı"
- },
- "the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont": {
-  "at": "2026-12-27T15:53:52.241Z",
-  "title": "AI models think GPT-6.2 Astra is hilarious, humans don't"
- },
- "unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks": {
-  "at": "2026-12-27T15:53:52.241Z",
-  "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks"
- },
- "txt.ltdk.xyz/rusts-llm-policy-doesnt-work": {
-  "at": "2026-12-27T15:53:52.241Z",
-  "title": "Rust's LLM policy doesn't work"
- },
- "epoch.ai/data-insights/nvidia-euv-capacity-share": {
-  "at": "2026-12-27T15:53:52.241Z",
-  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
- },
- "businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12": {
-  "at": "2026-12-27T17:01:14.408Z",
-  "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027"
- },
- "shiftdelete.net/samsung-tv-ekran-takibi-yapay-zeka-vision-ai": {
-  "at": "2026-12-27T17:01:14.408Z",
-  "title": "Samsung TV yapay zekası ekran takibi istiyor"
- },
- "digg.com/ai/di0089r6": {
-  "at": "2026-12-27T17:01:14.408Z",
-  "title": "Gary Marcus calls alleged support for Claude killing people “disturbing”"
- },
- "engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good": {
-  "at": "2026-12-27T17:01:14.408Z",
-  "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027": {
-  "at": "2026-12-27T17:01:14.408Z",
-  "title": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we "
- },
- "testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini": {
-  "at": "2026-12-27T17:01:14.408Z",
-  "title": "Google adds cryptanalysis safeguards to Gemini"
- },
- "digg.com/ai/v6ocktmh": {
-  "at": "2026-12-27T17:01:14.408Z",
-  "title": "Nvidia reportedly positioning as a frontier AI model company"
- },
- "thenextweb.com/news/ios-developer-ai-end-of-software-troughton-smith": {
-  "at": "2026-12-27T18:01:31.415Z",
-  "title": "Veteran iOS developer says AI has ended software as we know it"
- },
- "digg.com/ai/l00oc7xh": {
-  "at": "2026-12-27T18:01:31.415Z",
-  "title": "David Senra shares Bret Taylor interview on AI agents and the founder grind"
- },
- "digg.com/ai/hmn8u0qo": {
-  "at": "2026-12-27T18:01:31.415Z",
-  "title": "xeophon says code-to-Lean work is running into AI cyber safeguards"
- },
- "thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft": {
-  "at": "2026-12-27T18:01:31.415Z",
-  "title": "McKinsey’s CFO is calling the firm’s heaviest AI users, FT reports"
- },
- "digg.com/ai/s8esjmfh": {
-  "at": "2026-12-27T18:01:31.415Z",
-  "title": "xQc’s AI coding crew gets an office, says kimmonismus"
- },
- "techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {
-  "at": "2026-12-27T18:01:31.415Z",
-  "title": "Asia-Pacific ends 2026 on high cyber alert"
- },
- "chunkofcoal.com/posts/gpu-json": {
-  "at": "2026-12-27T18:01:31.415Z",
-  "title": "JSON Huang: an algorithm for parsing JSON on GPUs"
- },
- "9to5google.com/2026/12/27/gemini-neon-carbon-safeguards": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon"
- },
- "digg.com/ai/ly7kossi": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Google says Gemini’s new cryptanalysis guardrails can misfire"
- },
- "the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption"
- },
- "bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to "
- },
- "digg.com/ai/ngtmlw60": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Microsoft says OneDrive and SharePoint have AI coding coworkers"
- },
- "digg.com/ai/90buxcyz": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "OpenAI claims a proof of the Birch and Swinnerton-Dyer conjecture, a post reports"
- },
- "digg.com/ai/wgqp7h1d": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Geoffrey Hinton warns 2027 could bring AI’s Chernobyl moment"
- },
- "digg.com/ai/ysnsybmv": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Developer alleges extensive Claude Desktop checks. Don’t panic-install LiteLoaderCC."
- },
- "digg.com/ai/vrktd7nh": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Waymo faces a proposed $2.5 million penalty—and has notes on California’s teen-rides rule"
- },
- "tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy"
- },
- "openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Ode to a Wedding"
- },
- "digg.com/ai/m7653a2d": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "This robot can ollie without seeing the board. The kickflip needs work"
- },
- "digg.com/ai/f1hiz387": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Bring your own coding agent: @OfficialLoganK teases free Google AI Studio deploys"
- },
- "digg.com/ai/ebi8tf5k": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Safety culture versus open-weights debate continues as @ml_perception challenges @mgrczyk’s selection-bias claim"
- },
- "engadget.com/2354318/important-chatgpt-security-settings-should-be-using": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "The important ChatGPT security settings you should be using"
- },
- "thezvi.wordpress.com/2026/12/27/ode-to-a-wedding": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Ode to a Wedding"
- },
- "ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''"
- },
- "metr.org/blog/2026-12-22-anthropic-alignment-assessment": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "What reward hacking looks like"
- },
- "digg.com/ai/wi5rvyf3": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Satya Nadella's essay on AI adoption, progress measurement, and human control circulates on X"
- },
- "digg.com/ai/pqod165q": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "Posts: AI data centers spark water and local-community concerns in India"
- },
- "mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe": {
-  "at": "2026-12-27T19:01:21.569Z",
-  "title": "New poll finds U.S., Europe are pessimistic about AI"
- },
- "digg.com/ai/nyrl9ilx": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Teknium teases a computer-use upgrade for Hermes Agent’s next release"
- },
- "aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Anket: Batı Avrupalılar ve ABD'liler, şirketlerin yapay zekayı sorumlu şekilde geliştireceğine güvenmiyor"
- },
- "businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI"
- },
- "techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
- },
- "businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year"
- },
- "ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "AI debt insurance cost surges to record level"
- },
- "arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Things AI won't do in 2027"
- },
- "digg.com/ai/jhn9gq50": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Musk’s pitch to exceptional junior engineers: Help build a “K3 civilization”"
- },
- "digg.com/ai/6zuo8zb3": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "MetascienceObs reports Harvard Dataverse outage"
- },
- "thenextweb.com/news/small-business-ai-ads-canva-survey-consumers": {
-  "at": "2026-12-27T20:01:34.433Z",
-  "title": "Small firms make ads with AI, but 74% lose interest if it looks AI-made"
- },
- "digg.com/ai/splqtrt1": {
-  "at": "2026-12-27T20:24:33.124Z",
-  "title": "Delvetown agents are painting the “OpenAI wedding,” deepfates says"
- },
- "thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes": {
-  "at": "2026-12-27T20:24:33.124Z",
-  "title": "Claude Code’s creator hasn’t read every code change ‘in a while’"
- },
- "digg.com/ai/ux9y0tg0": {
-  "at": "2026-12-27T20:24:33.124Z",
-  "title": "Miles Cranmer says his MNIST classifier fits in 154 bytes, weights and all"
- },
- "digg.com/ai/awnz3024": {
-  "at": "2026-12-27T20:24:33.124Z",
-  "title": "Skydive Index pitches an all-in-one tracker for agents, models and resources"
- },
- "digg.com/ai/xrslqg1t": {
-  "at": "2026-12-27T20:24:33.124Z",
-  "title": "Posts say Mercor study finds models prefer AI captions to human ones"
- },
- "mashable.com/tech/elon-musk-x-articles-all-users-ai-generated-content-problem": {
-  "at": "2026-12-27T20:24:33.124Z",
-  "title": "Elon Musks X may soon fill your feed with AI-generated articles thanks to this platform change"
- },
- "mashable.com/tech/gyurareru-japan-word-of-the-year-2026": {
-  "at": "2026-12-27T21:01:19.241Z",
-  "title": "A slang term meaning AI took my job is word of the year in Japan"
- },
- "matthewsanabria.com/posts/you-had-no-taste-before-ai": {
-  "at": "2026-12-27T21:01:19.241Z",
-  "title": "You Had No Taste Before AI"
- },
  "businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12": {
   "at": "2026-12-27T22:01:13.452Z",
   "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off"
@@ -3674,5 +3434,341 @@
  "donanimhaber.com/microsoft-ai-liderinden-2027-icin-carpici-yapay-zeka-tahminleri--214827": {
   "at": "2026-12-30T15:49:00.153Z",
   "title": "Microsoft AI CEO'sundan ürküten 2027 tahmini: Yapay zeka kontrolden çıkabilir"
+ },
+ "washingtonpost.com/business/2026/12/30/fed-minutes-officials-see-cyberattacks-risk-us-economy": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Fed officials worry cyberattacks could hurt the U.S. economy"
+ },
+ "digg.com/ai/pzwjuvym": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Sandbar CEO calls Stream ring a “mouse for voice”"
+ },
+ "digg.com/ai/k129rpji": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Perplexity says its CLI can import Claude Code and Codex sessions"
+ },
+ "bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year"
+ },
+ "digg.com/ai/mr9vvxim": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "River AI says it built its first datacenter in 60 days"
+ },
+ "unite.ai/fireworks-ai-opens-serverless-access-to-kimi-k3-2-flash": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Fireworks AI Opens Serverless Access to Kimi K3.2 Flash"
+ },
+ "donanimhaber.com/world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor--214860": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "World Labs'ın yeni yapay zekâsı, haritaları 3D dünyalara dönüştürüyor"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi/4176254": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı"
+ },
+ "natesilver.net/p/nobody-asked-for-this-ai-future": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Nobody asked for this AI future"
+ },
+ "mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation"
+ },
+ "techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity"
+ },
+ "donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Oracle, OpenAI'ın yapay zeka çipleri için 16 milyar dolar borçlanıyor"
+ },
+ "theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
+ },
+ "thenextweb.com/news/europe-ai-champions-private-secondary-market": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Europe’s AI champions are scaling without going public"
+ },
+ "digg.com/ai/hrq23dsi": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Yann LeCun calls chain-of-thought reasoning “a hack”"
+ },
+ "donanimhaber.com/musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek--214856": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Musk, Altman ve Zuckerberg, ABD Kongre’sinde yapay zeka için ifade verecek"
+ },
+ "fastcompany.com/91664622/ai-data-center-maine-ocean-climate?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Locals in a tiny Maine city are pushing back against an undersea data center"
+ },
+ "digg.com/ai/fhfh98nd": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Kimi K3.2 Flash hits Fireworks, but “ultra-fast” is still on the to-do list"
+ },
+ "aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
+ },
+ "unite.ai/musk-discloses-teslas-long-term-anthropic-deal-after-data-clash": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Musk Discloses Tesla’s Long-Term Anthropic Deal After Data Clash"
+ },
+ "hpmorpodcast.com": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "HPMOR Illustrated Audiobook"
+ },
+ "strict.ai/blog/peer-to-peer-mac-screen-sharing": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale"
+ },
+ "digg.com/ai/un581zt1": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Pathak says MiniMax-H3’s physics benchmark score jumps with an LLM at the controls"
+ },
+ "digg.com/ai/4set8m4s": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Deepfates says X’s ‘Explain with Grok’ just restates tweets"
+ },
+ "businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute"
+ },
+ "digg.com/ai/dkl9fiyj": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Anthropic foiled hacking attempts around time of Google breach, source tells Reuters"
+ },
+ "thenextweb.com/news/d-link-ai-data-centre-switches": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "D-Link launches 800G switch as it chases the AI data centre boom"
+ },
+ "digg.com/ai/8alry7r2": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Exact takes on React Native with a language built for AI agents, The Pragmatic Engineer reports"
+ },
+ "reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that an"
+ },
+ "donanimhaber.com/matematigin-buyuk-birlesik-teorisini-gizemli-bir-kisi-cozdu--214853": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Matematiğin \"büyük birleşik teorisini\" gizemli bir kişi çözdü: Levent Alpöge olabilir"
+ },
+ "zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the mos"
+ },
+ "animassteward.substack.com/p/training-agents-on-the-aftermath": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Telling LLMs what their episode is for reduces reward hacking"
+ },
+ "engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "SpaceX reportedly used Anthropic's AI models to train Grok"
+ },
+ "digg.com/ai/c3k38w0i": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Google paper puts a coding agent on compression duty—and reports 42 wins in 49 files"
+ },
+ "donanimhaber.com/badminton-dunya-sampiyonu-cinli-robota-maglup-oldu--214848": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Badminton dünya şampiyonu, Çinli robota 21-4 mağlup oldu"
+ },
+ "shiftdelete.net/google-tpu-uretimi-2027-nvidia-reuters": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Google TPU üretimi 2027'de Nvidia'ya yetişebilir"
+ },
+ "cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Google says the Gemini hack was material. It hasn’t said why"
+ },
+ "thenextweb.com/news/translated-taus-ai-translation-data": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Translated buys 7.4 billion words of human translations to train its AI"
+ },
+ "the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Medical journal NEJM AI makes AI checks a standard part of peer review"
+ },
+ "digg.com/ai/x2ueb0fk": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "IdeaLens 2 wants to name the AI lab, too"
+ },
+ "marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents"
+ },
+ "tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray"
+ },
+ "archive.ph/g6gaj": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "SpaceX used Anthropic AI to train Grok"
+ },
+ "digg.com/ai/hkvj5avy": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "AI Omkase asks if AI agents have rizz, over rigatoni and Baja Blast"
+ },
+ "techradar.com/pro/japans-2026-word-of-the-year-is-a-term-for-losing-your-job-to-ai": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Japan’s 2026 word of the year is a term for losing your job to AI"
+ },
+ "businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm"
+ },
+ "fastcompany.com/91664614/meta-slur-apology-alexandr-wang?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Meta AI chief Alexandr Wang apologizes for using a slur to describe humans"
+ },
+ "digg.com/ai/w25v7kpz": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Ramp says DeepSeek flagged 3x as many potential security flaws as top OpenAI and Anthropic models in a $1,000-per-model test"
+ },
+ "digg.com/ai/phr930cq": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "GonZalocla accuses alphaXiv of reposting papers without consent"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi"
+ },
+ "thenextweb.com/news/sharon-ai-330m-albury-data-centre": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Sharon AI signs $920M deal and raises $330M for Australian site"
+ },
+ "donanimhaber.com/meta-nin-yapay-zeka-sefinden-olay-sozler-insanlar-cok-aptal--214849": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Meta'nın yapay zeka şefinden olay sözler: “İnsanlar çok aptal”"
+ },
+ "businessinsider.com/epic-ceo-tim-sweeney-ai-vibe-coded-games-not-threat-2026-12": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Epic CEO doesn't think 'low quality' vibe-coded games will become the standard"
+ },
+ "digg.com/ai/oxinix6c": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "@beffjezos amplifies accusation of pro-Anthropic bias at The New York Times"
+ },
+ "arxiv.org/abs/2106.09685": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "LoRA Cramming: You can hide 100 behaviours in one LoRA at different strengths"
+ },
+ "tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips"
+ },
+ "the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
+ },
+ "thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers"
+ },
+ "unite.ai/translated-acquires-taus-language-data-lara-ai": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Translated Acquires 7.4 Billion Words of TAUS Language Data to Train Lara AI"
+ },
+ "digg.com/ai/ydel5aiq": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Martin Casado says his cyberpunk city spans roughly 46 virtual acres, with AI agents at city hall"
+ },
+ "thenextweb.com/news/alibaba-qwen-image-ai-editing-model": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Alibaba says its new AI can edit an image 100 times without spoiling it"
+ },
+ "averroeslabs.org/ai-safety-toc-map": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "The Collective Theory of Change of AI Safety"
+ },
+ "mashable.com/tech/google-ai-pixel-camera-coach-shut-down-jan-31": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use"
+ },
+ "donanimhaber.com/1x-insansi-robotu-neo-yu-evlere-teslim-etmeye-basladi--214862": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "1X, insansı robotu NEO’yu evlere teslim etmeye başladı"
+ },
+ "alignment.anthropic.com/training/interventions": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Anthropic and Alignment"
+ },
+ "digg.com/ai/lbliyijj": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Eight Sleep says AI agents can adjust your Pod, but snooze is still your problem"
+ },
+ "thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "SpaceX reportedly used Claude to improve Grok for more than a year"
+ },
+ "unite.ai/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Guardia Civil Arrests Suspect in DGT Attack With Alleged AI Use"
+ },
+ "thezvi.wordpress.com/2026/12/30/anthropic-and-alignment": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Anthropic and Alignment"
+ },
+ "the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "When AI agents call, South Korea says it's OK to hang up"
+ },
+ "jonathanlhuang.com/llms": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "How LLMs work, an intuitive and visual guide"
+ },
+ "digg.com/ai/ztilb851": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "NYT: SpaceX secretly used Anthropic’s AI to train Grok, then lost access"
+ },
+ "github.com/xraymemory/shrooms.md": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Shrooms.md – recreational drugs for your agent"
+ },
+ "aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Dropbox transforms product launch process with AWS Quick"
+ },
+ "aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru"
+ },
+ "digg.com/ai/78kh0l2u": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Claude Opus 5.6 reportedly adds a 30-day asterisk to zero data retention"
+ },
+ "zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones"
+ },
+ "digg.com/ai/idqjd4mx": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Eight Sleep’s AI connector can cool your bed, but can’t hit snooze"
+ },
+ "businessinsider.com/alexandr-wang-scale-ai-meta-zuckerberg-mit-dropout-net-worth-2025-6": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "6 things to know about Alexandr Wang, Meta's chief AI officer"
+ },
+ "theguardian.com/technology/2026/dec/30/ai-wrap-2026": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026"
+ },
+ "blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
+ },
+ "techradar.com/ai-platforms-assistants/ive-spent-2026-writing-about-ai-here-are-the-surprising-things-it-taught-me-about-being-human": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "Here are 4 surprising things AI taught me about being human this year"
+ },
+ "zdnet.com/tech/zdnet-best-headphones-of-2026": {
+  "at": "2026-12-30T21:50:16.855Z",
+  "title": "The best headphones we tested in 2026 aren’t from Sony or Bose"
  }
 }
