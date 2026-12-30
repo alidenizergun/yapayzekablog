@@ -1,88 +1,4 @@
 {
- "digg.com/ai/qkm7k4vr": {
-  "at": "2026-12-26T21:01:21.354Z",
-  "title": "John Rush says Claude helped cut his monthly hosting bill from $1,100 to $47"
- },
- "digg.com/ai/7hj6p5h8": {
-  "at": "2026-12-26T21:01:21.354Z",
-  "title": "pthangeda_ says a NIST-board-solving robot policy took just two hours to train"
- },
- "engadget.com/2352725/ios-27-coolest-new-features-released-in-2026": {
-  "at": "2026-12-26T21:01:21.354Z",
-  "title": "The 5 coolest new iOS 27 features that came out in 2026"
- },
- "digg.com/ai/s82jdz9n": {
-  "at": "2026-12-26T21:01:21.354Z",
-  "title": "Arav Srinivas says AI agents built a honeybee’s world without a game engine"
- },
- "digg.com/ai/nwv1b725": {
-  "at": "2026-12-26T21:01:21.354Z",
-  "title": "@willdepue says Singularity Index v2 adds a score to its chart avalanche"
- },
- "highcaffeinecontent.com/blog/20261224-end-of-an-era": {
-  "at": "2026-12-26T21:01:21.354Z",
-  "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of t"
- },
- "digg.com/ai/9sxce7d1": {
-  "at": "2026-12-26T21:01:21.354Z",
-  "title": "Arena’s API pitch: switch models, not billing accounts"
- },
- "techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back": {
-  "at": "2026-12-26T21:27:04.615Z",
-  "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheape"
- },
- "digg.com/ai/s5iug8xi": {
-  "at": "2026-12-26T22:01:18.595Z",
-  "title": "teortaxesTex defends Pangram flagging text lazy_grad says they wrote without AI"
- },
- "lesswrong.com/posts/sexzybnl4adii5erq/a-clearer-explanation-as-to-why-football-coaches-should-go": {
-  "at": "2026-12-26T22:01:18.595Z",
-  "title": "A clearer explanation as to why football coaches should go for it on 4th and 1 from everywhere"
- },
- "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
-  "at": "2026-12-26T22:01:18.595Z",
-  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
- },
- "digg.com/ai/83y79ifd": {
-  "at": "2026-12-26T22:01:18.595Z",
-  "title": "Mancelle-3B team says pretraining can make AI alignment harder to break"
- },
- "github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": {
-  "at": "2026-12-26T23:01:18.731Z",
-  "title": "The virtues in Claude’s new Constitution"
- },
- "github.com/selviarora/knows-vs-denies": {
-  "at": "2026-12-26T23:01:18.731Z",
-  "title": "A model denied knowing the answer, but its activations seem to disagree."
- },
- "digg.com/ai/qfmzyeqb": {
-  "at": "2026-12-26T23:01:18.731Z",
-  "title": "Same DeepSeek model, different bills: J0_mart reports a 9.2x cost gap"
- },
- "digg.com/ai/ewihmgf6": {
-  "at": "2026-12-27T00:01:20.008Z",
-  "title": "chimcis says Inkling 2 Mini went 1,500–0 against Smash Ultimate’s Level 9 CPUs"
- },
- "digg.com/ai/9y3jhiiy": {
-  "at": "2026-12-27T00:01:20.008Z",
-  "title": "Ben Mildenhall says Codex’s 3D remake stumbled over hands, faces and camera angles"
- },
- "latent.space/p/goodfire-2": {
-  "at": "2026-12-27T00:01:20.008Z",
-  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
- },
- "digg.com/ai/fcambh6r": {
-  "at": "2026-12-27T00:01:20.008Z",
-  "title": "ESPA researchers say a laptop can run a 1.6T-parameter model—without cramming it all into VRAM"
- },
- "analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists": {
-  "at": "2026-12-27T00:01:20.008Z",
-  "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026"
- },
- "news.ycombinator.com/item?id=51067585": {
-  "at": "2026-12-27T00:01:20.008Z",
-  "title": "Ask HN: Is your 3D printer worth the time and money for you?"
- },
  "anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card": {
   "at": "2026-12-27T01:01:19.553Z",
   "title": "A misaligned Claude could already materially affect safety research"
@@ -3174,5 +3090,225 @@
  "groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout": {
   "at": "2026-12-29T20:01:16.660Z",
   "title": "Cybersecurity's Holiday from Hell"
+ },
+ "theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash fr"
+ },
+ "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+ },
+ "objective-see.org/blog/blog_0x8b.html": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't r"
+ },
+ "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026"
+ },
+ "businessinsider.com/artex-ai-hacking-tool-tsunami-cyberattacks-2026-12": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Meet Artex, the AI hacking tool behind a tsunami of cyberattacks"
+ },
+ "digg.com/ai/o0sxp5zo": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Speridlabs says Mundus runs on one GPU—not just any GPU"
+ },
+ "businessinsider.com/stephen-wolfram-human-should-be-embarrassed-ai-math-breakthroughs-2026-12": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Mathematica creator says humans should be ‘a little bit embarrassed’ by AI’s math breakthroughs"
+ },
+ "siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program"
+ },
+ "businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "1X says it's shipping robots to friends and family, and remote operators won't control them"
+ },
+ "digg.com/ai/sobbabuz": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "LangSmith links coding-agent bills to pull requests, divyasan0 says"
+ },
+ "9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "You can now control your self-hosted Hermes Agent from your iPhone"
+ },
+ "testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Google adds remote forking and plugin sync to Antigravity"
+ },
+ "unite.ai/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Telegram Relicenses TinyASR and Its Models Under Apache 2.0"
+ },
+ "engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Meta AI chief says 'humans are so stupid' in leaked comments"
+ },
+ "theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+ },
+ "testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Telegram's TinyASR is now trending on Hugging Face"
+ },
+ "testingcatalog.com/openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "OpenRouter State of AI 2026 shows agents now lead in tokens"
+ },
+ "marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model"
+ },
+ "digg.com/ai/8c36blkg": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Tim Sweeney wants AI degradation warnings, not a guessing game"
+ },
+ "ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?sharetype=gift&token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&syn-25a6b1a6=1": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from "
+ },
+ "tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on p"
+ },
+ "theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI"
+ },
+ "transformernews.ai/p/yoshua-bengio-if-you-prioritize-safety-leave-frontier-ai-companies": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "[Linkpost] Bengio: ‘If you prioritize safety, leave frontier AI companies’"
+ },
+ "digg.com/ai/hlez4cou": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Reinforcement Learning Conference gets two homes in 2027, organizers announce"
+ },
+ "digg.com/ai/sfqunyg9": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "@genophoria seeks biomedical researchers’ views on bottlenecks and AI"
+ },
+ "digg.com/ai/t2hfqpua": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Shayne Longpre shares ATLAS multilingual scaling-laws talk from YC Paper Club"
+ },
+ "scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?"
+ },
+ "washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Sanders invites Big Tech CEOs to testify over AI concerns"
+ },
+ "latent.space/p/dailygram": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram"
+ },
+ "theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops"
+ },
+ "digg.com/ai/puc6g14p": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Eight models split wins across 13 cybersecurity benchmarks, lqiao says"
+ },
+ "digg.com/ai/gphk3uyn": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "NYT: Meta AI chief used ableist slur, told founders AI would replace them"
+ },
+ "interconnects.ai/p/2026-interconnects-year-in-review": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "2026 Interconnects year in review"
+ },
+ "donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı"
+ },
+ "digg.com/ai/uiseu949": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Google’s Agile Deliberation would like a word about your ‘healthy food’ rules"
+ },
+ "digg.com/ai/olqqxeu2": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Reflection says Beam can keep its million-token context and ditch half the B300s"
+ },
+ "testingcatalog.com/tencent-workbuddy-builds-a-slide-deck-and-a-3d-game": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Tencent WorkBuddy builds a slide deck and a 3D game"
+ },
+ "techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Nvidia chips found in Iranian drones that attacked US soldiers, having possibly travelled there from Asia"
+ },
+ "nma.gov.au/explore/collection/highlights/world-record-sheep-fleece": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "We Should Expect Domestication"
+ },
+ "nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "At a private event, Alexandr Wang said AI will be better than humans at building businesses, as \"we're such retards\", AI labs could hollow o"
+ },
+ "zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter"
+ },
+ "digg.com/ai/ailflbdv": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Alex Volkov invites you—and your agents—to an AI model graveyard"
+ },
+ "scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Google says hacker stole code from 2 Gemini AI models in data breach"
+ },
+ "resolution.org": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Loebian descent: an algorithm for UDT that doesn't need to know its own source code"
+ },
+ "thenextweb.com/news/xpeng-humanoid-robots-profit-cars-forecast": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Xpeng expects its robots to out-earn its cars in three to four years"
+ },
+ "tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doe"
+ },
+ "digg.com/ai/rpnsf1sw": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "tphuang reports 3× compute for Moore Threads’ S6000, but real-world performance remains unclear"
+ },
+ "digg.com/ai/gxk0pefd": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Moore Threads reportedly shows MTT S180 consumer GPU with 96 GB VRAM"
+ },
+ "digg.com/ai/a0l616ni": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Reports say Sony allowed personal data use for AI training with late notice and no clear opt-out"
+ },
+ "digg.com/ai/7rmvyngg": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "l2k says they built a permanent magnet motor with GPT"
+ },
+ "fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "House sets AI hearing for Feb. 9 with Amodei, Altman, and more tech CEOs"
+ },
+ "digg.com/ai/td5yn22q": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Sequence says its AI pitch helped beat buyout rivals to a $7.7 billion Baldwin deal"
+ },
+ "digg.com/ai/qry4isl7": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "Dive wants to automate your Mac locally. Don’t wander off."
+ },
+ "digg.com/ai/690g0u0k": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "AI guardrails tripped up Hugging Face responders, Anchorage says"
+ },
+ "techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": {
+  "at": "2026-12-30T00:09:01.500Z",
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
  }
 }
