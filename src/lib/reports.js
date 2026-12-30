@@ -2,7 +2,7 @@
 // Her rakam raporun resmi sayfasından veya basın bülteninden alınmıştır; kaynak bağlantısı her kayıtta.
 // Yeni rapor eklerken: tarih (YYYY-MM-DD), resmi adres, yöntem (örneklem) ve 3-4 doğrulanmış bulgu.
 
-export const REPORTS_CHECKED = '2026-12-22';
+export const REPORTS_CHECKED = '2026-12-30';
 
 /** Konular (süzgeç) */
 export const REPORT_TOPICS = [
@@ -726,6 +726,26 @@ export const REPORTS = [
       { value: '%23 → %68', valueEn: '23% → 68%', tr: 'Yapay zekayı her gün kullanan çalışanlar (2024 - 2026)', en: 'Employees using AI daily (2024 to 2026)' },
       { value: '%35', valueEn: '35%', tr: 'İş akışlarının yapay zekayla birlikte yeniden tasarlandığını görenler', en: 'Have seen workflows redesigned alongside AI' },
       { value: '%58', valueEn: '58%', tr: 'Yapay zeka ajanlarının işini kontrol etmenin daha fazla çaba gerektireceğine inananlar', en: 'Believe checking the work of AI agents will take more effort' },
+    ],
+  },
+  {
+    slug: 'pew-americans-views-ai-2026-12',
+    publisher: 'Pew Research Center',
+    title: 'Americans’ Views of AI Turned More Negative in 2026',
+    titleTr: 'Amerikalıların yapay zeka görüşü 2026’da olumsuza döndü',
+    date: '2026-12-09',
+    topics: ['guvenlik'],
+    url: 'https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/',
+    method: { tr: 'ABD’de 5.273 yetişkin (American Trends Panel); 12 - 18 Ekim 2026', en: '5,273 US adults (American Trends Panel); October 12 - 18, 2026' },
+    summary: {
+      tr: 'Pew’in anketi, Amerikalıların yapay zekanın etkisine bakışının 2026’da belirgin biçimde olumsuza döndüğünü gösteriyor. Çevreye etkisi konusundaki kaygı iki katına çıktı; çoğunluk gelişmenin çok hızlı olduğunu düşünüyor.',
+      en: 'Pew’s survey finds Americans’ views of AI’s impact turned markedly more negative in 2026. Concern about the environment roughly doubled, and most say AI is advancing too quickly.',
+    },
+    findings: [
+      { value: '%25 → %52', valueEn: '25% → 52%', tr: 'Yapay zekanın önümüzdeki 20 yılda çevreye zarar vereceğini düşünenler (2024 - 2026)', en: 'Expect AI to harm the environment over the next 20 years (2024 to 2026)' },
+      { value: '%74 - %35', valueEn: '74% vs 35%', tr: 'Yapay zekanın çevre için kötü olacağını söyleyen 18-29 yaş ve 65 yaş üstü yetişkinler', en: 'Adults 18-29 vs. 65 and older predicting AI will be bad for the environment' },
+      { value: '%63 → %72', valueEn: '63% → 72%', tr: 'Yapay zekanın çok hızlı ilerlediğini söyleyenler (Şubat - Ekim 2026)', en: 'Say AI is advancing too quickly (February to October 2026)' },
+      { value: '%62 - %19', valueEn: '62% vs 19%', tr: 'Hükümetin yapay zekayı yeterince düzenlememesinden endişe edenler ve fazla düzenlemesinden endişe edenler', en: 'More worried government will not go far enough in regulating AI vs. will go too far' },
     ],
   },
 ];
