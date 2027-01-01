@@ -14,6 +14,13 @@ keyPoints:
   - "LG, bu sertifikayı alan ilk robotik şirket olduğunu söylüyor."
   - "Sertifika tüm LG robotlarını kapsamıyor ve ürün lansmanı değil."
 format: kisa
+photo:
+  id: "LuCEEStFD0s"
+  url: "https://images.unsplash.com/photo-1797953780149-ff3aaca4f33a?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTR8fGZhY3RvcnklMjByb2JvdCUyMGFybXxlbnwxfDB8fHwxNzk4ODE0MTA0fDA&ixlib=rb-4.1.0"
+  alt: "An industrial robotic arm behind a safety cage with signs reading SIFIR HATA and ISTASYON 20 ROBOT 1"
+  author: "Andreas Conrad FrontRowSociety"
+  authorUrl: "https://unsplash.com/@frontrowsociety_net"
+  link: "https://unsplash.com/photos/industrial-robotic-arm-in-safety-cage-LuCEEStFD0s"
 sources:
   - title: "LG Electronics Earns UL Safety Certification for Industrial Robot AI"
     url: "https://www.unite.ai/lg-electronics-earns-ul-safety-certification-for-industrial-robot-ai/"

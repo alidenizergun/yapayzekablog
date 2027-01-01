@@ -17,6 +17,14 @@ keyPoints:
   - "Ekip, Splunk bünyesinde insan denetimli güvenlik iş akışları kuracak."
   - "Tamamlanan soruşturmalar yeniden kullanılabilir ajanlara dönüştürülebiliyor."
 format: kisa
+photo:
+  id: "pixabay-869216"
+  url: "/foto/px-869216"
+  alt: "security, guard, uniform, escalator, surveillance"
+  author: "RyanMcGuire"
+  authorUrl: "https://pixabay.com/users/RyanMcGuire-123690/"
+  link: "https://pixabay.com/photos/security-man-escalator-police-869216/"
+  source: "pixabay"
 sources:
   - title: "Cisco Acquires Crimson Ray for Human-Governed AI Security Operations"
     url: "https://www.unite.ai/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations/"

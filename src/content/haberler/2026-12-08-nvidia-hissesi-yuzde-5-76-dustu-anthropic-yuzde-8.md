@@ -22,6 +22,14 @@ byNumbers:
     label: "Anthropic hissesindeki günlük düşüş"
   - value: "3 milyar dolar"
     label: "CoreWeave'in hisse ihracı tutarı"
+photo:
+  id: "pixabay-2722108"
+  url: "/foto/px-2722108"
+  alt: "laptop, keyboard, typing, hand, finance"
+  author: "nattanan23"
+  authorUrl: "https://pixabay.com/users/nattanan23-6312362/"
+  link: "https://pixabay.com/photos/hand-type-keyboard-money-finance-2722108/"
+  source: "pixabay"
 sources:
   - title: "NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat"
     url: "https://www.unite.ai/nvidia-closes-sharply-lower-in-broad-ai-linked-stock-retreat/"

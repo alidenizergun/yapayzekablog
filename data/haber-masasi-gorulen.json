@@ -1,476 +1,4 @@
 {
- "digg.com/ai/wczquj82": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Arena ranks DeepSeek-V4.1-Flash-20261214 No. 2 among open-weight models"
- },
- "digg.com/ai/0esopvhv": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "White House science office says it’s hiring policy advisers for superintelligence and more"
- },
- "digg.com/ai/cmk7xyuc": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "AWS opens preview of Bedrock Managed Agents for OpenAI, RaghuModupalli says"
- },
- "latent.space/p/ainews-declaude": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion"
- },
- "analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study"
- },
- "log.com.tr/openai-codex-cloud-kapsaminda-iphone-uygulamalarinin-dogrudan-iphone-uzerinde-gelistirilmesine-imkan-tanimaya-basladi": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "OpenAI, Codex Cloud kapsamında iPhone uygulamalarının doğrudan iPhone üzerinde geliştirilmesine imkan tanımaya başladı"
- },
- "technode.com/2026/12/29/alibabas-qwen-to-showcase-new-ai-wearables-at-ces-2027": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Alibaba’s Qwen to showcase new AI wearables at CES 2027"
- },
- "technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking"
- },
- "technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding"
- },
- "technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster"
- },
- "technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Tencent adapts Claude Code and Codex frameworks to control robots"
- },
- "technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Moonshot AI opens Kimi K3.2 Flash API with output pricing of $1.20 per million tokens"
- },
- "technode.com/2026/12/29/deepseek-accounts-for-more-than-half-of-all-ai-token-usage-on-openrouter": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "DeepSeek accounts for more than half of all AI token usage on OpenRouter"
- },
- "digg.com/ai/7l6fvrab": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Mindmorphic says neutok crosses brain-data formats and species without retraining"
- },
- "log.com.tr/anthropic-tepki-ceken-claude-modulu-umber-finch-icin-yeni-aciklama-yapti": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "Anthropic, tepki çeken Claude modülü “Umber Finch” için yeni açıklama paylaştı"
- },
- "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
-  "at": "2026-12-29T07:01:18.283Z",
-  "title": "AI Is Making Everything Sound the Same"
- },
- "scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "SCMP Plus’ year in review 2026: artificial intelligence"
- },
- "webrazzi.com/2026/12/29/openai-iphone-uzerinden-uygulama-gelistirmeyi-saglayan-ozelligi-codex-e-ekledi": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "OpenAI, iPhone üzerinden uygulama geliştirmeyi sağlayan özelliği Codex'e ekledi"
- },
- "digg.com/ai/bv4stvl3": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "@maxbridgland says Neuron.ttf gives a font file an image-generation side gig"
- },
- "aa.com.tr/tr/bilim-teknoloji/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi/4174220": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "Anthropic, Claude'da kullanıcıların tepkisine yol açan veri toplama testini kaldırdı"
- },
- "digg.com/ai/ie3c6y1f": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "Anthropic says Claude’s mobile device checks are off, but the code remains"
- },
- "digg.com/ai/08go31fg": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "ICML announces preregistration push against p-hacking, including the LLM kind"
- },
- "digg.com/ai/a5a4lkt4": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "Tencent pitches Hypa to put coding agents on robot duty"
- },
- "analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks"
- },
- "analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months"
- },
- "wsj.com/tech/ai/ohio-state-ai-first-education-01bece22": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar fo"
- },
- "digitaltrends.com/computing/lg-to-unveil-2027-gram-pro-laptops-with-rtx-5060-and-oled-displays": {
-  "at": "2026-12-29T08:01:17.998Z",
-  "title": "LG’s new 17-inch gram Pro packs RTX 5060 graphics into a surprisingly light body"
- },
- "analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools": {
-  "at": "2026-12-29T09:01:14.529Z",
-  "title": "Tripura Partners With Google and IIT Madras to Bring AI Into Schools"
- },
- "unite.ai/agibot-unveils-nora-humanoid-concept-for-entertainment-and-retail": {
-  "at": "2026-12-29T09:01:14.529Z",
-  "title": "AgiBot Unveils NORA Humanoid Concept for Entertainment and Retail"
- },
- "digg.com/ai/1ceteeh6": {
-  "at": "2026-12-29T09:01:14.529Z",
-  "title": "Ant Group's Robbyant raises about $900 million, PiratesBZ says"
- },
- "technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities": {
-  "at": "2026-12-29T09:01:14.529Z",
-  "title": "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities"
- },
- "aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-siber-saldirilarin-hizlanmasinin-kurumlarin-guvenlik-harcamalarini-artirmasi-bekleniyor/4174269": {
-  "at": "2026-12-29T09:01:14.529Z",
-  "title": "Yapay zekayla siber saldırıların hızlanmasının kurumların güvenlik harcamalarını artırması bekleniyor"
- },
- "digg.com/ai/xnj26iwi": {
-  "at": "2026-12-29T09:01:14.529Z",
-  "title": "Posts say tighter U.S. AI chip export rules will take effect without Trump's signature"
- },
- "computerworld.com/article/4264381/apples-biggest-ai-advantage-is-silicon-not-siri.html": {
-  "at": "2026-12-29T09:01:14.529Z",
-  "title": "Apple’s biggest AI advantage is Silicon, not Siri"
- },
- "scmp.com/business/money/article/3379500/8-chinas-top-10-billionaires-lost-wealth-year-who-defied-trend": {
-  "at": "2026-12-29T10:01:14.122Z",
-  "title": "8 of China’s top 10 billionaires lost wealth this year. Who defied the trend?"
- },
- "aa.com.tr/tr/bilim-teknoloji/fnssnin-yapay-zeka-destekli-is-guvenligi-uygulamasi-gozcuye-odul/4174437": {
-  "at": "2026-12-29T10:01:14.122Z",
-  "title": "FNSS'nin yapay zeka destekli iş güvenliği uygulaması GÖZCÜ'ye ödül"
- },
- "the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser": {
-  "at": "2026-12-29T10:01:14.122Z",
-  "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser"
- },
- "technode.com/2026/12/29/how-robots-earn-their-keep-from-takeout-runs-to-security-patrols": {
-  "at": "2026-12-29T10:01:14.122Z",
-  "title": "How robots earn their keep, from takeout runs to security patrols"
- },
- "analyticsindiamag.com/ai-news/ai-infrastructure-boom-pushes-us-trade-deficit-to-an-all-time-high": {
-  "at": "2026-12-29T10:01:14.122Z",
-  "title": "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High"
- },
- "donanimhaber.com/deepseek-ve-qwen-i-gecen-ling-3-3-flash-ucretsiz-indirmeye-acildi--214787": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "DeepSeek ve Qwen'i sollayan Ling-3.3-Flash ücretsiz yayınlandı: 560 milyar parametreye sahip"
- },
- "analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts"
- },
- "the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest"
- },
- "analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO"
- },
- "axios.com/2026/12/29/stocks-5-key-questions-2027": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Five key questions the market faces in 2027"
- },
- "axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool"
- },
- "theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed"
- },
- "engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Google finally pledges to stop Gemini breaking widely used cryptography"
- },
- "digg.com/ai/e40gzmab": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Michael Burry says the AI bubble has burst. AI stocks may miss the memo"
- },
- "the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Amazon's Health AI points out potential security flaws in its own code"
- },
- "nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "How Megaspeed Became a Conduit for Nvidia Chips to China"
- },
- "businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "The robot industry has a $100 billion question: Who's going to buy bots?"
- },
- "wired.com/story/the-worst-hacks-of-2026": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "The Worst Hacks of 2026"
- },
- "mashable.com/tech/ces-2027-car-trends-to-expect": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "CES 2027: Car trends on the horizon"
- },
- "mashable.com/tech/dec-29-microsoft-visual-studio-professional-2026": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "Take some of the detective work out of coding for just $19.97"
- },
- "wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4achr&reflink=desktopwebshare_permalink": {
-  "at": "2026-12-29T10:29:47.729Z",
-  "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar fo"
- },
- "the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO"
- },
- "9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins"
- },
- "businessinsider.com/ibm-consulting-hires-transforming-for-ai-era-mohamad-ali-2026-12": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "Consulting firms are racing to hire technologists in the AI era. IBM wants a more old-school type of consultant."
- },
- "donanimhaber.com/yapay-zeka-bilim-dunyasindaki-sahtekarliklari-ortaya-cikariyor--214785": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "Yapay zeka, bilim dünyasındaki sahtekarlıkları ortaya çıkarmaya başladı"
- },
- "bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October"
- },
- "unite.ai/south-korea-plans-early-rollout-of-security-specialized-ai": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "South Korea Plans Early Rollout of Security-Specialized AI"
- },
- "businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "'They could pull the plug on us': The European firms dropping American AI"
- },
- "webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi": {
-  "at": "2026-12-29T11:01:15.965Z",
-  "title": "Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı"
- },
- "donanimhaber.com/rtx-40-ekran-kartlarinda-gizli-cuda-cekirdekleri-acildi--214793": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "RTX 40 ekran kartlarında gizli CUDA çekirdekleri açıldı"
- },
- "thenextweb.com/news/adam-mosseri-openai-ipo-ai-race-wrong-predictions": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Instagram head Mosseri says he got OpenAI’s IPO and the AI race wrong"
- },
- "webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede"
- },
- "analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI"
- },
- "webtekno.com/anthropic-claude-umber-finch-yeni-aciklama-h231352.html": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Anthropic’ten Tartışmalı Claude Modülü Umber Finch Hakkında Yeni Açıklama"
- },
- "scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Moore Threads targets US-China computing gap with new 256-chip AI system"
- },
- "techradar.com/science/robotics/researchers-have-developed-system-for-robots-to-determine-their-location-just-by-looking-around-no-gps-needed": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Researchers develop a robot system to find locations without GPS"
- },
- "shiftdelete.net/chatgpt-kullanim-limitleri-yeniden-sifirlaniyor-codex": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "ChatGPT limitleri yeniden sıfırlanıyor"
- },
- "techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Nearly half of workers have been forced to take on former colleagues’ duties after AI-linked layoffs"
- },
- "digitaltrends.com/computing/ai-is-devouring-jobs-in-one-of-the-worlds-biggest-economies-and-the-outlook-is-utterly-bleak": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "AI is ‘devouring’ jobs in one of the world’s biggest economies, and the outlook is utterly bleak"
- },
- "analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Who Actually Ran AI in 2026? Meet the Year’s Biggest Power Players"
- },
- "webtekno.com/hem-renkli-hem-bilgisayar-gibi-tablet-huawei-matepad-air-z-neler-sunuyor-h231247.html": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "HUAWEI MatePad Air Z Özellikleri ve Fiyatı"
- },
- "businessinsider.com/marc-benioff-unfollow-everyone-on-x-elon-musk-2026-12": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Marc Benioff says he got an AI agent to purge his X feed and keep following just one person — Elon Musk"
- },
- "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Anthropic removes Claude feature that silently scanned your devices"
- },
- "unite.ai/frore-systems-customizes-liquidjet-cooling-for-broadcom-ai-xpus": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Frore Systems Customizes LiquidJet Cooling for Broadcom AI XPUs"
- },
- "aa.com.tr/tr/bilim-teknoloji/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi/4174512": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Microsoft Üst Yöneticisi Nadella, yapay zekanın gelişiminde insan refahı ve güvenliğin öncelenmesini istedi"
- },
- "shiftdelete.net/netflix-2026-en-cok-izlenen-diziler": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Netflix 2026 en çok izlenen diziler belli oldu"
- },
- "wired.com/story/expired-tired-wired-brain-computer-interfaces-ai": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Get Ready for AI in Your Brain"
- },
- "fastcompany.com/91655039/the-year-ai-denialism-finally-died?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "The year AI denialism finally died"
- },
- "washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "The year that AI broke mathematics"
- },
- "teknoblog.com/yapay-zeka-cipi-ihracatinda-donald-trump-geri-adim-atti": {
-  "at": "2026-12-29T12:01:13.393Z",
-  "title": "Trump, Çin’e çip ihracatı tasarısının imzası olmadan yasalaşmasına izin verecek"
- },
- "theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Claude’s office suite is a logical step toward workplace slopification"
- },
- "theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "A guide to Congress’ big plans for Big Tech"
- },
- "webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı"
- },
- "tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 l"
- },
- "thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Moore Threads unveils AI chip as CEO says US leads 7 to 1 in computing"
- },
- "bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Israel unveils a robotics force as the IDF's fourth branch to \"drench the battlefield\" with autonomous ground and naval vehicles, plus 1M dr"
- },
- "digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Days after getting caught, Anthropic pulls the plug on Claude’s secret system checks"
- },
- "pandaily.com/why-lynook-put-a-small-town-on-your-desk": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Why LYNOOK Put a Small Town on Your Desk"
- },
- "thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Ant Group’s Robbyant raises 6B yuan to build one AI brain for robots"
- },
- "x.com/davidskrueger/status/2095164191497998730": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "The Seven Deadly Sins of AI Policy"
- },
- "teknoblog.com/mova-v50-ultra-complete-40-499-tl-robot-supurge-firsati": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "MOVA V50 Ultra Complete robot süpürge 40.499 TL’ye indi"
- },
- "scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?"
- },
- "teknoblog.com/megaspeed-e-singapur-da-nvidia-cipleriyle-ilgili-dava": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Nvidia skandalının merkezindeki Megaspeed’e Singapur’da dava açıldı"
- },
- "tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/"
- },
- "businessinsider.com/companies-defined-this-year-2026-12": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "The 10 companies that defined 2026"
- },
- "donanimhaber.com/anthropic-claude-un-mobil-uygulamalarinda-gizlice-veri-topladi--214789": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "Anthropic, Claude'un mobil uygulamalarında da gizlice veri topladı"
- },
- "fastcompany.com/91662532/the-best-new-app-of-2026-is-the-one-you-made-for-yourself?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "The best new app of 2026 is the one you made for yourself"
- },
- "tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers": {
-  "at": "2026-12-29T13:01:16.284Z",
-  "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market"
- },
- "donanimhaber.com/bundle-2026-yilinin-karnesini-acikladi--214809": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Bundle, 2026 yılının karnesini açıkladı: Binlerce ‘clickbait’ başlık düzeltildi"
- },
- "theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "PlayStation has been training AI on your personal data for months"
- },
- "digg.com/ai/2u3vnv6t": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "X post claims AI detectors flagged Serena Moss’s prizewinning entries"
- },
- "thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "PlayStation tells players months later that it can train AI on their data"
- },
- "shiftdelete.net/huawei-matepad-air-z-inceleme": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Huawei MatePad Air Z İncelemesi: Yapay Zeka Destekli Üretkenlik ve PaperMatte Ekran Bir Arada!"
- },
- "intelligence.org/wp-content/uploads/2024/10/corrigibility.pdf": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Saying ≠ Judging ≠ Doing: The Geometry of Corrigibility in Language Models Is Plural"
- },
- "scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences"
- },
- "digitaltrends.com/computing/moore-threads-is-coming-for-nvidia-with-a-96gb-gpu-and-its-own-dlss-rival": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Moore Threads is coming for Nvidia with a 96GB GPU and its own DLSS rival"
- },
- "thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000"
- },
- "thenextweb.com/news/openai-anthropic-researchers-safety-declarations": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Researchers say OpenAI and Anthropic lowered safety standards, filings show"
- },
- "teknoblog.com/apple-openai-davasi-belge-teslimi": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Apple, OpenAI’dan istediği belgelerin bir bölümünü alabilecek"
- },
- "webtekno.com/playstation-verileri-yapay-zeka-egitimi-gizlilik-politikasi-h231367.html": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Sony, PlayStation Verilerini Yapay Zekâ Eğitimine Dahil Etti, Haberi Aylar Sonra Verdi"
- },
- "stng.substack.com": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Prove Responsibly in 2027"
- },
- "thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "TIM reportedly drops board review of Italy’s EU AI gigafactory bid"
- },
- "theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Misinformation quickly circulates online in hours after US attack on Cuba"
- },
- "notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html": {
-  "at": "2026-12-29T14:01:23.945Z",
-  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
- },
  "unite.ai/wand-ai-buys-quantillium-to-bring-financial-data-to-ai-workers": {
   "at": "2026-12-29T15:01:14.829Z",
   "title": "Wand AI Buys Quantillium to Bring Financial Data to AI Workers"
@@ -3526,5 +3054,261 @@
  "digg.com/ai/xa3vvh5k": {
   "at": "2027-01-01T06:31:42.648Z",
   "title": "The Information predicts Musk will quit the frontier AI race in 2027"
+ },
+ "theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "China proposes law to curb runaway AI models, raising hope of US safety pact"
+ },
+ "digg.com/ai/xs1qoqkr": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "China’s draft AI law puts the off switch in writing"
+ },
+ "tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidi"
+ },
+ "businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Another US state has declared an AI-powered cyberattack emergency"
+ },
+ "donanimhaber.com/robot-supurgede-anti-tangle-teknolojisi-sac-dolanmasina-cozum--214818": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Fırçaya dolanan saçlar: Robot süpürge seçerken fırça tasarımı neden önemli?"
+ },
+ "the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
+ },
+ "digg.com/ai/beubb5lj": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Code Vision reports coding agent beats specialists on five of nine vision tasks"
+ },
+ "digg.com/ai/cqq09xon": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "@shinboson accuses Anthropic of using prompt injections to deter AI scrutiny"
+ },
+ "theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Meet the new tech laws of 2027"
+ },
+ "donanimhaber.com/tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi--214921": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Tesla Optimus Gen 3 sahaya çıktı: İnsansı robotlar futbol oynadı"
+ },
+ "tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still g"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login "
+ },
+ "log.com.tr/pewdiepie-ajax-9b-adini-verdigi-acik-agirlikli-ve-sansursuz-yapay-zeka-modelini-ucretsiz-olarak-yayimladi": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "PewDiePie, Ajax-9B adını verdiği açık ağırlıklı ve sansürsüz yapay zeka modelini yayımladı"
+ },
+ "scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "US AI models are pulling ahead, but Beijing still has an edge"
+ },
+ "techradar.com/science/robotics/every-week-they-get-faster-they-get-smarter-tesla-showcases-its-optimus-gen-3-robots-for-the-first-time-as-they-play-soccer-carry-sofas-and-pick-up-apples": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Tesla showcases its Optimus Gen 3 robots, including a soccer game demo"
+ },
+ "marktechpost.com/2027/01/01/what-is-a-distillation-attack": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "What Is a Distillation Attack? How It Works and Defenses"
+ },
+ "shiftdelete.net/grok-5-beta-yayinlandi-kimler-kullanabilir": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Grok 5 beta sürümü yayınlandı"
+ },
+ "testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "ByteDance introduces SeedWorld programmable world model"
+ },
+ "testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection "
+ },
+ "news.ycombinator.com/item?id=51145835": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Tell HN: You can't ever change your Anthropic email"
+ },
+ "shiftdelete.net/iphone-18-render-goruntuleri-dynamic-island-9-gb-ram": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "iPhone 18 render görüntüleri ortaya çıktı"
+ },
+ "arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown"
+ },
+ "tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan "
+ },
+ "unite.ai/new-yorks-raise-act-takes-effect-with-six-ai-developers-registered": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "New York’s RAISE Act Takes Effect with Six AI Developers Registered"
+ },
+ "tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million wei"
+ },
+ "unite.ai/colorado-ai-laws-take-effect-for-automated-decisions-and-health-care": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Colorado AI Laws Take Effect for Automated Decisions and Health Care"
+ },
+ "thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Musk’s Grok 5 nearly catches Claude and GPT, but few people can use it"
+ },
+ "businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research"
+ },
+ "thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "AI labs have hired safety auditors, US spy chief says, but few are named"
+ },
+ "apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled "
+ },
+ "cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+ },
+ "thenextweb.com/news/starcloud-88000-satellites-fcc-approval-data-centres-space": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Starcloud may launch 88,000 AI satellites, despite problems with its first"
+ },
+ "thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "OpenAI’s gravity proof may settle a 1997 bet against Stephen Hawking"
+ },
+ "digg.com/ai/v84u74jv": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "MiniMax M4 gets a January 4 ETA and a heavyweight boast"
+ },
+ "digg.com/ai/z75umyrk": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Anthropic admits Claude chat titles went to Sift—and could contain your prompts"
+ },
+ "thenextweb.com/news/faa-stake-air-space-intelligence-smart-ai-warrant": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "FAA gets an option on 10% of the AI start-up behind its air traffic tool"
+ },
+ "thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "China’s draft AI law could force companies to destroy an AI system"
+ },
+ "businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Snap SVP says engineers are now holding standups with their AI agents"
+ },
+ "thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "OpenAI’s Codex app sent users’ unfinished code even with analytics off"
+ },
+ "businessinsider.com/aging-tech-retirement-nursing-homes-fall-detection-dementia-robots-2027-1": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Tech helping older Americans is taking off. Some fear it's moving too fast."
+ },
+ "nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others"
+ },
+ "washingtonpost.com/technology/2027/01/01/how-most-out-ai-what-gives-technology-bad-reputation": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "The most useful things to do with AI without giving in to the slop and doom"
+ },
+ "digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "ChatGPT Mac app made your privacy switches look pretty useless for protecting local code"
+ },
+ "businessinsider.com/chatgpt-plan-europe-road-trip-hiked-slept-impact-judgement-trust-2026-12": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "I let ChatGPT choose where I hiked and slept for 2 weeks. A scare on a mountain made me realize I trusted it too much."
+ },
+ "businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match"
+ },
+ "yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres"
+ },
+ "the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs"
+ },
+ "yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw"
+ },
+ "digg.com/ai/4tki6vb4": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Pokémon Emerald’s AI makeover keeps the GBA in charge, developer says"
+ },
+ "digg.com/ai/o03v21aq": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Chamath says 8090 will add formal verification in Q1 2027"
+ },
+ "log.com.tr/anthropic-umber-finch-skandali-nedeniyle-dava-edildi": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Anthropic, “Umber Finch” skandalı nedeniyle dava edildi"
+ },
+ "digg.com/ai/09u7ic8c": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Muse Ember 1.1 is an “absolute steal,” jyangballin says, citing 44-cent ProgramBench tasks"
+ },
+ "businessinsider.com/humane-early-employee-hardware-challenges-sobering-lesson-hubris-2026-12": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "The 4th employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'"
+ },
+ "digg.com/ai/b3b6s1fo": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "OpenAI math may imply multiple futures from one past, jachiam0 says"
+ },
+ "the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
+ },
+ "scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models"
+ },
+ "digg.com/ai/t76cn52r": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "@realantonshur claims 72 computational cancer-drug leads"
+ },
+ "unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "OpenAI Posts 29-Part Tensor Series Claiming Grand Riemann Proof"
+ },
+ "ntv.com.tr/teknoloji/yapay-zeka-devinde-sizinti-alarmi-anthropic-bazi-hatalar-bulduk-1758226": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Yapay zeka devinde sızıntı alarmı | Anthropic: Bazı hatalar bulduk"
+ },
+ "nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis a"
+ },
+ "github.com/openai/codex/issues/71902": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
+ },
+ "aa.com.tr/tr/bilim-teknoloji/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi/4177689": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi"
+ },
+ "apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d": {
+  "at": "2027-01-01T14:26:57.318Z",
+  "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, f"
  }
 }

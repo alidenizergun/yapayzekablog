@@ -35,6 +35,14 @@ photo:
   authorUrl: "https://pixabay.com/users/erwinbosman-50462252/"
   link: "https://pixabay.com/photos/office-call-center-customer-service-10365490/"
   source: "pixabay"
+photo2:
+  id: "pixabay-6573021"
+  url: "/foto/px-6573021"
+  alt: "customer-service, call-center, headset, operator, support"
+  author: "snehaltechnotery"
+  authorUrl: "https://pixabay.com/users/snehaltechnotery-23061521/"
+  link: "https://pixabay.com/photos/woman-telemarketing-communication-6573021/"
+  source: "pixabay"
 sources:
   - title: "Mentiora Secures €12M Seed Financing For Policy-Governed Service Agents"
     url: "https://www.unite.ai/mentiora-secures-12m-seed-financing-for-policy-governed-service-agents/"

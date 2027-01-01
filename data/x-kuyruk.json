@@ -5334,5 +5334,21 @@
     "importance": 30,
     "featured": false,
     "date": "2026-12-15T16:30:37+03:00"
+  },
+  {
+    "slug": "spacex-grok-5-i-beta-olarak-yayinladi-claude-ve",
+    "title": "SpaceX, Grok 5'i beta olarak yayınladı: Claude ve GPT'nin gerisinde ama çok daha ucuz",
+    "text": "SpaceX, Grok 5'i sınırlı beta olarak yayınladı. Artificial Analysis sıralamasında dördüncü; görev başına maliyeti Claude Opus 5.6'nın yaklaşık dörtte biri. #Grok5",
+    "importance": 72,
+    "featured": false,
+    "date": "2027-01-01T17:28:52+03:00"
+  },
+  {
+    "slug": "openai-in-codex-masaustu-uygulamasi-analiz-kapaliyken-bile-yarim",
+    "title": "OpenAI'ın Codex masaüstü uygulaması, analiz kapalıyken bile yarım kalmış kodları sunucuya gönderdi",
+    "text": "OpenAI'ın Codex masaüstü uygulaması, analiz kapalıyken bile Git projelerindeki yarım kalmış kodları sunucuya yükledi. OpenAI hatayı kabul etti, yüklemeler durduruldu. #OpenAI",
+    "importance": 70,
+    "featured": false,
+    "date": "2027-01-01T17:27:52+03:00"
   }
 ]

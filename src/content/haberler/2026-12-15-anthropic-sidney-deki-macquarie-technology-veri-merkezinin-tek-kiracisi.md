@@ -33,6 +33,14 @@ byNumbers:
     label: "Sözleşmedeki kapasite"
   - value: "73 megavat"
     label: "Kampüsün nihai kapasitesi"
+photo2:
+  id: "pixabay-6090254"
+  url: "/foto/px-6090254"
+  alt: "server, server-rack, data-center, computer, hardware"
+  author: "webandi"
+  authorUrl: "https://pixabay.com/users/webandi-1460261/"
+  link: "https://pixabay.com/photos/computer-laptop-notebook-calculator-6090254/"
+  source: "pixabay"
 sources:
   - title: "Macquarie Technology Signs 15-Year Anthropic AI Data Center Lease"
     url: "https://www.unite.ai/macquarie-technology-signs-15-year-anthropic-ai-data-center-lease/"

@@ -23,6 +23,14 @@ byNumbers:
     label: "23 Kasım'daki yükseliş"
   - value: "230 dolar"
     label: "Analistlerin medyan hedef fiyatı"
+photo:
+  id: "pixabay-5475664"
+  url: "/foto/px-5475664"
+  alt: "stock-market, trading, finance, financial, investment"
+  author: "Buffik"
+  authorUrl: "https://pixabay.com/users/Buffik-17824401/"
+  link: "https://pixabay.com/photos/business-chart-graph-graphic-5475664/"
+  source: "pixabay"
 sources:
   - title: "Nvidia shares erase all gains since Jensen Huang returned as CEO"
     url: "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"

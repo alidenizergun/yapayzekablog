@@ -20,6 +20,14 @@ byNumbers:
     label: "Reklam gelirinin yıllık hızı"
   - value: "45 milyar dolar"
     label: "2026 için bildirilen nakit yakımı"
+photo:
+  id: "pixabay-3972323"
+  url: "/foto/px-3972323"
+  alt: "businessman, tablet, touchscreen, stock-market, finance"
+  author: "geralt"
+  authorUrl: "https://pixabay.com/users/geralt-9301/"
+  link: "https://pixabay.com/photos/entrepreneur-begin-start-up-chart-3972323/"
+  source: "pixabay"
 sources:
   - title: "Greg Brockman tells Fortune an OpenAI IPO is most likely in 2027"
     url: "https://thenextweb.com/news/openai-ipo-2027-greg-brockman-fortune-meta-muse"

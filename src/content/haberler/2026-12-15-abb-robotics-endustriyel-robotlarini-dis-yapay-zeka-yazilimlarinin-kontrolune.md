@@ -12,6 +12,13 @@ keyPoints:
   - "ABB, OmniCore robotlarını harici yazılımların kontrolüne açan RobotDriver'ı duyurdu."
   - "Kütüphane hareket verisini yapay zeka eğitimi için kaydedebiliyor."
   - "Özellik yalnızca RobotWare 8 ve EGMC seçeneğiyle çalışıyor."
+photo:
+  id: "jNusPRt3Sk8"
+  url: "https://images.unsplash.com/photo-1797953780129-bc5464d55819?ixid=M3wxMTM0ODE0fDB8MXxzZWFyY2h8MTB8fGluZHVzdHJpYWwlMjByb2JvdCUyMGFybSUyMGZhY3Rvcnl8ZW58MXwwfHx8MTc5ODgxNDA0N3ww&ixlib=rb-4.1.0"
+  alt: "Two robotic arms working on a car door panel inside a fenced industrial factory"
+  author: "Andreas Conrad FrontRowSociety"
+  authorUrl: "https://unsplash.com/@frontrowsociety_net"
+  link: "https://unsplash.com/photos/robotic-arms-in-car-factory-jNusPRt3Sk8"
 sources:
   - title: "ABB Robotics Opens OmniCore Robots to AI Control and Model Training"
     url: "https://www.unite.ai/abb-robotics-opens-omnicore-robots-to-ai-control-and-model-training/"

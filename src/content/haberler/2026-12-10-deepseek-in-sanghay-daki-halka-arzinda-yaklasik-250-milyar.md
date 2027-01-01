@@ -28,6 +28,14 @@ byNumbers:
     label: "Ekimdeki turdan sonraki değerleme"
   - value: "1 milyar dolar"
     label: "Eylülde bildirilen yıllık gelir hızı"
+photo:
+  id: "pixabay-2722107"
+  url: "/foto/px-2722107"
+  alt: "laptop, keyboard, hand, typing, finance"
+  author: "nattanan23"
+  authorUrl: "https://pixabay.com/users/nattanan23-6312362/"
+  link: "https://pixabay.com/photos/hand-type-keyboard-money-finance-2722107/"
+  source: "pixabay"
 sources:
   - title: "DeepSeek reportedly targets a $250bn valuation in Shanghai listing"
     url: "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters"
