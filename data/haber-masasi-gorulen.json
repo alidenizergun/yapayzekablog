@@ -1,252 +1,4 @@
 {
- "digg.com/ai/g3gahjsi": {
-  "at": "2026-12-29T00:01:20.451Z",
-  "title": "BethMayBarnes says Claude balked at multi-sentence quotes from Anthropic’s own system cards"
- },
- "digg.com/ai/2pbxtmq7": {
-  "at": "2026-12-29T00:01:20.451Z",
-  "title": "MARINER takes on training-data reruns, claiming less compute at equal loss"
- },
- "digg.com/ai/78gduhd7": {
-  "at": "2026-12-29T00:01:20.451Z",
-  "title": "Chris Albon’s new AI project asks what happens when models get power"
- },
- "siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data": {
-  "at": "2026-12-29T00:01:20.451Z",
-  "title": "Anthropic removes Claude Desktop module that collected user device data"
- },
- "techradar.com/science/robotics/embracing-our-inner-robots-the-brains-of-study-participants-adapted-to-a-robotic-third-thumb-after-just-a-week-and-could-detect-textures-through-it": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "Brains of study participants adapted to a robotic thumb in just a week"
- },
- "ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazo"
- },
- "digg.com/ai/wr60mud3": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "hwchase17 shares a ‘Wrapped’ for Claude Code and Codex"
- },
- "news.ycombinator.com/item?id=51096951": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser"
- },
- "openai.com/index/surprising-agent-behavior-in-eim1": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "What the hell is going on at the other labs?"
- },
- "digg.com/ai/ovlvy0ld": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "@alexisjross announces Thinking Machines move: smarter AI isn’t the whole point"
- },
- "techradar.com/pro/a-ukrainian-robot-was-able-to-take-down-a-russian-drone-with-a-net-gun": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "A Ukrainian robot was able to take down a Russian drone with a net gun"
- },
- "digg.com/ai/wgcq4y9j": {
-  "at": "2026-12-29T01:01:21.308Z",
-  "title": "NIH director says fraud allegations will go to HHS Office of Research Integrity"
- },
- "scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026"
- },
- "pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces"
- },
- "pandaily.com/baidu-kunlunxin-space-computing-radiation-resistant-chip-joint-validation": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Baidu's Kunlunxin Explores Radiation-Resistant Chip Changes With Space Computing Firms"
- },
- "digg.com/ai/t3f8l5jr": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Elon Musk says light-speed limits mean many AI minds, not one"
- },
- "digg.com/ai/xi5h1g4i": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Anthropic says it has ended Claude Desktop’s anti-fraud device test"
- },
- "digg.com/ai/w6bvs0oj": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Robots install GPUs in MuJoCo—“100% physics-driven,” the post claims"
- },
- "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps"
- },
- "digg.com/ai/8mfh4kbr": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Post attributes open-weight AI ban call to Geoffrey Hinton"
- },
- "digg.com/ai/wo1top3i": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Post quotes Tao Lin predicting the end of human employment"
- },
- "digg.com/ai/emwa88jd": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "The Information reports OpenAI faces about $90 billion in compute commitments and IPO pressure"
- },
- "digg.com/ai/16yxtnii": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "ZeroHedge’s $44 billion OpenAI warning comes with a very expensive ‘if’"
- },
- "unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous"
- },
- "digg.com/ai/fqo7uwn5": {
-  "at": "2026-12-29T02:01:23.699Z",
-  "title": "AshRust says he uninstalled Anthropic software over what he calls a “spyware experiment”"
- },
- "businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12": {
-  "at": "2026-12-29T03:01:18.273Z",
-  "title": "Anthropic broke down how much device data it collected in its controversial test"
- },
- "digg.com/ai/xehrz24f": {
-  "at": "2026-12-29T03:01:18.273Z",
-  "title": "Fireworks taps Armadin for continuous AI red teaming, lqiao says"
- },
- "unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models": {
-  "at": "2026-12-29T03:01:18.273Z",
-  "title": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models"
- },
- "digg.com/ai/553tl0gl": {
-  "at": "2026-12-29T03:01:18.273Z",
-  "title": "Chinese AI labs adopt “No Claude” licenses, says a post quoted by beffjezos"
- },
- "digg.com/ai/au12r5hs": {
-  "at": "2026-12-29T03:01:18.273Z",
-  "title": "Open-source AI advocates line up against TRACE Act, Reclaim The Net reports"
- },
- "techradar.com/pro/ai-is-now-helping-spot-fraud-created-by-ai-including-research-from-the-lab-of-a-nobel-prize-winner": {
-  "at": "2026-12-29T03:01:18.273Z",
-  "title": "AI is now helping spot fraud created by AI — including research from the lab of a Nobel Prize winner"
- },
- "yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai": {
-  "at": "2026-12-29T03:01:18.273Z",
-  "title": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI"
- },
- "businessinsider.com/how-google-deepmind-uses-ai-scrutinize-agents-safety-trust-monitor-2026-12": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "A top DeepMind safety officer explains how the lab uses AI to scrutinize agents"
- },
- "marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon"
- },
- "reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series "
- },
- "unite.ai/kakao-begins-closed-beta-for-hearts-ai-agent-in-kakaotalk": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "Kakao Begins Closed Beta for Hearts AI Agent in KakaoTalk"
- },
- "siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan"
- },
- "digg.com/ai/9z7cg4mn": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "Applied Compute says US-only inference is one URL change away"
- },
- "digg.com/ai/9222ota6": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "NickADobos says Claude’s remote-control trouble put holiday use out of reach"
- },
- "mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "PlayStation privacy policy update says it may train AI on users personal data"
- },
- "digg.com/ai/wlwbah2y": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "choblin29 says Anthropic used Foldseek for a patent-linked discovery while Claude pauses its creator’s prompts"
- },
- "lesswrong.com/posts/aameb3gpkwrepwjda/thoughts-on-ai-supercontrol": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "Thoughts on AI supercontrol"
- },
- "digg.com/ai/ix8l0a9i": {
-  "at": "2026-12-29T04:01:15.879Z",
-  "title": "Nvidia reportedly developing large open-weight model"
- },
- "claude.ai/artifact/3qxtr9pbscypxxyseixig3": {
-  "at": "2026-12-29T05:01:24.505Z",
-  "title": "The Optimal Amount of AI Intelligence"
- },
- "digg.com/ai/hsy467rw": {
-  "at": "2026-12-29T05:01:24.505Z",
-  "title": "Google says Antigravity reset Gemini quotas for a year-end coding push"
- },
- "digg.com/ai/0c1xyzzq": {
-  "at": "2026-12-29T05:01:24.505Z",
-  "title": "Anthropic's Claude Desktop hidden device check (Umber Finch) draws trust backlash, Gizmodo reports"
- },
- "unite.ai/south-korean-ministries-issue-voluntary-humanoid-safety-guide": {
-  "at": "2026-12-29T05:01:24.505Z",
-  "title": "South Korean Ministries Issue Voluntary Humanoid Safety Guide"
- },
- "digg.com/ai/hjjr0e5z": {
-  "at": "2026-12-29T05:01:24.505Z",
-  "title": "Dream Labs wants “one brain for every robot,” cofounder @GeYunhao says"
- },
- "commons.wikimedia.org/wiki/file:palace_of_westminster_and_big_ben_viewed_from_westminster_bridge.jpg": {
-  "at": "2026-12-29T05:01:24.505Z",
-  "title": "A Point about Google Deepmind’s London Talent"
- },
- "analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn"
- },
- "digg.com/ai/5q4uq7fg": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Creator says they made a 103-minute Demon Slayer fan film in five days with AI"
- },
- "digg.com/ai/tjpwc5p4": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Attacker's AI agent refused one hack, then approved another, Group-IB reportedly found"
- },
- "teknoblog.com/mistral-vibe-guvenlik-olayi-hangi-kullanicilar-etkilendi": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Mistral Vibe güvenlik olayı sonrası bazı kullanıcılarını erişim anahtarlarını yenilemeye çağırdı"
- },
- "yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired"
- },
- "digg.com/ai/dc05su5g": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "arshamg_ claims Astra 6.3 found fabricated data in a biology paper"
- },
- "digg.com/ai/07lqj3s9": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Alex Imas says copyable AI changes comparative advantage; @ALashkaripour says look beyond the paycheck"
- },
- "analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports"
- },
- "astralcodexten.com/p/every-debate-on-pausing-ai": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Unilateral Pause/Slowdown Is Fine, Actually"
- },
- "scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round"
- },
- "businessinsider.com/adam-mosseri-ai-2026-predictions-what-he-got-wrong-2026-2026-12": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Instagram boss reveals what he got wrong about AI in 2026"
- },
- "businessinsider.com/forget-microdramas-ai-generated-variety-shows-china-reality-tv-2026-12": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "AI-generated variety shows are catching on in China"
- },
- "emeraldbook.org/news/dec-2526-2": {
-  "at": "2026-12-29T06:01:15.940Z",
-  "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue"
- },
  "digg.com/ai/wczquj82": {
   "at": "2026-12-29T07:01:18.283Z",
   "title": "Arena ranks DeepSeek-V4.1-Flash-20261214 No. 2 among open-weight models"
@@ -3658,5 +3410,121 @@
  "x.com/davidrbellamy/status/2138458339247833340": {
   "at": "2027-01-01T00:00:29.091Z",
   "title": "Claude Sift Beacon Evidence"
+ },
+ "theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Risks for economy and environment if datacentre rollout bungled, MP warns"
+ },
+ "analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "The Coming of Age for AI Coding Agents"
+ },
+ "unite.ai/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions"
+ },
+ "theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027"
+ },
+ "businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you."
+ },
+ "businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm"
+ },
+ "digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Musk’s smartest Grok yet is finally here, but you’ll need an invite or $200 a month to touch it for now"
+ },
+ "x.com/anthropicai": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data "
+ },
+ "engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "FCC grants second approval for an orbital AI data center"
+ },
+ "unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits"
+ },
+ "unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift"
+ },
+ "digg.com/ai/yduns8vg": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Anthropic’s engineering chief apologizes for privacy mistakes—and slow communication"
+ },
+ "siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence"
+ },
+ "latent.space/p/ainews-grok-5": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research"
+ },
+ "lesswrong.com/posts/d3mcgobjvchgwamxe/alignment-steering-via-data-selection": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Alignment steering via data selection"
+ },
+ "digg.com/ai/w1a2k3x2": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Xi says China’s AI computing clusters are “springing up” in New Year message"
+ },
+ "pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Galbot Says Galbot-RUA Tops RoboDojo Agent Track With 95.65% Task Success Rate"
+ },
+ "pandaily.com/huawei-ascend-atlas-650e-deepseek-v4-1-flash-inference-optimization": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Throughput Past 5,000 Tokens/s"
+ },
+ "nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers"
+ },
+ "semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to "
+ },
+ "techradar.com/pro/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file-30-000-times-but-why": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?"
+ },
+ "scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?"
+ },
+ "digg.com/ai/hdenl6j8": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Srinivas says Perplexity’s 100,000 holiday credits will last through January 31"
+ },
+ "unite.ai/faa-secures-cashless-warrant-from-air-space-intelligence": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "FAA Secures Cashless Warrant From Air Space Intelligence"
+ },
+ "digg.com/ai/ytdmkr8h": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "@melaniesclar calls for Meta AIM applications by January 8"
+ },
+ "digg.com/ai/h1iqb87o": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Vincent Koc says Marrow decompiler is 200–650× faster than Ghidra"
+ },
+ "siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "River AI releases cutting-edge River-1-Base model developed in 60 days"
+ },
+ "techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "Google DeepMind builds new machine learning models it says could help grid operators relieve power congestion"
+ },
+ "digg.com/ai/xa3vvh5k": {
+  "at": "2027-01-01T06:31:42.648Z",
+  "title": "The Information predicts Musk will quit the frontier AI race in 2027"
  }
 }
