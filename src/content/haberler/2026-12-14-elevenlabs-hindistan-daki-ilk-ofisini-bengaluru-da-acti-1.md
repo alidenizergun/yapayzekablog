@@ -22,6 +22,14 @@ byNumbers:
     label: "Hint dillerinin ajan dakikalarındaki payı"
   - value: "100.000'den fazla"
     label: "Hindistan'daki işletme ve içerik üreticisi"
+photo:
+  id: "pixabay-10186549"
+  url: "/foto/px-10186549"
+  alt: "coworker, brainstorming, collaboration, teamwork, office"
+  author: "u_c48rf6ybx8"
+  authorUrl: "https://pixabay.com/users/u_c48rf6ybx8-55127632/"
+  link: "https://pixabay.com/photos/stick-notes-notes-work-friends-10186549/"
+  source: "pixabay"
 sources:
   - title: "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka"
     url: "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou"

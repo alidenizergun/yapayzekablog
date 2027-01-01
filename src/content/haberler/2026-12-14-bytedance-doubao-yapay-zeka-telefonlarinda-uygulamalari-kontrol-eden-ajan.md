@@ -15,6 +15,14 @@ keyPoints:
   - "WeChat ve Taobao, otomatik işleme erişimi reddeden uygulamalar arasındaydı."
 format: kisa
 whatsNext: "Hizmet pazartesi günü Pekin saatiyle 22.00'de kapatılacak."
+photo:
+  id: "pixabay-586268"
+  url: "/foto/px-586268"
+  alt: "smartphone, mobile, phone, hand, businessman"
+  author: "niekverlaan"
+  authorUrl: "https://pixabay.com/users/niekverlaan-80788/"
+  link: "https://pixabay.com/photos/telephone-mobile-call-samsung-586268/"
+  source: "pixabay"
 sources:
   - title: "ByteDance to disable app-control features on Doubao AI phones"
     url: "https://technode.com/2026/12/14/bytedance-to-disable-app-control-features-on-doubao-ai-phones/"

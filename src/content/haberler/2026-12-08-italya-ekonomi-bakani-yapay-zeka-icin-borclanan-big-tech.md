@@ -19,6 +19,14 @@ byNumbers:
     label: "Bilanço dışı yapay zeka borçlanması"
   - value: "14 milyar euro"
     label: "İtalya'nın ek faiz yükü"
+photo:
+  id: "pixabay-624712"
+  url: "/foto/px-624712"
+  alt: "smartphone, laptop, stock-market, trading, finance"
+  author: "Firmbee"
+  authorUrl: "https://pixabay.com/users/Firmbee-663163/"
+  link: "https://pixabay.com/photos/stock-iphone-business-mobile-phone-624712/"
+  source: "pixabay"
 sources:
   - title: "Italy's economy minister compares big tech debt to the 2008 crisis"
     url: "https://thenextweb.com/news/giorgetti-tech-debt-2008-crisis"
