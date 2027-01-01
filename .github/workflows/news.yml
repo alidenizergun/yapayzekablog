@@ -1,4 +1,4 @@
-# Haber güncellemesi. Tur SAATLİK: GitHub'ın kendi zamanlayıcısı her saat :01'de başlatır.
+# Haber güncellemesi. Günde 6 tur (4 saatte bir): GitHub'ın zamanlayıcısı İstanbul 01, 05, 09, 13, 17, 21'de :01'de başlatır.
 #   cron-job.org'un 00/06/12/18 turları da duruyor; 20 dakikalık aralık koruması ikisinin üst üste
 #   binmesini engeller (yakın gelen ikinci tur atlanır).
 # Yöntem: VARSAYILAN claudecode (Claude aboneliği) — araştırma ve yazım abonelik limitinden, API'den değil.
@@ -15,7 +15,7 @@ on:
   # Saatlik tur (kullanıcı kararı: her saat :01). GitHub zamanlanmış işleri saat başında yoğunluktan
   # birkaç dakika geciktirebilir; haber için sorun değil.
   schedule:
-    - cron: '1 * * * *'
+    - cron: '1 2,6,10,14,18,22 * * *'   # günde 6 tur: İstanbul 01, 05, 09, 13, 17, 21 (X özeti 09/13/17/21 turlarına bağlı)
   workflow_dispatch:
     inputs:
       max_articles:

@@ -114,8 +114,8 @@ jobs:
           [ -z "$last" ] && { echo "son-tur.json yok"; exit 0; }
           age_min=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 60 ))
           hour=$(TZ=Europe/Istanbul date +%H)
-          # Turlar saatlik (her saat :07). Üç saati geçen sessizlik atlanmış tur sayılır.
-          limit=200
+          # Turlar günde 6 kez (4 saatte bir). 5,5 saati geçen sessizlik atlanmış tur sayılır.
+          limit=330
           echo "son tur $age_min dakika önce; sınır $limit"
           num=$(gh issue list --label haber-motoru --state open --search "\"$title\" in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n1)
           if [ "$age_min" -lt "$limit" ]; then
