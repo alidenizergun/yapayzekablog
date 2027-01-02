@@ -5358,5 +5358,21 @@
     "importance": 58,
     "featured": false,
     "date": "2027-01-02T02:26:12+03:00"
+  },
+  {
+    "slug": "anthropic-claude-sohbet-basliklarini-yanlislikla-dolandiricilik-tespit-sirketi-s",
+    "title": "Anthropic, Claude sohbet başlıklarını yanlışlıkla dolandırıcılık tespit şirketi Sift'e gönderdiğini açıkladı",
+    "text": "Anthropic, Claude'un sohbet, proje ve Artifact başlıklarını dolandırıcılık tespiti için kullandığı Sift'e yanlışlıkla gönderdiğini açıkladı. Konuşma içerikleri paylaşılmadı. #Anthropic #Claude",
+    "importance": 72,
+    "featured": false,
+    "date": "2027-01-02T11:56:00+03:00"
+  },
+  {
+    "slug": "cloudflare-yapay-zeka-destekli-saldirilar-nedeniyle-siber-saldiri-yardim",
+    "title": "Cloudflare: Yapay zeka destekli saldırılar nedeniyle siber saldırı yardım talepleri yüzde 3.000 arttı",
+    "text": "Cloudflare, yapay zeka destekli saldırıların arttığı 2026'da olay müdahale birimine gelen yardım taleplerinin yüzde 3.000 arttığını açıkladı. Şirket 1.400'den fazla seçim sitesini korudu. #Cloudflare",
+    "importance": 48,
+    "featured": false,
+    "date": "2027-01-02T11:55:00+03:00"
   }
 ]

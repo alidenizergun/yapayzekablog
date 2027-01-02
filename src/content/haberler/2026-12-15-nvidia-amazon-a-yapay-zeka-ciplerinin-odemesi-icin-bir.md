@@ -22,6 +22,14 @@ byNumbers:
     label: "Nvidia'nın alacakları"
   - value: "1 milyon"
     label: "2027'ye kadar Amazon'a verilecek GPU"
+photo:
+  id: "pixabay-4999006"
+  url: "/foto/px-4999006"
+  alt: "microchip, processor, cpu, semiconductor, circuit"
+  author: "Randgruppe"
+  authorUrl: "https://pixabay.com/users/Randgruppe-12327121/"
+  link: "https://pixabay.com/photos/recycling-precious-metals-old-4999006/"
+  source: "pixabay"
 sources:
   - title: "Nvidia gives Amazon up to a year to pay for AI chips, FT reports"
     url: "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"

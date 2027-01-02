@@ -23,6 +23,14 @@ photo:
   authorUrl: "https://pixabay.com/users/niekverlaan-80788/"
   link: "https://pixabay.com/photos/telephone-mobile-call-samsung-586268/"
   source: "pixabay"
+photo2:
+  id: "pixabay-1853302"
+  url: "/foto/px-1853302"
+  alt: "smartphone, mobile-phone, hand, texting, messaging"
+  author: "Pexels"
+  authorUrl: "https://pixabay.com/users/Pexels-2286921/"
+  link: "https://pixabay.com/photos/hands-holding-smartphone-chatting-1853302/"
+  source: "pixabay"
 sources:
   - title: "ByteDance to disable app-control features on Doubao AI phones"
     url: "https://technode.com/2026/12/14/bytedance-to-disable-app-control-features-on-doubao-ai-phones/"
